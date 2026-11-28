@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 27 Nov 2026 22:44 IST from the YouTube Analytics API (2026-11-10 to 2026-11-27). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 28 Nov 2026 23:41 IST from the YouTube Analytics API (2026-11-10 to 2026-11-28). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -27,26 +27,26 @@ Updated 27 Nov 2026 22:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | IND vs NZ series win | 1105 | 71% | 21.0 | 3 | 0 | 13 | 0 | SHORTS 1080, YT_SEARCH 16, YT_CHANNEL 5 |
 | Sharjeel Imam vs USCIRF | 147 | 49% | 19.0 | 0 | 0 | 0 | 0 | SHORTS 135, YT_SEARCH 7, YT_OTHER_PAGE 3 |
 | Starship tower catch | 51 | 39% | 12.0 | 0 | 0 | 2 | 0 | SHORTS 39, YT_SEARCH 5, SHORTS_CONTENT_LINKS 5 |
-| Diwali Bumper odds | 220 | 88% | 36.0 | 1 | 0 | 0 | 0 | YT_SEARCH 197, SHORTS 20, YT_CHANNEL 2 |
-| Census self-form | 129 | 66% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 88, SHORTS 38, YT_CHANNEL 2 |
+| Diwali Bumper odds | 225 | 88% | 36.0 | 1 | 0 | 0 | 0 | YT_SEARCH 202, SHORTS 20, YT_CHANNEL 2 |
+| Census self-form | 133 | 66% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 92, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1205 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 54, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 11868 | 64% | 18.0 | 6 | 12 | 131 | 1 | YT_SEARCH 10193, SHORTS 1601, YT_CHANNEL 33 |
+| Mexico pterodactyl real or AI | 11937 | 64% | 18.0 | 6 | 12 | 131 | 1 | YT_SEARCH 10254, SHORTS 1609, YT_CHANNEL 33 |
 | Dhoni retires CSK mentor | 114 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 7, YT_CHANNEL 3 |
-| Vande Bharat 36000 fine | 1252 | 64% | 21.0 | 0 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 80, YT_CHANNEL 6 |
-| GTA 6 India price | 12250 | 74% | 28.0 | 8 | 13 | 180 | 2 | YT_SEARCH 9468, SHORTS 2724, YT_CHANNEL 27 |
-| Phone loans warning | 180 | 46% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 30, YT_CHANNEL 3 |
-| Ananya Birla kaun hai | 1372 | 48% | 23.0 | 0 | 0 | 12 | 2 | SHORTS 1276, YT_SEARCH 80, SUBSCRIBER 5 |
-| PS5 + GTA 6 | 1476 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 221, YT_CHANNEL 4 |
+| Vande Bharat 36000 fine | 1254 | 64% | 21.0 | 0 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 81, YT_CHANNEL 6 |
+| GTA 6 India price | 12358 | 74% | 28.0 | 8 | 13 | 183 | 2 | YT_SEARCH 9563, SHORTS 2732, YT_CHANNEL 27 |
+| Phone loans warning | 185 | 45% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 34, YT_CHANNEL 3 |
+| Ananya Birla kaun hai | 1372 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1276, YT_SEARCH 80, SUBSCRIBER 5 |
+| PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 221, YT_CHANNEL 4 |
 | India A 332 vs Nepal 26 | 640 | 73% | 27.0 | 1 | 0 | 16 | 0 | SHORTS 614, YT_SEARCH 25, YT_CHANNEL 1 |
-| Gold 11000 sasta | 2123 | 53% | 23.0 | 1 | 1 | 16 | 0 | SHORTS 2014, YT_SEARCH 99, YT_OTHER_PAGE 7 |
+| Gold 11000 sasta | 2126 | 53% | 23.0 | 1 | 1 | 16 | 0 | SHORTS 2014, YT_SEARCH 102, YT_OTHER_PAGE 7 |
 | Voyager 1 light-day | 92 | 55% | 22.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 2, YT_CHANNEL 0 |
-| India A vs Pakistan A Tilak 100 | 1242 | 58% | 24.0 | 2 | 0 | 38 | 0 | SHORTS 1209, YT_SEARCH 28, YT_CHANNEL 3 |
-| Gratuity 1 saal ya 5 saal | 165 | 52% | 18.0 | 0 | 0 | 3 | 0 | SHORTS 130, YT_SEARCH 35, NO_LINK_OTHER 0 |
-| Bisleri unsafe | 239 | 39% | 14.0 | 0 | 0 | 3 | 0 | SHORTS 212, YT_SEARCH 25, YT_CHANNEL 2 |
-| WTC final India | 549 | 55% | 20.0 | 0 | 0 | 4 | 0 | SHORTS 526, YT_SEARCH 23, NO_LINK_OTHER 0 |
-| Sooryavanshi 204 | 1335 | 74% | 33.0 | 2 | 0 | 27 | 1 | SHORTS 1286, YT_SEARCH 45, YT_CHANNEL 2 |
-| Hycross facelift price | - | - | - | - | - | - | - | - |
+| India A vs Pakistan A Tilak 100 | 1260 | 58% | 24.0 | 2 | 0 | 39 | 0 | SHORTS 1227, YT_SEARCH 28, YT_CHANNEL 3 |
+| Gratuity 1 saal ya 5 saal | 189 | 53% | 18.0 | 0 | 0 | 3 | 0 | SHORTS 142, YT_SEARCH 47, NO_LINK_OTHER 0 |
+| Bisleri unsafe | 250 | 40% | 15.0 | 0 | 0 | 3 | 0 | SHORTS 214, YT_SEARCH 34, YT_CHANNEL 2 |
+| WTC final India | 585 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 557, YT_SEARCH 28, NO_LINK_OTHER 0 |
+| Sooryavanshi 204 | 1600 | 73% | 32.0 | 2 | 0 | 32 | 1 | SHORTS 1349, YT_SEARCH 234, YT_CHANNEL 5 |
+| Hycross facelift price | 117 | 79% | 33.0 | 0 | 0 | 1 | 0 | SHORTS 101, YT_SEARCH 13, YT_OTHER_PAGE 2 |
 | vivo X500 price | - | - | - | - | - | - | - | - |
 | India A vs Sri Lanka A semi | - | - | - | - | - | - | - | - |
 | Rohit MI captain 2027 | - | - | - | - | - | - | - | - |
@@ -79,26 +79,26 @@ Updated 27 Nov 2026 22:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | IND vs NZ series win | 127 | 115 | 97 | 77 | 70 | 64 | 60 | 56 | 53 | 49 | 38 |
 | Sharjeel Imam vs USCIRF | 109 | 105 | 76 | 61 | 46 | 45 | 39 | 36 | 36 | 30 | 16 |
 | Starship tower catch | 100 | 100 | 80 | 50 | 30 | 25 | 20 | 20 | 20 | 20 | 10 |
-| Diwali Bumper odds | 135 | 113 | 109 | 100 | 92 | 89 | 86 | 86 | 80 | 70 | 47 |
+| Diwali Bumper odds | 135 | 112 | 109 | 100 | 92 | 89 | 86 | 86 | 80 | 70 | 48 |
 | Census self-form | 129 | 112 | 91 | 76 | 65 | 59 | 59 | 50 | 50 | 47 | 41 |
 | Robert Pattinson as James Bond | 112 | 105 | 51 | 39 | 37 | 34 | 29 | 22 | 22 | 20 | 12 |
 | India vs Pakistan SAFF final | 131 | 124 | 106 | 90 | 75 | 68 | 65 | 62 | 57 | 56 | 47 |
 | Mexico pterodactyl real or AI | 114 | 97 | 83 | 75 | 71 | 65 | 57 | 53 | 50 | 45 | 27 |
 | Dhoni retires CSK mentor | 100 | 100 | 80 | 70 | 50 | 47 | 43 | 33 | 27 | 23 | 3 |
-| Vande Bharat 36000 fine | 112 | 107 | 84 | 69 | 65 | 62 | 60 | 56 | 53 | 36 | 16 |
-| GTA 6 India price | 118 | 108 | 94 | 87 | 82 | 77 | 73 | 69 | 63 | 42 | 25 |
-| Phone loans warning | 101 | 97 | 72 | 58 | 48 | 43 | 33 | 30 | 28 | 10 | 3 |
+| Vande Bharat 36000 fine | 112 | 107 | 84 | 69 | 64 | 62 | 60 | 56 | 53 | 36 | 16 |
+| GTA 6 India price | 118 | 108 | 94 | 87 | 82 | 77 | 72 | 69 | 63 | 42 | 25 |
+| Phone loans warning | 101 | 96 | 71 | 57 | 47 | 43 | 32 | 29 | 28 | 10 | 3 |
 | Ananya Birla kaun hai | 106 | 98 | 63 | 53 | 49 | 46 | 40 | 37 | 35 | 23 | 7 |
-| PS5 + GTA 6 | 108 | 103 | 78 | 56 | 47 | 40 | 35 | 29 | 26 | 15 | 11 |
+| PS5 + GTA 6 | 108 | 103 | 78 | 55 | 47 | 40 | 35 | 29 | 26 | 15 | 11 |
 | India A 332 vs Nepal 26 | 124 | 116 | 98 | 80 | 73 | 70 | 67 | 59 | 56 | 50 | 30 |
 | Gold 11000 sasta | 112 | 105 | 78 | 65 | 51 | 43 | 38 | 35 | 33 | 27 | 18 |
 | Voyager 1 light-day | 109 | 103 | 73 | 61 | 61 | 52 | 39 | 39 | 39 | 36 | 9 |
-| India A vs Pakistan A Tilak 100 | 106 | 104 | 80 | 66 | 61 | 55 | 51 | 47 | 43 | 37 | 12 |
-| Gratuity 1 saal ya 5 saal | 114 | 108 | 66 | 55 | 47 | 44 | 47 | 42 | 33 | 27 | 20 |
-| Bisleri unsafe | 101 | 99 | 63 | 43 | 38 | 33 | 22 | 22 | 17 | 13 | 2 |
-| WTC final India | 111 | 104 | 70 | 59 | 53 | 49 | 46 | 42 | 37 | 34 | 25 |
-| Sooryavanshi 204 | 123 | 109 | 91 | 81 | 73 | 70 | 67 | 64 | 61 | 57 | 40 |
-| Hycross facelift price | - | - | - | - | - | - | - | - | - | - | - |
+| India A vs Pakistan A Tilak 100 | 106 | 104 | 80 | 65 | 61 | 54 | 51 | 46 | 43 | 37 | 12 |
+| Gratuity 1 saal ya 5 saal | 112 | 105 | 66 | 57 | 50 | 46 | 47 | 43 | 35 | 28 | 18 |
+| Bisleri unsafe | 102 | 100 | 64 | 45 | 40 | 34 | 24 | 24 | 18 | 13 | 3 |
+| WTC final India | 111 | 103 | 69 | 58 | 52 | 48 | 46 | 42 | 37 | 34 | 24 |
+| Sooryavanshi 204 | 123 | 106 | 90 | 80 | 73 | 69 | 66 | 63 | 60 | 56 | 40 |
+| Hycross facelift price | 123 | 102 | 100 | 88 | 80 | 75 | 72 | 70 | 70 | 65 | 25 |
 | vivo X500 price | - | - | - | - | - | - | - | - | - | - | - |
 | India A vs Sri Lanka A semi | - | - | - | - | - | - | - | - | - | - | - |
 | Rohit MI captain 2027 | - | - | - | - | - | - | - | - | - | - | - |
