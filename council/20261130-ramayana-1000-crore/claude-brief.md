@@ -1,0 +1,9 @@
+# Claude (leader), round 0. Written before any council reply.
+Reel: "Ramayana ₹1000 Crore PAAR! Pushpa 2 ko hara payegi? Poora hisaab". CSV 29 Nov 21:53 IST (Maharashtra 1d): "ramayana film box office collection" 100+, started 21:40 IST (just breaking). Slot 30 Nov 12:00. 28.4 s voice (Charon).
+Why picked (daily/2026-11-30/picks.md): Bollywood money lane is our best (Toxic 2,342; Ramayana 5 din 1,552 at 80% viewed; Ananya 1,372). Risk: Ramayana vs Jawan got 5 views (19:00, a comparison with no fresh milestone) and Drishyam 3 only reached the median (255). Everything else in the CSV was football, Pakistan A vs SL A, admin.
+Facts: ₹1,000 Cr India net crossed on Day 23 (27 Nov), 3rd fastest; Baahubali 2 took 35 days (Sacnilk records). India net ₹1,015.20 Cr after Day 24 (Sacnilk + Boxoffy agree). Day 25 live ₹8.87-13.89 Cr. Last 4 days ₹8.45-14.65 Cr/day. Baahubali 2 lifetime India net ~₹1,030 Cr, Pushpa 2 ~₹1,234 Cr (all-time No. 1).
+Own maths: gap to Pushpa 2 ~₹210 Cr at ₹9-15 Cr/day and falling -> "No. 2 pakka, No. 1 abhi mushkil" (not "impossible").
+Not said: worldwide gross (sources conflict), "biggest without China" (single source), Dangal, China release.
+Groq auto-review flagged the money lines as "unsupported" but all come from Sacnilk tracking; sources go in the description.
+My scores: Script 8, Voice 8, Visuals 7, Whole 8.
+Questions: 1) Frame 1 = Ram-Lakshman-Sita poster + "₹1000 CR PAAR" / "AB PUSHPA 2 KO HARAYEGI?" - strong stop? 2) Is "Pushpa ko hara payegi" a clear enough doubt for non-South fans, or name "Pushpa 2" in the hook? 3) Gemini, listen: is every number spoken clearly (hazaar, teis, paintees, baarah sau chautees, do sau, nau se pandrah) with no glitch at the end? 4) Visuals: the yellow tag boxes wrap to 2 lines on scenes 3-4, I plan to shorten. Anything else?
