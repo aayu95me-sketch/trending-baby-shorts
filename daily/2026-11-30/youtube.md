@@ -4,7 +4,7 @@ Pick (evidence table in picks.md): Ramayana crosses ₹1,000 Cr, can it beat Pus
 Skipped (reasons in picks.md): Pakistan A vs Sri Lanka A, football (Barcelona, Real Madrid, EPL, ISL), CTET exam city, CAT analysis, silver, Bigg Boss 20, Andrej Karpathy, ILT20, Sharad Pawar, smaller rows.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only).
 
-## 1. Ramayana ₹1000 Cr vs Pushpa 2, 30 Nov 12:00 (lane c: Bollywood money number)
+## 1. Ramayana ₹1000 Cr vs Pushpa 2, 30 Nov 12:00 (lane c: Bollywood money number) (bpYP1IsT7pk)
 File: 20261130-ramayana-1000-crore
 Title: Ramayana ₹1000 Crore PAAR! Pushpa 2 ko hara payegi? Poora hisaab 🏹 #shorts
 Description:
