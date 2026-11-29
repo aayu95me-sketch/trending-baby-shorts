@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 29 Nov 2026 21:58 IST from the YouTube Data API (public counts). Median latest views: 255. A hit is about 5x the median (playbook rule; re-test).
+Updated 29 Nov 2026 23:08 IST from the YouTube Data API (public counts). Median latest views: 255. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Updated 29 Nov 2026 21:58 IST from the YouTube Data API (public counts). Median 
 | 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12191 | 132 | 2 | yes |
 | 2026-11-18 19:00 | [Dhoni retires CSK mentor](https://youtube.com/shorts/2a2L7hBvLVU) | - | - | - | - | 115 | 1 | 0 |  |
 | 2026-11-19 12:00 | [Vande Bharat 36000 fine](https://youtube.com/shorts/54XFyTdPbrI) | - | - | - | - | 1254 | 17 | 1 |  |
-| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 12634 | 185 | 3 | yes |
+| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 12621 | 184 | 3 | yes |
 | 2026-11-20 08:00 | [Phone loans warning](https://youtube.com/shorts/kDSXPNq8IUs) | - | - | - | - | 189 | 0 | 1 |  |
 | 2026-11-20 12:00 | [Ananya Birla kaun hai](https://youtube.com/shorts/Z-sDvDlHaTY) | - | - | - | - | 1372 | 12 | 3 | yes |
 | 2026-11-20 15:00 | [PS5 + GTA 6](https://youtube.com/shorts/argEAZpmXY8) | - | - | - | - | 1478 | 26 | 1 | yes |
@@ -48,8 +48,9 @@ Updated 29 Nov 2026 21:58 IST from the YouTube Data API (public counts). Median 
 | 2026-11-25 09:30 | [Sooryavanshi 204](https://youtube.com/shorts/zO0hFKy5K94) | - | - | - | 1633 | 1636 | 34 | 2 | yes |
 | 2026-11-26 09:30 | [Hycross facelift price](https://youtube.com/shorts/AXZrxK6PCVQ) | - | - | - | 144 | 144 | 1 | 0 |  |
 | 2026-11-27 09:30 | [vivo X500 price](https://youtube.com/shorts/UCuA2HOgt0k) | - | - | - | 32 | 32 | 0 | 0 |  |
-| 2026-11-27 12:30 | [India A vs Sri Lanka A semi](https://youtube.com/shorts/I3gSDYAohYM) | - | - | - | 427 | 427 | 8 | 0 |  |
+| 2026-11-27 12:30 | [India A vs Sri Lanka A semi](https://youtube.com/shorts/I3gSDYAohYM) | - | - | - | 429 | 429 | 8 | 0 |  |
 | 2026-11-28 08:00 | [Rohit MI captain 2027](https://youtube.com/shorts/udpIG5BJm3Q) | - | - | - | - | 175 | 1 | 0 |  |
 | 2026-11-28 12:00 | [Drishyam 3 OTT](https://youtube.com/shorts/UNXQn4nAUJg) | - | - | - | - | 255 | 2 | 0 |  |
+| 2026-11-30 12:00 | [Ramayana 1000 Cr vs Pushpa 2](https://youtube.com/shorts/bpYP1IsT7pk) | - | - | - | - | - | - | - |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.
