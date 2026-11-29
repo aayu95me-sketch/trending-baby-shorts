@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: SACNILK, ETV BHARAT, PINKVILLA · INDIA NET · 29 NOV",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "₹1000 CR PAAR",
+   "color": "gold",
+   "tag": "RAMAYANA · AB PUSHPA 2 KO HARAYEGI?",
+   "img": "20261130-ramayana-1000-crore/real/news-0.jpg",
+   "credit": "PHOTO: ETV BHARAT",
+   "fit": "blur"
+  },
+  {
+   "at": "fast",
+   "big": "SIRF 23 DIN",
+   "color": "gold",
+   "tag": "BAAHUBALI 2 KO 35 DIN LAGE THE",
+   "img": "20261130-ramayana-1000-crore/real/news-2.jpg",
+   "credit": "PHOTO: BOLLYWOOD HUNGAMA",
+   "fit": "blur"
+  },
+  {
+   "at": "bahu",
+   "big": "AGLA: BAAHUBALI 2",
+   "color": "white",
+   "tag": "₹1030 CR · BAS KUCH CRORE DOOR",
+   "img": "20261130-ramayana-1000-crore/real/rival-0.jpg",
+   "credit": "PHOTO: PINKVILLA",
+   "fit": "blur"
+  },
+  {
+   "at": "pushpa",
+   "big": "PUSHPA 2: ₹1234 CR",
+   "color": "red",
+   "tag": "INDIA NET · ALL-TIME NO. 1",
+   "img": "20261130-ramayana-1000-crore/real/rival-1.jpg",
+   "credit": "PHOTO: ONEINDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "gap",
+   "big": "₹200 CR+ BAAKI",
+   "color": "red",
+   "tag": "ROZ SIRF ₹9-15 CR",
+   "img": "20261130-ramayana-1000-crore/real/rival-2.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "verdict",
+   "big": "NO. 2 PAKKA · NO. 1 MUSHKIL",
+   "color": "gold",
+   "tag": "HISAAB SAAF",
+   "img": "20261130-ramayana-1000-crore/real/news-1.jpg",
+   "credit": "PHOTO: SACNILK",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "PUSHPA KO PAKDEGI?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261130-ramayana-1000-crore/real/rival-5.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "₹1000 CR PAAR",
+   "color": "gold",
+   "tag": "RAMAYANA · AB PUSHPA 2 KO HARAYEGI?",
+   "img": "20261130-ramayana-1000-crore/real/news-0.jpg",
+   "credit": "PHOTO: ETV BHARAT",
+   "fit": "blur"
+  }
+ ]
+}
