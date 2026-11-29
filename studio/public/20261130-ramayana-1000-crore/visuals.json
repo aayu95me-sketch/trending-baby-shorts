@@ -1,16 +1,58 @@
 {
  "news": [
-  {"og": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791"},
-  {"og": "https://theopenpress.in/article/ramayana-box-office-collection-day-25-ranbir-kapoor"},
-  {"og": "https://www.sacnilk.com/quicknews/ramayana_part_1_Box_Office_Records"},
-  {"og": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/"},
-  {"og": "https://www.theweek.in/news/entertainment/2026/11/14/ramayana-day-10-box-office-surpasses-jawan-lifetime-gross-domestic-worlwide-collection.html"}
+  {
+   "og": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791"
+  },
+  {
+   "og": "https://theopenpress.in/article/ramayana-box-office-collection-day-25-ranbir-kapoor"
+  },
+  {
+   "og": "https://www.sacnilk.com/quicknews/ramayana_part_1_Box_Office_Records"
+  },
+  {
+   "og": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/"
+  },
+  {
+   "og": "https://www.theweek.in/news/entertainment/2026/11/14/ramayana-day-10-box-office-surpasses-jawan-lifetime-gross-domestic-worlwide-collection.html"
+  }
  ],
  "wk": [
-  {"og": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"},
-  {"og": "https://en.wikipedia.org/wiki/Ranbir_Kapoor"},
-  {"og": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"},
-  {"og": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"},
-  {"og": "https://en.wikipedia.org/wiki/Allu_Arjun"}
+  {
+   "og": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+  },
+  {
+   "og": "https://en.wikipedia.org/wiki/Ranbir_Kapoor"
+  },
+  {
+   "og": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+  },
+  {
+   "og": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+  },
+  {
+   "og": "https://en.wikipedia.org/wiki/Allu_Arjun"
+  }
+ ],
+ "rival": [
+  {
+   "og": "https://www.pinkvilla.com/entertainment/box-office/top-highest-lifetime-collections-at-the-indian-box-office-1365638"
+  },
+  {
+   "og": "https://www.oneindia.com/entertainment/pushpa-2-lifetime-box-office-collection-check-language-wise-break-up-of-business-4076137.html"
+  },
+  {
+   "og": "https://www.outlookindia.com/art-entertainment/south-cinema/pushpa-2-box-office-collection-day-32-allu-arjuns-film-crosses-rs-1200-crore-mark-in-india-dethrones-baahubali-2-as-the-highest-grossing-film"
+  },
+  {
+   "og": "https://www.thehansindia.com/cinema/tollywood/pushpa-2-ends-box-office-run-sets-new-indian-film-records-941288"
+  },
+  {
+   "wiki": "Allu Arjun",
+   "n": 2
+  },
+  {
+   "wiki": "Prabhas",
+   "n": 2
+  }
  ]
 }
