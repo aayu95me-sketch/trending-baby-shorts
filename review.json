@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unsubstantiated claim: Ramayana ne India mein hazaar crore paar kar diya (no source)",
+    "Unsubstantiated claim: Pushpa Two ka record is Baarah sau chautees crore (no source)",
+    "Unsubstantiated prediction: Ramayana will be number two this week (no source)",
+    "Unsubstantiated claim: Daily earnings of only nau‑se‑pandrah crore (no source)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "hook (odd usage)",
+    "fast teis (unnatural mix)",
+    "bahu (should be bahut)",
+    "cta (uncommon abbreviation)"
+   ],
+   "one_line_verdict": "The script contains several unsupported financial claims and a few unnatural Hinglish terms, but no number mismatches; no hook options were provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
