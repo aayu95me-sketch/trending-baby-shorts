@@ -1,11 +1,11 @@
 # Doubt Clear scorecard
 
-Updated 29 Nov 2026 23:08 IST from the YouTube Data API (public counts). Median latest views: 255. A hit is about 5x the median (playbook rule; re-test).
+Updated 01 Dec 2026 20:50 IST from the YouTube Data API (public counts). Median latest views: 256. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-11-10 18:00 | [Delhi AQI 1700 ya 500? Sach kya hai](https://youtube.com/shorts/CfKz6Qj1-tI) | 55 | 650 | 1219 | 1284 | 1332 | 9 | 4 | yes |
-| 2026-11-10 19:30 | [Ramayana ne 5 din mein kitna kamaya?](https://youtube.com/shorts/tTnvM77v7Zc) | 175 | 754 | 1304 | 1467 | 1552 | 53 | 0 | yes |
+| 2026-11-10 19:30 | [Ramayana ne 5 din mein kitna kamaya?](https://youtube.com/shorts/tTnvM77v7Zc) | 175 | 754 | 1304 | 1467 | 1554 | 53 | 0 | yes |
 | 2026-11-10 21:00 | [Nvidia CEO aur jasoos? Alice Huang kaun hai](https://youtube.com/shorts/itz33bGDRBM) | 184 | 551 | 711 | 714 | 715 | 8 | 0 |  |
 | 2026-11-10 22:30 | [Galaxy S27 launch ho gaya? Price ka sach](https://youtube.com/shorts/f7L1fPKeW8U) | 0 | 2 | 18 | 22 | 22 | 0 | 0 |  |
 | 2026-11-11 11:00 | [IND vs NZ 3rd ODI live score kyun nahi? Series khatam?](https://youtube.com/shorts/Gxs4LX8Ymjw) | - | - | - | 352 | 359 | 9 | 0 |  |
@@ -13,28 +13,28 @@ Updated 29 Nov 2026 23:08 IST from the YouTube Data API (public counts). Median 
 | 2026-11-11 18:00 | [Pawan Kalyan ka divorce? Sach kya hai](https://youtube.com/shorts/sFd2gwMKgEc) | - | 4 | - | 15 | 16 | 2 | 0 |  |
 | 2026-11-11 19:30 | [Sehwag ke bete ke 160 run, sach ya sirf naam?](https://youtube.com/shorts/L3FEY6_BmTo) | - | - | - | 234 | 237 | 9 | 0 |  |
 | 2026-11-11 21:00 | [Claude Fable 5.2 kya GPT aur Gemini se aage hai? Sach](https://youtube.com/shorts/ftky5SubEFc) | 0 | 0 | - | 42 | 44 | 0 | 0 |  |
-| 2026-11-12 08:00 | [Air India Kolkata flight hijack hui? Sach kya hai](https://youtube.com/shorts/j6SlVEmNHkc) | - | - | - | 69 | 80 | 5 | 0 |  |
+| 2026-11-12 08:00 | [Air India Kolkata flight hijack hui? Sach kya hai](https://youtube.com/shorts/j6SlVEmNHkc) | - | - | - | 69 | 81 | 5 | 0 |  |
 | 2026-11-12 11:00 | [India vs Maldives: semi final pakka? SAFF Championship](https://youtube.com/shorts/5YcF_zWZtgo) | - | - | - | 29 | 36 | 2 | 0 |  |
 | 2026-11-12 19:00 | [Kavya Maran Anirudh shaadi sach ya afwaah?](https://youtube.com/shorts/L_H20ETB-l0) | - | - | 185 | - | 270 | 3 | 0 |  |
 | 2026-11-13 18:45 | [Outlook sirf aapka down hai? Sach kya hai](https://youtube.com/shorts/iT88Z04DTlQ) | - | 191 | 214 | - | 220 | 3 | 0 |  |
 | 2026-11-13 21:30 | [India 89 all out: series haath se gayi?](https://youtube.com/shorts/A1svyXN193o) | 771 | - | 1772 | - | 1926 | 36 | 0 | yes |
 | 2026-11-14 08:00 | [Indore ab sabse saaf shehar nahi? Navi Mumbai ka sach](https://youtube.com/shorts/W-9HEgZ5TJY) | - | - | - | - | 256 | 1 | 1 |  |
 | 2026-11-14 12:00 | [India ko U19 final mein haraane wala ab England ka kaal](https://youtube.com/shorts/YcyewhPtrcQ) | - | - | - | - | 83 | 2 | 1 |  |
-| 2026-11-14 19:00 | [89 all out India ka sabse kam score? Record sirf 1 run se bacha](https://youtube.com/shorts/pilgp9OG3t4) | - | 165 | - | - | 255 | 5 | 1 |  |
+| 2026-11-14 19:00 | [89 all out India ka sabse kam score? Record sirf 1 run se bacha](https://youtube.com/shorts/pilgp9OG3t4) | - | 165 | - | - | 256 | 5 | 1 |  |
 | 2026-11-15 12:00 | [Last ball, 3 run, 1 wicket: India ne Pakistan se final kaise jeeta?](https://youtube.com/shorts/weJrF82U5H8) | - | - | - | - | 77 | 3 | 0 |  |
 | 2026-11-15 15:30 | [Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho](https://youtube.com/shorts/Fp7cRSWnBeI) | - | - | - | - | 2343 | 21 | 0 | yes |
 | 2026-11-15 19:00 | [Ramayana ne Jawan ko peeche chhod diya? India mein haan, lekin...](https://youtube.com/shorts/yVQv1Q7KSMI) | - | - | - | - | 5 | 0 | 0 |  |
 | 2026-11-16 08:00 | [IND vs NZ series win](https://youtube.com/shorts/Y4nzY_Z9V8c) | - | - | - | - | 1105 | 13 | 0 |  |
 | 2026-11-16 12:00 | [Sharjeel Imam vs USCIRF](https://youtube.com/shorts/Ebi0n3w3qTI) | - | - | - | - | 147 | 0 | 0 |  |
 | 2026-11-16 19:00 | [Starship tower catch](https://youtube.com/shorts/DC3poMXoCbI) | - | - | - | - | 51 | 2 | 0 |  |
-| 2026-11-17 08:00 | [Diwali Bumper odds](https://youtube.com/shorts/gLQFF1Y72o8) | - | - | - | - | 226 | 0 | 0 |  |
+| 2026-11-17 08:00 | [Diwali Bumper odds](https://youtube.com/shorts/gLQFF1Y72o8) | - | - | - | - | 227 | 0 | 0 |  |
 | 2026-11-17 12:00 | [Census self-form](https://youtube.com/shorts/8K1Mh8ipl30) | - | - | - | - | 137 | 0 | 0 |  |
 | 2026-11-17 19:00 | [Robert Pattinson as James Bond](https://youtube.com/shorts/l0VR46JunoA) | - | - | - | - | 103 | 0 | 0 |  |
 | 2026-11-18 08:00 | [India vs Pakistan SAFF final](https://youtube.com/shorts/4-ig0iKmD_M) | - | - | - | - | 1205 | 28 | 0 |  |
-| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12191 | 132 | 2 | yes |
+| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12288 | 132 | 2 | yes |
 | 2026-11-18 19:00 | [Dhoni retires CSK mentor](https://youtube.com/shorts/2a2L7hBvLVU) | - | - | - | - | 115 | 1 | 0 |  |
 | 2026-11-19 12:00 | [Vande Bharat 36000 fine](https://youtube.com/shorts/54XFyTdPbrI) | - | - | - | - | 1254 | 17 | 1 |  |
-| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 12621 | 184 | 3 | yes |
+| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 12726 | 185 | 3 | yes |
 | 2026-11-20 08:00 | [Phone loans warning](https://youtube.com/shorts/kDSXPNq8IUs) | - | - | - | - | 189 | 0 | 1 |  |
 | 2026-11-20 12:00 | [Ananya Birla kaun hai](https://youtube.com/shorts/Z-sDvDlHaTY) | - | - | - | - | 1372 | 12 | 3 | yes |
 | 2026-11-20 15:00 | [PS5 + GTA 6](https://youtube.com/shorts/argEAZpmXY8) | - | - | - | - | 1478 | 26 | 1 | yes |
@@ -42,15 +42,15 @@ Updated 29 Nov 2026 23:08 IST from the YouTube Data API (public counts). Median 
 | 2026-11-21 12:00 | [Gold 11000 sasta](https://youtube.com/shorts/GGCvptk1WoE) | - | - | - | - | 2132 | 16 | 0 | yes |
 | 2026-11-21 15:00 | [Voyager 1 light-day](https://youtube.com/shorts/b1FETka_dRw) | - | - | - | - | 92 | 0 | 0 |  |
 | 2026-11-23 14:00 | [India A vs Pakistan A Tilak 100](https://youtube.com/shorts/reEGffpKle4) | - | - | - | 1244 | 1261 | 39 | 0 |  |
-| 2026-11-23 17:00 | [Gratuity 1 saal ya 5 saal](https://youtube.com/shorts/zTKaOn2_QC0) | - | - | - | - | 197 | 3 | 0 |  |
+| 2026-11-23 17:00 | [Gratuity 1 saal ya 5 saal](https://youtube.com/shorts/zTKaOn2_QC0) | - | - | - | - | 199 | 3 | 0 |  |
 | 2026-11-24 13:00 | [Bisleri unsafe](https://youtube.com/shorts/QIkDxfkG8Lk) | - | - | - | 253 | 255 | 3 | 0 |  |
 | 2026-11-24 16:00 | [WTC final India](https://youtube.com/shorts/FreOsmPuZEQ) | - | - | 558 | 594 | 597 | 6 | 0 |  |
-| 2026-11-25 09:30 | [Sooryavanshi 204](https://youtube.com/shorts/zO0hFKy5K94) | - | - | - | 1633 | 1636 | 34 | 2 | yes |
-| 2026-11-26 09:30 | [Hycross facelift price](https://youtube.com/shorts/AXZrxK6PCVQ) | - | - | - | 144 | 144 | 1 | 0 |  |
+| 2026-11-25 09:30 | [Sooryavanshi 204](https://youtube.com/shorts/zO0hFKy5K94) | - | - | - | 1633 | 1637 | 34 | 2 | yes |
+| 2026-11-26 09:30 | [Hycross facelift price](https://youtube.com/shorts/AXZrxK6PCVQ) | - | - | - | 144 | 146 | 1 | 0 |  |
 | 2026-11-27 09:30 | [vivo X500 price](https://youtube.com/shorts/UCuA2HOgt0k) | - | - | - | 32 | 32 | 0 | 0 |  |
-| 2026-11-27 12:30 | [India A vs Sri Lanka A semi](https://youtube.com/shorts/I3gSDYAohYM) | - | - | - | 429 | 429 | 8 | 0 |  |
-| 2026-11-28 08:00 | [Rohit MI captain 2027](https://youtube.com/shorts/udpIG5BJm3Q) | - | - | - | - | 175 | 1 | 0 |  |
-| 2026-11-28 12:00 | [Drishyam 3 OTT](https://youtube.com/shorts/UNXQn4nAUJg) | - | - | - | - | 255 | 2 | 0 |  |
-| 2026-11-30 12:00 | [Ramayana 1000 Cr vs Pushpa 2](https://youtube.com/shorts/bpYP1IsT7pk) | - | - | - | - | - | - | - |  |
+| 2026-11-27 12:30 | [India A vs Sri Lanka A semi](https://youtube.com/shorts/I3gSDYAohYM) | - | - | - | 429 | 434 | 9 | 0 |  |
+| 2026-11-28 08:00 | [Rohit MI captain 2027](https://youtube.com/shorts/udpIG5BJm3Q) | - | - | - | 176 | 176 | 1 | 0 |  |
+| 2026-11-28 12:00 | [Drishyam 3 OTT](https://youtube.com/shorts/UNXQn4nAUJg) | - | - | - | 282 | 282 | 3 | 0 |  |
+| 2026-11-30 12:00 | [Ramayana 1000 Cr vs Pushpa 2](https://youtube.com/shorts/bpYP1IsT7pk) | - | - | - | - | 861 | 19 | 0 |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.
