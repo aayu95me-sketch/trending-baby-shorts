@@ -1,0 +1,9 @@
+# Claude (leader), round 0. Written before any council reply.
+Reel: "Delimitation Bill PASS hua ya nahi? 363 vote, chahiye the 353". CSV 1 Dec 20:48 IST (Maharashtra 1d): "delimitation bill voting" 20K+ (joint #1), started 15:30 IST; vote 18:14 IST. ~40 question searches in the breakdown ("has delimitation bill passed", "how many votes required to pass", "passed or not today"). Slot: tonight once approved (search peak), else 2 Dec 08:00. 25.8 s voice (Charon).
+Why picked (daily/2026-12-01/picks.md): a deliberate test. Politics is not a proven lane (Sharjeel Imam 147). LESSONS rule 3 allows it when it's the #1 trend. Search-led Shorts were our two 12K hits (GTA 6, Mexico). Shape = number-vs-number doubt like Vande Bharat fine (1,254) and AQI (1,332). Ayush OK'd on the card.
+Facts (LiveLaw, ETV Bharat, Daily Pioneer, Business Today, 1 Dec): Constitution (132nd Amendment) Bill passed 363-166; 2/3 of present and voting needed = at least 353 (Pioneer), cleared by 10. April: 131st Amendment fell 298-230 on 17 Apr, 54 short (Wikipedia, Republic). Bills: +50% seats for every state/UT, Lok Sabha max 850, freeze to 2051, 33% women's quota. Next: Rajya Sabha Thursday, then half of state legislatures.
+Own maths: Maharashtra 48 x 1.5 = 72.
+Groq auto-review flagged every line "without source": all from the four outlets above; sources go in the description and on screen.
+Neutral tone: no side taken, just the maths.
+My scores: Script 8, Voice 8, Visuals 7, Whole 7.5.
+Questions: 1) Frame 1 = full Lok Sabha + "PASS HUA? HAAN" / "DELIMITATION BILL · LOK SABHA": does giving the answer in frame 1 kill the watch, or is it right for searchers? Would "PASS HUA YA NAHI?" hold better? 2) Is "48 SE 72" clear without saying "seats" on screen? 3) Gemini, listen: are teen sau tirpan / teen sau tirsath / chauvan / adtalis / bahattar clear, any glitch at the end? 4) Any fact or wording risk (political neutrality, "kanoon nahi abhi")?
