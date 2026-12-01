@@ -4,7 +4,7 @@ Pick (evidence table in picks.md): Delimitation bill passed? 363 vs 353 needed (
 Skipped (reasons in picks.md): SA vs BAN, Gambhir vs Manjrekar, MHADA lottery, Fortuner launch, GTA VI, PM Kisan, RBI Grade A, politicians/celebs, smaller rows.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only).
 
-## 1. Delimitation bill pass hua? (lane: politics test)
+## 1. Delimitation bill pass hua?, 1 Dec 22:30 (or 2 Dec 08:00) (lane: politics test)
 File: 20261201-delimitation-vote
 Title: Delimitation Bill PASS hua ya nahi? 363 vote, chahiye the 353 🗳️ #shorts
 Description:
