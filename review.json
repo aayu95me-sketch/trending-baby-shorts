@@ -1,0 +1,53 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    {
+     "type": "unverified_claim",
+     "text": "Lok Sabha mein bill pass ho gaya."
+    },
+    {
+     "type": "unverified_claim",
+     "text": "Samvidhan badalne ke liye do tihai vote chahiye the."
+    },
+    {
+     "type": "unverified_claim",
+     "text": "Teen sau tirpan mil gaya, sirf das vote se paar."
+    },
+    {
+     "type": "unverified_claim",
+     "text": "April mein bill gira tha, chauvan vote kam pade the."
+    },
+    {
+     "type": "unverified_claim",
+     "text": "Har rajya ki seatein dedh guna, Maharashtra adtalis se bahattar."
+    },
+    {
+     "type": "unverified_claim",
+     "text": "Guruvaar ko Rajya Sabha, phir aadhe rajyon ki haan."
+    }
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Delimitation",
+    "tihai",
+    "tirpan",
+    "tirsath",
+    "adtalis",
+    "mh",
+    "dedh guna",
+    "bahattar",
+    "aadhe rajyon ki haan"
+   ],
+   "one_line_verdict": "No number mismatches, but several unverified factual claims and many Hinglish terms sound unnatural for a young Delhi audience; needs source attribution and language smoothing."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

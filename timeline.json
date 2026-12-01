@@ -1,0 +1,540 @@
+{
+ "total": 26.044,
+ "voice": "20261201-delimitation-vote/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Delimitation bill pass hua ya nahi? Haan, Lok Sabha mein pass ho gaya.",
+   "end": 3.72
+  },
+  {
+   "start": 3.72,
+   "text": "Lekin samvidhan badalne ke liye do tihai vote chahiye the. Yaani teen sau tirpan.",
+   "end": 7.515
+  },
+  {
+   "start": 7.598,
+   "text": "Mile teen sau tirsath. Sirf das vote se paar.",
+   "end": 10.338
+  },
+  {
+   "start": 10.338,
+   "text": "April mein yahi bill gira tha. Tab chauvan vote kam pade the.",
+   "end": 13.64
+  },
+  {
+   "start": 13.992,
+   "text": "Ab har rajya ki seatein dedh guna. Maharashtra adtalis se bahattar.",
+   "end": 17.249
+  },
+  {
+   "start": 17.249,
+   "text": "Par abhi kanoon nahi bana. Guruvaar ko Rajya Sabha, phir aadhe rajyon ki haan.",
+   "end": 21.192
+  },
+  {
+   "start": 21.567,
+   "text": "Aapko kya lagta hai, Rajya Sabha mein bhi pass hoga? Comment karo.",
+   "end": 24.52
+  }
+ ],
+ "words": [
+  {
+   "w": "Delimitation",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "w": "bill",
+   "start": 0.66,
+   "end": 0.82
+  },
+  {
+   "w": "pass",
+   "start": 0.84,
+   "end": 0.97
+  },
+  {
+   "w": "hua",
+   "start": 0.99,
+   "end": 1.12
+  },
+  {
+   "w": "ya",
+   "start": 1.14,
+   "end": 1.4
+  },
+  {
+   "w": "nahi?",
+   "start": 1.42,
+   "end": 1.875
+  },
+  {
+   "w": "Haan,",
+   "start": 1.895,
+   "end": 2.384
+  },
+  {
+   "w": "Lok",
+   "start": 2.404,
+   "end": 2.6
+  },
+  {
+   "w": "Sabha",
+   "start": 2.62,
+   "end": 2.84
+  },
+  {
+   "w": "mein",
+   "start": 2.86,
+   "end": 3.02
+  },
+  {
+   "w": "pass",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "w": "ho",
+   "start": 3.22,
+   "end": 3.34
+  },
+  {
+   "w": "gaya.",
+   "start": 3.36,
+   "end": 3.7
+  },
+  {
+   "w": "Lekin",
+   "start": 3.72,
+   "end": 4.06
+  },
+  {
+   "w": "samvidhan",
+   "start": 4.08,
+   "end": 4.52
+  },
+  {
+   "w": "badalne",
+   "start": 4.54,
+   "end": 4.88
+  },
+  {
+   "w": "ke",
+   "start": 4.9,
+   "end": 5.01
+  },
+  {
+   "w": "liye",
+   "start": 5.03,
+   "end": 5.14
+  },
+  {
+   "w": "do",
+   "start": 5.16,
+   "end": 5.27
+  },
+  {
+   "w": "tihai",
+   "start": 5.29,
+   "end": 5.4
+  },
+  {
+   "w": "vote",
+   "start": 5.42,
+   "end": 5.76
+  },
+  {
+   "w": "chahiye",
+   "start": 5.78,
+   "end": 5.94
+  },
+  {
+   "w": "the.",
+   "start": 5.96,
+   "end": 6.36
+  },
+  {
+   "w": "Yaani",
+   "start": 6.38,
+   "end": 6.664
+  },
+  {
+   "w": "teen",
+   "start": 6.684,
+   "end": 6.969
+  },
+  {
+   "w": "sau",
+   "start": 6.989,
+   "end": 7.273
+  },
+  {
+   "w": "tirpan.",
+   "start": 7.293,
+   "end": 7.578
+  },
+  {
+   "w": "Mile",
+   "start": 7.598,
+   "end": 7.882
+  },
+  {
+   "w": "teen",
+   "start": 7.902,
+   "end": 8.187
+  },
+  {
+   "w": "sau",
+   "start": 8.207,
+   "end": 8.491
+  },
+  {
+   "w": "tirsath.",
+   "start": 8.511,
+   "end": 8.796
+  },
+  {
+   "w": "Sirf",
+   "start": 8.816,
+   "end": 9.1
+  },
+  {
+   "w": "das",
+   "start": 9.12,
+   "end": 9.405
+  },
+  {
+   "w": "vote",
+   "start": 9.425,
+   "end": 9.709
+  },
+  {
+   "w": "se",
+   "start": 9.729,
+   "end": 10.014
+  },
+  {
+   "w": "paar.",
+   "start": 10.034,
+   "end": 10.318
+  },
+  {
+   "w": "April",
+   "start": 10.338,
+   "end": 10.622
+  },
+  {
+   "w": "mein",
+   "start": 10.642,
+   "end": 10.927
+  },
+  {
+   "w": "yahi",
+   "start": 10.947,
+   "end": 11.231
+  },
+  {
+   "w": "bill",
+   "start": 11.251,
+   "end": 11.536
+  },
+  {
+   "w": "gira",
+   "start": 11.556,
+   "end": 11.84
+  },
+  {
+   "w": "tha.",
+   "start": 11.86,
+   "end": 12.145
+  },
+  {
+   "w": "Tab",
+   "start": 12.165,
+   "end": 12.449
+  },
+  {
+   "w": "chauvan",
+   "start": 12.469,
+   "end": 12.754
+  },
+  {
+   "w": "vote",
+   "start": 12.774,
+   "end": 13.058
+  },
+  {
+   "w": "kam",
+   "start": 13.078,
+   "end": 13.363
+  },
+  {
+   "w": "pade",
+   "start": 13.383,
+   "end": 13.667
+  },
+  {
+   "w": "the.",
+   "start": 13.687,
+   "end": 13.972
+  },
+  {
+   "w": "Ab",
+   "start": 13.992,
+   "end": 14.14
+  },
+  {
+   "w": "har",
+   "start": 14.16,
+   "end": 14.26
+  },
+  {
+   "w": "rajya",
+   "start": 14.28,
+   "end": 14.52
+  },
+  {
+   "w": "ki",
+   "start": 14.54,
+   "end": 14.66
+  },
+  {
+   "w": "seatein",
+   "start": 14.68,
+   "end": 14.933
+  },
+  {
+   "w": "dedh",
+   "start": 14.953,
+   "end": 15.207
+  },
+  {
+   "w": "guna.",
+   "start": 15.227,
+   "end": 15.48
+  },
+  {
+   "w": "Maharashtra",
+   "start": 15.5,
+   "end": 16.22
+  },
+  {
+   "w": "adtalis",
+   "start": 16.24,
+   "end": 16.68
+  },
+  {
+   "w": "se",
+   "start": 16.7,
+   "end": 16.84
+  },
+  {
+   "w": "bahattar.",
+   "start": 16.86,
+   "end": 17.229
+  },
+  {
+   "w": "Par",
+   "start": 17.249,
+   "end": 17.617
+  },
+  {
+   "w": "abhi",
+   "start": 17.637,
+   "end": 17.84
+  },
+  {
+   "w": "kanoon",
+   "start": 17.86,
+   "end": 18.2
+  },
+  {
+   "w": "nahi",
+   "start": 18.22,
+   "end": 18.3
+  },
+  {
+   "w": "bana.",
+   "start": 18.32,
+   "end": 18.691
+  },
+  {
+   "w": "Guruvaar",
+   "start": 18.711,
+   "end": 19.3
+  },
+  {
+   "w": "ko",
+   "start": 19.32,
+   "end": 19.42
+  },
+  {
+   "w": "Rajya",
+   "start": 19.44,
+   "end": 19.7
+  },
+  {
+   "w": "Sabha,",
+   "start": 19.72,
+   "end": 19.98
+  },
+  {
+   "w": "phir",
+   "start": 20.0,
+   "end": 20.3
+  },
+  {
+   "w": "aadhe",
+   "start": 20.32,
+   "end": 20.56
+  },
+  {
+   "w": "rajyon",
+   "start": 20.58,
+   "end": 20.88
+  },
+  {
+   "w": "ki",
+   "start": 20.9,
+   "end": 21.02
+  },
+  {
+   "w": "haan.",
+   "start": 21.04,
+   "end": 21.547
+  },
+  {
+   "w": "Aapko",
+   "start": 21.567,
+   "end": 21.8
+  },
+  {
+   "w": "kya",
+   "start": 21.82,
+   "end": 21.96
+  },
+  {
+   "w": "lagta",
+   "start": 21.98,
+   "end": 22.2
+  },
+  {
+   "w": "hai,",
+   "start": 22.22,
+   "end": 22.46
+  },
+  {
+   "w": "Rajya",
+   "start": 22.48,
+   "end": 22.72
+  },
+  {
+   "w": "Sabha",
+   "start": 22.74,
+   "end": 22.87
+  },
+  {
+   "w": "mein",
+   "start": 22.89,
+   "end": 23.02
+  },
+  {
+   "w": "bhi",
+   "start": 23.04,
+   "end": 23.16
+  },
+  {
+   "w": "pass",
+   "start": 23.18,
+   "end": 23.4
+  },
+  {
+   "w": "hoga?",
+   "start": 23.42,
+   "end": 24.027
+  },
+  {
+   "w": "Comment",
+   "start": 24.047,
+   "end": 24.3
+  },
+  {
+   "w": "karo.",
+   "start": 24.32,
+   "end": 25.044
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "need": 3.72,
+  "got": 7.598,
+  "april": 10.338,
+  "mh": 13.992,
+  "notyet": 17.249,
+  "cta": 21.567
+ },
+ "numbers": [],
+ "heard": [
+  "दीलिमितेशन",
+  "भील",
+  "पास",
+  "वाया",
+  "नहीं?",
+  "हा,",
+  "लोग",
+  "सबा",
+  "में",
+  "पास",
+  "हो",
+  "गया.",
+  "दिएन",
+  "समविदान",
+  "बदलने",
+  "किल",
+  "2",
+  "-3",
+  "वोड़",
+  "चाये",
+  "थे.",
+  "यानी",
+  "3",
+  "-3",
+  "-5.",
+  "अब",
+  "हर",
+  "अजे",
+  "की",
+  "सीटेड",
+  "देखाएंगागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागागाग",
+  "माराश्ट्र",
+  "अधाले",
+  "से",
+  "बहाद्द्दर",
+  "प्रभी",
+  "कानून",
+  "नी",
+  "बना",
+  "गुरूवार",
+  "को",
+  "राजे",
+  "सबा",
+  "फिर",
+  "आदे",
+  "राजेो",
+  "की",
+  "हा",
+  "आपको",
+  "क्या",
+  "लग?",
+  "है,",
+  "राजे",
+  "सब",
+  "आवे",
+  "भी",
+  "पास",
+  "होगा,",
+  "कमेंट",
+  "करो."
+ ]
+}
