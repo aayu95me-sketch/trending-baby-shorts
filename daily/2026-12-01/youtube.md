@@ -12,7 +12,7 @@ Haan, Lok Sabha ne 1 Dec 2026 ko shaam 6:14 baje Constitution (132nd Amendment) 
 Bill mein: Lok Sabha ki max seats 850, har rajya/UT ki seatein 50% badhengi, seat freeze 2051 tak, aur 33% mahila aarakshan. Hamara hisaab: Maharashtra 48 x 1.5 = 72 seats.
 Abhi kanoon nahi bana: Guruvaar (3 Dec) ko Rajya Sabha mein bhi do-tihai chahiye, phir kam se kam aadhe rajyon ki vidhan sabha ki manzoori, phir Rashtrapati.
 Sources: LiveLaw, ETV Bharat, Daily Pioneer, Business Today (1 Dec 2026); Wikipedia (Constitution 131st Amendment Bill, 2026).
-Photos: Business Today, ETV Bharat; seat charts, Lok Sabha chamber, Gateway of India and Vidhan Bhavan Mumbai from Wikimedia Commons.
+Photos: Business Today, ETV Bharat, PTI/Daily Pioneer; Rajya Sabha seat chart, Lok Sabha chamber, Gateway of India and Vidhan Bhavan Mumbai from Wikimedia Commons.
 #delimitation #loksabha #delimitationbill
 Tags: delimitation bill, delimitation bill passed, delimitation bill voting result, how many votes required to pass delimitation bill, is delimitation bill passed, delimitation bill 2026, lok sabha delimitation vote, 132nd amendment bill, delimitation maharashtra seats, women reservation bill
 Pinned comment: Rajya Sabha mein bhi PASS hoga? HAAN ya NAHI 👇
