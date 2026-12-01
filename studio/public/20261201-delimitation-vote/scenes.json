@@ -1,0 +1,15 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: LIVELAW, ETV BHARAT, DAILY PIONEER · LOK SABHA · 1 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "PASS HUA? HAAN", "color": "gold", "tag": "DELIMITATION BILL · LOK SABHA", "img": "20261201-delimitation-vote/real/news-3.jpg", "credit": "PHOTO: BUSINESS TODAY", "fit": "blur"},
+  {"at": "need", "big": "353 CHAHIYE", "color": "white", "tag": "2/3 MAJORITY ZAROORI", "img": "20261201-delimitation-vote/real/wk-0.jpg", "credit": "CHART: WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "got", "big": "363 MILE", "color": "gold", "tag": "SIRF 10 VOTE SE PAAR", "img": "20261201-delimitation-vote/real/news-2.jpg", "credit": "PHOTO: ETV BHARAT", "fit": "blur"},
+  {"at": "april", "big": "APRIL: 298", "color": "red", "tag": "54 VOTE KAM, BILL GIRA", "img": "20261201-delimitation-vote/real/wk-4.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "mh", "big": "48 SE 72", "color": "gold", "tag": "MAHARASHTRA · HAR RAJYA +50%", "img": "20261201-delimitation-vote/real/wk-2.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "notyet", "big": "KANOON NAHI ABHI", "color": "red", "tag": "AB RAJYA SABHA + AADHE RAJYA", "img": "20261201-delimitation-vote/real/wk-5.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "cta", "big": "RAJYA SABHA MEIN?", "color": "gold", "tag": "COMMENT KARO", "img": "20261201-delimitation-vote/real/wk-1.jpg", "credit": "CHART: WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "end", "big": "PASS HUA? HAAN", "color": "gold", "tag": "DELIMITATION BILL · LOK SABHA", "img": "20261201-delimitation-vote/real/news-3.jpg", "credit": "PHOTO: BUSINESS TODAY", "fit": "blur"}
+ ]
+}
