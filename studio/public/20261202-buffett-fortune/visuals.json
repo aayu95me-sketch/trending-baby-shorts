@@ -1,0 +1,18 @@
+{
+ "news": [
+  {"og": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"},
+  {"og": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"},
+  {"og": "https://time.com/article/2026/12/02/warren-buffett-dies/"},
+  {"og": "https://deadline.com/2026/12/warren-buffett-dead-1237237831/"},
+  {"og": "https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/"}
+ ],
+ "wk": [
+  {"og": "https://en.wikipedia.org/wiki/Warren_Buffett"},
+  {"og": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"},
+  {"og": "https://en.wikipedia.org/wiki/Gates_Foundation"},
+  {"og": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett"},
+  {"og": "https://en.wikipedia.org/wiki/Omaha,_Nebraska"},
+  {"wiki": "Warren Buffett", "n": 3},
+  {"wiki": "Berkshire Hathaway annual meeting Omaha", "n": 2}
+ ]
+}
