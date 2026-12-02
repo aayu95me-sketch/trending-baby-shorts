@@ -1,0 +1,578 @@
+{
+ "total": 27.89,
+ "voice": "20261202-punjab-326/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Punjab ne T20 mein teen sau chhabbees thok diye. Kya ye record hai?",
+   "end": 3.532
+  },
+  {
+   "start": 3.924,
+   "text": "Nahi bhai, record Baroda ka hai. Teen sau unchaas, Sikkim ke khilaaf.",
+   "end": 8.036
+  },
+  {
+   "start": 8.26,
+   "text": "Lekin Mushtaq Ali Trophy ke itihaas mein ye doosra sabse bada score hai.",
+   "end": 11.241
+  },
+  {
+   "start": 11.645,
+   "text": "Abhishek Sharma ne baavan gend mein ek sau chaalees. Gyaarah chhakke.",
+   "end": 14.921
+  },
+  {
+   "start": 15.32,
+   "text": "Saamne Mumbai mein Surya, Shreyas, Sarfaraz. Phir bhi sattar run se haar.",
+   "end": 19.026
+  },
+  {
+   "start": 19.394,
+   "text": "Dono teamon ke milkar paanch sau bayaasi run. Mushtaq Ali ka naya record.",
+   "end": 22.825
+  },
+  {
+   "start": 23.205,
+   "text": "Abhishek ka ek sau chaalees ya Sooryavanshi ka do sau chaar? Comment karo.",
+   "end": 26.456
+  }
+ ],
+ "words": [
+  {
+   "w": "Punjab",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "ne",
+   "start": 0.38,
+   "end": 0.52
+  },
+  {
+   "w": "T20",
+   "start": 0.54,
+   "end": 0.9
+  },
+  {
+   "w": "mein",
+   "start": 0.92,
+   "end": 1.16
+  },
+  {
+   "w": "teen",
+   "start": 1.18,
+   "end": 1.42
+  },
+  {
+   "w": "sau",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "w": "chhabbees",
+   "start": 1.7,
+   "end": 1.94
+  },
+  {
+   "w": "thok",
+   "start": 1.96,
+   "end": 2.2
+  },
+  {
+   "w": "diye.",
+   "start": 2.22,
+   "end": 2.789
+  },
+  {
+   "w": "Kya",
+   "start": 2.809,
+   "end": 2.92
+  },
+  {
+   "w": "ye",
+   "start": 2.94,
+   "end": 2.98
+  },
+  {
+   "w": "record",
+   "start": 3.0,
+   "end": 3.34
+  },
+  {
+   "w": "hai?",
+   "start": 3.36,
+   "end": 3.904
+  },
+  {
+   "w": "Nahi",
+   "start": 3.924,
+   "end": 4.22
+  },
+  {
+   "w": "bhai,",
+   "start": 4.24,
+   "end": 4.701
+  },
+  {
+   "w": "record",
+   "start": 4.721,
+   "end": 5.22
+  },
+  {
+   "w": "Baroda",
+   "start": 5.24,
+   "end": 5.56
+  },
+  {
+   "w": "ka",
+   "start": 5.58,
+   "end": 5.72
+  },
+  {
+   "w": "hai.",
+   "start": 5.74,
+   "end": 5.97
+  },
+  {
+   "w": "Teen",
+   "start": 5.99,
+   "end": 6.22
+  },
+  {
+   "w": "sau",
+   "start": 6.24,
+   "end": 6.47
+  },
+  {
+   "w": "unchaas,",
+   "start": 6.49,
+   "end": 6.72
+  },
+  {
+   "w": "Sikkim",
+   "start": 6.74,
+   "end": 7.54
+  },
+  {
+   "w": "ke",
+   "start": 7.58,
+   "end": 7.68
+  },
+  {
+   "w": "khilaaf.",
+   "start": 7.7,
+   "end": 8.24
+  },
+  {
+   "w": "Lekin",
+   "start": 8.26,
+   "end": 8.64
+  },
+  {
+   "w": "Mushtaq",
+   "start": 8.66,
+   "end": 8.98
+  },
+  {
+   "w": "Ali",
+   "start": 9.0,
+   "end": 9.18
+  },
+  {
+   "w": "Trophy",
+   "start": 9.2,
+   "end": 9.48
+  },
+  {
+   "w": "ke",
+   "start": 9.5,
+   "end": 9.62
+  },
+  {
+   "w": "itihaas",
+   "start": 9.64,
+   "end": 9.96
+  },
+  {
+   "w": "mein",
+   "start": 9.98,
+   "end": 10.18
+  },
+  {
+   "w": "ye",
+   "start": 10.2,
+   "end": 10.35
+  },
+  {
+   "w": "doosra",
+   "start": 10.37,
+   "end": 10.52
+  },
+  {
+   "w": "sabse",
+   "start": 10.54,
+   "end": 10.76
+  },
+  {
+   "w": "bada",
+   "start": 10.78,
+   "end": 10.92
+  },
+  {
+   "w": "score",
+   "start": 10.94,
+   "end": 11.16
+  },
+  {
+   "w": "hai.",
+   "start": 11.18,
+   "end": 11.625
+  },
+  {
+   "w": "Abhishek",
+   "start": 11.645,
+   "end": 11.96
+  },
+  {
+   "w": "Sharma",
+   "start": 11.98,
+   "end": 12.18
+  },
+  {
+   "w": "ne",
+   "start": 12.2,
+   "end": 12.4
+  },
+  {
+   "w": "baavan",
+   "start": 12.42,
+   "end": 12.82
+  },
+  {
+   "w": "gend",
+   "start": 12.84,
+   "end": 12.9
+  },
+  {
+   "w": "mein",
+   "start": 12.92,
+   "end": 12.98
+  },
+  {
+   "w": "ek",
+   "start": 13.0,
+   "end": 13.16
+  },
+  {
+   "w": "sau",
+   "start": 13.18,
+   "end": 13.26
+  },
+  {
+   "w": "chaalees.",
+   "start": 13.28,
+   "end": 14.0
+  },
+  {
+   "w": "Gyaarah",
+   "start": 14.02,
+   "end": 14.42
+  },
+  {
+   "w": "chhakke.",
+   "start": 14.44,
+   "end": 15.24
+  },
+  {
+   "w": "Saamne",
+   "start": 15.32,
+   "end": 15.64
+  },
+  {
+   "w": "Mumbai",
+   "start": 15.66,
+   "end": 15.96
+  },
+  {
+   "w": "mein",
+   "start": 15.98,
+   "end": 16.1
+  },
+  {
+   "w": "Surya,",
+   "start": 16.12,
+   "end": 16.52
+  },
+  {
+   "w": "Shreyas,",
+   "start": 16.54,
+   "end": 16.96
+  },
+  {
+   "w": "Sarfaraz.",
+   "start": 16.98,
+   "end": 17.46
+  },
+  {
+   "w": "Phir",
+   "start": 17.48,
+   "end": 18.0
+  },
+  {
+   "w": "bhi",
+   "start": 18.02,
+   "end": 18.16
+  },
+  {
+   "w": "sattar",
+   "start": 18.18,
+   "end": 18.54
+  },
+  {
+   "w": "run",
+   "start": 18.56,
+   "end": 18.66
+  },
+  {
+   "w": "se",
+   "start": 18.68,
+   "end": 18.86
+  },
+  {
+   "w": "haar.",
+   "start": 18.88,
+   "end": 19.374
+  },
+  {
+   "w": "Dono",
+   "start": 19.394,
+   "end": 19.66
+  },
+  {
+   "w": "teamon",
+   "start": 19.68,
+   "end": 19.94
+  },
+  {
+   "w": "ke",
+   "start": 19.96,
+   "end": 20.02
+  },
+  {
+   "w": "milkar",
+   "start": 20.04,
+   "end": 20.402
+  },
+  {
+   "w": "paanch",
+   "start": 20.422,
+   "end": 20.6
+  },
+  {
+   "w": "sau",
+   "start": 20.62,
+   "end": 20.7
+  },
+  {
+   "w": "bayaasi",
+   "start": 20.72,
+   "end": 21.12
+  },
+  {
+   "w": "run.",
+   "start": 21.14,
+   "end": 21.689
+  },
+  {
+   "w": "Mushtaq",
+   "start": 21.709,
+   "end": 21.98
+  },
+  {
+   "w": "Ali",
+   "start": 22.0,
+   "end": 22.18
+  },
+  {
+   "w": "ka",
+   "start": 22.2,
+   "end": 22.28
+  },
+  {
+   "w": "naya",
+   "start": 22.3,
+   "end": 22.5
+  },
+  {
+   "w": "record.",
+   "start": 22.52,
+   "end": 23.185
+  },
+  {
+   "w": "Abhishek",
+   "start": 23.205,
+   "end": 23.56
+  },
+  {
+   "w": "ka",
+   "start": 23.58,
+   "end": 23.66
+  },
+  {
+   "w": "ek",
+   "start": 23.68,
+   "end": 23.74
+  },
+  {
+   "w": "sau",
+   "start": 23.76,
+   "end": 23.88
+  },
+  {
+   "w": "chaalees",
+   "start": 23.9,
+   "end": 24.32
+  },
+  {
+   "w": "ya",
+   "start": 24.34,
+   "end": 24.88
+  },
+  {
+   "w": "Sooryavanshi",
+   "start": 24.9,
+   "end": 25.12
+  },
+  {
+   "w": "ka",
+   "start": 25.14,
+   "end": 25.22
+  },
+  {
+   "w": "do",
+   "start": 25.24,
+   "end": 25.36
+  },
+  {
+   "w": "sau",
+   "start": 25.38,
+   "end": 25.44
+  },
+  {
+   "w": "chaar?",
+   "start": 25.46,
+   "end": 25.83
+  },
+  {
+   "w": "Comment",
+   "start": 25.85,
+   "end": 26.22
+  },
+  {
+   "w": "karo.",
+   "start": 26.24,
+   "end": 26.89
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "no": 3.924,
+  "second": 8.26,
+  "abhi": 11.645,
+  "mumbai": 15.32,
+  "total": 19.394,
+  "cta": 23.205
+ },
+ "numbers": [
+  {
+   "show": "T20",
+   "spoken": "T20",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "पन्जाब",
+  "ने",
+  "T20",
+  "में",
+  "326",
+  "फोग",
+  "दिये,",
+  "क्या",
+  "ये",
+  "रिकोट",
+  "है?",
+  "नहीं",
+  "भाई,",
+  "रिकोट",
+  "बड़ोदा",
+  "का",
+  "है,",
+  "399",
+  "सिक्किम",
+  "के",
+  "किलाद.",
+  "लेकिन",
+  "मुष्टा",
+  "काली",
+  "ट्रोफी",
+  "के",
+  "अतिहास",
+  "में",
+  "ये",
+  "सबसे",
+  "बड़ा",
+  "स्कोर",
+  "है,",
+  "अविषेग",
+  "शर्माने",
+  "बावन",
+  "गेन",
+  "मिएक",
+  "सु",
+  "चालीस,",
+  "ग्यारा",
+  "चھक्के.",
+  "सामने",
+  "मुमबाई",
+  "में",
+  "सुर्या",
+  "आश्रेया",
+  "सर्फराज",
+  "फिर",
+  "भी",
+  "सत्तर",
+  "रन",
+  "से",
+  "हार",
+  "दोनो",
+  "टीमों",
+  "के",
+  "मिलकर",
+  "पाथ",
+  "सु",
+  "बयासी",
+  "रन.",
+  "मुष्टा",
+  "कली",
+  "का",
+  "नहीं",
+  "रेकोड,",
+  "अबीशेख",
+  "का",
+  "एक",
+  "सो",
+  "चालीस",
+  "या",
+  "सुरे",
+  "वनशी",
+  "का",
+  "तो",
+  "सो",
+  "चार,",
+  "कोमवद",
+  "करो."
+ ]
+}

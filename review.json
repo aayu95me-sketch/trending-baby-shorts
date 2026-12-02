@@ -1,0 +1,29 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Punjab scored 327 in T20 claimed as a record without any source",
+    "Baroda record of 317 vs Sikkim claimed without source",
+    "Second highest score in Mushtaq Ali Trophy history claimed without source",
+    "Abhi Sharma 140 off 52 balls with 11 sixes claimed without source",
+    "Combined total of 585 runs claimed as a new Mushtaq Ali record without source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Mixing English ‘no’ with Hindi ‘bhai’ (no bhai) sounds unnatural for a young Delhi speaker",
+    "Using ‘bayaasi’ for 85 is uncommon; ‘pachasi’ is more natural",
+    "Abbreviation ‘cta’ is unclear and may confuse the audience",
+    "Reference to ‘Sooryavanshi’ lacks context and may sound odd"
+   ],
+   "one_line_verdict": "The script contains several unverified factual claims and lacks a clear hook, plus a few Hinglish phrasing issues that could be smoothed for a Delhi‑young audience."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
