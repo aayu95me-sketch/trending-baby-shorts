@@ -1,3 +1,4 @@
 20261202-buffett-fortune
 20261202-punjab-326
 # remake 1743 (trim to 25-30 s, new voice)
+# remake scenes 1802 (council: hook text, CTA tag)
