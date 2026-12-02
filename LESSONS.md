@@ -78,3 +78,10 @@ and AQI/Vande-Bharat size. Gaming/auto/phone launches are no longer auto-skip wh
   (Ananya, Gold, Tilak, Dhoni). Batches had drifted to ~40 s; target 25-30 s again from 28 Nov.
 - **Lane (b) weakening outside mass items:** Hycross 141 (~37 h), vivo X500 26 (~13 h). GTA/PS5/Gold had mass audiences. Pause phone/car price picks until one clears 1K.
 - **Every pick now ships with an evidence table** (daily/<date>/picks.md: comparable past Shorts, views, % viewed, source, slot reason).
+
+## 2 Dec lane re-check (51 Shorts, Data API 22:50 IST; 8 Shorts since 25 Nov)
+- **#1-trend exception works when the doubt is a number:** Delimitation (politics, #1 row, "363 vs 353") 1,399 at ~15 h, 5.5x median. Promote to lane (b): the day's clear #1 row with a confirmed number answer, any topic.
+- India cricket record claim holds (Sooryavanshi 204 1,637, 73%); non-results fail (Rohit MI 176). Bollywood money holds with a milestone (Ramayana ₹1000 Cr 944; Drishyam 3 282).
+- Phone/car price stays paused (Hycross 146, vivo X500 32).
+New order from 3 Dec: (a) viral real/AI, (b) #1 trend + number doubt, (c) India cricket record/result, (d) Bollywood money,
+(e) mass-item India price (phones/cars paused), (f) civic. Tests running 3 Dec: Buffett $160B (b), Punjab 326 record check (c). Re-check 9 Dec.
