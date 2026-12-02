@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: DT NEXT, CRICTRACKER, SPORTS TAK · NAGPUR · 2 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "326! RECORD HAI?",
+   "color": "gold",
+   "tag": "PUNJAB vs MUMBAI · SMAT · 2 DEC",
+   "img": "20261202-punjab-326/real/news-0.jpg",
+   "credit": "PHOTO: DT NEXT",
+   "fit": "blur"
+  },
+  {
+   "at": "no",
+   "big": "NAHI: BARODA 349",
+   "color": "red",
+   "tag": "vs SIKKIM · 2024 · ABHI BHI NO. 1",
+   "img": "20261114-india-89-record/real/wk-2.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "second",
+   "big": "SMAT MEIN NO. 2",
+   "color": "gold",
+   "tag": "PUNJAB 326/7 · 20 OVER",
+   "img": "20261202-punjab-326/real/ab-1.jpg",
+   "credit": "PHOTO: CRICTRACKER",
+   "fit": "blur"
+  },
+  {
+   "at": "abhi",
+   "big": "140 OFF 52",
+   "color": "gold",
+   "tag": "ABHISHEK SHARMA · 11 CHHAKKE",
+   "img": "20261202-punjab-326/real/ab-2.jpg",
+   "credit": "PHOTO: GEO SUPER",
+   "fit": "blur"
+  },
+  {
+   "at": "mumbai",
+   "big": "70 RUN SE HAAR",
+   "color": "red",
+   "tag": "SURYA, SHREYAS, SARFARAZ, DUBE",
+   "img": "20261202-punjab-326/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "total",
+   "big": "582 RUN",
+   "color": "gold",
+   "tag": "SMAT MATCH KA NAYA RECORD",
+   "img": "20261202-punjab-326/real/ab-3.jpg",
+   "credit": "PHOTO: THE STAR / REUTERS",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "140 YA 204?",
+   "color": "gold",
+   "tag": "ABHISHEK vs SOORYAVANSHI · COMMENT KARO",
+   "img": "20261202-punjab-326/real/ab-0.jpg",
+   "credit": "PHOTO: GULF NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "326! RECORD HAI?",
+   "color": "gold",
+   "tag": "PUNJAB vs MUMBAI · SMAT · 2 DEC",
+   "img": "20261202-punjab-326/real/news-0.jpg",
+   "credit": "PHOTO: DT NEXT",
+   "fit": "blur"
+  }
+ ]
+}

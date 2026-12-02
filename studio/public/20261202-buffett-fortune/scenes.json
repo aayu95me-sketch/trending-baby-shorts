@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: FORTUNE, ABC NEWS, TIME · BLOOMBERG INDEX · 1 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "$160 BILLION KISKO?",
+   "color": "gold",
+   "tag": "WARREN BUFFETT · 1930-2026",
+   "img": "20261202-buffett-fortune/real/news-1.jpg",
+   "credit": "PHOTO: ABC NEWS / GETTY",
+   "fit": "blur"
+  },
+  {
+   "at": "kids",
+   "big": "BACHCHON KO? NAHI",
+   "color": "red",
+   "tag": "TEEN BACHCHE: HOWARD, SUSIE, PETER",
+   "img": "20261202-buffett-fortune/real/wk-3.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "gates",
+   "big": "GATES FOUNDATION? NAHI",
+   "color": "red",
+   "tag": "\"MAUT KE BAAD WAHAN PAISA NAHI\"",
+   "img": "20261202-buffett-fortune/real/wk-2.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "trust",
+   "big": "NAYA CHARITY TRUST",
+   "color": "gold",
+   "tag": "LAGBHAG SAARA PAISA · BACHCHE CHALAYENGE",
+   "img": "20261202-buffett-fortune/real/news-4.jpg",
+   "credit": "PHOTO: ABC7",
+   "fit": "blur"
+  },
+  {
+   "at": "cause",
+   "big": "WAJAH: BATAYI NAHI",
+   "color": "white",
+   "tag": "BERKSHIRE: \"SHAANTI SE GAYE\"",
+   "img": "20261202-buffett-fortune/real/news-3.jpg",
+   "credit": "PHOTO: DEADLINE",
+   "fit": "blur"
+  },
+  {
+   "at": "eleven",
+   "big": "11 SAAL: PEHLA SHARE",
+   "color": "gold",
+   "tag": "99% DAAN KA VAADA",
+   "img": "20261202-buffett-fortune/real/wk-5.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "BACHCHE YA DAAN?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261202-buffett-fortune/real/news-2.jpg",
+   "credit": "PHOTO: TIME / GETTY",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "$160 BILLION KISKO?",
+   "color": "gold",
+   "tag": "WARREN BUFFETT · 1930-2026",
+   "img": "20261202-buffett-fortune/real/news-1.jpg",
+   "credit": "PHOTO: ABC NEWS / GETTY",
+   "fit": "blur"
+  }
+ ]
+}
