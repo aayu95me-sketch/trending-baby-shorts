@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "False claim about Warren Buffett's death",
+    "Unverified claim about $100+ billion being transferred to a new charity trust after his death",
+    "Potential defamation of a real person"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Chhiyanve (unnatural for 70)",
+    "kids (mixes English in a Hindi sentence)",
+    "Lagbhag@trust (awkward phrasing)",
+    "cause (English word used in Hindi context)",
+    "cta (tech jargon not typical in casual Hinglish)"
+   ],
+   "one_line_verdict": "Script contains unverified false claims about Warren Buffett’s death and wealth distribution, violating compliance, and includes several unnatural Hinglish terms; no hook provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

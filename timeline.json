@@ -1,0 +1,525 @@
+{
+ "total": 27.108,
+ "voice": "20261202-buffett-fortune/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Warren Buffett nahi rahe. Chhiyanve saal ke the. Ab unke ek sau saath billion dollar kisko milenge?",
+   "end": 5.588
+  },
+  {
+   "start": 5.989,
+   "text": "Bachchon ko? Nahi.",
+   "end": 7.089
+  },
+  {
+   "start": 7.465,
+   "text": "Gates Foundation ko? Wo bhi nahi. Buffett khud keh chuke the, meri maut ke baad wahan paisa nahi jaayega.",
+   "end": 12.914
+  },
+  {
+   "start": 13.191,
+   "text": "Lagbhag saara paisa ek naye charity trust mein jaayega. Use chalayenge unke teen bachche.",
+   "end": 17.73
+  },
+  {
+   "start": 18.104,
+   "text": "Aur maut ki wajah? Abhi bataayi nahi gayi. Berkshire ne bas itna kaha, shaanti se gaye.",
+   "end": 22.595
+  },
+  {
+   "start": 22.968,
+   "text": "Aap hote to bachchon ko dete ya daan karte? Comment karo.",
+   "end": 25.727
+  }
+ ],
+ "words": [
+  {
+   "w": "Warren",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "Buffett",
+   "start": 0.3,
+   "end": 0.62
+  },
+  {
+   "w": "nahi",
+   "start": 0.64,
+   "end": 0.92
+  },
+  {
+   "w": "rahe.",
+   "start": 0.94,
+   "end": 1.35
+  },
+  {
+   "w": "Chhiyanve",
+   "start": 1.37,
+   "end": 1.86
+  },
+  {
+   "w": "saal",
+   "start": 1.88,
+   "end": 2.06
+  },
+  {
+   "w": "ke",
+   "start": 2.08,
+   "end": 2.26
+  },
+  {
+   "w": "the.",
+   "start": 2.28,
+   "end": 2.587
+  },
+  {
+   "w": "Ab",
+   "start": 2.607,
+   "end": 2.9
+  },
+  {
+   "w": "unke",
+   "start": 2.92,
+   "end": 3.313
+  },
+  {
+   "w": "ek",
+   "start": 3.333,
+   "end": 3.58
+  },
+  {
+   "w": "sau",
+   "start": 3.6,
+   "end": 3.74
+  },
+  {
+   "w": "saath",
+   "start": 3.76,
+   "end": 4.16
+  },
+  {
+   "w": "billion",
+   "start": 4.18,
+   "end": 4.56
+  },
+  {
+   "w": "dollar",
+   "start": 4.58,
+   "end": 4.86
+  },
+  {
+   "w": "kisko",
+   "start": 4.88,
+   "end": 5.22
+  },
+  {
+   "w": "milenge?",
+   "start": 5.24,
+   "end": 5.969
+  },
+  {
+   "w": "Bachchon",
+   "start": 5.989,
+   "end": 6.34
+  },
+  {
+   "w": "ko?",
+   "start": 6.36,
+   "end": 6.866
+  },
+  {
+   "w": "Nahi.",
+   "start": 6.886,
+   "end": 7.445
+  },
+  {
+   "w": "Gates",
+   "start": 7.465,
+   "end": 7.72
+  },
+  {
+   "w": "Foundation",
+   "start": 7.74,
+   "end": 8.08
+  },
+  {
+   "w": "ko?",
+   "start": 8.1,
+   "end": 8.681
+  },
+  {
+   "w": "Wo",
+   "start": 8.701,
+   "end": 8.82
+  },
+  {
+   "w": "bhi",
+   "start": 8.84,
+   "end": 8.96
+  },
+  {
+   "w": "nahi.",
+   "start": 8.98,
+   "end": 9.465
+  },
+  {
+   "w": "Buffett",
+   "start": 9.485,
+   "end": 9.78
+  },
+  {
+   "w": "khud",
+   "start": 9.8,
+   "end": 9.98
+  },
+  {
+   "w": "keh",
+   "start": 10.0,
+   "end": 10.12
+  },
+  {
+   "w": "chuke",
+   "start": 10.14,
+   "end": 10.44
+  },
+  {
+   "w": "the,",
+   "start": 10.46,
+   "end": 10.6
+  },
+  {
+   "w": "meri",
+   "start": 10.62,
+   "end": 10.92
+  },
+  {
+   "w": "maut",
+   "start": 10.94,
+   "end": 11.28
+  },
+  {
+   "w": "ke",
+   "start": 11.3,
+   "end": 11.44
+  },
+  {
+   "w": "baad",
+   "start": 11.46,
+   "end": 11.7
+  },
+  {
+   "w": "wahan",
+   "start": 11.72,
+   "end": 12.08
+  },
+  {
+   "w": "paisa",
+   "start": 12.1,
+   "end": 12.36
+  },
+  {
+   "w": "nahi",
+   "start": 12.38,
+   "end": 12.56
+  },
+  {
+   "w": "jaayega.",
+   "start": 12.58,
+   "end": 13.171
+  },
+  {
+   "w": "Lagbhag",
+   "start": 13.191,
+   "end": 13.54
+  },
+  {
+   "w": "saara",
+   "start": 13.56,
+   "end": 14.0
+  },
+  {
+   "w": "paisa",
+   "start": 14.02,
+   "end": 14.34
+  },
+  {
+   "w": "ek",
+   "start": 14.36,
+   "end": 14.48
+  },
+  {
+   "w": "naye",
+   "start": 14.5,
+   "end": 14.86
+  },
+  {
+   "w": "charity",
+   "start": 14.88,
+   "end": 15.22
+  },
+  {
+   "w": "trust",
+   "start": 15.24,
+   "end": 15.5
+  },
+  {
+   "w": "mein",
+   "start": 15.52,
+   "end": 15.62
+  },
+  {
+   "w": "jaayega.",
+   "start": 15.64,
+   "end": 16.259
+  },
+  {
+   "w": "Use",
+   "start": 16.279,
+   "end": 16.48
+  },
+  {
+   "w": "chalayenge",
+   "start": 16.5,
+   "end": 16.88
+  },
+  {
+   "w": "unke",
+   "start": 16.9,
+   "end": 17.213
+  },
+  {
+   "w": "teen",
+   "start": 17.233,
+   "end": 17.42
+  },
+  {
+   "w": "bachche.",
+   "start": 17.44,
+   "end": 18.084
+  },
+  {
+   "w": "Aur",
+   "start": 18.104,
+   "end": 18.2
+  },
+  {
+   "w": "maut",
+   "start": 18.22,
+   "end": 18.38
+  },
+  {
+   "w": "ki",
+   "start": 18.4,
+   "end": 18.52
+  },
+  {
+   "w": "wajah?",
+   "start": 18.54,
+   "end": 19.173
+  },
+  {
+   "w": "Abhi",
+   "start": 19.193,
+   "end": 19.36
+  },
+  {
+   "w": "bataayi",
+   "start": 19.38,
+   "end": 19.66
+  },
+  {
+   "w": "nahi",
+   "start": 19.68,
+   "end": 19.934
+  },
+  {
+   "w": "gayi.",
+   "start": 19.954,
+   "end": 20.208
+  },
+  {
+   "w": "Berkshire",
+   "start": 20.228,
+   "end": 20.8
+  },
+  {
+   "w": "ne",
+   "start": 20.82,
+   "end": 20.9
+  },
+  {
+   "w": "bas",
+   "start": 20.92,
+   "end": 21.06
+  },
+  {
+   "w": "itna",
+   "start": 21.08,
+   "end": 21.36
+  },
+  {
+   "w": "kaha,",
+   "start": 21.38,
+   "end": 21.757
+  },
+  {
+   "w": "shaanti",
+   "start": 21.777,
+   "end": 22.154
+  },
+  {
+   "w": "se",
+   "start": 22.174,
+   "end": 22.551
+  },
+  {
+   "w": "gaye.",
+   "start": 22.571,
+   "end": 22.948
+  },
+  {
+   "w": "Aap",
+   "start": 22.968,
+   "end": 23.18
+  },
+  {
+   "w": "hote",
+   "start": 23.2,
+   "end": 23.46
+  },
+  {
+   "w": "to",
+   "start": 23.48,
+   "end": 23.6
+  },
+  {
+   "w": "bachchon",
+   "start": 23.62,
+   "end": 23.9
+  },
+  {
+   "w": "ko",
+   "start": 23.92,
+   "end": 24.06
+  },
+  {
+   "w": "dete",
+   "start": 24.08,
+   "end": 24.15
+  },
+  {
+   "w": "ya",
+   "start": 24.17,
+   "end": 24.24
+  },
+  {
+   "w": "daan",
+   "start": 24.26,
+   "end": 24.54
+  },
+  {
+   "w": "karte?",
+   "start": 24.56,
+   "end": 25.257
+  },
+  {
+   "w": "Comment",
+   "start": 25.277,
+   "end": 25.48
+  },
+  {
+   "w": "karo.",
+   "start": 25.5,
+   "end": 26.108
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "kids": 5.989,
+  "gates": 7.465,
+  "trust": 13.191,
+  "cause": 18.104,
+  "cta": 22.968
+ },
+ "numbers": [],
+ "heard": [
+  "वोरें",
+  "बफेट",
+  "नहीं",
+  "रहें",
+  "च्यानवे",
+  "सालके",
+  "तें",
+  "अब",
+  "उनके",
+  "एक",
+  "सो",
+  "साथ",
+  "बिल्यन",
+  "डोलर",
+  "किस",
+  "को",
+  "मिलेंगे",
+  "बच्छों",
+  "को?",
+  "नहीं",
+  "गेट्स",
+  "फाँँड़िष",
+  "को?",
+  "वो",
+  "भी",
+  "नहीं",
+  "वाफेट",
+  "कोट",
+  "कै",
+  "चुके",
+  "ते",
+  "मेरी",
+  "मुझत",
+  "के",
+  "बाद",
+  "वहां",
+  "पैसा",
+  "नहीं",
+  "चाएगा",
+  "लगबक",
+  "सारा",
+  "पैसा",
+  "एक",
+  "नहीं",
+  "चाएगा",
+  "ट्रस्छ",
+  "में",
+  "जाएगा",
+  "उसे",
+  "चलाएंगी",
+  "उनके",
+  "तीन",
+  "बच्च्छे",
+  "और",
+  "मुत",
+  "की",
+  "बजा,",
+  "आभी",
+  "बताई",
+  "नहीं",
+  "के",
+  "बोकशायर",
+  "ने",
+  "बस",
+  "इतना",
+  "कहा",
+  "अप",
+  "होते",
+  "तो",
+  "बच्छो",
+  "को",
+  "देते",
+  "यादान",
+  "करते",
+  "खॉमिन",
+  "करो"
+ ]
+}
