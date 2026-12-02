@@ -1,6 +1,6 @@
 # YouTube metadata, 2 Dec 22:48 IST Maharashtra CSV 1d (to schedule Thu 3 Dec 2026, IST)
 Rule: max 3 a day, 3 h apart. Nothing else is scheduled for 3 Dec.
-Picks (evidence table in picks.md, Ayush tapped "Make both" 2 Dec 22:52 IST): Buffett $160B (lane b: #1 trend + number doubt) and Punjab 326 record check (lane c: India cricket record claim).
+Council round 3 passed both 2 Dec 23:42 IST (Gemini: no glitch, numbers clear; gpt-oss Gates "correction" rejected, Fortune quote). Picks (evidence table in picks.md, Ayush tapped "Make both" 2 Dec 22:52 IST): Buffett $160B (lane b: #1 trend + number doubt) and Punjab 326 record check (lane c: India cricket record claim).
 Skipped (reasons in picks.md): Honda Alpha, ASA Tribe, Panchayat 5 date, Delhi vs Vidarbha, diesel, India squad for SL, gold, Spotify Wrapped, politicians/celebs, smaller rows.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only).
 
