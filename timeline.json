@@ -1,0 +1,546 @@
+{
+ "total": 29.715,
+ "voice": "20261203-bitcoin-crash/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Bitcoin do saal mein sabse neeche gir gaya. Kya AI ne Bitcoin tod diya?",
+   "end": 4.515
+  },
+  {
+   "start": 4.915,
+   "text": "Seedha jawab: nahi. Bitcoin hack hone ka koi saboot nahi.",
+   "end": 8.578
+  },
+  {
+   "start": 8.98,
+   "text": "Hua ye ki America ki NSA ne warning di, AI companies ko kuch encryption mein kamzori mili. Par kaunsa system? Bataya hi nahi.",
+   "end": 15.475
+  },
+  {
+   "start": 16.043,
+   "text": "Bas itna sunte hi log bechne lage, aur daam pachaas hazaar aath sau dollar tak aa gaya.",
+   "end": 20.863
+  },
+  {
+   "start": 21.26,
+   "text": "Peak tha ek lakh chhabbees hazaar dollar. Yaani lagbhag saath percent neeche.",
+   "end": 25.592
+  },
+  {
+   "start": 26.16,
+   "text": "Aap abhi khareedoge ya door rahoge? Comment karo.",
+   "end": 28.715
+  }
+ ],
+ "words": [
+  {
+   "w": "Bitcoin",
+   "start": 0.0,
+   "end": 0.68
+  },
+  {
+   "w": "do",
+   "start": 0.7,
+   "end": 1.02
+  },
+  {
+   "w": "saal",
+   "start": 1.04,
+   "end": 1.38
+  },
+  {
+   "w": "mein",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "w": "sabse",
+   "start": 1.62,
+   "end": 1.86
+  },
+  {
+   "w": "neeche",
+   "start": 1.88,
+   "end": 2.3
+  },
+  {
+   "w": "gir",
+   "start": 2.32,
+   "end": 2.44
+  },
+  {
+   "w": "gaya.",
+   "start": 2.46,
+   "end": 3.044
+  },
+  {
+   "w": "Kya",
+   "start": 3.064,
+   "end": 3.16
+  },
+  {
+   "w": "AI",
+   "start": 3.18,
+   "end": 3.46
+  },
+  {
+   "w": "ne",
+   "start": 3.48,
+   "end": 3.72
+  },
+  {
+   "w": "Bitcoin",
+   "start": 3.74,
+   "end": 4.06
+  },
+  {
+   "w": "tod",
+   "start": 4.08,
+   "end": 4.28
+  },
+  {
+   "w": "diya?",
+   "start": 4.3,
+   "end": 4.895
+  },
+  {
+   "w": "Seedha",
+   "start": 4.915,
+   "end": 5.26
+  },
+  {
+   "w": "jawab:",
+   "start": 5.28,
+   "end": 5.902
+  },
+  {
+   "w": "nahi.",
+   "start": 5.922,
+   "end": 6.611
+  },
+  {
+   "w": "Bitcoin",
+   "start": 6.631,
+   "end": 7.12
+  },
+  {
+   "w": "hack",
+   "start": 7.14,
+   "end": 7.3
+  },
+  {
+   "w": "hone",
+   "start": 7.32,
+   "end": 7.56
+  },
+  {
+   "w": "ka",
+   "start": 7.58,
+   "end": 7.72
+  },
+  {
+   "w": "koi",
+   "start": 7.74,
+   "end": 7.96
+  },
+  {
+   "w": "saboot",
+   "start": 7.98,
+   "end": 8.34
+  },
+  {
+   "w": "nahi.",
+   "start": 8.36,
+   "end": 8.96
+  },
+  {
+   "w": "Hua",
+   "start": 8.98,
+   "end": 9.2
+  },
+  {
+   "w": "ye",
+   "start": 9.22,
+   "end": 9.46
+  },
+  {
+   "w": "ki",
+   "start": 9.48,
+   "end": 9.66
+  },
+  {
+   "w": "America",
+   "start": 9.68,
+   "end": 10.08
+  },
+  {
+   "w": "ki",
+   "start": 10.1,
+   "end": 10.42
+  },
+  {
+   "w": "NSA",
+   "start": 10.44,
+   "end": 10.54
+  },
+  {
+   "w": "ne",
+   "start": 10.56,
+   "end": 10.66
+  },
+  {
+   "w": "warning",
+   "start": 10.68,
+   "end": 11.08
+  },
+  {
+   "w": "di,",
+   "start": 11.1,
+   "end": 11.62
+  },
+  {
+   "w": "AI",
+   "start": 11.64,
+   "end": 11.8
+  },
+  {
+   "w": "companies",
+   "start": 11.82,
+   "end": 12.04
+  },
+  {
+   "w": "ko",
+   "start": 12.06,
+   "end": 12.32
+  },
+  {
+   "w": "kuch",
+   "start": 12.34,
+   "end": 12.54
+  },
+  {
+   "w": "encryption",
+   "start": 12.56,
+   "end": 13.16
+  },
+  {
+   "w": "mein",
+   "start": 13.18,
+   "end": 13.32
+  },
+  {
+   "w": "kamzori",
+   "start": 13.34,
+   "end": 13.88
+  },
+  {
+   "w": "mili.",
+   "start": 13.9,
+   "end": 14.525
+  },
+  {
+   "w": "Par",
+   "start": 14.545,
+   "end": 14.64
+  },
+  {
+   "w": "kaunsa",
+   "start": 14.66,
+   "end": 14.917
+  },
+  {
+   "w": "system?",
+   "start": 14.937,
+   "end": 15.193
+  },
+  {
+   "w": "Bataya",
+   "start": 15.213,
+   "end": 15.47
+  },
+  {
+   "w": "hi",
+   "start": 15.49,
+   "end": 15.747
+  },
+  {
+   "w": "nahi.",
+   "start": 15.767,
+   "end": 16.023
+  },
+  {
+   "w": "Bas",
+   "start": 16.043,
+   "end": 16.3
+  },
+  {
+   "w": "itna",
+   "start": 16.32,
+   "end": 16.577
+  },
+  {
+   "w": "sunte",
+   "start": 16.597,
+   "end": 16.853
+  },
+  {
+   "w": "hi",
+   "start": 16.873,
+   "end": 17.13
+  },
+  {
+   "w": "log",
+   "start": 17.15,
+   "end": 17.407
+  },
+  {
+   "w": "bechne",
+   "start": 17.427,
+   "end": 17.683
+  },
+  {
+   "w": "lage,",
+   "start": 17.703,
+   "end": 17.96
+  },
+  {
+   "w": "aur",
+   "start": 17.98,
+   "end": 18.68
+  },
+  {
+   "w": "daam",
+   "start": 18.7,
+   "end": 19.147
+  },
+  {
+   "w": "pachaas",
+   "start": 19.167,
+   "end": 19.316
+  },
+  {
+   "w": "hazaar",
+   "start": 19.336,
+   "end": 19.484
+  },
+  {
+   "w": "aath",
+   "start": 19.504,
+   "end": 19.652
+  },
+  {
+   "w": "sau",
+   "start": 19.672,
+   "end": 19.82
+  },
+  {
+   "w": "dollar",
+   "start": 19.84,
+   "end": 20.42
+  },
+  {
+   "w": "tak",
+   "start": 20.44,
+   "end": 20.49
+  },
+  {
+   "w": "aa",
+   "start": 20.51,
+   "end": 20.56
+  },
+  {
+   "w": "gaya.",
+   "start": 20.58,
+   "end": 21.24
+  },
+  {
+   "w": "Peak",
+   "start": 21.26,
+   "end": 21.5
+  },
+  {
+   "w": "tha",
+   "start": 21.52,
+   "end": 21.926
+  },
+  {
+   "w": "ek",
+   "start": 21.946,
+   "end": 22.2
+  },
+  {
+   "w": "lakh",
+   "start": 22.22,
+   "end": 22.52
+  },
+  {
+   "w": "chhabbees",
+   "start": 22.54,
+   "end": 22.92
+  },
+  {
+   "w": "hazaar",
+   "start": 22.94,
+   "end": 23.08
+  },
+  {
+   "w": "dollar.",
+   "start": 23.1,
+   "end": 23.492
+  },
+  {
+   "w": "Yaani",
+   "start": 23.512,
+   "end": 24.06
+  },
+  {
+   "w": "lagbhag",
+   "start": 24.08,
+   "end": 24.44
+  },
+  {
+   "w": "saath",
+   "start": 24.46,
+   "end": 24.92
+  },
+  {
+   "w": "percent",
+   "start": 24.94,
+   "end": 25.34
+  },
+  {
+   "w": "neeche.",
+   "start": 25.36,
+   "end": 26.14
+  },
+  {
+   "w": "Aap",
+   "start": 26.16,
+   "end": 26.2
+  },
+  {
+   "w": "abhi",
+   "start": 26.22,
+   "end": 26.52
+  },
+  {
+   "w": "khareedoge",
+   "start": 26.54,
+   "end": 26.78
+  },
+  {
+   "w": "ya",
+   "start": 26.8,
+   "end": 27.0
+  },
+  {
+   "w": "door",
+   "start": 27.02,
+   "end": 27.26
+  },
+  {
+   "w": "rahoge?",
+   "start": 27.28,
+   "end": 27.935
+  },
+  {
+   "w": "Comment",
+   "start": 27.955,
+   "end": 28.28
+  },
+  {
+   "w": "karo.",
+   "start": 28.3,
+   "end": 28.715
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "no": 4.915,
+  "nsa": 8.98,
+  "crash": 16.043,
+  "peak": 21.26,
+  "cta": 26.16
+ },
+ "numbers": [],
+ "heard": [
+  "बिट्कोएन",
+  "तो",
+  "साल",
+  "में",
+  "सबसे",
+  "नीचे",
+  "गर",
+  "गया",
+  "या",
+  "एह",
+  "एने",
+  "बित्कोएन",
+  "तोर",
+  "दिया?",
+  "सीअदा",
+  "जवाँब",
+  "नहीं",
+  "बिट्कोएन",
+  "hack",
+  "होने",
+  "का",
+  "कोई",
+  "ईचा",
+  "नहीं,",
+  "वहा",
+  "ये",
+  "की",
+  "आमेरिका",
+  "की",
+  "एने",
+  "से",
+  "ने",
+  "वाँनिंग",
+  "दी,",
+  "A",
+  ".I.",
+  "companies",
+  "को",
+  "कुछ",
+  "अंक्रिष्चन",
+  "में",
+  "कमजोरी",
+  "मिली,",
+  "पर",
+  "कुँँँँँँँँँँ,",
+  "और",
+  "ग़ाम",
+  "बचा",
+  "साचचचार",
+  "आज़ोडलर",
+  "तक",
+  "आगया",
+  "पीक",
+  "ठा",
+  "एक",
+  "प्याचा",
+  "लाक",
+  "चब्विस",
+  "ज़ा",
+  "दोलर",
+  "यह",
+  "नहीं",
+  "लक्भक",
+  "साथ",
+  "पसें",
+  "न",
+  "निचे",
+  "आप",
+  "आप",
+  "भी",
+  "ख़ी",
+  "दोगे",
+  "यह",
+  "दूर",
+  "रहोगे",
+  "कोमेंट",
+  "करो"
+ ]
+}
