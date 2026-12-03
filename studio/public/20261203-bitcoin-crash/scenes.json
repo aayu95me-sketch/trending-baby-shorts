@@ -1,0 +1,14 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: COINDESK, YAHOO FINANCE, BLOOMBERG · 3 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "AI NE BITCOIN TOD DIYA?", "color": "red", "tag": "BITCOIN · 2 SAAL KA SABSE NEECHE", "img": "20261203-bitcoin-crash/real/news-1.jpg", "credit": "PHOTO: DECRYPT VIA YAHOO FINANCE", "fit": "blur"},
+  {"at": "no", "big": "NAHI. KOI HACK NAHI", "color": "green", "tag": "SECURITY TOOTNE KA KOI SABOOT NAHI", "img": "20261203-bitcoin-crash/real/wk-3.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "nsa", "big": "NSA KI WARNING", "color": "white", "tag": "KAUNSA SYSTEM? BATAYA HI NAHI", "img": "20261203-bitcoin-crash/real/wk-5.jpg", "credit": "PHOTO: NSA HQ · WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "crash", "tag": "DAR SE BIKWALI · 3 DEC", "counter": {"from": 126000, "to": 50800, "prefix": "$", "label": "2 SAAL KA LOW"}, "img": "20261203-bitcoin-crash/real/news-2.jpg", "credit": "PHOTO: UNN", "fit": "blur"},
+  {"at": "peak", "tag": "LAGBHAG 60% NEECHE", "bars": [["PEAK OCT 25", 126000], ["AAJ", 50800]], "barUnit": "", "img": "20261203-bitcoin-crash/real/wk-2.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "blur"},
+  {"at": "cta", "big": "KHAREEDOGE YA DOOR?", "color": "gold", "tag": "COMMENT KARO", "img": "20261203-bitcoin-crash/real/news-0.jpg", "credit": "PHOTO: EURONEWS VIA YAHOO FINANCE", "fit": "blur"},
+  {"at": "end", "big": "AI NE BITCOIN TOD DIYA?", "color": "red", "tag": "BITCOIN · 2 SAAL KA SABSE NEECHE", "img": "20261203-bitcoin-crash/real/news-1.jpg", "credit": "PHOTO: DECRYPT VIA YAHOO FINANCE", "fit": "blur"}
+ ]
+}
