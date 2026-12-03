@@ -1,0 +1,62 @@
+{
+ "news-0.jpg": {
+  "page": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/8c9f6b745c855d4d25a707638a9378c7a83dee8b3ac950bebb5b278885f4af92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Feuronews_us_articles_576%2Ff33f2d2f0119cb1e64598c6d9db7998d.jpg_up.jpg"
+ },
+ "news-1.jpg": {
+  "page": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-double-digits-big-101222622.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/7e815e245ef64f22d250536785896ed0faaaaff952aba8dd143e2396ca868b2d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fc1d96296f71772c796947f341ab6a117.png"
+ },
+ "news-2.jpg": {
+  "page": "https://unn.ua/en/news/bitcoin-has-plunged-to-a-two-year-low-amid-threats-from-quantum-technologies-and-ai",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://unn.ua/img/2026/12/03/1796304140-4191-large.webp"
+ },
+ "wk-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Bitcoin",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bitcoin.svg/1280px-Bitcoin.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "wk-1.jpg": {
+  "page": "https://en.wikipedia.org/wiki/National_Security_Agency",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Seal_of_the_U.S._National_Security_Agency.svg/1280px-Seal_of_the_U.S._National_Security_Agency.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "wk-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_holding_a_Bitcoin_physical_coin_with_blurry_background.jpg",
+  "title": "File:Woman holding a Bitcoin physical coin with blurry background.jpg",
+  "lic": "CC BY 2.0",
+  "author": "Shixart1985",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Woman_holding_a_Bitcoin_physical_coin_with_blurry_background.jpg/1920px-Woman_holding_a_Bitcoin_physical_coin_with_blurry_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "wk-3.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Young_kid_pointing_light_at_the_Bitcoin_physical_coin.jpg",
+  "title": "File:Young kid pointing light at the Bitcoin physical coin.jpg",
+  "lic": "CC BY 2.0",
+  "author": "Shixart1985",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Young_kid_pointing_light_at_the_Bitcoin_physical_coin.jpg/1920px-Young_kid_pointing_light_at_the_Bitcoin_physical_coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "wk-4.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_Bitcoin_physical_coin_in_a_womans_hand_and_a_laptop_on_her_lap.jpg",
+  "title": "File:Close-up of a Bitcoin physical coin in a womans hand and a laptop on her lap.jpg",
+  "lic": "CC BY 2.0",
+  "author": "Shixart1985",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Close-up_of_a_Bitcoin_physical_coin_in_a_womans_hand_and_a_laptop_on_her_lap.jpg/1920px-Close-up_of_a_Bitcoin_physical_coin_in_a_womans_hand_and_a_laptop_on_her_lap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "wk-5.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+  "title": "File:National Security Agency headquarters, Fort Meade, Maryland.jpg",
+  "lic": "Public domain",
+  "author": "National Security Agency",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1920px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "wk-6.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency,_2013.jpg",
+  "title": "File:National Security Agency, 2013.jpg",
+  "lic": "CC0",
+  "author": "Trevor Paglen",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/National_Security_Agency%2C_2013.jpg/1920px-National_Security_Agency%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+}
