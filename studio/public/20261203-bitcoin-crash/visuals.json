@@ -1,0 +1,17 @@
+{
+ "news": [
+  {"og": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"},
+  {"og": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html"},
+  {"og": "https://qz.com/bitcoin-two-year-low-nsa-ai-encryption-warning-120326"},
+  {"og": "https://gagadget.com/en/736967-bitcoin-falls-to-two-year-low-after-nsa-urges-post-quantum-security-shift/"},
+  {"og": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-double-digits-big-101222622.html"},
+  {"og": "https://unn.ua/en/news/bitcoin-has-plunged-to-a-two-year-low-amid-threats-from-quantum-technologies-and-ai"}
+ ],
+ "wk": [
+  {"og": "https://en.wikipedia.org/wiki/Bitcoin"},
+  {"og": "https://en.wikipedia.org/wiki/National_Security_Agency"},
+  {"wiki": "Bitcoin coin physical", "n": 3},
+  {"wiki": "National Security Agency headquarters Fort Meade", "n": 2},
+  {"wiki": "stock market trading screen red", "n": 2}
+ ]
+}
