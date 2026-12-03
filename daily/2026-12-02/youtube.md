@@ -4,7 +4,7 @@ Council round 3 passed both 2 Dec 23:42 IST (Gemini: no glitch, numbers clear; g
 Skipped (reasons in picks.md): Honda Alpha, ASA Tribe, Panchayat 5 date, Delhi vs Vidarbha, diesel, India squad for SL, gold, Spotify Wrapped, politicians/celebs, smaller rows.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only).
 
-## 1. Buffett $160B kisko?, 3 Dec 08:00 IST (lane b: #1 trend + number doubt)
+## 1. Buffett $160B kisko?, 3 Dec 12:30 IST (lane b: #1 trend + number doubt)
 File: 20261202-buffett-fortune
 Title: Warren Buffett ke $160 Billion ab KISKO milenge? Bachchon ko NAHI 💰 #shorts
 Description:
@@ -17,7 +17,7 @@ Tags: warren buffett, warren buffett death, warren buffett death reason, warren 
 Pinned comment: Itna paisa hota to BACHCHON ko dete ya DAAN karte? 👇
 Related video: Gold 11000 sasta (GGCvptk1WoE).
 
-## 2. Punjab 326: record hai ya nahi?, 3 Dec 11:00 IST (lane c: India cricket record claim)
+## 2. Punjab 326: record hai ya nahi?, 3 Dec 15:30 IST (lane c: India cricket record claim)
 File: 20261202-punjab-326
 Title: T20 mein 326! RECORD hai ya NAHI? Abhishek 140 off 52 🏏 #shorts
 Description:
