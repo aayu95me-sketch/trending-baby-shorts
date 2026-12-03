@@ -4,7 +4,7 @@ Pick (evidence table in picks.md): Bitcoin crash scare (price-crash shape of Gol
 Skipped (reasons in picks.md): Barcelona vs Atlético + standings, SL squads for India tour, JSW Combat, Nikon Z70, Panchayat 6, भविष्य/संसद (delimitation repeat), western disturbance, ILT20, celebs, John Wick.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only).
 
-## 1. AI ne Bitcoin tod diya?, 4 Dec 12:00 IST (lane e: mass-item price crash, Gold shape)
+## 1. AI ne Bitcoin tod diya?, 4 Dec 12:00 IST (lane e: mass-item price crash, Gold shape) (LhzT5wGe3pQ)
 File: 20261203-bitcoin-crash
 Title: AI ne Bitcoin TOD diya? Seedha jawab: NAHI 📉 #shorts
 Description:
