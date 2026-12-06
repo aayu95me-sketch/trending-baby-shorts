@@ -3,12 +3,85 @@
  "note": "SOURCES: WISDEN, REVSPORTZ, NEWS24 · 6 DEC",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "EK OVER, 5 CHHAKKE", "color": "red", "tag": "VRINDA DINESH KAUN HAI?", "img": "20261206-vrinda-dinesh/real/news-4.jpg", "credit": "PHOTO: AP7AM", "fit": "blur"},
-  {"at": "over", "tag": "PUNE · INDIA A vs ENGLAND A", "counter": {"from": 0, "to": 31, "prefix": "", "label": "RUN, SIRF EK OVER MEIN"}, "img": "20261206-vrinda-dinesh/real/news-3.jpg", "credit": "PHOTO: NEWS24", "fit": "blur"},
-  {"at": "score", "tag": "11 CHHAKKE · FIFTY SIRF 17 GEND MEIN", "counter": {"from": 0, "to": 83, "prefix": "", "label": "RUN, 27 GEND MEIN"}, "img": "20261206-vrinda-dinesh/real/news-5.jpg", "credit": "PHOTO: WILLOW VIA YAHOO SPORTS", "fit": "blur"},
-  {"at": "auction", "tag": "WPL AUCTION: PEHLE UNSOLD, PHIR RCB", "bars": [["SABSE MEHENGI", 110], ["VRINDA", 10]], "barUnit": " LAKH", "img": "20261206-vrinda-dinesh/real/news-6.jpg", "credit": "PHOTO: LIVECRICKETPREDICTIONS", "fit": "blur"},
-  {"at": "series", "big": "SERIES 3-0", "color": "green", "tag": "TEENON MATCH MEIN FIFTY: 70, 67, 83", "img": "20261206-vrinda-dinesh/real/news-1.jpg", "credit": "PHOTO: REVSPORTZ", "fit": "blur"},
-  {"at": "cta", "big": "STEAL YA TOOFAN?", "color": "gold", "tag": "COMMENT KARO", "img": "20261206-vrinda-dinesh/real/news-0.jpg", "credit": "PHOTO: WISDEN", "fit": "blur"},
-  {"at": "end", "big": "EK OVER, 5 CHHAKKE", "color": "red", "tag": "VRINDA DINESH KAUN HAI?", "img": "20261206-vrinda-dinesh/real/news-4.jpg", "credit": "PHOTO: AP7AM", "fit": "blur"}
+  {
+   "at": 0,
+   "big": "EK OVER, 5 CHHAKKE",
+   "color": "red",
+   "tag": "VRINDA DINESH KAUN HAI?",
+   "img": "20261206-vrinda-dinesh/real/news-4.jpg",
+   "credit": "PHOTO: AP7AM",
+   "fit": "blur"
+  },
+  {
+   "at": "over",
+   "tag": "PUNE · INDIA A vs ENGLAND A",
+   "counter": {
+    "from": 0,
+    "to": 31,
+    "prefix": "",
+    "label": "RUN, SIRF EK OVER MEIN"
+   },
+   "img": "20261206-vrinda-dinesh/real/news-3.jpg",
+   "credit": "PHOTO: NEWS24",
+   "fit": "blur"
+  },
+  {
+   "at": "score",
+   "tag": "11 CHHAKKE · FIFTY SIRF 17 GEND MEIN",
+   "counter": {
+    "from": 0,
+    "to": 83,
+    "prefix": "",
+    "label": "RUN, 27 GEND MEIN"
+   },
+   "img": "20261206-vrinda-dinesh/real/news-5.jpg",
+   "credit": "PHOTO: WILLOW VIA YAHOO SPORTS",
+   "fit": "blur"
+  },
+  {
+   "at": "auction",
+   "tag": "WPL AUCTION (₹ LAKH): PEHLE UNSOLD, PHIR RCB",
+   "bars": [
+    [
+     "TOP BUY",
+     110
+    ],
+    [
+     "VRINDA",
+     10
+    ]
+   ],
+   "barUnit": "L",
+   "img": "20261206-vrinda-dinesh/real/news-6.jpg",
+   "credit": "PHOTO: LIVECRICKETPREDICTIONS",
+   "fit": "blur"
+  },
+  {
+   "at": "series",
+   "big": "SERIES 3-0",
+   "color": "green",
+   "tag": "TEENON MATCH MEIN FIFTY: 70, 67, 83",
+   "img": "20261206-vrinda-dinesh/real/news-1.jpg",
+   "credit": "PHOTO: REVSPORTZ",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "STEAL YA TOOFAN?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261206-vrinda-dinesh/real/news-0.jpg",
+   "credit": "PHOTO: WISDEN",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "EK OVER, 5 CHHAKKE",
+   "color": "red",
+   "tag": "VRINDA DINESH KAUN HAI?",
+   "img": "20261206-vrinda-dinesh/real/news-4.jpg",
+   "credit": "PHOTO: AP7AM",
+   "fit": "blur"
+  }
  ]
 }
