@@ -1,6 +1,6 @@
 # YouTube upload: Delimitation bill, poora hisaab (long video 3)
 
-File: /mnt/project-files/trending-baby/long/long-delimitation-hisaab.mp4 (1920x1080). Too big for Chrome's file tool: drag it in or use the normal file picker (a copy in ~/Downloads with a plain name worked last time).
+File: /mnt/project-files/trending-baby/long/long-delimitation-hisaab.mp4 (8:36, 1920x1080, 263 MB). Too big for Chrome's file tool: drag it in or use the normal file picker (a copy in ~/Downloads with a plain name worked last time).
 Channel: Doubt Clear. Not made for kids. Altered/synthetic content: NO (AI narration only; AI stills are objects/empty rooms/a queue seen from behind, no real person or event faked).
 Category: News & Politics. Language: Hindi. Thumbnail: thumbnail.jpg (same folder; "UP 80 → 120" + "SOUTH KA NUKSAAN?").
 Schedule: proposed Mon 7 Dec 2026, 10:00 IST (public), before the first state ratification sessions. Playlist: "Poora Hisaab".
@@ -14,7 +14,13 @@ Delimitation bill pass hua ya nahi, aur aapke state ko kitni Lok Sabha seats mil
 Aapke state ki seats kitni hui? Formula sahi hai to A, galat hai to B. Comment karo.
 
 Chapters
-CHAPTERS_HERE
+0:00 Sawaal: kis state ko kitni seats?
+0:42 Delimitation kya hai, bill pass hua ya nahi?
+2:09 Aapke state ki seats (state-wise)
+3:34 South ka nuksaan hua ya nahi?
+4:57 Aapka MP, aapka vote
+5:59 Mahila aarakshan aur bada Parliament
+6:57 Aage kya hoga? 14 rajya, Commission, 2029
 
 Numbers: Lok Sabha 363-166 (1 Dec 2026), Rajya Sabha 177-65 (3 Dec 2026). State-wise seats are the Government's projection (Law Minister, 28 Nov 2026); the bills have no state-wise table and the Delimitation Commission will fix the final numbers. Population-based seat figures are PRS Legislative Research's. Shares, two-thirds thresholds, people per MP, joint-sitting weight and timing are our own calculations.
 
