@@ -113,7 +113,8 @@
    "big": "DELIMITATION = PARISIMAN",
    "color": "gold",
    "tag": "KITNI SEATS + KAHAN TAK SEEMA",
-   "img": "long-delimitation-hisaab/ai/map.jpg"
+   "img": "long-delimitation-hisaab/real/ls-wk-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
   },
   {
    "at": "last",
@@ -281,7 +282,7 @@
    "big": "SEATS x 1.5",
    "color": "gold",
    "tag": "HAR STATE AUR UT",
-   "img": "long-delimitation-hisaab/ai/map.jpg"
+   "img": "long-delimitation-hisaab/ai/chairs.jpg"
   },
   {
    "at": "big",
@@ -318,7 +319,7 @@
     "West",
     "Bihar"
    ],
-   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+   "img": "long-delimitation-hisaab/ai/queue.jpg"
   },
   {
    "at": "west",
@@ -361,7 +362,8 @@
     "Odisha",
     "Punjab"
    ],
-   "video": "long-delimitation-hisaab/ft/city.mp4"
+   "img": "long-delimitation-hisaab/real/place-3.jpg",
+   "credit": "PHOTO: NIKHILB239, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
   },
   {
    "at": "mid",
@@ -468,7 +470,8 @@
     "Goa",
     "Sikkim"
    ],
-   "video": "long-delimitation-hisaab/ft/map.mp4"
+   "img": "long-delimitation-hisaab/real/rs-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
   },
   {
    "at": "half",
@@ -565,14 +568,16 @@
    "big": "SOUTH NE ABAADI SAMBHAALI",
    "color": "white",
    "tag": "NORTH MEIN TEZ BADHI",
-   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+   "img": "long-delimitation-hisaab/real/ls-news-3.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA BUSINESSTODAY.IN"
   },
   {
    "at": "pop",
    "big": "AGAR ABAADI SE BAANT-TE?",
    "color": "gold",
    "tag": "PRS: 2027 KI ANUMAANIT ABAADI",
-   "img": "long-delimitation-hisaab/ai/map.jpg"
+   "img": "long-delimitation-hisaab/real/ls-wk-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
   },
   {
    "at": "tn",
@@ -663,7 +668,7 @@
     "Bihar",
     "bill"
    ],
-   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+   "img": "long-delimitation-hisaab/ai/queue.jpg"
   },
   {
    "at": "share",
@@ -788,7 +793,8 @@
     "Rajasthan",
     "Kerala"
    ],
-   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+   "img": "long-delimitation-hisaab/real/ls-news-3.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA BUSINESSTODAY.IN"
   },
   {
    "at": "vote",
@@ -998,7 +1004,8 @@
     "403",
     "605"
    ],
-   "video": "long-delimitation-hisaab/ft/city.mp4"
+   "img": "long-delimitation-hisaab/real/place-3.jpg",
+   "credit": "PHOTO: NIKHILB239, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
   },
   {
    "at": "c6",
