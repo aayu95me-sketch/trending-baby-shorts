@@ -405,7 +405,8 @@
     "Telangana"
    ],
    "img": "long-delimitation-hisaab/real/place-0.jpg",
-   "credit": "PHOTO: SABU MAMPALLIL, CC BY-SA 3.0 · WIKIMEDIA COMMONS"
+   "credit": "PHOTO: SABU MAMPALLIL, CC BY-SA 3.0 · WIKIMEDIA COMMONS",
+   "tag": "APNE STATE KA NUMBER COMMENT KARO"
   },
   {
    "at": "east",
@@ -542,7 +543,8 @@
     "824"
    ],
    "img": "long-delimitation-hisaab/real/ls-wk-3.jpg",
-   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA",
+   "stamp": "final: commission"
   },
   {
    "at": "commission",
@@ -790,9 +792,9 @@
   },
   {
    "at": "vote",
-   "big": "VOTE KA WAZAN -40%",
+   "big": "RAJASTHAN KA 1 VOTE = 0.6?",
    "color": "red",
-   "tag": "RAJASTHAN vs KERALA",
+   "tag": "KERALA KE MUKAABLE",
    "img": "long-delimitation-hisaab/ai/queue.jpg"
   },
   {
