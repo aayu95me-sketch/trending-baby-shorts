@@ -1,0 +1,72 @@
+## hook
+Delimitation@open bill pass ho gaya. Aur ab har ghar mein ek hi sawaal hai: mere state ko kitni seats milengi? Aur kya South ka nuksaan ho gaya?
+Seedha@ans jawab pehle. Har state ko lagbhag dedh guna seats. Uttar Pradesh [80|assi] se [120|ek sau bees]@up. Lok Sabha [543|paanch sau taintaalis] se lagbhag [816|aath sau solah]@total.
+Aur@south South? Nuksaan nahi hua. Ulta, agar seats abaadi se baant-ti, to Tamil Nadu ko [16|solah] seats kam milti.
+Lekin@twist ruko. Ek cheez is bill ne bilkul nahi badli. Aur wahi asli bahas hai. Wo hum chapter chaar mein khud gin ke dikhayenge.
+Aaj@plan hum vote, aapke state ki seats, South ka sawaal, aapka MP, mahila aarakshan, aur aage kya hoga, sab ka hisaab khud lagayenge.
+## ch1
+Chapter@c1 ek. Delimitation kya hai, aur bill pass hua ya nahi?
+Pehle@what ek line mein matlab. Delimitation yaani parisiman. Kis state ko Lok Sabha ki kitni seats milengi, aur har seat ki seema kahan se kahan tak hogi, ye tay karna.
+Aakhri@last baar seats ki ginti [1976|unnees sau chhihattar] mein tay hui thi, [1971|unnees sau ikhattar] ki census se. Tab India ki abaadi lagbhag [55|pachpan] crore thi. Aaj [140|ek sau chaalis] crore se zyada. Pachaas saal se seats ki ginti jam ke baithi hai.
+Isliye@why ye bill itna bada hai. Pachaas saal mein pehli baar Lok Sabha ka size badalne wala hai.
+Samvidhan@rule badalne ke liye sirf bahumat kaafi nahi. Sadan mein jitne log vote dein, unme se do tihai ki haan chahiye.
+Ek@ls December ko Lok Sabha mein [363|teen sau tirsath] haan, aur [166|ek sau chhiyasath] naa. Kul [529|paanch sau untees] vote. Do tihai hua [353|teen sau tirpan]. Bill sirf [10|das] vote se paar hua.
+Aur@april yaad hai April? Tab yahi koshish giri thi. [298|do sau atthaanve] haan mile the, chahiye the [352|teen sau baavan]. [54|chauvan] vote kam.
+Teen@rs December ko Rajya Sabha. [177|ek sau sattattar] haan, [65|painsath] naa. Do tihai bana [162|ek sau baasath]. Yahan [15|pandrah] vote ka margin.
+Ek@shift aur baat. April mein jo party virodh mein thi, unme se kuch is baar saath aayi. Wo kyun badli, iska jawab chapter teen mein numbers se milega.
+Toh@notyet Parliament se pass. Lekin ye abhi kanoon nahi bana. Wo kyun, ye last chapter mein.
+## ch2
+Chapter@c2 do. Aapke state ki seats.
+Bill@flat ka formula seedha hai. Har state aur UT ki seats aadhi aur badhengi. Jitni hain, uska dedh guna.
+Uttar@big Pradesh [80|assi] se [120|ek sau bees]. Maharashtra [48|adtaalis] se [72|bahattar]. West Bengal [42|bayaalis] se [63|tirsath]. Bihar [40|chaalis] se [60|saath].
+Rajasthan@west [25|pachchis] se [38|adtees]. Gujarat [26|chhabbis] se [39|untaalis]. Madhya Pradesh [29|untees] se [43|taintaalis]. Odisha [21|ikkees] se [31|ikattees]. Punjab [13|terah] se [20|bees].
+Ab@mid South. Tamil Nadu [39|untaalis] se [59|unsath]. Karnataka [28|atthaais] se [42|bayaalis]. Andhra Pradesh [25|pachchis] se [38|adtees]. Kerala [20|bees] se [30|tees]. Telangana [17|satrah] se [26|chhabbis].
+Assam@east [14|chaudah] se [21|ikkees]. Jharkhand [14|chaudah] se [21|ikkees]. Haryana [10|das] se [15|pandrah].
+Aur@small chhote states? Delhi [7|saat] se [11|gyaarah]. Goa [2|do] se [3|teen]. Sikkim [1|ek] se [2|do].
+Ab@half ek mazedaar baat. [39|untaalis] ka dedh guna hota hai [58.5|saadhe atthaavan]. Aadhi seat to ho nahi sakti.
+Sarkar@round ke andaaze mein Tamil Nadu ko [59|unsath] mili, upar ki taraf. Lekin Madhya Pradesh ko [43.5|saadhe taintaalis] mein se sirf [43|taintaalis], neeche ki taraf.
+Isliye@two kul number pe do jawab chal rahe hain. Law Minister ke andaaze se [816|aath sau solah]. Aur agar har aadhi seat upar gine, to [824|aath sau chaubees].
+Bill@commission mein state-wise table hai hi nahi. Aakhri number Delimitation Commission tay karega. Toh jo bhi aapko pakka number bataye, usse source poochna.
+## ch3
+Chapter@c3 teen. South ka nuksaan hua ya nahi?
+Ye@fear darr kahan se aaya? Kyunki pichhle pachaas saal mein South ke states ne abaadi badhne ki raftaar ko kaafi kam kiya. Aur North mein abaadi tez badhi.
+Agar@pop seats aaj ki abaadi se baant-ti, to kya hota? PRS Legislative Research ne yahi hisaab lagaya hai, saal [2027|do hazaar sattaais] ki anumaanit abaadi se.
+Tamil@tn Nadu ko is bill mein [59|unsath] seats. Abaadi se sirf [43|taintaalis]. Yaani [16|solah] kam.
+Kerala@kl ko is bill mein [30|tees]. Abaadi se [21|ikkees]. Yaani [9|nau] kam.
+Aur@north ulta, Uttar Pradesh ko abaadi se [137|ek sau saintees] milti, bill mein [120|ek sau bees]. Bihar ko [75|pachhattar], bill mein [60|saath].
+Toh@share is bill ne kya kiya? Har state ka hissa wahi rakha. Ab hissa gino. Aaj UP ke paas [80|assi] by [543|paanch sau taintaalis], yaani [14.7%|chaudah point saat percent]. Naye mein [120|ek sau bees] by [816|aath sau solah], phir se [14.7%|chaudah point saat percent].
+Tamil@tnshare Nadu aaj [7.2%|saat point do percent]. Naye mein bhi lagbhag [7.2%|saat point do percent]. Seats badhi, lekin taraazu wahi.
+Aur@freeze ye taraazu [2051|do hazaar ikyaavan] ke baad wali pehli census tak freeze hai. Isi wajah se DMK, jo April mein virodh mein thi, is baar bill ke saath aayi. Unki shart thi, har state ko barabar pachaas pratishat badhotri, aur wo bill mein likhi jaaye.
+Toh@verdict South ka seat ka hissa nahi ghata. Lekin North ke kuch log ab poochh rahe hain, kya unke saath insaaf hua? Ye sawaal hume agle chapter mein le jaata hai.
+## ch4
+Chapter@c4 chaar. Aapka MP, aapka vote.
+Seats@size badhne ka seedha matlab: har MP ka ilaaka chhota hoga.
+Census@avg [2011|do hazaar gyaarah] ke hisaab se India ki abaadi lagbhag [121|ek sau ikkees] crore thi. Aaj ek MP lagbhag [22|baais] lakh logon ka pratinidhi hai. [816|aath sau solah] seats ho gayi, to lagbhag [15|pandrah] lakh.
+Ab@gap wo cheez jo nahi badli. Rajasthan mein aaj ek MP lagbhag [27.4|sattaais point chaar] lakh logon ka. Kerala mein sirf [16.7|solah point saat] lakh.
+Yaani@vote Rajasthan ke ek voter ka vote, Kerala ke voter se kareeb [40%|chaalis pratishat] kam wazan rakhta hai.
+Naye@after Lok Sabha mein? Rajasthan [18|atthaarah] lakh, Kerala [11.1|gyaarah point ek] lakh. Dono chhote hue, lekin farak wahi. Kareeb dedh guna se zyada.
+Yahi@both asli bahas hai. South kehta hai, humne abaadi sambhaali, humein saza kyun? North kehta hai, ek insaan, ek vote, barabar wazan kyun nahi?
+Is@middle bill ne beech ka raasta chuna. Kisi ka hissa nahi chheena, lekin ye farak bhi nahi mitaya. Aur [2051|do hazaar ikyaavan] ke baad ye bahas phir lautegi.
+## ch5
+Chapter@c5 paanch. Mahila aarakshan aur bada Parliament.
+Ye@women poora package asal mein mahila aarakshan ke liye hai. Har teesri seat mahilaon ke liye. [816|aath sau solah] ka ek tihai, yaani [272|do sau bahattar] seats.
+Aaj@today Lok Sabha mein lagbhag [74|chauhattar] mahila MP hain. Matlab mahila MPs ki ginti teen guna se zyada ho sakti hai.
+Ye@rotate aarakshan pandrah saal ke liye hai, aur reserved seatein badalti rahengi. Kaun si seat kab mahila ke liye, ye Delimitation Commission tay karega.
+Ab@chairs ek practical sawaal. [816|aath sau solah] MP baithenge kahan? Naye Parliament ke Lok Sabha hall mein [888|aath sau atthaasi] seatein hain. Toh jagah hai.
+Aur@joint ek kam baat hone wala asar. Rajya Sabha ki seatein nahi badh rahi, wo [245|do sau paintaalis] hi rahengi.
+Joint@weight sitting mein aaj Lok Sabha ka wazan lagbhag [69%|unhattar pratishat] hai. Naye mein lagbhag [77%|sattattar pratishat]. Matlab Lok Sabha aur taakatwar.
+Aur@assembly vidhan sabha bhi dedh guna. Uttar Pradesh vidhan sabha [403|chaar sau teen] se lagbhag [605|chhe sau paanch] seats.
+## ch6
+Chapter@c6 chhe. Aage kya hoga?
+Ye@ratify samvidhan sanshodhan hai, to aadhe rajyon ki vidhan sabhaon ki haan chahiye. [28|atthaais] mein se kam se kam [14|chaudah].
+Aur@nda NDA ki sarkaar [20|bees] rajyon mein hai. Saat December se special session shuru: Bihar, Assam, Andhra Pradesh aur Madhya Pradesh. Phir Rajasthan, Gujarat, Odisha aur aage Uttar Pradesh.
+Uske@steps baad President ki manzoori. Phir Delimitation Commission banega. Supreme Court ke judge uske chairman honge.
+Agar@fail chaudah rajya haan na bolein, to bill wahin ruk jaayega, chaahe Parliament ne pass kar diya ho. Lekin bees rajyon mein NDA hone se, ye mushkil kam dikhti hai.
+Commission@census naye ilaake [2011|do hazaar gyaarah] ki census se kheenchega, [2027|do hazaar sattaais] wali se nahi. Sarkar ka nishaana [2029|do hazaar untees] ka chunaav hai, lekin ye date abhi pakki nahi hai.
+Aur@time ek hisaab. Pichhla Delimitation Commission [2002|do hazaar do] mein bana tha, aur uska aakhri order [2008|do hazaar aath] mein aaya. Lagbhag chhe saal. Is baar [2029|do hazaar untees] tak sirf lagbhag do-dhaai saal bache hain. Toh raftaar pe nazar rakhna.
+Toh@recap bahas mein ye teen number yaad rakhna.
+Ek,@r1 har state ko dedh guna. UP [80|assi] se [120|ek sau bees], Tamil Nadu [39|untaalis] se [59|unsath].
+Do,@r2 South ka hissa nahi ghata. Abaadi se baant-te to Tamil Nadu [16|solah] seats khota.
+Teen,@r3 lekin ek vote ka wazan abhi bhi barabar nahi. Rajasthan aur Kerala mein dedh guna ka farak.
+Ab@ask aapki baari. Aapke state ki seats kitni hui, aur ye formula sahi hai ya nahi? Comment mein likho, A matlab sahi, B matlab galat.
+Aise@sub hi har trending sawaal ka poora hisaab chahiye, to Doubt Clear subscribe kar lo.
