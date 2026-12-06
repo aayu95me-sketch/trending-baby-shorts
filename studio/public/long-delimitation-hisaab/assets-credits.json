@@ -1,0 +1,50 @@
+{
+ "ft/crowd.mp4": {
+  "src": "https://assets.mixkit.co/videos/4401/4401-1080.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/calc.mp4": {
+  "src": "https://assets.mixkit.co/videos/47416/47416-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/vote.mp4": {
+  "src": "https://assets.mixkit.co/videos/49264/49264-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/map.mp4": {
+  "src": "https://assets.mixkit.co/videos/39787/39787-1080.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/flag.mp4": {
+  "src": "https://assets.mixkit.co/videos/46148/46148-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/city.mp4": {
+  "src": "https://assets.mixkit.co/videos/56/56-1080.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ai/scale.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "an antique brass balance scale on a dark table, both pans holding equal small piles of tiny wooden house figures, dramatic warm spotlight, cinematic, no text"
+ },
+ "ai/chairs.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a grand semicircular parliament hall with hundreds of empty green leather seats in curved rows, warm golden light, wide cinematic shot, no people, no text"
+ },
+ "ai/map.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a glowing abstract map of India made of thousands of tiny light dots on a dark navy background, cinematic, no text, no labels"
+ },
+ "ai/queue.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a long queue of Indian voters, men and women, waiting outside a rural polling booth in soft morning light, seen from behind, cinematic, no text"
+ },
+ "ai/freeze.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a block of clear ice with a small brass balance scale frozen inside, cold blue light on a dark background, cinematic, no text"
+ },
+ "ai/calendar.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "desk calendar pages flying through the air in a dim room, warm light, motion blur, cinematic, no readable text"
+ }
+}
