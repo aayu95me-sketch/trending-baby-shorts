@@ -1,0 +1,1188 @@
+{
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sawaal"
+  },
+  {
+   "at": "c1",
+   "title": "Vote"
+  },
+  {
+   "at": "c2",
+   "title": "Seats"
+  },
+  {
+   "at": "c3",
+   "title": "South"
+  },
+  {
+   "at": "c4",
+   "title": "Aapka vote"
+  },
+  {
+   "at": "c5",
+   "title": "Mahila"
+  },
+  {
+   "at": "c6",
+   "title": "Aage"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "big": "DELIMITATION BILL: KITNI SEATS?",
+   "color": "gold",
+   "tag": "POORA HISAAB",
+   "img": "long-delimitation-hisaab/real/ls-news-3.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA BUSINESSTODAY.IN"
+  },
+  {
+   "at": "ans",
+   "big": "HAR STATE x 1.5",
+   "color": "gold",
+   "tag": "DEDH GUNA SEATS",
+   "img": "long-delimitation-hisaab/real/ls-wk-3.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "up",
+   "big": "UP: 80 → 120",
+   "color": "gold",
+   "tag": "LOK SABHA SEATS",
+   "img": "long-delimitation-hisaab/real/ls-news-4.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA DAILYPIONEER.COM"
+  },
+  {
+   "at": "total",
+   "big": "543 → ~816",
+   "color": "gold",
+   "tag": "LOK SABHA",
+   "img": "long-delimitation-hisaab/real/ls-wk-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "south",
+   "big": "SOUTH KA NUKSAAN?",
+   "color": "red",
+   "stamp": "nahi",
+   "tag": "ABAADI SE BAANT-TE TO TN -16",
+   "img": "long-delimitation-hisaab/real/dmk-0.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "twist",
+   "big": "EK CHEEZ NAHI BADLI",
+   "color": "red",
+   "tag": "CHAPTER 4",
+   "img": "long-delimitation-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "plan",
+   "chart": {
+    "type": "steps",
+    "title": "Aaj ka hisaab",
+    "items": [
+     "Vote: pass hua?",
+     "Aapke state ki seats",
+     "South ka sawaal",
+     "Aapka MP, aapka vote",
+     "Mahila aarakshan",
+     "Aage kya hoga"
+    ]
+   },
+   "say": [
+    "vote",
+    "seats",
+    "South",
+    "MP",
+    "mahila",
+    "aage"
+   ],
+   "video": "long-delimitation-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "c1",
+   "chapter": "Delimitation kya hai",
+   "img": "long-delimitation-hisaab/real/place-3.jpg",
+   "credit": "PHOTO: NIKHILB239, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "what",
+   "big": "DELIMITATION = PARISIMAN",
+   "color": "gold",
+   "tag": "KITNI SEATS + KAHAN TAK SEEMA",
+   "img": "long-delimitation-hisaab/ai/map.jpg"
+  },
+  {
+   "at": "last",
+   "chart": {
+    "type": "numbers",
+    "title": "Seats aakhri baar tay hui: 1976",
+    "items": [
+     [
+      "1971 ki abaadi",
+      "~55 crore",
+      "white"
+     ],
+     [
+      "Aaj",
+      "140+ crore",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "abaadi",
+    "140"
+   ],
+   "img": "long-delimitation-hisaab/real/place-3.jpg",
+   "credit": "PHOTO: NIKHILB239, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "why",
+   "big": "50 SAAL MEIN PEHLI BAAR",
+   "color": "gold",
+   "tag": "LOK SABHA KA SIZE BADLEGA",
+   "img": "long-delimitation-hisaab/real/ls-wk-3.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "rule",
+   "big": "DO TIHAI KI HAAN",
+   "color": "white",
+   "tag": "JITNE VOTE DEIN, UNKA 2/3",
+   "img": "long-delimitation-hisaab/real/ls-news-2.jpg",
+   "credit": "PHOTO: VIA ETVBHARAT.COM"
+  },
+  {
+   "at": "ls",
+   "chart": {
+    "type": "bars",
+    "title": "Lok Sabha, 1 December",
+    "unit": "Kul 529 vote · do tihai = 353",
+    "bars": [
+     [
+      "Haan",
+      363
+     ],
+     [
+      "Naa",
+      166
+     ],
+     [
+      "Chahiye the",
+      353
+     ]
+    ],
+    "hi": [
+     0
+    ],
+    "dim": [
+     1
+    ]
+   },
+   "say": [
+    "363",
+    "166",
+    "353"
+   ],
+   "img": "long-delimitation-hisaab/real/ls-news-4.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA DAILYPIONEER.COM"
+  },
+  {
+   "at": "april",
+   "chart": {
+    "type": "bars",
+    "title": "April ki koshish",
+    "unit": "54 vote kam",
+    "bars": [
+     [
+      "Haan mile",
+      298
+     ],
+     [
+      "Chahiye the",
+      352
+     ]
+    ],
+    "hi": [
+     1
+    ]
+   },
+   "say": [
+    "298",
+    "352"
+   ],
+   "stamp": "gir gaya",
+   "img": "long-delimitation-hisaab/real/april-0.jpg",
+   "credit": "PHOTO: VIA LIVELAW.IN"
+  },
+  {
+   "at": "rs",
+   "chart": {
+    "type": "bars",
+    "title": "Rajya Sabha, 3 December",
+    "unit": "Do tihai = 162 · margin 15",
+    "bars": [
+     [
+      "Haan",
+      177
+     ],
+     [
+      "Naa",
+      65
+     ],
+     [
+      "Chahiye the",
+      162
+     ]
+    ],
+    "hi": [
+     0
+    ],
+    "dim": [
+     1
+    ]
+   },
+   "say": [
+    "177",
+    "65",
+    "162"
+   ],
+   "img": "long-delimitation-hisaab/real/rs-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "shift",
+   "big": "APRIL MEIN VIRODH, AB SAATH?",
+   "color": "white",
+   "tag": "JAWAB CHAPTER 3 MEIN",
+   "img": "long-delimitation-hisaab/real/ls-news-6.jpg",
+   "credit": "PHOTO: VIA KASHMIRLIFE.NET"
+  },
+  {
+   "at": "notyet",
+   "big": "PARLIAMENT SE PASS",
+   "color": "gold",
+   "stamp": "abhi kanoon nahi",
+   "img": "long-delimitation-hisaab/real/rs-0.jpg",
+   "credit": "IMAGE: VIA STUDYIQ.COM"
+  },
+  {
+   "at": "c2",
+   "chapter": "Aapke state ki seats",
+   "img": "long-delimitation-hisaab/real/ls-wk-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "flat",
+   "big": "SEATS x 1.5",
+   "color": "gold",
+   "tag": "HAR STATE AUR UT",
+   "img": "long-delimitation-hisaab/ai/map.jpg"
+  },
+  {
+   "at": "big",
+   "chart": {
+    "type": "compare",
+    "title": "Bade states: ab → naye",
+    "rows": [
+     [
+      "UP  80 →",
+      120,
+      "gold"
+     ],
+     [
+      "Maharashtra  48 →",
+      72,
+      "gold"
+     ],
+     [
+      "West Bengal  42 →",
+      63,
+      "gold"
+     ],
+     [
+      "Bihar  40 →",
+      60,
+      "gold"
+     ]
+    ],
+    "max": 130
+   },
+   "say": [
+    "Uttar",
+    "Maharashtra",
+    "West",
+    "Bihar"
+   ],
+   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+  },
+  {
+   "at": "west",
+   "chart": {
+    "type": "compare",
+    "title": "West + Central: ab → naye",
+    "rows": [
+     [
+      "Rajasthan  25 →",
+      38,
+      "gold"
+     ],
+     [
+      "Gujarat  26 →",
+      39,
+      "gold"
+     ],
+     [
+      "MP  29 →",
+      43,
+      "gold"
+     ],
+     [
+      "Odisha  21 →",
+      31,
+      "gold"
+     ],
+     [
+      "Punjab  13 →",
+      20,
+      "gold"
+     ]
+    ],
+    "max": 50
+   },
+   "say": [
+    "Rajasthan",
+    "Gujarat",
+    "Madhya",
+    "Odisha",
+    "Punjab"
+   ],
+   "video": "long-delimitation-hisaab/ft/city.mp4"
+  },
+  {
+   "at": "mid",
+   "chart": {
+    "type": "compare",
+    "title": "South: ab → naye",
+    "rows": [
+     [
+      "Tamil Nadu  39 →",
+      59,
+      "gold"
+     ],
+     [
+      "Karnataka  28 →",
+      42,
+      "gold"
+     ],
+     [
+      "Andhra  25 →",
+      38,
+      "gold"
+     ],
+     [
+      "Kerala  20 →",
+      30,
+      "gold"
+     ],
+     [
+      "Telangana  17 →",
+      26,
+      "gold"
+     ]
+    ],
+    "max": 70
+   },
+   "say": [
+    "Tamil",
+    "Karnataka",
+    "Andhra",
+    "Kerala",
+    "Telangana"
+   ],
+   "img": "long-delimitation-hisaab/real/place-0.jpg",
+   "credit": "PHOTO: SABU MAMPALLIL, CC BY-SA 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "east",
+   "chart": {
+    "type": "compare",
+    "title": "East: ab → naye",
+    "rows": [
+     [
+      "Assam  14 →",
+      21,
+      "gold"
+     ],
+     [
+      "Jharkhand  14 →",
+      21,
+      "gold"
+     ],
+     [
+      "Haryana  10 →",
+      15,
+      "gold"
+     ]
+    ],
+    "max": 25
+   },
+   "say": [
+    "Assam",
+    "Jharkhand",
+    "Haryana"
+   ],
+   "video": "long-delimitation-hisaab/ft/flag.mp4"
+  },
+  {
+   "at": "small",
+   "chart": {
+    "type": "compare",
+    "title": "Chhote states: ab → naye",
+    "rows": [
+     [
+      "Delhi  7 →",
+      11,
+      "gold"
+     ],
+     [
+      "Goa  2 →",
+      3,
+      "gold"
+     ],
+     [
+      "Sikkim  1 →",
+      2,
+      "gold"
+     ]
+    ],
+    "max": 13
+   },
+   "say": [
+    "Delhi",
+    "Goa",
+    "Sikkim"
+   ],
+   "video": "long-delimitation-hisaab/ft/map.mp4"
+  },
+  {
+   "at": "half",
+   "chart": {
+    "type": "numbers",
+    "title": "Tamil Nadu ka dedh guna",
+    "items": [
+     [
+      "39 x 1.5",
+      "58.5",
+      "gold"
+     ],
+     [
+      "Aadhi seat?",
+      "NAHI HOTI",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "58",
+    "Aadhi"
+   ],
+   "img": "long-delimitation-hisaab/real/dmk-0.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "round",
+   "chart": {
+    "type": "numbers",
+    "title": "Sarkar ka andaaza",
+    "items": [
+     [
+      "Tamil Nadu 58.5",
+      "59 ↑",
+      "green"
+     ],
+     [
+      "Madhya Pradesh 43.5",
+      "43 ↓",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "Tamil",
+    "Madhya"
+   ],
+   "img": "long-delimitation-hisaab/real/place-0.jpg",
+   "credit": "PHOTO: SABU MAMPALLIL, CC BY-SA 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "two",
+   "chart": {
+    "type": "numbers",
+    "title": "Kul seats: do jawab",
+    "items": [
+     [
+      "Law Minister ka andaaza",
+      "816",
+      "gold"
+     ],
+     [
+      "Har aadhi upar",
+      "824",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "816",
+    "824"
+   ],
+   "img": "long-delimitation-hisaab/real/ls-wk-3.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "commission",
+   "big": "AAKHRI NUMBER: COMMISSION",
+   "color": "gold",
+   "tag": "BILL MEIN STATE-WISE TABLE NAHI",
+   "img": "long-delimitation-hisaab/real/place-1.jpg",
+   "credit": "PHOTO: PINAKPANI, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "c3",
+   "chapter": "South ka nuksaan?",
+   "img": "long-delimitation-hisaab/real/dmk-0.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "fear",
+   "big": "SOUTH NE ABAADI SAMBHAALI",
+   "color": "white",
+   "tag": "NORTH MEIN TEZ BADHI",
+   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+  },
+  {
+   "at": "pop",
+   "big": "AGAR ABAADI SE BAANT-TE?",
+   "color": "gold",
+   "tag": "PRS: 2027 KI ANUMAANIT ABAADI",
+   "img": "long-delimitation-hisaab/ai/map.jpg"
+  },
+  {
+   "at": "tn",
+   "chart": {
+    "type": "compare",
+    "title": "Tamil Nadu ki seats",
+    "rows": [
+     [
+      "Is bill mein",
+      59,
+      "gold"
+     ],
+     [
+      "Abaadi se",
+      43,
+      "red"
+     ]
+    ],
+    "max": 65
+   },
+   "say": [
+    "bill",
+    "Abaadi"
+   ],
+   "stamp": "-16",
+   "img": "long-delimitation-hisaab/real/place-0.jpg",
+   "credit": "PHOTO: SABU MAMPALLIL, CC BY-SA 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "kl",
+   "chart": {
+    "type": "compare",
+    "title": "Kerala ki seats",
+    "rows": [
+     [
+      "Is bill mein",
+      30,
+      "gold"
+     ],
+     [
+      "Abaadi se",
+      21,
+      "red"
+     ]
+    ],
+    "max": 35
+   },
+   "say": [
+    "bill",
+    "Abaadi"
+   ],
+   "stamp": "-9",
+   "img": "long-delimitation-hisaab/real/place-0.jpg",
+   "credit": "PHOTO: SABU MAMPALLIL, CC BY-SA 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "north",
+   "chart": {
+    "type": "compare",
+    "title": "North: abaadi se zyada milti",
+    "rows": [
+     [
+      "UP: abaadi se",
+      137,
+      "blue"
+     ],
+     [
+      "UP: bill mein",
+      120,
+      "gold"
+     ],
+     [
+      "Bihar: abaadi se",
+      75,
+      "blue"
+     ],
+     [
+      "Bihar: bill mein",
+      60,
+      "gold"
+     ]
+    ],
+    "max": 150
+   },
+   "say": [
+    "Uttar",
+    "bill",
+    "Bihar",
+    "bill"
+   ],
+   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+  },
+  {
+   "at": "share",
+   "chart": {
+    "type": "numbers",
+    "title": "UP ka hissa",
+    "items": [
+     [
+      "Aaj 80 / 543",
+      "14.7%",
+      "white"
+     ],
+     [
+      "Naye 120 / 816",
+      "14.7%",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "80",
+    "120"
+   ],
+   "img": "long-delimitation-hisaab/real/ls-news-3.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA BUSINESSTODAY.IN"
+  },
+  {
+   "at": "tnshare",
+   "chart": {
+    "type": "numbers",
+    "title": "Tamil Nadu ka hissa",
+    "items": [
+     [
+      "Aaj 39 / 543",
+      "7.2%",
+      "white"
+     ],
+     [
+      "Naye 59 / 816",
+      "7.2%",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "aaj",
+    "Naye"
+   ],
+   "img": "long-delimitation-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "freeze",
+   "big": "2051 TAK FREEZE",
+   "color": "blue",
+   "tag": "ISI SHART PE DMK SAATH AAYI",
+   "img": "long-delimitation-hisaab/ai/freeze.jpg"
+  },
+  {
+   "at": "verdict",
+   "big": "HISSA NAHI GHATA",
+   "color": "green",
+   "tag": "TO NORTH KA KYA?",
+   "img": "long-delimitation-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "c4",
+   "chapter": "Aapka MP, aapka vote",
+   "img": "long-delimitation-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "size",
+   "big": "MP KA ILAAKA CHHOTA",
+   "color": "gold",
+   "img": "long-delimitation-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "avg",
+   "chart": {
+    "type": "numbers",
+    "title": "Ek MP kitne logon ka (Census 2011)",
+    "items": [
+     [
+      "Aaj, 543 seats",
+      "~22 lakh",
+      "white"
+     ],
+     [
+      "Naye, 816 seats",
+      "~15 lakh",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "22",
+    "15"
+   ],
+   "img": "long-delimitation-hisaab/real/place-2.jpg",
+   "credit": "PHOTO: PRIME MINISTER'S OFFICE, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "gap",
+   "chart": {
+    "type": "bars",
+    "title": "Ek MP kitne lakh logon ka (aaj)",
+    "unit": "Census 2011",
+    "bars": [
+     [
+      "Rajasthan",
+      27.4
+     ],
+     [
+      "Kerala",
+      16.7
+     ]
+    ],
+    "hi": [
+     0
+    ]
+   },
+   "say": [
+    "Rajasthan",
+    "Kerala"
+   ],
+   "video": "long-delimitation-hisaab/ft/crowd.mp4"
+  },
+  {
+   "at": "vote",
+   "big": "VOTE KA WAZAN -40%",
+   "color": "red",
+   "tag": "RAJASTHAN vs KERALA",
+   "img": "long-delimitation-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "after",
+   "chart": {
+    "type": "bars",
+    "title": "Naye Lok Sabha mein (lakh log per MP)",
+    "unit": "Dono chhote, farak wahi",
+    "bars": [
+     [
+      "Rajasthan",
+      18.0
+     ],
+     [
+      "Kerala",
+      11.1
+     ]
+    ],
+    "hi": [
+     0
+    ]
+   },
+   "say": [
+    "Rajasthan",
+    "Kerala"
+   ],
+   "img": "long-delimitation-hisaab/real/ls-wk-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "both",
+   "chart": {
+    "type": "steps",
+    "title": "Asli bahas",
+    "items": [
+     "South: abaadi sambhaali, saza kyun?",
+     "North: ek insaan, ek vote, barabar wazan"
+    ]
+   },
+   "say": [
+    "South",
+    "North"
+   ],
+   "img": "long-delimitation-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "middle",
+   "big": "BEECH KA RAASTA",
+   "color": "white",
+   "tag": "2051 KE BAAD BAHAS PHIR",
+   "img": "long-delimitation-hisaab/ai/freeze.jpg"
+  },
+  {
+   "at": "c5",
+   "chapter": "Mahila aarakshan",
+   "img": "long-delimitation-hisaab/real/ratify-0.jpg",
+   "credit": "PHOTO: VIA ETVBHARAT.COM"
+  },
+  {
+   "at": "women",
+   "chart": {
+    "type": "numbers",
+    "title": "Har teesri seat mahila",
+    "items": [
+     [
+      "816 ka 1/3",
+      "272 seats",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "272"
+   ],
+   "img": "long-delimitation-hisaab/real/ratify-0.jpg",
+   "credit": "PHOTO: VIA ETVBHARAT.COM"
+  },
+  {
+   "at": "today",
+   "chart": {
+    "type": "bars",
+    "title": "Mahila MP",
+    "bars": [
+     [
+      "Aaj (2024)",
+      74
+     ],
+     [
+      "Naye mein",
+      272
+     ]
+    ],
+    "hi": [
+     1
+    ]
+   },
+   "say": [
+    "74",
+    "teen"
+   ],
+   "img": "long-delimitation-hisaab/real/ratify-0.jpg",
+   "credit": "PHOTO: VIA ETVBHARAT.COM"
+  },
+  {
+   "at": "rotate",
+   "chart": {
+    "type": "steps",
+    "title": "Aarakshan ke niyam",
+    "items": [
+     "15 saal ke liye",
+     "Reserved seatein badalti rahengi",
+     "Commission tay karega"
+    ]
+   },
+   "say": [
+    "pandrah",
+    "badalti",
+    "Commission"
+   ],
+   "img": "long-delimitation-hisaab/real/ls-news-2.jpg",
+   "credit": "PHOTO: VIA ETVBHARAT.COM"
+  },
+  {
+   "at": "chairs",
+   "chart": {
+    "type": "numbers",
+    "title": "Baithenge kahan?",
+    "items": [
+     [
+      "MP",
+      "816",
+      "white"
+     ],
+     [
+      "Lok Sabha hall ki seatein",
+      "888",
+      "green"
+     ]
+    ]
+   },
+   "say": [
+    "816",
+    "888"
+   ],
+   "img": "long-delimitation-hisaab/real/ls-wk-3.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "joint",
+   "big": "RAJYA SABHA: 245 HI",
+   "color": "white",
+   "tag": "SEATEIN NAHI BADHENGI",
+   "img": "long-delimitation-hisaab/real/rs-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "weight",
+   "chart": {
+    "type": "bars",
+    "title": "Joint sitting mein Lok Sabha ka wazan (%)",
+    "bars": [
+     [
+      "Aaj",
+      68.9
+     ],
+     [
+      "Naye mein",
+      76.9
+     ]
+    ],
+    "hi": [
+     1
+    ]
+   },
+   "say": [
+    "aaj",
+    "Naye"
+   ],
+   "img": "long-delimitation-hisaab/real/ls-news-4.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA DAILYPIONEER.COM"
+  },
+  {
+   "at": "assembly",
+   "chart": {
+    "type": "numbers",
+    "title": "UP vidhan sabha",
+    "items": [
+     [
+      "Aaj",
+      "403",
+      "white"
+     ],
+     [
+      "Naye",
+      "~605",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "403",
+    "605"
+   ],
+   "video": "long-delimitation-hisaab/ft/city.mp4"
+  },
+  {
+   "at": "c6",
+   "chapter": "Aage kya hoga",
+   "img": "long-delimitation-hisaab/real/ratify-1.jpg",
+   "credit": "PHOTO: VIA DECCANHERALD.COM"
+  },
+  {
+   "at": "ratify",
+   "chart": {
+    "type": "numbers",
+    "title": "Rajyon ki haan chahiye",
+    "items": [
+     [
+      "Kul rajya",
+      "28",
+      "white"
+     ],
+     [
+      "Kam se kam",
+      "14",
+      "gold"
+     ],
+     [
+      "NDA sarkaarein",
+      "20",
+      "green"
+     ]
+    ]
+   },
+   "say": [
+    "28",
+    "14",
+    "NDA"
+   ],
+   "img": "long-delimitation-hisaab/real/ratify-1.jpg",
+   "credit": "PHOTO: VIA DECCANHERALD.COM"
+  },
+  {
+   "at": "nda",
+   "chart": {
+    "type": "steps",
+    "title": "Special sessions",
+    "items": [
+     "7 Dec: Bihar, Assam, Andhra, MP",
+     "9 Dec: Rajasthan",
+     "10 Dec: Gujarat, Odisha",
+     "~11 Dec: Uttar Pradesh"
+    ]
+   },
+   "say": [
+    "Bihar",
+    "Rajasthan",
+    "Gujarat",
+    "Uttar"
+   ],
+   "img": "long-delimitation-hisaab/real/ratify-0.jpg",
+   "credit": "PHOTO: VIA ETVBHARAT.COM"
+  },
+  {
+   "at": "steps",
+   "chart": {
+    "type": "steps",
+    "title": "Phir",
+    "items": [
+     "President ki manzoori",
+     "Delimitation Commission",
+     "Chairman: Supreme Court judge"
+    ]
+   },
+   "say": [
+    "President",
+    "Commission",
+    "Supreme"
+   ],
+   "img": "long-delimitation-hisaab/real/place-1.jpg",
+   "credit": "PHOTO: PINAKPANI, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "fail",
+   "big": "14 NAHI = BILL RUKA",
+   "color": "red",
+   "tag": "NDA 20 RAJYON MEIN",
+   "img": "long-delimitation-hisaab/real/ratify-1.jpg",
+   "credit": "PHOTO: VIA DECCANHERALD.COM"
+  },
+  {
+   "at": "census",
+   "chart": {
+    "type": "numbers",
+    "title": "Naye ilaake",
+    "items": [
+     [
+      "Census",
+      "2011",
+      "white"
+     ],
+     [
+      "Nishaana",
+      "2029 chunaav",
+      "gold"
+     ],
+     [
+      "Date",
+      "PAKKI NAHI",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "2011",
+    "2029",
+    "pakki"
+   ],
+   "img": "long-delimitation-hisaab/real/place-2.jpg",
+   "credit": "PHOTO: PRIME MINISTER'S OFFICE, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "time",
+   "chart": {
+    "type": "bars",
+    "title": "Commission ka time (saal)",
+    "unit": "Pichhla: 2002 → 2008",
+    "bars": [
+     [
+      "Pichhli baar",
+      6
+     ],
+     [
+      "2029 tak bache",
+      2.5
+     ]
+    ],
+    "hi": [
+     1
+    ]
+   },
+   "say": [
+    "chhe",
+    "dhaai"
+   ],
+   "img": "long-delimitation-hisaab/ai/calendar.jpg"
+  },
+  {
+   "at": "recap",
+   "big": "3 NUMBER YAAD RAKHO",
+   "color": "gold",
+   "img": "long-delimitation-hisaab/real/ls-news-3.jpg",
+   "credit": "PHOTO: SANSAD TV · VIA BUSINESSTODAY.IN"
+  },
+  {
+   "at": "r1",
+   "big": "1. HAR STATE x 1.5",
+   "color": "gold",
+   "tag": "UP 80 → 120 · TN 39 → 59",
+   "img": "long-delimitation-hisaab/real/ls-wk-4.jpg",
+   "credit": "PHOTO: MINISTRY OF PARLIAMENTARY AFFAIRS, GODL-INDIA · WIKIMEDIA"
+  },
+  {
+   "at": "r2",
+   "big": "2. SOUTH KA HISSA NAHI GHATA",
+   "color": "green",
+   "tag": "ABAADI SE TO TN -16",
+   "img": "long-delimitation-hisaab/real/place-0.jpg",
+   "credit": "PHOTO: SABU MAMPALLIL, CC BY-SA 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "r3",
+   "big": "3. VOTE KA WAZAN BARABAR NAHI",
+   "color": "red",
+   "tag": "RAJASTHAN vs KERALA ~1.6x",
+   "img": "long-delimitation-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "ask",
+   "big": "A YA B?",
+   "color": "gold",
+   "tag": "A = FORMULA SAHI · B = GALAT · APNE STATE KI SEATS LIKHO",
+   "img": "long-delimitation-hisaab/ai/chairs.jpg"
+  },
+  {
+   "at": "sub",
+   "big": "DOUBT CLEAR",
+   "color": "gold",
+   "tag": "HAR TRENDING SAWAAL KA POORA HISAAB",
+   "video": "long-delimitation-hisaab/ft/flag.mp4"
+  }
+ ]
+}
