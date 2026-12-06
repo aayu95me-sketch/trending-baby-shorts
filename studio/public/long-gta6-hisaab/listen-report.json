@@ -1,0 +1,49 @@
+{
+ "ch1": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch2": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch3": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch4": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch5": {
+  "model": "gemini-3.5-flash",
+  "ok": false,
+  "issues": [
+   {
+    "approx_time_s": 0,
+    "expected": "चैप्टर चार",
+    "heard": "chapter four",
+    "severity": "low"
+   }
+  ]
+ },
+ "ch6": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch7": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch8": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ }
+}
