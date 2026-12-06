@@ -1,0 +1,776 @@
+{
+ "total": 42.409,
+ "voice": "long-delimitation-hisaab/ch1/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Delimitation bill pass ho gaya. Aur ab har ghar mein ek hi sawaal hai: mere state ko kitni seats milengi? Aur kya South ka nuksaan ho gaya?",
+   "end": 8.736
+  },
+  {
+   "start": 8.841,
+   "text": "Seedha jawab pehle. Har state ko lagbhag dedh guna seats. Uttar Pradesh 80 se 120 . Lok Sabha 543 se lagbhag 816 .",
+   "end": 16.832
+  },
+  {
+   "start": 17.256,
+   "text": "Aur South? Nuksaan nahi hua. Ulta, agar seats abaadi se baant-ti, to Tamil Nadu ko 16 seats kam milti.",
+   "end": 24.281
+  },
+  {
+   "start": 24.526,
+   "text": "Lekin ruko. Ek cheez is bill ne bilkul nahi badli. Aur wahi asli bahas hai. Wo hum chapter chaar mein khud gin ke dikhayenge.",
+   "end": 31.401
+  },
+  {
+   "start": 31.952,
+   "text": "Aaj hum vote, aapke state ki seats, South ka sawaal, aapka MP, mahila aarakshan, aur aage kya hoga, sab ka hisaab khud lagayenge.",
+   "end": 41.016
+  }
+ ],
+ "words": [
+  {
+   "w": "Delimitation",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "w": "bill",
+   "start": 0.82,
+   "end": 1.02
+  },
+  {
+   "w": "pass",
+   "start": 1.04,
+   "end": 1.34
+  },
+  {
+   "w": "ho",
+   "start": 1.36,
+   "end": 1.48
+  },
+  {
+   "w": "gaya.",
+   "start": 1.5,
+   "end": 2.087
+  },
+  {
+   "w": "Aur",
+   "start": 2.107,
+   "end": 2.22
+  },
+  {
+   "w": "ab",
+   "start": 2.24,
+   "end": 2.44
+  },
+  {
+   "w": "har",
+   "start": 2.46,
+   "end": 2.7
+  },
+  {
+   "w": "ghar",
+   "start": 2.72,
+   "end": 2.96
+  },
+  {
+   "w": "mein",
+   "start": 2.98,
+   "end": 3.32
+  },
+  {
+   "w": "ek",
+   "start": 3.34,
+   "end": 3.47
+  },
+  {
+   "w": "hi",
+   "start": 3.49,
+   "end": 3.62
+  },
+  {
+   "w": "sawaal",
+   "start": 3.64,
+   "end": 3.96
+  },
+  {
+   "w": "hai:",
+   "start": 3.98,
+   "end": 4.475
+  },
+  {
+   "w": "mere",
+   "start": 4.495,
+   "end": 4.82
+  },
+  {
+   "w": "state",
+   "start": 4.84,
+   "end": 5.14
+  },
+  {
+   "w": "ko",
+   "start": 5.16,
+   "end": 5.3
+  },
+  {
+   "w": "kitni",
+   "start": 5.32,
+   "end": 5.66
+  },
+  {
+   "w": "seats",
+   "start": 5.68,
+   "end": 5.86
+  },
+  {
+   "w": "milengi?",
+   "start": 5.88,
+   "end": 6.521
+  },
+  {
+   "w": "Aur",
+   "start": 6.541,
+   "end": 6.78
+  },
+  {
+   "w": "kya",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "South",
+   "start": 6.98,
+   "end": 7.22
+  },
+  {
+   "w": "ka",
+   "start": 7.24,
+   "end": 7.42
+  },
+  {
+   "w": "nuksaan",
+   "start": 7.44,
+   "end": 7.84
+  },
+  {
+   "w": "ho",
+   "start": 7.86,
+   "end": 7.96
+  },
+  {
+   "w": "gaya?",
+   "start": 7.98,
+   "end": 8.78
+  },
+  {
+   "w": "Seedha",
+   "start": 8.841,
+   "end": 9.1
+  },
+  {
+   "w": "jawab",
+   "start": 9.12,
+   "end": 9.36
+  },
+  {
+   "w": "pehle.",
+   "start": 9.38,
+   "end": 9.96
+  },
+  {
+   "w": "Har",
+   "start": 9.98,
+   "end": 10.32
+  },
+  {
+   "w": "state",
+   "start": 10.34,
+   "end": 10.62
+  },
+  {
+   "w": "ko",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "w": "lagbhag",
+   "start": 10.82,
+   "end": 11.1
+  },
+  {
+   "w": "dedh",
+   "start": 11.12,
+   "end": 11.34
+  },
+  {
+   "w": "guna",
+   "start": 11.36,
+   "end": 11.54
+  },
+  {
+   "w": "seats.",
+   "start": 11.56,
+   "end": 12.255
+  },
+  {
+   "w": "Uttar",
+   "start": 12.275,
+   "end": 12.76
+  },
+  {
+   "w": "Pradesh",
+   "start": 12.78,
+   "end": 12.94
+  },
+  {
+   "w": "80",
+   "start": 12.96,
+   "end": 13.32
+  },
+  {
+   "w": "se",
+   "start": 13.34,
+   "end": 13.54
+  },
+  {
+   "w": "120",
+   "start": 13.56,
+   "end": 14.01
+  },
+  {
+   "w": ".",
+   "start": 14.03,
+   "end": 14.18
+  },
+  {
+   "w": "Lok",
+   "start": 14.2,
+   "end": 14.62
+  },
+  {
+   "w": "Sabha",
+   "start": 14.64,
+   "end": 14.859
+  },
+  {
+   "w": "543",
+   "start": 14.879,
+   "end": 15.679
+  },
+  {
+   "w": "se",
+   "start": 15.76,
+   "end": 15.9
+  },
+  {
+   "w": "lagbhag",
+   "start": 15.92,
+   "end": 16.05
+  },
+  {
+   "w": "816",
+   "start": 16.07,
+   "end": 16.87
+  },
+  {
+   "w": ".",
+   "start": 16.908,
+   "end": 17.236
+  },
+  {
+   "w": "Aur",
+   "start": 17.256,
+   "end": 17.42
+  },
+  {
+   "w": "South?",
+   "start": 17.44,
+   "end": 18.069
+  },
+  {
+   "w": "Nuksaan",
+   "start": 18.089,
+   "end": 18.46
+  },
+  {
+   "w": "nahi",
+   "start": 18.48,
+   "end": 18.909
+  },
+  {
+   "w": "hua.",
+   "start": 18.929,
+   "end": 19.359
+  },
+  {
+   "w": "Ulta,",
+   "start": 19.379,
+   "end": 19.84
+  },
+  {
+   "w": "agar",
+   "start": 19.86,
+   "end": 20.3
+  },
+  {
+   "w": "seats",
+   "start": 20.32,
+   "end": 20.817
+  },
+  {
+   "w": "abaadi",
+   "start": 20.837,
+   "end": 21.18
+  },
+  {
+   "w": "se",
+   "start": 21.2,
+   "end": 21.34
+  },
+  {
+   "w": "baant-ti,",
+   "start": 21.36,
+   "end": 21.84
+  },
+  {
+   "w": "to",
+   "start": 21.86,
+   "end": 22.202
+  },
+  {
+   "w": "Tamil",
+   "start": 22.222,
+   "end": 22.44
+  },
+  {
+   "w": "Nadu",
+   "start": 22.46,
+   "end": 22.68
+  },
+  {
+   "w": "ko",
+   "start": 22.7,
+   "end": 22.82
+  },
+  {
+   "w": "16",
+   "start": 22.84,
+   "end": 23.1
+  },
+  {
+   "w": "seats",
+   "start": 23.12,
+   "end": 23.34
+  },
+  {
+   "w": "kam",
+   "start": 23.36,
+   "end": 23.54
+  },
+  {
+   "w": "milti.",
+   "start": 23.56,
+   "end": 24.36
+  },
+  {
+   "w": "Lekin",
+   "start": 24.526,
+   "end": 24.72
+  },
+  {
+   "w": "ruko.",
+   "start": 24.74,
+   "end": 25.4
+  },
+  {
+   "w": "Ek",
+   "start": 25.42,
+   "end": 25.62
+  },
+  {
+   "w": "cheez",
+   "start": 25.64,
+   "end": 25.9
+  },
+  {
+   "w": "is",
+   "start": 25.92,
+   "end": 26.1
+  },
+  {
+   "w": "bill",
+   "start": 26.12,
+   "end": 26.25
+  },
+  {
+   "w": "ne",
+   "start": 26.27,
+   "end": 26.4
+  },
+  {
+   "w": "bilkul",
+   "start": 26.42,
+   "end": 27.08
+  },
+  {
+   "w": "nahi",
+   "start": 27.1,
+   "end": 27.28
+  },
+  {
+   "w": "badli.",
+   "start": 27.3,
+   "end": 27.938
+  },
+  {
+   "w": "Aur",
+   "start": 27.958,
+   "end": 28.06
+  },
+  {
+   "w": "wahi",
+   "start": 28.08,
+   "end": 28.24
+  },
+  {
+   "w": "asli",
+   "start": 28.26,
+   "end": 28.44
+  },
+  {
+   "w": "bahas",
+   "start": 28.46,
+   "end": 28.7
+  },
+  {
+   "w": "hai.",
+   "start": 28.72,
+   "end": 29.328
+  },
+  {
+   "w": "Wo",
+   "start": 29.348,
+   "end": 29.44
+  },
+  {
+   "w": "hum",
+   "start": 29.46,
+   "end": 29.6
+  },
+  {
+   "w": "chapter",
+   "start": 29.62,
+   "end": 29.94
+  },
+  {
+   "w": "chaar",
+   "start": 29.96,
+   "end": 30.26
+  },
+  {
+   "w": "mein",
+   "start": 30.28,
+   "end": 30.48
+  },
+  {
+   "w": "khud",
+   "start": 30.5,
+   "end": 30.76
+  },
+  {
+   "w": "gin",
+   "start": 30.78,
+   "end": 30.9
+  },
+  {
+   "w": "ke",
+   "start": 30.92,
+   "end": 31.04
+  },
+  {
+   "w": "dikhayenge.",
+   "start": 31.06,
+   "end": 31.86
+  },
+  {
+   "w": "Aaj",
+   "start": 31.952,
+   "end": 32.16
+  },
+  {
+   "w": "hum",
+   "start": 32.18,
+   "end": 32.3
+  },
+  {
+   "w": "vote,",
+   "start": 32.32,
+   "end": 32.62
+  },
+  {
+   "w": "aapke",
+   "start": 32.64,
+   "end": 33.42
+  },
+  {
+   "w": "state",
+   "start": 33.44,
+   "end": 33.7
+  },
+  {
+   "w": "ki",
+   "start": 33.72,
+   "end": 33.86
+  },
+  {
+   "w": "seats,",
+   "start": 33.88,
+   "end": 34.631
+  },
+  {
+   "w": "South",
+   "start": 34.651,
+   "end": 34.98
+  },
+  {
+   "w": "ka",
+   "start": 35.0,
+   "end": 35.14
+  },
+  {
+   "w": "sawaal,",
+   "start": 35.16,
+   "end": 35.857
+  },
+  {
+   "w": "aapka",
+   "start": 35.877,
+   "end": 36.36
+  },
+  {
+   "w": "MP,",
+   "start": 36.38,
+   "end": 36.9
+  },
+  {
+   "w": "mahila",
+   "start": 36.92,
+   "end": 37.36
+  },
+  {
+   "w": "aarakshan,",
+   "start": 37.38,
+   "end": 38.14
+  },
+  {
+   "w": "aur",
+   "start": 38.16,
+   "end": 38.26
+  },
+  {
+   "w": "aage",
+   "start": 38.28,
+   "end": 38.58
+  },
+  {
+   "w": "kya",
+   "start": 38.6,
+   "end": 38.9
+  },
+  {
+   "w": "hoga,",
+   "start": 38.92,
+   "end": 39.2
+  },
+  {
+   "w": "sab",
+   "start": 39.22,
+   "end": 39.98
+  },
+  {
+   "w": "ka",
+   "start": 40.0,
+   "end": 40.1
+  },
+  {
+   "w": "hisaab",
+   "start": 40.12,
+   "end": 40.3
+  },
+  {
+   "w": "khud",
+   "start": 40.32,
+   "end": 40.54
+  },
+  {
+   "w": "lagayenge.",
+   "start": 40.56,
+   "end": 41.409
+  }
+ ],
+ "cues": {
+  "open": 0.0,
+  "ans": 8.841,
+  "up": 13.56,
+  "total": 16.07,
+  "south": 17.256,
+  "twist": 24.526,
+  "plan": 31.952
+ },
+ "numbers": [
+  {
+   "show": "80",
+   "spoken": "assi",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "120",
+   "spoken": "ek sau bees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "543",
+   "spoken": "paanch sau taintaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "816",
+   "spoken": "aath sau solah",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "16",
+   "spoken": "solah",
+   "heard": 1.0,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "दीलिमितेशन",
+  "भिल",
+  "पास",
+  "हो",
+  "गया",
+  "और",
+  "अब",
+  "हर",
+  "गर",
+  "में",
+  "एकी",
+  "सवाल",
+  "है",
+  "मेरे",
+  "स्टेट",
+  "को",
+  "कितनी",
+  "सीटे",
+  "मिलेंगी",
+  "और",
+  "क्या",
+  "साथ",
+  "का",
+  "नुकसान",
+  "हो",
+  "गया",
+  "सीड़ा",
+  "जबाब",
+  "पहले",
+  "हर",
+  "स्तेट",
+  "को",
+  "लगबक",
+  "देड",
+  "गुना",
+  "सीट",
+  "है",
+  "उत्तर",
+  "प्र",
+  "देश",
+  "असी",
+  "से",
+  "एक",
+  "सो",
+  "भीस",
+  "लोग",
+  "सबाब",
+  "पासो",
+  "तेताली",
+  "से",
+  "लक्बग",
+  "आट्सो",
+  "सोला.",
+  "और",
+  "सुवत",
+  "नुक्सान",
+  "निवा,",
+  "उल्ता",
+  "अगर",
+  "सीटे",
+  "आबादी",
+  "से",
+  "बादती,",
+  "ती,",
+  "तो",
+  "तमिल",
+  "नादो",
+  "को",
+  "सोला",
+  "सीटे",
+  "कम",
+  "मिल",
+  "दी.",
+  "लेकिम",
+  "रोको,",
+  "एक",
+  "छीज",
+  "इस",
+  "बिलने",
+  "बिल्कुल",
+  "नहीं",
+  "बड़ी.",
+  "और",
+  "वही",
+  "आस्ली",
+  "बहेस",
+  "है.",
+  "वो",
+  "हम",
+  "चाँप्तर",
+  "चार",
+  "में",
+  "होद",
+  "गिनके",
+  "दिखाएंगे.",
+  "आज",
+  "हम",
+  "वोड",
+  "आपके",
+  "स्टेत",
+  "की",
+  "सीटे,",
+  "सूओत",
+  "का",
+  "सबाल...",
+  "अपके",
+  "अपका",
+  "M",
+  ".P,",
+  "महला",
+  "अरक्षन,",
+  "और",
+  "आगे",
+  "क्या",
+  "होगा",
+  "सबका",
+  "हे",
+  "साब",
+  "खुद",
+  "लगाएंगे"
+ ]
+}

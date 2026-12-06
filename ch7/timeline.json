@@ -1,0 +1,1700 @@
+{
+ "total": 97.321,
+ "voice": "long-delimitation-hisaab/ch7/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Chapter chhe. Aage kya hoga?",
+   "end": 1.818
+  },
+  {
+   "start": 2.229,
+   "text": "Ye samvidhan sanshodhan hai, to aadhe rajyon ki vidhan sabhaon ki haan chahiye. 28 mein se kam se kam 14 .",
+   "end": 9.368
+  },
+  {
+   "start": 9.904,
+   "text": "Aur NDA ki sarkaar 20 rajyon mein hai. Saat December se special session shuru: Bihar, Assam, Andhra Pradesh aur Madhya Pradesh. Phir Rajasthan, Gujarat, Odisha aur aage Uttar Pradesh.",
+   "end": 21.0
+  },
+  {
+   "start": 21.0,
+   "text": "Uske baad President ki manzoori. Phir Delimitation Commission banega. Supreme Court ke judge uske chairman honge.",
+   "end": 27.707
+  },
+  {
+   "start": 28.151,
+   "text": "Agar chaudah rajya haan na bolein, to bill wahin ruk jaayega, chaahe Parliament ne pass kar diya ho. Lekin bees rajyon mein NDA hone se, ye mushkil kam dikhti hai.",
+   "end": 37.82
+  },
+  {
+   "start": 37.82,
+   "text": "Commission naye ilaake 2011 ki census se kheenchega, 2027 wali se nahi. Sarkar ka nishaana 2029 ka chunaav hai, lekin ye date abhi pakki nahi hai.",
+   "end": 48.332
+  },
+  {
+   "start": 48.7,
+   "text": "Aur ek hisaab. Pichhla Delimitation Commission 2002 mein bana tha, aur uska aakhri order 2008 mein aaya. Lagbhag chhe saal. Is baar 2029 tak sirf lagbhag do-dhaai saal bache hain. Toh raftaar pe nazar rakhna.",
+   "end": 62.307
+  },
+  {
+   "start": 62.431,
+   "text": "Toh bahas mein ye teen number yaad rakhna.",
+   "end": 65.103
+  },
+  {
+   "start": 65.231,
+   "text": "Ek, har state ko dedh guna. UP 80 se 120 , Tamil Nadu 39 se 59 .",
+   "end": 70.825
+  },
+  {
+   "start": 71.13,
+   "text": "Do, South ka hissa nahi ghata. Abaadi se baant-te to Tamil Nadu 16 seats khota.",
+   "end": 75.77
+  },
+  {
+   "start": 75.77,
+   "text": "Teen, lekin ek vote ka wazan abhi bhi barabar nahi. Rajasthan aur Kerala mein dedh guna ka farak.",
+   "end": 82.721
+  },
+  {
+   "start": 83.134,
+   "text": "Ab aapki baari. Aapke state ki seats kitni hui, aur ye formula sahi hai ya nahi? Comment mein likho, A matlab sahi, B matlab galat.",
+   "end": 91.55
+  },
+  {
+   "start": 92.049,
+   "text": "Aise hi har trending sawaal ka poora hisaab chahiye, to Doubt Clear subscribe kar lo.",
+   "end": 95.904
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.0,
+   "end": 0.426
+  },
+  {
+   "w": "chhe.",
+   "start": 0.446,
+   "end": 0.872
+  },
+  {
+   "w": "Aage",
+   "start": 0.892,
+   "end": 1.318
+  },
+  {
+   "w": "kya",
+   "start": 1.338,
+   "end": 1.764
+  },
+  {
+   "w": "hoga?",
+   "start": 1.784,
+   "end": 2.209
+  },
+  {
+   "w": "Ye",
+   "start": 2.229,
+   "end": 2.655
+  },
+  {
+   "w": "samvidhan",
+   "start": 2.675,
+   "end": 3.101
+  },
+  {
+   "w": "sanshodhan",
+   "start": 3.121,
+   "end": 3.547
+  },
+  {
+   "w": "hai,",
+   "start": 3.567,
+   "end": 3.993
+  },
+  {
+   "w": "to",
+   "start": 4.013,
+   "end": 4.439
+  },
+  {
+   "w": "aadhe",
+   "start": 4.459,
+   "end": 4.885
+  },
+  {
+   "w": "rajyon",
+   "start": 4.905,
+   "end": 5.331
+  },
+  {
+   "w": "ki",
+   "start": 5.351,
+   "end": 5.776
+  },
+  {
+   "w": "vidhan",
+   "start": 5.796,
+   "end": 6.222
+  },
+  {
+   "w": "sabhaon",
+   "start": 6.242,
+   "end": 6.668
+  },
+  {
+   "w": "ki",
+   "start": 6.688,
+   "end": 7.114
+  },
+  {
+   "w": "haan",
+   "start": 7.134,
+   "end": 7.56
+  },
+  {
+   "w": "chahiye.",
+   "start": 7.58,
+   "end": 7.747
+  },
+  {
+   "w": "28",
+   "start": 7.767,
+   "end": 7.934
+  },
+  {
+   "w": "mein",
+   "start": 7.954,
+   "end": 8.121
+  },
+  {
+   "w": "se",
+   "start": 8.141,
+   "end": 8.231
+  },
+  {
+   "w": "kam",
+   "start": 8.251,
+   "end": 8.34
+  },
+  {
+   "w": "se",
+   "start": 8.36,
+   "end": 8.56
+  },
+  {
+   "w": "kam",
+   "start": 8.58,
+   "end": 8.74
+  },
+  {
+   "w": "14",
+   "start": 8.76,
+   "end": 9.312
+  },
+  {
+   "w": ".",
+   "start": 9.332,
+   "end": 9.884
+  },
+  {
+   "w": "Aur",
+   "start": 9.904,
+   "end": 10.04
+  },
+  {
+   "w": "NDA",
+   "start": 10.06,
+   "end": 10.3
+  },
+  {
+   "w": "ki",
+   "start": 10.32,
+   "end": 10.46
+  },
+  {
+   "w": "sarkaar",
+   "start": 10.48,
+   "end": 10.7
+  },
+  {
+   "w": "20",
+   "start": 10.72,
+   "end": 10.94
+  },
+  {
+   "w": "rajyon",
+   "start": 10.96,
+   "end": 11.3
+  },
+  {
+   "w": "mein",
+   "start": 11.32,
+   "end": 11.747
+  },
+  {
+   "w": "hai.",
+   "start": 11.767,
+   "end": 12.195
+  },
+  {
+   "w": "Saat",
+   "start": 12.215,
+   "end": 12.46
+  },
+  {
+   "w": "December",
+   "start": 12.48,
+   "end": 12.82
+  },
+  {
+   "w": "se",
+   "start": 12.84,
+   "end": 12.98
+  },
+  {
+   "w": "special",
+   "start": 13.0,
+   "end": 13.32
+  },
+  {
+   "w": "session",
+   "start": 13.34,
+   "end": 13.6
+  },
+  {
+   "w": "shuru:",
+   "start": 13.62,
+   "end": 14.42
+  },
+  {
+   "w": "Bihar,",
+   "start": 14.582,
+   "end": 15.3
+  },
+  {
+   "w": "Assam,",
+   "start": 15.32,
+   "end": 15.94
+  },
+  {
+   "w": "Andhra",
+   "start": 15.96,
+   "end": 16.22
+  },
+  {
+   "w": "Pradesh",
+   "start": 16.24,
+   "end": 16.68
+  },
+  {
+   "w": "aur",
+   "start": 16.7,
+   "end": 16.76
+  },
+  {
+   "w": "Madhya",
+   "start": 16.78,
+   "end": 17.0
+  },
+  {
+   "w": "Pradesh.",
+   "start": 17.02,
+   "end": 17.82
+  },
+  {
+   "w": "Phir",
+   "start": 17.959,
+   "end": 18.06
+  },
+  {
+   "w": "Rajasthan,",
+   "start": 18.08,
+   "end": 18.88
+  },
+  {
+   "w": "Gujarat,",
+   "start": 18.92,
+   "end": 19.56
+  },
+  {
+   "w": "Odisha",
+   "start": 19.58,
+   "end": 20.32
+  },
+  {
+   "w": "aur",
+   "start": 20.34,
+   "end": 20.42
+  },
+  {
+   "w": "aage",
+   "start": 20.44,
+   "end": 20.62
+  },
+  {
+   "w": "Uttar",
+   "start": 20.64,
+   "end": 20.84
+  },
+  {
+   "w": "Pradesh.",
+   "start": 20.86,
+   "end": 20.98
+  },
+  {
+   "w": "Uske",
+   "start": 21.0,
+   "end": 21.8
+  },
+  {
+   "w": "baad",
+   "start": 22.18,
+   "end": 22.3
+  },
+  {
+   "w": "President",
+   "start": 22.32,
+   "end": 22.68
+  },
+  {
+   "w": "ki",
+   "start": 22.7,
+   "end": 22.82
+  },
+  {
+   "w": "manzoori.",
+   "start": 22.84,
+   "end": 23.345
+  },
+  {
+   "w": "Phir",
+   "start": 23.365,
+   "end": 23.87
+  },
+  {
+   "w": "Delimitation",
+   "start": 23.89,
+   "end": 24.66
+  },
+  {
+   "w": "Commission",
+   "start": 24.68,
+   "end": 25.0
+  },
+  {
+   "w": "banega.",
+   "start": 25.02,
+   "end": 25.639
+  },
+  {
+   "w": "Supreme",
+   "start": 25.659,
+   "end": 25.999
+  },
+  {
+   "w": "Court",
+   "start": 26.019,
+   "end": 26.36
+  },
+  {
+   "w": "ke",
+   "start": 26.38,
+   "end": 26.66
+  },
+  {
+   "w": "judge",
+   "start": 26.68,
+   "end": 26.86
+  },
+  {
+   "w": "uske",
+   "start": 26.88,
+   "end": 27.08
+  },
+  {
+   "w": "chairman",
+   "start": 27.1,
+   "end": 27.42
+  },
+  {
+   "w": "honge.",
+   "start": 27.44,
+   "end": 28.131
+  },
+  {
+   "w": "Agar",
+   "start": 28.151,
+   "end": 28.58
+  },
+  {
+   "w": "chaudah",
+   "start": 28.6,
+   "end": 28.93
+  },
+  {
+   "w": "rajya",
+   "start": 28.95,
+   "end": 29.28
+  },
+  {
+   "w": "haan",
+   "start": 29.3,
+   "end": 29.6
+  },
+  {
+   "w": "na",
+   "start": 29.62,
+   "end": 29.76
+  },
+  {
+   "w": "bolein,",
+   "start": 29.78,
+   "end": 30.1
+  },
+  {
+   "w": "to",
+   "start": 30.12,
+   "end": 30.3
+  },
+  {
+   "w": "bill",
+   "start": 30.32,
+   "end": 30.48
+  },
+  {
+   "w": "wahin",
+   "start": 30.5,
+   "end": 30.7
+  },
+  {
+   "w": "ruk",
+   "start": 30.72,
+   "end": 30.88
+  },
+  {
+   "w": "jaayega,",
+   "start": 30.9,
+   "end": 31.582
+  },
+  {
+   "w": "chaahe",
+   "start": 31.602,
+   "end": 31.88
+  },
+  {
+   "w": "Parliament",
+   "start": 31.9,
+   "end": 32.32
+  },
+  {
+   "w": "ne",
+   "start": 32.34,
+   "end": 32.48
+  },
+  {
+   "w": "pass",
+   "start": 32.5,
+   "end": 32.62
+  },
+  {
+   "w": "kar",
+   "start": 32.64,
+   "end": 32.76
+  },
+  {
+   "w": "diya",
+   "start": 32.78,
+   "end": 32.94
+  },
+  {
+   "w": "ho.",
+   "start": 32.96,
+   "end": 33.74
+  },
+  {
+   "w": "Lekin",
+   "start": 33.76,
+   "end": 34.14
+  },
+  {
+   "w": "bees",
+   "start": 34.16,
+   "end": 34.38
+  },
+  {
+   "w": "rajyon",
+   "start": 34.4,
+   "end": 34.8
+  },
+  {
+   "w": "mein",
+   "start": 34.82,
+   "end": 35.06
+  },
+  {
+   "w": "NDA",
+   "start": 35.08,
+   "end": 35.44
+  },
+  {
+   "w": "hone",
+   "start": 35.46,
+   "end": 35.78
+  },
+  {
+   "w": "se,",
+   "start": 35.8,
+   "end": 36.0
+  },
+  {
+   "w": "ye",
+   "start": 36.02,
+   "end": 36.12
+  },
+  {
+   "w": "mushkil",
+   "start": 36.14,
+   "end": 36.52
+  },
+  {
+   "w": "kam",
+   "start": 36.54,
+   "end": 36.76
+  },
+  {
+   "w": "dikhti",
+   "start": 36.78,
+   "end": 37.1
+  },
+  {
+   "w": "hai.",
+   "start": 37.12,
+   "end": 37.8
+  },
+  {
+   "w": "Commission",
+   "start": 37.82,
+   "end": 38.24
+  },
+  {
+   "w": "naye",
+   "start": 38.26,
+   "end": 38.5
+  },
+  {
+   "w": "ilaake",
+   "start": 38.52,
+   "end": 38.705
+  },
+  {
+   "w": "2011",
+   "start": 38.725,
+   "end": 39.32
+  },
+  {
+   "w": "ki",
+   "start": 39.34,
+   "end": 39.84
+  },
+  {
+   "w": "census",
+   "start": 39.86,
+   "end": 40.24
+  },
+  {
+   "w": "se",
+   "start": 40.26,
+   "end": 40.38
+  },
+  {
+   "w": "kheenchega,",
+   "start": 40.4,
+   "end": 40.765
+  },
+  {
+   "w": "2027",
+   "start": 40.785,
+   "end": 41.585
+  },
+  {
+   "w": "wali",
+   "start": 41.94,
+   "end": 42.36
+  },
+  {
+   "w": "se",
+   "start": 42.38,
+   "end": 42.48
+  },
+  {
+   "w": "nahi.",
+   "start": 42.5,
+   "end": 43.18
+  },
+  {
+   "w": "Sarkar",
+   "start": 43.2,
+   "end": 43.74
+  },
+  {
+   "w": "ka",
+   "start": 43.76,
+   "end": 43.86
+  },
+  {
+   "w": "nishaana",
+   "start": 43.88,
+   "end": 44.12
+  },
+  {
+   "w": "2029",
+   "start": 44.14,
+   "end": 44.9
+  },
+  {
+   "w": "ka",
+   "start": 44.92,
+   "end": 45.44
+  },
+  {
+   "w": "chunaav",
+   "start": 45.46,
+   "end": 45.76
+  },
+  {
+   "w": "hai,",
+   "start": 45.78,
+   "end": 46.34
+  },
+  {
+   "w": "lekin",
+   "start": 46.36,
+   "end": 46.58
+  },
+  {
+   "w": "ye",
+   "start": 46.6,
+   "end": 46.7
+  },
+  {
+   "w": "date",
+   "start": 46.72,
+   "end": 46.98
+  },
+  {
+   "w": "abhi",
+   "start": 47.0,
+   "end": 47.24
+  },
+  {
+   "w": "pakki",
+   "start": 47.26,
+   "end": 47.66
+  },
+  {
+   "w": "nahi",
+   "start": 47.68,
+   "end": 47.94
+  },
+  {
+   "w": "hai.",
+   "start": 47.96,
+   "end": 48.68
+  },
+  {
+   "w": "Aur",
+   "start": 48.7,
+   "end": 48.88
+  },
+  {
+   "w": "ek",
+   "start": 48.9,
+   "end": 48.98
+  },
+  {
+   "w": "hisaab.",
+   "start": 49.0,
+   "end": 49.61
+  },
+  {
+   "w": "Pichhla",
+   "start": 49.63,
+   "end": 50.24
+  },
+  {
+   "w": "Delimitation",
+   "start": 50.26,
+   "end": 50.86
+  },
+  {
+   "w": "Commission",
+   "start": 50.88,
+   "end": 51.105
+  },
+  {
+   "w": "2002",
+   "start": 51.125,
+   "end": 51.84
+  },
+  {
+   "w": "mein",
+   "start": 51.86,
+   "end": 52.04
+  },
+  {
+   "w": "bana",
+   "start": 52.06,
+   "end": 52.24
+  },
+  {
+   "w": "tha,",
+   "start": 52.26,
+   "end": 52.742
+  },
+  {
+   "w": "aur",
+   "start": 52.762,
+   "end": 52.94
+  },
+  {
+   "w": "uska",
+   "start": 52.96,
+   "end": 53.18
+  },
+  {
+   "w": "aakhri",
+   "start": 53.2,
+   "end": 53.62
+  },
+  {
+   "w": "order",
+   "start": 53.64,
+   "end": 53.86
+  },
+  {
+   "w": "2008",
+   "start": 53.88,
+   "end": 54.58
+  },
+  {
+   "w": "mein",
+   "start": 54.6,
+   "end": 54.86
+  },
+  {
+   "w": "aaya.",
+   "start": 54.88,
+   "end": 55.302
+  },
+  {
+   "w": "Lagbhag",
+   "start": 55.322,
+   "end": 55.801
+  },
+  {
+   "w": "chhe",
+   "start": 55.821,
+   "end": 56.3
+  },
+  {
+   "w": "saal.",
+   "start": 56.32,
+   "end": 57.12
+  },
+  {
+   "w": "Is",
+   "start": 57.309,
+   "end": 57.52
+  },
+  {
+   "w": "baar",
+   "start": 57.54,
+   "end": 57.655
+  },
+  {
+   "w": "2029",
+   "start": 57.675,
+   "end": 58.06
+  },
+  {
+   "w": "tak",
+   "start": 58.08,
+   "end": 58.68
+  },
+  {
+   "w": "sirf",
+   "start": 58.7,
+   "end": 59.08
+  },
+  {
+   "w": "lagbhag",
+   "start": 59.1,
+   "end": 59.84
+  },
+  {
+   "w": "do-dhaai",
+   "start": 59.86,
+   "end": 60.1
+  },
+  {
+   "w": "saal",
+   "start": 60.12,
+   "end": 60.36
+  },
+  {
+   "w": "bache",
+   "start": 60.38,
+   "end": 60.62
+  },
+  {
+   "w": "hain.",
+   "start": 60.64,
+   "end": 60.98
+  },
+  {
+   "w": "Toh",
+   "start": 61.0,
+   "end": 61.4
+  },
+  {
+   "w": "raftaar",
+   "start": 61.42,
+   "end": 61.56
+  },
+  {
+   "w": "pe",
+   "start": 61.58,
+   "end": 61.72
+  },
+  {
+   "w": "nazar",
+   "start": 61.74,
+   "end": 61.96
+  },
+  {
+   "w": "rakhna.",
+   "start": 61.98,
+   "end": 62.411
+  },
+  {
+   "w": "Toh",
+   "start": 62.431,
+   "end": 62.863
+  },
+  {
+   "w": "bahas",
+   "start": 62.883,
+   "end": 63.32
+  },
+  {
+   "w": "mein",
+   "start": 63.34,
+   "end": 63.5
+  },
+  {
+   "w": "ye",
+   "start": 63.52,
+   "end": 63.7
+  },
+  {
+   "w": "teen",
+   "start": 63.72,
+   "end": 63.9
+  },
+  {
+   "w": "number",
+   "start": 63.92,
+   "end": 64.1
+  },
+  {
+   "w": "yaad",
+   "start": 64.12,
+   "end": 64.3
+  },
+  {
+   "w": "rakhna.",
+   "start": 64.32,
+   "end": 65.12
+  },
+  {
+   "w": "Ek,",
+   "start": 65.231,
+   "end": 65.658
+  },
+  {
+   "w": "har",
+   "start": 65.678,
+   "end": 65.86
+  },
+  {
+   "w": "state",
+   "start": 65.88,
+   "end": 66.14
+  },
+  {
+   "w": "ko",
+   "start": 66.16,
+   "end": 66.28
+  },
+  {
+   "w": "dedh",
+   "start": 66.3,
+   "end": 66.54
+  },
+  {
+   "w": "guna.",
+   "start": 66.56,
+   "end": 67.13
+  },
+  {
+   "w": "UP",
+   "start": 67.15,
+   "end": 67.68
+  },
+  {
+   "w": "80",
+   "start": 67.7,
+   "end": 68.1
+  },
+  {
+   "w": "se",
+   "start": 68.12,
+   "end": 68.22
+  },
+  {
+   "w": "120",
+   "start": 68.24,
+   "end": 68.74
+  },
+  {
+   "w": ",",
+   "start": 68.76,
+   "end": 69.02
+  },
+  {
+   "w": "Tamil",
+   "start": 69.04,
+   "end": 69.28
+  },
+  {
+   "w": "Nadu",
+   "start": 69.3,
+   "end": 69.54
+  },
+  {
+   "w": "39",
+   "start": 69.56,
+   "end": 70.14
+  },
+  {
+   "w": "se",
+   "start": 70.16,
+   "end": 70.28
+  },
+  {
+   "w": "59",
+   "start": 70.3,
+   "end": 70.695
+  },
+  {
+   "w": ".",
+   "start": 70.715,
+   "end": 71.11
+  },
+  {
+   "w": "Do,",
+   "start": 71.13,
+   "end": 71.524
+  },
+  {
+   "w": "South",
+   "start": 71.544,
+   "end": 71.939
+  },
+  {
+   "w": "ka",
+   "start": 71.959,
+   "end": 72.354
+  },
+  {
+   "w": "hissa",
+   "start": 72.374,
+   "end": 72.769
+  },
+  {
+   "w": "nahi",
+   "start": 72.789,
+   "end": 73.183
+  },
+  {
+   "w": "ghata.",
+   "start": 73.203,
+   "end": 73.598
+  },
+  {
+   "w": "Abaadi",
+   "start": 73.618,
+   "end": 74.12
+  },
+  {
+   "w": "se",
+   "start": 74.14,
+   "end": 74.36
+  },
+  {
+   "w": "baant-te",
+   "start": 74.38,
+   "end": 74.6
+  },
+  {
+   "w": "to",
+   "start": 74.62,
+   "end": 74.68
+  },
+  {
+   "w": "Tamil",
+   "start": 74.7,
+   "end": 74.76
+  },
+  {
+   "w": "Nadu",
+   "start": 74.78,
+   "end": 75.3
+  },
+  {
+   "w": "16",
+   "start": 75.32,
+   "end": 75.48
+  },
+  {
+   "w": "seats",
+   "start": 75.5,
+   "end": 75.66
+  },
+  {
+   "w": "khota.",
+   "start": 75.68,
+   "end": 75.75
+  },
+  {
+   "w": "Teen,",
+   "start": 75.77,
+   "end": 75.84
+  },
+  {
+   "w": "lekin",
+   "start": 75.86,
+   "end": 75.93
+  },
+  {
+   "w": "ek",
+   "start": 75.95,
+   "end": 76.02
+  },
+  {
+   "w": "vote",
+   "start": 76.04,
+   "end": 76.344
+  },
+  {
+   "w": "ka",
+   "start": 76.364,
+   "end": 76.667
+  },
+  {
+   "w": "wazan",
+   "start": 76.687,
+   "end": 76.99
+  },
+  {
+   "w": "abhi",
+   "start": 77.01,
+   "end": 77.055
+  },
+  {
+   "w": "bhi",
+   "start": 77.075,
+   "end": 77.12
+  },
+  {
+   "w": "barabar",
+   "start": 77.14,
+   "end": 77.184
+  },
+  {
+   "w": "nahi.",
+   "start": 77.204,
+   "end": 77.249
+  },
+  {
+   "w": "Rajasthan",
+   "start": 77.269,
+   "end": 77.314
+  },
+  {
+   "w": "aur",
+   "start": 77.334,
+   "end": 77.378
+  },
+  {
+   "w": "Kerala",
+   "start": 77.398,
+   "end": 77.443
+  },
+  {
+   "w": "mein",
+   "start": 77.463,
+   "end": 77.508
+  },
+  {
+   "w": "dedh",
+   "start": 77.528,
+   "end": 77.572
+  },
+  {
+   "w": "guna",
+   "start": 77.592,
+   "end": 77.637
+  },
+  {
+   "w": "ka",
+   "start": 77.657,
+   "end": 78.457
+  },
+  {
+   "w": "farak.",
+   "start": 80.396,
+   "end": 81.196
+  },
+  {
+   "w": "Ab",
+   "start": 83.134,
+   "end": 83.38
+  },
+  {
+   "w": "aapki",
+   "start": 83.4,
+   "end": 83.62
+  },
+  {
+   "w": "baari.",
+   "start": 83.64,
+   "end": 84.112
+  },
+  {
+   "w": "Aapke",
+   "start": 84.132,
+   "end": 84.72
+  },
+  {
+   "w": "state",
+   "start": 84.74,
+   "end": 84.96
+  },
+  {
+   "w": "ki",
+   "start": 84.98,
+   "end": 85.1
+  },
+  {
+   "w": "seats",
+   "start": 85.12,
+   "end": 85.32
+  },
+  {
+   "w": "kitni",
+   "start": 85.34,
+   "end": 85.66
+  },
+  {
+   "w": "hui,",
+   "start": 85.68,
+   "end": 86.028
+  },
+  {
+   "w": "aur",
+   "start": 86.048,
+   "end": 86.4
+  },
+  {
+   "w": "ye",
+   "start": 86.42,
+   "end": 86.6
+  },
+  {
+   "w": "formula",
+   "start": 86.62,
+   "end": 87.02
+  },
+  {
+   "w": "sahi",
+   "start": 87.04,
+   "end": 87.38
+  },
+  {
+   "w": "hai",
+   "start": 87.4,
+   "end": 87.764
+  },
+  {
+   "w": "ya",
+   "start": 87.784,
+   "end": 87.9
+  },
+  {
+   "w": "nahi?",
+   "start": 87.92,
+   "end": 88.68
+  },
+  {
+   "w": "Comment",
+   "start": 88.7,
+   "end": 89.04
+  },
+  {
+   "w": "mein",
+   "start": 89.06,
+   "end": 89.2
+  },
+  {
+   "w": "likho,",
+   "start": 89.22,
+   "end": 89.4
+  },
+  {
+   "w": "A",
+   "start": 89.42,
+   "end": 89.72
+  },
+  {
+   "w": "matlab",
+   "start": 89.74,
+   "end": 90.12
+  },
+  {
+   "w": "sahi,",
+   "start": 90.14,
+   "end": 90.524
+  },
+  {
+   "w": "B",
+   "start": 90.544,
+   "end": 90.84
+  },
+  {
+   "w": "matlab",
+   "start": 90.86,
+   "end": 91.18
+  },
+  {
+   "w": "galat.",
+   "start": 91.2,
+   "end": 92.0
+  },
+  {
+   "w": "Aise",
+   "start": 92.049,
+   "end": 92.3
+  },
+  {
+   "w": "hi",
+   "start": 92.32,
+   "end": 92.44
+  },
+  {
+   "w": "har",
+   "start": 92.46,
+   "end": 92.7
+  },
+  {
+   "w": "trending",
+   "start": 92.72,
+   "end": 92.99
+  },
+  {
+   "w": "sawaal",
+   "start": 93.01,
+   "end": 93.28
+  },
+  {
+   "w": "ka",
+   "start": 93.3,
+   "end": 93.506
+  },
+  {
+   "w": "poora",
+   "start": 93.526,
+   "end": 93.7
+  },
+  {
+   "w": "hisaab",
+   "start": 93.72,
+   "end": 94.0
+  },
+  {
+   "w": "chahiye,",
+   "start": 94.02,
+   "end": 94.539
+  },
+  {
+   "w": "to",
+   "start": 94.559,
+   "end": 94.74
+  },
+  {
+   "w": "Doubt",
+   "start": 94.76,
+   "end": 95.04
+  },
+  {
+   "w": "Clear",
+   "start": 95.06,
+   "end": 95.34
+  },
+  {
+   "w": "subscribe",
+   "start": 95.36,
+   "end": 95.64
+  },
+  {
+   "w": "kar",
+   "start": 95.66,
+   "end": 95.74
+  },
+  {
+   "w": "lo.",
+   "start": 95.76,
+   "end": 96.321
+  }
+ ],
+ "cues": {
+  "c6": 0.0,
+  "ratify": 2.229,
+  "nda": 9.904,
+  "steps": 21.0,
+  "fail": 28.151,
+  "census": 37.82,
+  "time": 48.7,
+  "recap": 62.431,
+  "r1": 65.231,
+  "r2": 71.13,
+  "r3": 75.77,
+  "ask": 83.134,
+  "sub": 92.049
+ },
+ "numbers": [
+  {
+   "show": "28",
+   "spoken": "atthaais",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "14",
+   "spoken": "chaudah",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "20",
+   "spoken": "bees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "2011",
+   "spoken": "do hazaar gyaarah",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "2027",
+   "spoken": "do hazaar sattaais",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "2029",
+   "spoken": "do hazaar untees",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "2002",
+   "spoken": "do hazaar do",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "2008",
+   "spoken": "do hazaar aath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "2029",
+   "spoken": "do hazaar untees",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "80",
+   "spoken": "assi",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "120",
+   "spoken": "ek sau bees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "39",
+   "spoken": "untaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "59",
+   "spoken": "unsath",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "16",
+   "spoken": "solah",
+   "heard": 1.0,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "जब्टर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्याप्तर",
+  "च्या",
+  "से",
+  "से",
+  "कुम",
+  "छोदा",
+  "और",
+  "एंदीय",
+  "की",
+  "सरकार",
+  "20",
+  "राजो",
+  "में",
+  "साथ",
+  "दिसमबर",
+  "से",
+  "स्पैषल",
+  "सर्षिन",
+  "शुरू",
+  "भिहार",
+  "असम,",
+  "आणदर",
+  "प्रदेश,",
+  "और",
+  "मदेर",
+  "प्रदेश,",
+  "फिर",
+  "राजस्तान,",
+  "गुजरात,",
+  "औरीशा,",
+  "और",
+  "आगे",
+  "उत्र",
+  "प्रदेश.",
+  "असके",
+  "बात",
+  "प्रजिदन",
+  "की",
+  "वन्सुरी",
+  "फ्रीडिलिमितेशन",
+  "कमशन",
+  "भनेगा",
+  "सुप्रीम",
+  "कोटके",
+  "जाज",
+  "वसके",
+  "चैर्मन",
+  "हूंगे",
+  "अगर",
+  "थ्वादा",
+  "अप्तार्ट्टी",
+  "हान",
+  "ना",
+  "वोलें",
+  "तो",
+  "बिल",
+  "वही",
+  "रुग",
+  "जाएगा",
+  "चाहे",
+  "पालेमन",
+  "ने",
+  "पास",
+  "कर",
+  "दिया",
+  "हो.",
+  "लेकिन",
+  "भीस",
+  "राज्यो",
+  "में",
+  "NDA",
+  "होने",
+  "से",
+  "ये",
+  "मुष्किल",
+  "कम",
+  "दिकती",
+  "हैं।",
+  "कमीशिन",
+  "नहीं",
+  "लाके",
+  "2011",
+  "की",
+  "सेंसेस",
+  "से",
+  "खीचेगा",
+  "2027",
+  "वाली",
+  "से",
+  "नहीं।",
+  "सरकार",
+  "का",
+  "निशाना",
+  "2019",
+  "का",
+  "चुनाो",
+  "है,",
+  "लेकिन",
+  "ये",
+  "देट",
+  "अभी",
+  "पकी",
+  "नहीं",
+  "है।",
+  "और",
+  "एक",
+  "हे",
+  "साभ।",
+  "दीलिमितेशिन",
+  "कमिशिन",
+  "2002",
+  "में",
+  "बना",
+  "था",
+  "और",
+  "उसका",
+  "आखरी",
+  "अडर",
+  "2008",
+  "में",
+  "आया",
+  "लगबक",
+  "6",
+  "साल.",
+  "साल.",
+  "इसे",
+  "बर",
+  "2009",
+  "तक",
+  "सर्फ",
+  "लग",
+  "बग",
+  "दो",
+  "ड़ाही",
+  "साल",
+  "बचे",
+  "हैं.",
+  "तुर",
+  "अप्तार",
+  "पनज़",
+  "अखना.",
+  "तुवहेस",
+  "में",
+  "यह",
+  "तीननम्ःचा",
+  "शाता",
+  "याद",
+  "रखना",
+  "एक,",
+  "हर",
+  "स्टेट",
+  "को",
+  "देड",
+  "गुना",
+  "यूपी",
+  "असी",
+  "से",
+  "एक",
+  "सो",
+  "भीस,",
+  "तमिलनादू",
+  "उन्तालीस",
+  "से",
+  "उन्सर्ट",
+  "अबादी",
+  "से",
+  "वाड़े",
+  "तो",
+  "तम्लनादु",
+  "सोला",
+  "सीटेक",
+  "होता.",
+  "अबादी",
+  "से",
+  "अब",
+  "आपकी",
+  "भारी",
+  "आपके",
+  "स्तेट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्",
+  "की",
+  "सीटे",
+  "कितनी",
+  "होई",
+  "और",
+  "ये",
+  "फर्मिला",
+  "सही",
+  "है",
+  "या",
+  "नहीं",
+  "कमेंट",
+  "में",
+  "लिखो",
+  "ए",
+  "मतलब",
+  "सही",
+  "बी",
+  "मतलब",
+  "गलात",
+  "इसे",
+  "ही",
+  "हार",
+  "ट्रेंटिण्इंँष्वाल",
+  "का",
+  "पुरा",
+  "हिसाब",
+  "चाहिये",
+  "तो",
+  "दाउ",
+  "ट्रीर",
+  "स्ब्ट्ट्र्ट्फ",
+  "कर",
+  "लो"
+ ]
+}

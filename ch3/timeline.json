@@ -1,0 +1,1687 @@
+{
+ "total": 85.797,
+ "voice": "long-delimitation-hisaab/ch3/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Chapter do. Aapke state ki seats.",
+   "end": 1.929
+  },
+  {
+   "start": 2.451,
+   "text": "Bill ka formula seedha hai. Har state aur UT ki seats aadhi aur badhengi. Jitni hain, uska dedh guna.",
+   "end": 8.656
+  },
+  {
+   "start": 8.98,
+   "text": "Uttar Pradesh 80 se 120 . Maharashtra 48 se 72 . West Bengal 42 se 63 . Bihar 40 se 60 .",
+   "end": 17.4
+  },
+  {
+   "start": 17.4,
+   "text": "Rajasthan 25 se 38 . Gujarat 26 se 39 . Madhya Pradesh 29 se 43 . Odisha 21 se 31 . Punjab 13 se 20 .",
+   "end": 26.367
+  },
+  {
+   "start": 26.931,
+   "text": "Ab South. Tamil Nadu 39 se 59 . Karnataka 28 se 42 . Andhra Pradesh 25 se 38 . Kerala 20 se 30 . Telangana 17 se 26 .",
+   "end": 37.36
+  },
+  {
+   "start": 37.36,
+   "text": "Assam 14 se 21 . Jharkhand 14 se 21 . Haryana 10 se 15 .",
+   "end": 43.655
+  },
+  {
+   "start": 43.655,
+   "text": "Aur chhote states? Delhi 7 se 11 . Goa 2 se 3 . Sikkim 1 se 2 .",
+   "end": 51.193
+  },
+  {
+   "start": 51.193,
+   "text": "Ab ek mazedaar baat. 39 ka dedh guna hota hai 58.5 . Aadhi seat to ho nahi sakti.",
+   "end": 57.269
+  },
+  {
+   "start": 57.428,
+   "text": "Sarkar ke andaaze mein Tamil Nadu ko 59 mili, upar ki taraf. Lekin Madhya Pradesh ko 43.5 mein se sirf 43 , neeche ki taraf.",
+   "end": 66.302
+  },
+  {
+   "start": 66.872,
+   "text": "Isliye kul number pe do jawab chal rahe hain. Law Minister ke andaaze se 816 . Aur agar har aadhi seat upar gine, to 824 .",
+   "end": 75.793
+  },
+  {
+   "start": 75.793,
+   "text": "Bill mein state-wise table hai hi nahi. Aakhri number Delimitation Commission tay karega. Toh jo bhi aapko pakka number bataye, usse source poochna.",
+   "end": 84.4
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "do.",
+   "start": 0.32,
+   "end": 0.86
+  },
+  {
+   "w": "Aapke",
+   "start": 0.88,
+   "end": 1.2
+  },
+  {
+   "w": "state",
+   "start": 1.22,
+   "end": 1.46
+  },
+  {
+   "w": "ki",
+   "start": 1.48,
+   "end": 1.6
+  },
+  {
+   "w": "seats.",
+   "start": 1.62,
+   "end": 2.42
+  },
+  {
+   "w": "Bill",
+   "start": 2.451,
+   "end": 2.76
+  },
+  {
+   "w": "ka",
+   "start": 2.78,
+   "end": 2.94
+  },
+  {
+   "w": "formula",
+   "start": 2.96,
+   "end": 3.28
+  },
+  {
+   "w": "seedha",
+   "start": 3.3,
+   "end": 3.7
+  },
+  {
+   "w": "hai.",
+   "start": 3.72,
+   "end": 4.28
+  },
+  {
+   "w": "Har",
+   "start": 4.3,
+   "end": 4.4
+  },
+  {
+   "w": "state",
+   "start": 4.42,
+   "end": 4.76
+  },
+  {
+   "w": "aur",
+   "start": 4.78,
+   "end": 4.88
+  },
+  {
+   "w": "UT",
+   "start": 4.9,
+   "end": 5.16
+  },
+  {
+   "w": "ki",
+   "start": 5.18,
+   "end": 5.3
+  },
+  {
+   "w": "seats",
+   "start": 5.32,
+   "end": 5.64
+  },
+  {
+   "w": "aadhi",
+   "start": 5.66,
+   "end": 6.0
+  },
+  {
+   "w": "aur",
+   "start": 6.02,
+   "end": 6.3
+  },
+  {
+   "w": "badhengi.",
+   "start": 6.32,
+   "end": 7.12
+  },
+  {
+   "w": "Jitni",
+   "start": 7.215,
+   "end": 7.5
+  },
+  {
+   "w": "hain,",
+   "start": 7.52,
+   "end": 7.89
+  },
+  {
+   "w": "uska",
+   "start": 7.91,
+   "end": 7.995
+  },
+  {
+   "w": "dedh",
+   "start": 8.015,
+   "end": 8.1
+  },
+  {
+   "w": "guna.",
+   "start": 8.12,
+   "end": 8.92
+  },
+  {
+   "w": "Uttar",
+   "start": 8.98,
+   "end": 9.46
+  },
+  {
+   "w": "Pradesh",
+   "start": 9.48,
+   "end": 9.78
+  },
+  {
+   "w": "80",
+   "start": 9.8,
+   "end": 10.12
+  },
+  {
+   "w": "se",
+   "start": 10.14,
+   "end": 10.23
+  },
+  {
+   "w": "120",
+   "start": 10.25,
+   "end": 11.0
+  },
+  {
+   "w": ".",
+   "start": 11.02,
+   "end": 11.32
+  },
+  {
+   "w": "Maharashtra",
+   "start": 11.34,
+   "end": 11.82
+  },
+  {
+   "w": "48",
+   "start": 11.84,
+   "end": 12.4
+  },
+  {
+   "w": "se",
+   "start": 12.42,
+   "end": 12.62
+  },
+  {
+   "w": "72",
+   "start": 12.64,
+   "end": 12.86
+  },
+  {
+   "w": ".",
+   "start": 12.88,
+   "end": 13.1
+  },
+  {
+   "w": "West",
+   "start": 13.12,
+   "end": 13.34
+  },
+  {
+   "w": "Bengal",
+   "start": 13.36,
+   "end": 14.16
+  },
+  {
+   "w": "42",
+   "start": 14.26,
+   "end": 14.64
+  },
+  {
+   "w": "se",
+   "start": 14.66,
+   "end": 14.76
+  },
+  {
+   "w": "63",
+   "start": 14.78,
+   "end": 15.126
+  },
+  {
+   "w": ".",
+   "start": 15.146,
+   "end": 15.491
+  },
+  {
+   "w": "Bihar",
+   "start": 15.511,
+   "end": 15.8
+  },
+  {
+   "w": "40",
+   "start": 15.82,
+   "end": 16.18
+  },
+  {
+   "w": "se",
+   "start": 16.2,
+   "end": 16.32
+  },
+  {
+   "w": "60",
+   "start": 16.34,
+   "end": 16.85
+  },
+  {
+   "w": ".",
+   "start": 16.87,
+   "end": 17.38
+  },
+  {
+   "w": "Rajasthan",
+   "start": 17.4,
+   "end": 17.88
+  },
+  {
+   "w": "25",
+   "start": 17.9,
+   "end": 18.18
+  },
+  {
+   "w": "se",
+   "start": 18.2,
+   "end": 18.36
+  },
+  {
+   "w": "38",
+   "start": 18.38,
+   "end": 18.752
+  },
+  {
+   "w": ".",
+   "start": 18.772,
+   "end": 19.143
+  },
+  {
+   "w": "Gujarat",
+   "start": 19.163,
+   "end": 19.52
+  },
+  {
+   "w": "26",
+   "start": 19.54,
+   "end": 19.8
+  },
+  {
+   "w": "se",
+   "start": 19.82,
+   "end": 20.02
+  },
+  {
+   "w": "39",
+   "start": 20.04,
+   "end": 20.42
+  },
+  {
+   "w": ".",
+   "start": 20.44,
+   "end": 20.82
+  },
+  {
+   "w": "Madhya",
+   "start": 20.84,
+   "end": 21.22
+  },
+  {
+   "w": "Pradesh",
+   "start": 21.24,
+   "end": 21.5
+  },
+  {
+   "w": "29",
+   "start": 21.52,
+   "end": 21.86
+  },
+  {
+   "w": "se",
+   "start": 21.88,
+   "end": 22.68
+  },
+  {
+   "w": "43",
+   "start": 22.925,
+   "end": 23.725
+  },
+  {
+   "w": ".",
+   "start": 23.97,
+   "end": 24.77
+  },
+  {
+   "w": "Odisha",
+   "start": 25.015,
+   "end": 25.815
+  },
+  {
+   "w": "21",
+   "start": 26.06,
+   "end": 26.137
+  },
+  {
+   "w": "se",
+   "start": 26.157,
+   "end": 26.234
+  },
+  {
+   "w": "31",
+   "start": 26.254,
+   "end": 26.33
+  },
+  {
+   "w": ".",
+   "start": 26.35,
+   "end": 26.427
+  },
+  {
+   "w": "Punjab",
+   "start": 26.447,
+   "end": 26.524
+  },
+  {
+   "w": "13",
+   "start": 26.544,
+   "end": 26.621
+  },
+  {
+   "w": "se",
+   "start": 26.641,
+   "end": 26.718
+  },
+  {
+   "w": "20",
+   "start": 26.738,
+   "end": 26.814
+  },
+  {
+   "w": ".",
+   "start": 26.834,
+   "end": 26.911
+  },
+  {
+   "w": "Ab",
+   "start": 26.931,
+   "end": 27.008
+  },
+  {
+   "w": "South.",
+   "start": 27.028,
+   "end": 27.828
+  },
+  {
+   "w": "Tamil",
+   "start": 28.114,
+   "end": 28.317
+  },
+  {
+   "w": "Nadu",
+   "start": 28.337,
+   "end": 28.54
+  },
+  {
+   "w": "39",
+   "start": 28.56,
+   "end": 28.92
+  },
+  {
+   "w": "se",
+   "start": 28.94,
+   "end": 29.1
+  },
+  {
+   "w": "59",
+   "start": 29.12,
+   "end": 29.417
+  },
+  {
+   "w": ".",
+   "start": 29.437,
+   "end": 29.734
+  },
+  {
+   "w": "Karnataka",
+   "start": 29.754,
+   "end": 30.34
+  },
+  {
+   "w": "28",
+   "start": 30.36,
+   "end": 30.76
+  },
+  {
+   "w": "se",
+   "start": 30.78,
+   "end": 31.04
+  },
+  {
+   "w": "42",
+   "start": 31.06,
+   "end": 31.49
+  },
+  {
+   "w": ".",
+   "start": 31.51,
+   "end": 31.94
+  },
+  {
+   "w": "Andhra",
+   "start": 31.96,
+   "end": 32.24
+  },
+  {
+   "w": "Pradesh",
+   "start": 32.26,
+   "end": 32.52
+  },
+  {
+   "w": "25",
+   "start": 32.54,
+   "end": 32.94
+  },
+  {
+   "w": "se",
+   "start": 32.96,
+   "end": 33.14
+  },
+  {
+   "w": "38",
+   "start": 33.16,
+   "end": 33.58
+  },
+  {
+   "w": ".",
+   "start": 33.6,
+   "end": 34.02
+  },
+  {
+   "w": "Kerala",
+   "start": 34.04,
+   "end": 34.3
+  },
+  {
+   "w": "20",
+   "start": 34.32,
+   "end": 34.62
+  },
+  {
+   "w": "se",
+   "start": 34.64,
+   "end": 34.868
+  },
+  {
+   "w": "30",
+   "start": 34.888,
+   "end": 34.924
+  },
+  {
+   "w": ".",
+   "start": 34.944,
+   "end": 34.98
+  },
+  {
+   "w": "Telangana",
+   "start": 35.0,
+   "end": 35.452
+  },
+  {
+   "w": "17",
+   "start": 35.472,
+   "end": 35.924
+  },
+  {
+   "w": "se",
+   "start": 35.944,
+   "end": 36.396
+  },
+  {
+   "w": "26",
+   "start": 36.416,
+   "end": 36.868
+  },
+  {
+   "w": ".",
+   "start": 36.888,
+   "end": 37.34
+  },
+  {
+   "w": "Assam",
+   "start": 37.36,
+   "end": 37.748
+  },
+  {
+   "w": "14",
+   "start": 37.768,
+   "end": 38.156
+  },
+  {
+   "w": "se",
+   "start": 38.176,
+   "end": 38.564
+  },
+  {
+   "w": "21",
+   "start": 38.584,
+   "end": 38.972
+  },
+  {
+   "w": ".",
+   "start": 38.992,
+   "end": 39.38
+  },
+  {
+   "w": "Jharkhand",
+   "start": 39.4,
+   "end": 39.796
+  },
+  {
+   "w": "14",
+   "start": 39.816,
+   "end": 40.212
+  },
+  {
+   "w": "se",
+   "start": 40.232,
+   "end": 40.628
+  },
+  {
+   "w": "21",
+   "start": 40.648,
+   "end": 41.044
+  },
+  {
+   "w": ".",
+   "start": 41.064,
+   "end": 41.46
+  },
+  {
+   "w": "Haryana",
+   "start": 41.48,
+   "end": 41.895
+  },
+  {
+   "w": "10",
+   "start": 41.915,
+   "end": 42.33
+  },
+  {
+   "w": "se",
+   "start": 42.35,
+   "end": 42.765
+  },
+  {
+   "w": "15",
+   "start": 42.785,
+   "end": 43.2
+  },
+  {
+   "w": ".",
+   "start": 43.22,
+   "end": 43.635
+  },
+  {
+   "w": "Aur",
+   "start": 43.655,
+   "end": 44.07
+  },
+  {
+   "w": "chhote",
+   "start": 44.09,
+   "end": 44.505
+  },
+  {
+   "w": "states?",
+   "start": 44.525,
+   "end": 44.94
+  },
+  {
+   "w": "Delhi",
+   "start": 44.96,
+   "end": 45.375
+  },
+  {
+   "w": "7",
+   "start": 45.395,
+   "end": 45.81
+  },
+  {
+   "w": "se",
+   "start": 45.83,
+   "end": 46.245
+  },
+  {
+   "w": "11",
+   "start": 46.265,
+   "end": 46.68
+  },
+  {
+   "w": ".",
+   "start": 46.7,
+   "end": 47.115
+  },
+  {
+   "w": "Goa",
+   "start": 47.135,
+   "end": 47.55
+  },
+  {
+   "w": "2",
+   "start": 47.57,
+   "end": 47.985
+  },
+  {
+   "w": "se",
+   "start": 48.005,
+   "end": 48.42
+  },
+  {
+   "w": "3",
+   "start": 48.44,
+   "end": 48.855
+  },
+  {
+   "w": ".",
+   "start": 48.875,
+   "end": 49.29
+  },
+  {
+   "w": "Sikkim",
+   "start": 49.31,
+   "end": 49.725
+  },
+  {
+   "w": "1",
+   "start": 49.745,
+   "end": 50.16
+  },
+  {
+   "w": "se",
+   "start": 50.18,
+   "end": 50.3
+  },
+  {
+   "w": "2",
+   "start": 50.32,
+   "end": 50.736
+  },
+  {
+   "w": ".",
+   "start": 50.756,
+   "end": 51.173
+  },
+  {
+   "w": "Ab",
+   "start": 51.193,
+   "end": 51.28
+  },
+  {
+   "w": "ek",
+   "start": 51.3,
+   "end": 51.4
+  },
+  {
+   "w": "mazedaar",
+   "start": 51.42,
+   "end": 51.84
+  },
+  {
+   "w": "baat.",
+   "start": 51.86,
+   "end": 52.66
+  },
+  {
+   "w": "39",
+   "start": 52.691,
+   "end": 53.18
+  },
+  {
+   "w": "ka",
+   "start": 53.2,
+   "end": 53.26
+  },
+  {
+   "w": "dedh",
+   "start": 53.28,
+   "end": 53.34
+  },
+  {
+   "w": "guna",
+   "start": 53.36,
+   "end": 53.82
+  },
+  {
+   "w": "hota",
+   "start": 53.84,
+   "end": 54.08
+  },
+  {
+   "w": "hai",
+   "start": 54.1,
+   "end": 54.22
+  },
+  {
+   "w": "58.5",
+   "start": 54.24,
+   "end": 55.04
+  },
+  {
+   "w": ".",
+   "start": 55.516,
+   "end": 56.117
+  },
+  {
+   "w": "Aadhi",
+   "start": 56.137,
+   "end": 56.34
+  },
+  {
+   "w": "seat",
+   "start": 56.36,
+   "end": 56.56
+  },
+  {
+   "w": "to",
+   "start": 56.58,
+   "end": 56.68
+  },
+  {
+   "w": "ho",
+   "start": 56.7,
+   "end": 56.81
+  },
+  {
+   "w": "nahi",
+   "start": 56.83,
+   "end": 56.94
+  },
+  {
+   "w": "sakti.",
+   "start": 56.96,
+   "end": 57.408
+  },
+  {
+   "w": "Sarkar",
+   "start": 57.428,
+   "end": 58.228
+  },
+  {
+   "w": "ke",
+   "start": 58.3,
+   "end": 58.42
+  },
+  {
+   "w": "andaaze",
+   "start": 58.44,
+   "end": 58.82
+  },
+  {
+   "w": "mein",
+   "start": 58.84,
+   "end": 59.176
+  },
+  {
+   "w": "Tamil",
+   "start": 59.196,
+   "end": 59.46
+  },
+  {
+   "w": "Nadu",
+   "start": 59.48,
+   "end": 59.72
+  },
+  {
+   "w": "ko",
+   "start": 59.74,
+   "end": 59.92
+  },
+  {
+   "w": "59",
+   "start": 59.94,
+   "end": 60.24
+  },
+  {
+   "w": "mili,",
+   "start": 60.26,
+   "end": 60.9
+  },
+  {
+   "w": "upar",
+   "start": 60.92,
+   "end": 61.14
+  },
+  {
+   "w": "ki",
+   "start": 61.16,
+   "end": 61.26
+  },
+  {
+   "w": "taraf.",
+   "start": 61.28,
+   "end": 61.46
+  },
+  {
+   "w": "Lekin",
+   "start": 61.48,
+   "end": 61.89
+  },
+  {
+   "w": "Madhya",
+   "start": 61.91,
+   "end": 62.32
+  },
+  {
+   "w": "Pradesh",
+   "start": 62.34,
+   "end": 63.0
+  },
+  {
+   "w": "ko",
+   "start": 63.02,
+   "end": 63.14
+  },
+  {
+   "w": "43.5",
+   "start": 63.16,
+   "end": 63.96
+  },
+  {
+   "w": "mein",
+   "start": 64.04,
+   "end": 64.24
+  },
+  {
+   "w": "se",
+   "start": 64.26,
+   "end": 64.567
+  },
+  {
+   "w": "sirf",
+   "start": 64.587,
+   "end": 64.894
+  },
+  {
+   "w": "43",
+   "start": 64.914,
+   "end": 65.222
+  },
+  {
+   "w": ",",
+   "start": 65.242,
+   "end": 65.549
+  },
+  {
+   "w": "neeche",
+   "start": 65.569,
+   "end": 65.9
+  },
+  {
+   "w": "ki",
+   "start": 65.92,
+   "end": 66.02
+  },
+  {
+   "w": "taraf.",
+   "start": 66.04,
+   "end": 66.84
+  },
+  {
+   "w": "Isliye",
+   "start": 66.872,
+   "end": 67.34
+  },
+  {
+   "w": "kul",
+   "start": 67.36,
+   "end": 67.52
+  },
+  {
+   "w": "number",
+   "start": 67.54,
+   "end": 67.8
+  },
+  {
+   "w": "pe",
+   "start": 67.82,
+   "end": 68.06
+  },
+  {
+   "w": "do",
+   "start": 68.08,
+   "end": 68.24
+  },
+  {
+   "w": "jawab",
+   "start": 68.26,
+   "end": 68.52
+  },
+  {
+   "w": "chal",
+   "start": 68.54,
+   "end": 68.68
+  },
+  {
+   "w": "rahe",
+   "start": 68.7,
+   "end": 69.045
+  },
+  {
+   "w": "hain.",
+   "start": 69.065,
+   "end": 69.41
+  },
+  {
+   "w": "Law",
+   "start": 69.43,
+   "end": 69.74
+  },
+  {
+   "w": "Minister",
+   "start": 69.76,
+   "end": 70.06
+  },
+  {
+   "w": "ke",
+   "start": 70.08,
+   "end": 70.14
+  },
+  {
+   "w": "andaaze",
+   "start": 70.16,
+   "end": 70.5
+  },
+  {
+   "w": "se",
+   "start": 70.52,
+   "end": 70.74
+  },
+  {
+   "w": "816",
+   "start": 70.76,
+   "end": 71.56
+  },
+  {
+   "w": ".",
+   "start": 71.599,
+   "end": 71.937
+  },
+  {
+   "w": "Aur",
+   "start": 71.957,
+   "end": 72.42
+  },
+  {
+   "w": "agar",
+   "start": 72.44,
+   "end": 72.62
+  },
+  {
+   "w": "har",
+   "start": 72.64,
+   "end": 72.86
+  },
+  {
+   "w": "aadhi",
+   "start": 72.88,
+   "end": 73.22
+  },
+  {
+   "w": "seat",
+   "start": 73.24,
+   "end": 73.46
+  },
+  {
+   "w": "upar",
+   "start": 73.48,
+   "end": 73.76
+  },
+  {
+   "w": "gine,",
+   "start": 73.78,
+   "end": 74.219
+  },
+  {
+   "w": "to",
+   "start": 74.239,
+   "end": 74.32
+  },
+  {
+   "w": "824",
+   "start": 74.34,
+   "end": 75.14
+  },
+  {
+   "w": ".",
+   "start": 75.247,
+   "end": 75.773
+  },
+  {
+   "w": "Bill",
+   "start": 75.793,
+   "end": 76.0
+  },
+  {
+   "w": "mein",
+   "start": 76.02,
+   "end": 76.2
+  },
+  {
+   "w": "state-wise",
+   "start": 76.22,
+   "end": 76.78
+  },
+  {
+   "w": "table",
+   "start": 76.8,
+   "end": 77.24
+  },
+  {
+   "w": "hai",
+   "start": 77.26,
+   "end": 77.46
+  },
+  {
+   "w": "hi",
+   "start": 77.48,
+   "end": 77.6
+  },
+  {
+   "w": "nahi.",
+   "start": 77.62,
+   "end": 78.178
+  },
+  {
+   "w": "Aakhri",
+   "start": 78.198,
+   "end": 78.78
+  },
+  {
+   "w": "number",
+   "start": 78.8,
+   "end": 79.12
+  },
+  {
+   "w": "Delimitation",
+   "start": 79.14,
+   "end": 79.82
+  },
+  {
+   "w": "Commission",
+   "start": 79.84,
+   "end": 80.18
+  },
+  {
+   "w": "tay",
+   "start": 80.2,
+   "end": 80.34
+  },
+  {
+   "w": "karega.",
+   "start": 80.36,
+   "end": 81.16
+  },
+  {
+   "w": "Toh",
+   "start": 81.311,
+   "end": 81.4
+  },
+  {
+   "w": "jo",
+   "start": 81.42,
+   "end": 81.7
+  },
+  {
+   "w": "bhi",
+   "start": 81.72,
+   "end": 81.9
+  },
+  {
+   "w": "aapko",
+   "start": 81.92,
+   "end": 82.16
+  },
+  {
+   "w": "pakka",
+   "start": 82.18,
+   "end": 82.5
+  },
+  {
+   "w": "number",
+   "start": 82.52,
+   "end": 82.78
+  },
+  {
+   "w": "bataye,",
+   "start": 82.8,
+   "end": 83.08
+  },
+  {
+   "w": "usse",
+   "start": 83.1,
+   "end": 83.6
+  },
+  {
+   "w": "source",
+   "start": 83.62,
+   "end": 84.02
+  },
+  {
+   "w": "poochna.",
+   "start": 84.04,
+   "end": 84.797
+  }
+ ],
+ "cues": {
+  "c2": 0.0,
+  "flat": 2.451,
+  "big": 8.98,
+  "west": 17.4,
+  "mid": 26.931,
+  "east": 37.36,
+  "small": 43.655,
+  "half": 51.193,
+  "round": 57.428,
+  "two": 66.872,
+  "commission": 75.793
+ },
+ "numbers": [
+  {
+   "show": "80",
+   "spoken": "assi",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "120",
+   "spoken": "ek sau bees",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "48",
+   "spoken": "adtaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "72",
+   "spoken": "bahattar",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "42",
+   "spoken": "bayaalis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "63",
+   "spoken": "tirsath",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "40",
+   "spoken": "chaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "60",
+   "spoken": "saath",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "25",
+   "spoken": "pachchis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "38",
+   "spoken": "adtees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "26",
+   "spoken": "chhabbis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "39",
+   "spoken": "untaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "29",
+   "spoken": "untees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "43",
+   "spoken": "taintaalis",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "21",
+   "spoken": "ikkees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "31",
+   "spoken": "ikattees",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "13",
+   "spoken": "terah",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "20",
+   "spoken": "bees",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "39",
+   "spoken": "untaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "59",
+   "spoken": "unsath",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "28",
+   "spoken": "atthaais",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "42",
+   "spoken": "bayaalis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "25",
+   "spoken": "pachchis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "38",
+   "spoken": "adtees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "20",
+   "spoken": "bees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "30",
+   "spoken": "tees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "17",
+   "spoken": "satrah",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "26",
+   "spoken": "chhabbis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "14",
+   "spoken": "chaudah",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "21",
+   "spoken": "ikkees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "14",
+   "spoken": "chaudah",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "21",
+   "spoken": "ikkees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "10",
+   "spoken": "das",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "15",
+   "spoken": "pandrah",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "7",
+   "spoken": "saat",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "11",
+   "spoken": "gyaarah",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "2",
+   "spoken": "do",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "3",
+   "spoken": "teen",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "1",
+   "spoken": "ek",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "2",
+   "spoken": "do",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "39",
+   "spoken": "untaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "58.5",
+   "spoken": "saadhe atthaavan",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "59",
+   "spoken": "unsath",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "43.5",
+   "spoken": "saadhe taintaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "43",
+   "spoken": "taintaalis",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "816",
+   "spoken": "aath sau solah",
+   "heard": 0.33,
+   "digit_diff": null
+  },
+  {
+   "show": "824",
+   "spoken": "aath sau chaubees",
+   "heard": 0.67,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "जब्टर",
+  "दो,",
+  "आपके",
+  "स्टेट",
+  "की",
+  "सीटे,",
+  "बिल",
+  "का",
+  "फर्मिला",
+  "सीदा",
+  "है,",
+  "हर",
+  "स्टेट",
+  "और",
+  "यूटी",
+  "की",
+  "सीटे",
+  "आदी",
+  "और",
+  "बड़ेंगी.",
+  "जितनी",
+  "है,",
+  "उस्टेट",
+  "की",
+  "देडगुना",
+  "उतर",
+  "प्रदेश",
+  "असी",
+  "से",
+  "एकसो",
+  "भीस",
+  "माराच्च्र",
+  "अर्ठालेस",
+  "से",
+  "बहतर",
+  "विस्बिंगोल",
+  "बायालेस",
+  "से",
+  "तरस्वें",
+  "बिहार",
+  "चालेच",
+  "थे",
+  "साथ",
+  "राजिस्तान",
+  "पच्ची",
+  "से",
+  "आद्टेस,",
+  "गुज्राज",
+  "चब्टी",
+  "से",
+  "उन्तालेच,",
+  "मज्यर",
+  "प्रदेश",
+  "उन्ती",
+  "सच्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्च्�",
+  "अप",
+  "सवथ,",
+  "तमिलनाधु",
+  "उन्तालिच",
+  "से",
+  "उन्सत",
+  "खरनातक",
+  "अथाए",
+  "से",
+  "बला़ीस,",
+  "आन्दर",
+  "प्रदेश",
+  "पच्चिज",
+  "से",
+  "आद्टेस,",
+  "केरल",
+  "भीज",
+  "से",
+  "तीज.",
+  "तेलंगाना",
+  "17",
+  "-26",
+  "आसम",
+  "14",
+  "-21",
+  "जार्खन्द",
+  "14",
+  "-21",
+  "हर्याना",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "से",
+  "दो,",
+  "अब",
+  "एक",
+  "मज़दार",
+  "बाद,",
+  "उन्तालीस",
+  "कर",
+  "देडगोना",
+  "होता",
+  "है",
+  "साडे",
+  "अट्धावन,",
+  "अदी",
+  "सीट",
+  "तो",
+  "होनी",
+  "साडे",
+  "सरकार",
+  "के",
+  "अंदाजे",
+  "में",
+  "तमेल",
+  "नादू",
+  "को",
+  "उन्सध",
+  "मिली",
+  "उपर",
+  "की",
+  "तरव",
+  "लेके",
+  "मद्यप्रदेश",
+  "को",
+  "साडे",
+  "तैंटालिस",
+  "में",
+  "से",
+  "नीचे",
+  "की",
+  "तरच्टुफूँ।",
+  "इसलिये",
+  "कोल",
+  "नमबर",
+  "पे",
+  "दो",
+  "जवाप",
+  "चल",
+  "रहें।",
+  "लोव",
+  "मेनिस्टर",
+  "की",
+  "अंदाजे",
+  "से",
+  "आव",
+  "प्राश्वार्जी।",
+  "सोला",
+  "और",
+  "अगर",
+  "हर",
+  "आदी",
+  "सीट",
+  "उपर",
+  "गिने",
+  "तो",
+  "आट्टो",
+  "चोबीस",
+  "बिल",
+  "में",
+  "स्टेटवाई",
+  "स्टेबल",
+  "है",
+  "ही",
+  "नहीं",
+  "अखरी",
+  "नमबर",
+  "दीलिमेटेशन",
+  "कमिषन",
+  "ताई",
+  "करेगा",
+  "तो",
+  "जो",
+  "भी",
+  "आपको",
+  "पक्का",
+  "नमबर",
+  "वताए",
+  "उसे",
+  "सोर्स",
+  "पुचना"
+ ]
+}

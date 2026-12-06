@@ -1,0 +1,1011 @@
+{
+ "total": 57.79,
+ "voice": "long-delimitation-hisaab/ch6/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Chapter paanch. Mahila aarakshan aur bada Parliament.",
+   "end": 3.743
+  },
+  {
+   "start": 3.743,
+   "text": "Ye poora package asal mein mahila aarakshan ke liye hai. Har teesri seat mahilaon ke liye. 816 ka ek tihai, yaani 272 seats.",
+   "end": 12.047
+  },
+  {
+   "start": 12.047,
+   "text": "Aaj Lok Sabha mein lagbhag 74 mahila MP hain. Matlab mahila MPs ki ginti teen guna se zyada ho sakti hai.",
+   "end": 18.035
+  },
+  {
+   "start": 18.345,
+   "text": "Ye aarakshan pandrah saal ke liye hai, aur reserved seatein badalti rahengi. Kaun si seat kab mahila ke liye, ye Delimitation Commission tay karega.",
+   "end": 26.576
+  },
+  {
+   "start": 26.8,
+   "text": "Ab ek practical sawaal. 816 MP baithenge kahan? Naye Parliament ke Lok Sabha hall mein 888 seatein hain. Toh jagah hai.",
+   "end": 35.898
+  },
+  {
+   "start": 36.4,
+   "text": "Aur ek kam baat hone wala asar. Rajya Sabha ki seatein nahi badh rahi, wo 245 hi rahengi.",
+   "end": 42.42
+  },
+  {
+   "start": 42.42,
+   "text": "Joint sitting mein aaj Lok Sabha ka wazan lagbhag 69% hai. Naye mein lagbhag 77% . Matlab Lok Sabha aur taakatwar.",
+   "end": 50.056
+  },
+  {
+   "start": 50.048,
+   "text": "Aur vidhan sabha bhi dedh guna. Uttar Pradesh vidhan sabha 403 se lagbhag 605 seats.",
+   "end": 56.342
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "paanch.",
+   "start": 0.26,
+   "end": 1.06
+  },
+  {
+   "w": "Mahila",
+   "start": 1.264,
+   "end": 1.64
+  },
+  {
+   "w": "aarakshan",
+   "start": 1.66,
+   "end": 2.04
+  },
+  {
+   "w": "aur",
+   "start": 2.06,
+   "end": 2.34
+  },
+  {
+   "w": "bada",
+   "start": 2.36,
+   "end": 2.58
+  },
+  {
+   "w": "Parliament.",
+   "start": 2.6,
+   "end": 3.4
+  },
+  {
+   "w": "Ye",
+   "start": 3.743,
+   "end": 3.88
+  },
+  {
+   "w": "poora",
+   "start": 3.9,
+   "end": 4.24
+  },
+  {
+   "w": "package",
+   "start": 4.26,
+   "end": 4.54
+  },
+  {
+   "w": "asal",
+   "start": 4.56,
+   "end": 4.84
+  },
+  {
+   "w": "mein",
+   "start": 4.86,
+   "end": 5.0
+  },
+  {
+   "w": "mahila",
+   "start": 5.02,
+   "end": 5.34
+  },
+  {
+   "w": "aarakshan",
+   "start": 5.36,
+   "end": 5.68
+  },
+  {
+   "w": "ke",
+   "start": 5.7,
+   "end": 5.82
+  },
+  {
+   "w": "liye",
+   "start": 5.84,
+   "end": 5.94
+  },
+  {
+   "w": "hai.",
+   "start": 5.96,
+   "end": 6.585
+  },
+  {
+   "w": "Har",
+   "start": 6.605,
+   "end": 6.8
+  },
+  {
+   "w": "teesri",
+   "start": 6.82,
+   "end": 7.18
+  },
+  {
+   "w": "seat",
+   "start": 7.2,
+   "end": 7.46
+  },
+  {
+   "w": "mahilaon",
+   "start": 7.48,
+   "end": 7.78
+  },
+  {
+   "w": "ke",
+   "start": 7.8,
+   "end": 7.96
+  },
+  {
+   "w": "liye.",
+   "start": 7.98,
+   "end": 8.299
+  },
+  {
+   "w": "816",
+   "start": 8.319,
+   "end": 9.119
+  },
+  {
+   "w": "ka",
+   "start": 9.336,
+   "end": 9.655
+  },
+  {
+   "w": "ek",
+   "start": 9.675,
+   "end": 9.994
+  },
+  {
+   "w": "tihai,",
+   "start": 10.014,
+   "end": 10.332
+  },
+  {
+   "w": "yaani",
+   "start": 10.352,
+   "end": 10.671
+  },
+  {
+   "w": "272",
+   "start": 10.691,
+   "end": 11.491
+  },
+  {
+   "w": "seats.",
+   "start": 11.708,
+   "end": 12.027
+  },
+  {
+   "w": "Aaj",
+   "start": 12.047,
+   "end": 12.26
+  },
+  {
+   "w": "Lok",
+   "start": 12.28,
+   "end": 12.54
+  },
+  {
+   "w": "Sabha",
+   "start": 12.56,
+   "end": 12.78
+  },
+  {
+   "w": "mein",
+   "start": 12.8,
+   "end": 12.96
+  },
+  {
+   "w": "lagbhag",
+   "start": 12.98,
+   "end": 13.22
+  },
+  {
+   "w": "74",
+   "start": 13.24,
+   "end": 13.7
+  },
+  {
+   "w": "mahila",
+   "start": 13.72,
+   "end": 14.0
+  },
+  {
+   "w": "MP",
+   "start": 14.02,
+   "end": 14.22
+  },
+  {
+   "w": "hain.",
+   "start": 14.24,
+   "end": 14.66
+  },
+  {
+   "w": "Matlab",
+   "start": 14.68,
+   "end": 15.1
+  },
+  {
+   "w": "mahila",
+   "start": 15.12,
+   "end": 15.44
+  },
+  {
+   "w": "MPs",
+   "start": 15.46,
+   "end": 15.78
+  },
+  {
+   "w": "ki",
+   "start": 15.8,
+   "end": 15.92
+  },
+  {
+   "w": "ginti",
+   "start": 15.94,
+   "end": 16.419
+  },
+  {
+   "w": "teen",
+   "start": 16.439,
+   "end": 16.7
+  },
+  {
+   "w": "guna",
+   "start": 16.72,
+   "end": 16.94
+  },
+  {
+   "w": "se",
+   "start": 16.96,
+   "end": 17.12
+  },
+  {
+   "w": "zyada",
+   "start": 17.14,
+   "end": 17.5
+  },
+  {
+   "w": "ho",
+   "start": 17.52,
+   "end": 17.62
+  },
+  {
+   "w": "sakti",
+   "start": 17.64,
+   "end": 17.92
+  },
+  {
+   "w": "hai.",
+   "start": 17.94,
+   "end": 18.325
+  },
+  {
+   "w": "Ye",
+   "start": 18.345,
+   "end": 18.86
+  },
+  {
+   "w": "aarakshan",
+   "start": 18.88,
+   "end": 19.26
+  },
+  {
+   "w": "pandrah",
+   "start": 19.28,
+   "end": 19.58
+  },
+  {
+   "w": "saal",
+   "start": 19.6,
+   "end": 19.82
+  },
+  {
+   "w": "ke",
+   "start": 19.84,
+   "end": 19.94
+  },
+  {
+   "w": "liye",
+   "start": 19.96,
+   "end": 20.08
+  },
+  {
+   "w": "hai,",
+   "start": 20.1,
+   "end": 20.48
+  },
+  {
+   "w": "aur",
+   "start": 20.5,
+   "end": 20.66
+  },
+  {
+   "w": "reserved",
+   "start": 20.68,
+   "end": 21.04
+  },
+  {
+   "w": "seatein",
+   "start": 21.06,
+   "end": 21.34
+  },
+  {
+   "w": "badalti",
+   "start": 21.36,
+   "end": 21.72
+  },
+  {
+   "w": "rahengi.",
+   "start": 21.74,
+   "end": 22.54
+  },
+  {
+   "w": "Kaun",
+   "start": 22.73,
+   "end": 22.875
+  },
+  {
+   "w": "si",
+   "start": 22.895,
+   "end": 23.04
+  },
+  {
+   "w": "seat",
+   "start": 23.06,
+   "end": 23.3
+  },
+  {
+   "w": "kab",
+   "start": 23.32,
+   "end": 23.52
+  },
+  {
+   "w": "mahila",
+   "start": 23.54,
+   "end": 23.88
+  },
+  {
+   "w": "ke",
+   "start": 23.9,
+   "end": 24.06
+  },
+  {
+   "w": "liye,",
+   "start": 24.08,
+   "end": 24.4
+  },
+  {
+   "w": "ye",
+   "start": 24.42,
+   "end": 24.6
+  },
+  {
+   "w": "Delimitation",
+   "start": 24.62,
+   "end": 25.42
+  },
+  {
+   "w": "Commission",
+   "start": 25.44,
+   "end": 25.64
+  },
+  {
+   "w": "tay",
+   "start": 25.66,
+   "end": 25.8
+  },
+  {
+   "w": "karega.",
+   "start": 25.82,
+   "end": 26.62
+  },
+  {
+   "w": "Ab",
+   "start": 26.8,
+   "end": 27.206
+  },
+  {
+   "w": "ek",
+   "start": 27.226,
+   "end": 27.38
+  },
+  {
+   "w": "practical",
+   "start": 27.4,
+   "end": 27.78
+  },
+  {
+   "w": "sawaal.",
+   "start": 27.8,
+   "end": 28.16
+  },
+  {
+   "w": "816",
+   "start": 28.18,
+   "end": 28.98
+  },
+  {
+   "w": "MP",
+   "start": 29.32,
+   "end": 29.9
+  },
+  {
+   "w": "baithenge",
+   "start": 29.92,
+   "end": 30.48
+  },
+  {
+   "w": "kahan?",
+   "start": 30.5,
+   "end": 31.3
+  },
+  {
+   "w": "Naye",
+   "start": 31.442,
+   "end": 31.74
+  },
+  {
+   "w": "Parliament",
+   "start": 31.76,
+   "end": 32.24
+  },
+  {
+   "w": "ke",
+   "start": 32.26,
+   "end": 32.34
+  },
+  {
+   "w": "Lok",
+   "start": 32.36,
+   "end": 32.54
+  },
+  {
+   "w": "Sabha",
+   "start": 32.56,
+   "end": 32.8
+  },
+  {
+   "w": "hall",
+   "start": 32.82,
+   "end": 33.08
+  },
+  {
+   "w": "mein",
+   "start": 33.1,
+   "end": 33.315
+  },
+  {
+   "w": "888",
+   "start": 33.335,
+   "end": 34.02
+  },
+  {
+   "w": "seatein",
+   "start": 34.04,
+   "end": 34.32
+  },
+  {
+   "w": "hain.",
+   "start": 34.34,
+   "end": 35.04
+  },
+  {
+   "w": "Toh",
+   "start": 35.06,
+   "end": 35.26
+  },
+  {
+   "w": "jagah",
+   "start": 35.28,
+   "end": 35.76
+  },
+  {
+   "w": "hai.",
+   "start": 35.78,
+   "end": 36.38
+  },
+  {
+   "w": "Aur",
+   "start": 36.4,
+   "end": 36.592
+  },
+  {
+   "w": "ek",
+   "start": 36.612,
+   "end": 36.804
+  },
+  {
+   "w": "kam",
+   "start": 36.824,
+   "end": 36.98
+  },
+  {
+   "w": "baat",
+   "start": 37.0,
+   "end": 37.1
+  },
+  {
+   "w": "hone",
+   "start": 37.12,
+   "end": 37.22
+  },
+  {
+   "w": "wala",
+   "start": 37.24,
+   "end": 37.7
+  },
+  {
+   "w": "asar.",
+   "start": 37.72,
+   "end": 38.5
+  },
+  {
+   "w": "Rajya",
+   "start": 38.52,
+   "end": 38.82
+  },
+  {
+   "w": "Sabha",
+   "start": 38.84,
+   "end": 39.06
+  },
+  {
+   "w": "ki",
+   "start": 39.08,
+   "end": 39.18
+  },
+  {
+   "w": "seatein",
+   "start": 39.2,
+   "end": 39.46
+  },
+  {
+   "w": "nahi",
+   "start": 39.48,
+   "end": 39.66
+  },
+  {
+   "w": "badh",
+   "start": 39.68,
+   "end": 40.063
+  },
+  {
+   "w": "rahi,",
+   "start": 40.083,
+   "end": 40.466
+  },
+  {
+   "w": "wo",
+   "start": 40.486,
+   "end": 40.58
+  },
+  {
+   "w": "245",
+   "start": 40.6,
+   "end": 41.26
+  },
+  {
+   "w": "hi",
+   "start": 41.28,
+   "end": 41.36
+  },
+  {
+   "w": "rahengi.",
+   "start": 41.38,
+   "end": 42.18
+  },
+  {
+   "w": "Joint",
+   "start": 42.42,
+   "end": 42.7
+  },
+  {
+   "w": "sitting",
+   "start": 42.72,
+   "end": 42.98
+  },
+  {
+   "w": "mein",
+   "start": 43.0,
+   "end": 43.26
+  },
+  {
+   "w": "aaj",
+   "start": 43.28,
+   "end": 43.48
+  },
+  {
+   "w": "Lok",
+   "start": 43.5,
+   "end": 43.7
+  },
+  {
+   "w": "Sabha",
+   "start": 43.72,
+   "end": 43.82
+  },
+  {
+   "w": "ka",
+   "start": 43.84,
+   "end": 43.94
+  },
+  {
+   "w": "wazan",
+   "start": 43.96,
+   "end": 44.32
+  },
+  {
+   "w": "lagbhag",
+   "start": 44.34,
+   "end": 44.74
+  },
+  {
+   "w": "69%",
+   "start": 44.76,
+   "end": 45.56
+  },
+  {
+   "w": "hai.",
+   "start": 45.6,
+   "end": 45.804
+  },
+  {
+   "w": "Naye",
+   "start": 45.824,
+   "end": 46.62
+  },
+  {
+   "w": "mein",
+   "start": 46.64,
+   "end": 46.9
+  },
+  {
+   "w": "lagbhag",
+   "start": 46.92,
+   "end": 47.24
+  },
+  {
+   "w": "77%",
+   "start": 47.26,
+   "end": 47.94
+  },
+  {
+   "w": ".",
+   "start": 47.96,
+   "end": 48.16
+  },
+  {
+   "w": "Matlab",
+   "start": 48.18,
+   "end": 48.92
+  },
+  {
+   "w": "Lok",
+   "start": 48.94,
+   "end": 49.08
+  },
+  {
+   "w": "Sabha",
+   "start": 49.1,
+   "end": 49.38
+  },
+  {
+   "w": "aur",
+   "start": 49.4,
+   "end": 49.62
+  },
+  {
+   "w": "taakatwar.",
+   "start": 49.64,
+   "end": 50.028
+  },
+  {
+   "w": "Aur",
+   "start": 50.048,
+   "end": 50.435
+  },
+  {
+   "w": "vidhan",
+   "start": 50.455,
+   "end": 50.843
+  },
+  {
+   "w": "sabha",
+   "start": 50.863,
+   "end": 51.251
+  },
+  {
+   "w": "bhi",
+   "start": 51.271,
+   "end": 51.659
+  },
+  {
+   "w": "dedh",
+   "start": 51.679,
+   "end": 52.066
+  },
+  {
+   "w": "guna.",
+   "start": 52.086,
+   "end": 52.474
+  },
+  {
+   "w": "Uttar",
+   "start": 52.494,
+   "end": 52.76
+  },
+  {
+   "w": "Pradesh",
+   "start": 52.78,
+   "end": 53.04
+  },
+  {
+   "w": "vidhan",
+   "start": 53.06,
+   "end": 53.34
+  },
+  {
+   "w": "sabha",
+   "start": 53.36,
+   "end": 53.62
+  },
+  {
+   "w": "403",
+   "start": 53.64,
+   "end": 54.44
+  },
+  {
+   "w": "se",
+   "start": 54.5,
+   "end": 54.62
+  },
+  {
+   "w": "lagbhag",
+   "start": 54.64,
+   "end": 54.887
+  },
+  {
+   "w": "605",
+   "start": 54.907,
+   "end": 55.707
+  },
+  {
+   "w": "seats.",
+   "start": 55.98,
+   "end": 56.79
+  }
+ ],
+ "cues": {
+  "c5": 0.0,
+  "women": 3.743,
+  "today": 12.047,
+  "rotate": 18.345,
+  "chairs": 26.8,
+  "joint": 36.4,
+  "weight": 42.42,
+  "assembly": 50.048
+ },
+ "numbers": [
+  {
+   "show": "816",
+   "spoken": "aath sau solah",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "272",
+   "spoken": "do sau bahattar",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "74",
+   "spoken": "chauhattar",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "816",
+   "spoken": "aath sau solah",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "888",
+   "spoken": "aath sau atthaasi",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "245",
+   "spoken": "do sau paintaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "69%",
+   "spoken": "unhattar pratishat",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "77%",
+   "spoken": "sattattar pratishat",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "403",
+   "spoken": "chaar sau teen",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "605",
+   "spoken": "chhe sau paanch",
+   "heard": 0.67,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "चब्ट",
+  "पाच,",
+  "महिला",
+  "अरक्षन",
+  "और",
+  "बड़ा",
+  "पालेमेंद",
+  "ये",
+  "पुरा",
+  "पाके",
+  "जसल",
+  "में",
+  "महिला",
+  "अरक्षन",
+  "के",
+  "लिए",
+  "है",
+  "हर",
+  "तीसरी",
+  "सीट",
+  "महिलां",
+  "के",
+  "लिए",
+  "अज",
+  "लोग",
+  "सबा",
+  "में",
+  "लगबक",
+  "चुछतर",
+  "महिला",
+  "मपी",
+  "है।",
+  "महिला",
+  "एंपीस",
+  "की",
+  "गिन्ती",
+  "तीन",
+  "गुना",
+  "से",
+  "ज्यादा",
+  "हो",
+  "सकती",
+  "है",
+  "ये",
+  "आरक्षन",
+  "पन्रा",
+  "साल",
+  "के",
+  "लिए",
+  "है,",
+  "और",
+  "रिजर्ट",
+  "सीटे",
+  "बडलती",
+  "रहेंगी",
+  "कुंसी",
+  "सीट",
+  "कब",
+  "महीला",
+  "के",
+  "लिए",
+  "ये",
+  "दीलिमितेशन",
+  "का",
+  "मेशन",
+  "ताए",
+  "करेगा.",
+  "अब",
+  "एक",
+  "प्रक्टिकल",
+  "सवाल.",
+  "8.",
+  "816",
+  "MP",
+  "बेटेंगे",
+  "कहा?",
+  "नहीं",
+  "पालरेमिन्त",
+  "के",
+  "लोग",
+  "सबा",
+  "होल",
+  "में,",
+  "888",
+  "seats",
+  "है.",
+  "तो",
+  "जगा",
+  "है.",
+  "और",
+  "यह",
+  "कम",
+  "बात",
+  "होनेंवाला",
+  "सर,",
+  "राजे",
+  "सभा",
+  "की",
+  "सीटे",
+  "नहीं",
+  "बदेञें,",
+  "वो",
+  "तो",
+  "तो",
+  "थो",
+  "सी",
+  "रहेंगे.",
+  "जोईईईईईईईईईई...",
+  "सिटिंग",
+  "में",
+  "आज",
+  "लोक",
+  "सबा",
+  "कवजन",
+  "लक्बग",
+  "उनद्तर",
+  "प्रतिषध",
+  "है",
+  "नै",
+  "में",
+  "लक्बग",
+  "सबत्र",
+  "प्रतिषध",
+  "मतलब",
+  "लोक",
+  "सबा",
+  "और",
+  "ताकत्वाई",
+  "उतर",
+  "प्रदेश",
+  "विदान",
+  "सबा",
+  "चार्सो",
+  "तीन",
+  "से",
+  "लक्बग",
+  "चायसो",
+  "पाच",
+  "सीटे"
+ ]
+}
