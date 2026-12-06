@@ -4,7 +4,7 @@ Pick (evidence table in picks.md): Vrinda Dinesh (lane c, Sooryavanshi 204 shape
 Skipped (reasons in picks.md): Man Utd vs Coventry, Barcelona vs Celta, Nepal vs Uganda, karjmafi (offered as 2nd, not chosen), domestic cricket, petrol, tiger/zoo, NASA aurora video, celebs, exams, tech.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only).
 
-## 1. Vrinda Dinesh kaun hai?, 6 Dec 21:30 IST (lane c: India cricket result, Sooryavanshi shape)
+## 1. Vrinda Dinesh kaun hai?, 6 Dec 22:30 IST (amaRcnkPqBA) (lane c: India cricket result, Sooryavanshi shape)
 File: 20261206-vrinda-dinesh
 Title: Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts
 Description:
