@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified claim: Dinesh hit five sixes in one over – no source provided.",
+    "Unverified claim: 31 runs scored in a single over against England A – no source provided.",
+    "Unverified claim: 27 runs off 11 balls with eleven sixes – no source provided.",
+    "Unverified claim: In the WPL auction no buyer initially, then RCB bought for 10 lakh – no source provided.",
+    "Unverified claim: Series A won 3‑0 – no source provided.",
+    "Unverified claim: Vrinda scored fifty in each of the three matches – no source provided."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "lagaataar (spelling should be lagataar)",
+    "tiraasi (unnatural word choice)"
+   ],
+   "one_line_verdict": "Script contains several unverified numeric claims lacking sources and a couple of Hinglish awkwardness, but no format mismatches; add citations and smooth the language."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

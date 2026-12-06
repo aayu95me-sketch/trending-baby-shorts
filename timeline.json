@@ -1,0 +1,515 @@
+{
+ "total": 27.65,
+ "voice": "20261206-vrinda-dinesh/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Vrinda Dinesh kaun hai? Isne ek over mein lagaataar paanch chhakke maare.",
+   "end": 4.125
+  },
+  {
+   "start": 4.515,
+   "text": "Pune mein England A ke khilaaf, ek over se ikattees run.",
+   "end": 7.22
+  },
+  {
+   "start": 7.22,
+   "text": "Phir sattaais gend mein tiraasi run, gyaarah chhakke ke saath.",
+   "end": 11.428
+  },
+  {
+   "start": 11.71,
+   "text": "Twist ye hai: WPL auction mein pehle koi khareedaar nahi mila. Aakhir mein RCB ne sirf das lakh mein liya.",
+   "end": 17.839
+  },
+  {
+   "start": 18.236,
+   "text": "India A ne series teen zero jeeti, aur Vrinda ne teenon match mein fifty maari.",
+   "end": 22.46
+  },
+  {
+   "start": 22.86,
+   "text": "Das lakh ki steal, ya bas ek din ka toofan? Comment karo.",
+   "end": 26.186
+  }
+ ],
+ "words": [
+  {
+   "w": "Vrinda",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "w": "Dinesh",
+   "start": 0.46,
+   "end": 0.72
+  },
+  {
+   "w": "kaun",
+   "start": 0.74,
+   "end": 1.06
+  },
+  {
+   "w": "hai?",
+   "start": 1.08,
+   "end": 1.617
+  },
+  {
+   "w": "Isne",
+   "start": 1.637,
+   "end": 1.769
+  },
+  {
+   "w": "ek",
+   "start": 1.789,
+   "end": 1.92
+  },
+  {
+   "w": "over",
+   "start": 1.94,
+   "end": 2.4
+  },
+  {
+   "w": "mein",
+   "start": 2.42,
+   "end": 2.6
+  },
+  {
+   "w": "lagaataar",
+   "start": 2.62,
+   "end": 2.993
+  },
+  {
+   "w": "paanch",
+   "start": 3.013,
+   "end": 3.387
+  },
+  {
+   "w": "chhakke",
+   "start": 3.407,
+   "end": 3.78
+  },
+  {
+   "w": "maare.",
+   "start": 3.8,
+   "end": 4.495
+  },
+  {
+   "w": "Pune",
+   "start": 4.515,
+   "end": 4.76
+  },
+  {
+   "w": "mein",
+   "start": 4.78,
+   "end": 5.02
+  },
+  {
+   "w": "England",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "w": "A",
+   "start": 5.24,
+   "end": 5.42
+  },
+  {
+   "w": "ke",
+   "start": 5.44,
+   "end": 5.62
+  },
+  {
+   "w": "khilaaf,",
+   "start": 5.64,
+   "end": 5.74
+  },
+  {
+   "w": "ek",
+   "start": 5.76,
+   "end": 6.398
+  },
+  {
+   "w": "over",
+   "start": 6.418,
+   "end": 6.92
+  },
+  {
+   "w": "se",
+   "start": 6.94,
+   "end": 7.14
+  },
+  {
+   "w": "ikattees",
+   "start": 7.16,
+   "end": 7.17
+  },
+  {
+   "w": "run.",
+   "start": 7.19,
+   "end": 7.2
+  },
+  {
+   "w": "Phir",
+   "start": 7.22,
+   "end": 7.23
+  },
+  {
+   "w": "sattaais",
+   "start": 7.25,
+   "end": 7.26
+  },
+  {
+   "w": "gend",
+   "start": 7.28,
+   "end": 7.29
+  },
+  {
+   "w": "mein",
+   "start": 7.31,
+   "end": 7.32
+  },
+  {
+   "w": "tiraasi",
+   "start": 7.34,
+   "end": 7.7
+  },
+  {
+   "w": "run,",
+   "start": 7.72,
+   "end": 8.498
+  },
+  {
+   "w": "gyaarah",
+   "start": 8.518,
+   "end": 9.296
+  },
+  {
+   "w": "chhakke",
+   "start": 9.316,
+   "end": 10.094
+  },
+  {
+   "w": "ke",
+   "start": 10.114,
+   "end": 10.892
+  },
+  {
+   "w": "saath.",
+   "start": 10.912,
+   "end": 11.69
+  },
+  {
+   "w": "Twist",
+   "start": 11.71,
+   "end": 12.04
+  },
+  {
+   "w": "ye",
+   "start": 12.06,
+   "end": 12.3
+  },
+  {
+   "w": "hai:",
+   "start": 12.32,
+   "end": 12.857
+  },
+  {
+   "w": "WPL",
+   "start": 12.877,
+   "end": 13.42
+  },
+  {
+   "w": "auction",
+   "start": 13.44,
+   "end": 13.72
+  },
+  {
+   "w": "mein",
+   "start": 13.74,
+   "end": 13.98
+  },
+  {
+   "w": "pehle",
+   "start": 14.0,
+   "end": 14.24
+  },
+  {
+   "w": "koi",
+   "start": 14.26,
+   "end": 14.48
+  },
+  {
+   "w": "khareedaar",
+   "start": 14.5,
+   "end": 14.96
+  },
+  {
+   "w": "nahi",
+   "start": 14.98,
+   "end": 15.08
+  },
+  {
+   "w": "mila.",
+   "start": 15.1,
+   "end": 15.68
+  },
+  {
+   "w": "Aakhir",
+   "start": 15.7,
+   "end": 16.0
+  },
+  {
+   "w": "mein",
+   "start": 16.02,
+   "end": 16.22
+  },
+  {
+   "w": "RCB",
+   "start": 16.24,
+   "end": 16.44
+  },
+  {
+   "w": "ne",
+   "start": 16.46,
+   "end": 16.68
+  },
+  {
+   "w": "sirf",
+   "start": 16.7,
+   "end": 16.9
+  },
+  {
+   "w": "das",
+   "start": 16.92,
+   "end": 17.18
+  },
+  {
+   "w": "lakh",
+   "start": 17.2,
+   "end": 17.46
+  },
+  {
+   "w": "mein",
+   "start": 17.48,
+   "end": 17.62
+  },
+  {
+   "w": "liya.",
+   "start": 17.64,
+   "end": 18.216
+  },
+  {
+   "w": "India",
+   "start": 18.236,
+   "end": 18.58
+  },
+  {
+   "w": "A",
+   "start": 18.6,
+   "end": 18.82
+  },
+  {
+   "w": "ne",
+   "start": 18.84,
+   "end": 19.06
+  },
+  {
+   "w": "series",
+   "start": 19.08,
+   "end": 19.34
+  },
+  {
+   "w": "teen",
+   "start": 19.36,
+   "end": 19.62
+  },
+  {
+   "w": "zero",
+   "start": 19.64,
+   "end": 19.86
+  },
+  {
+   "w": "jeeti,",
+   "start": 19.88,
+   "end": 20.361
+  },
+  {
+   "w": "aur",
+   "start": 20.381,
+   "end": 20.56
+  },
+  {
+   "w": "Vrinda",
+   "start": 20.58,
+   "end": 20.882
+  },
+  {
+   "w": "ne",
+   "start": 20.902,
+   "end": 21.205
+  },
+  {
+   "w": "teenon",
+   "start": 21.225,
+   "end": 21.52
+  },
+  {
+   "w": "match",
+   "start": 21.54,
+   "end": 21.76
+  },
+  {
+   "w": "mein",
+   "start": 21.78,
+   "end": 21.91
+  },
+  {
+   "w": "fifty",
+   "start": 21.93,
+   "end": 22.06
+  },
+  {
+   "w": "maari.",
+   "start": 22.08,
+   "end": 22.84
+  },
+  {
+   "w": "Das",
+   "start": 22.86,
+   "end": 23.06
+  },
+  {
+   "w": "lakh",
+   "start": 23.08,
+   "end": 23.25
+  },
+  {
+   "w": "ki",
+   "start": 23.27,
+   "end": 23.44
+  },
+  {
+   "w": "steal,",
+   "start": 23.46,
+   "end": 23.8
+  },
+  {
+   "w": "ya",
+   "start": 23.82,
+   "end": 24.3
+  },
+  {
+   "w": "bas",
+   "start": 24.32,
+   "end": 24.46
+  },
+  {
+   "w": "ek",
+   "start": 24.48,
+   "end": 24.68
+  },
+  {
+   "w": "din",
+   "start": 24.7,
+   "end": 24.8
+  },
+  {
+   "w": "ka",
+   "start": 24.82,
+   "end": 24.94
+  },
+  {
+   "w": "toofan?",
+   "start": 24.96,
+   "end": 25.45
+  },
+  {
+   "w": "Comment",
+   "start": 25.47,
+   "end": 25.92
+  },
+  {
+   "w": "karo.",
+   "start": 25.94,
+   "end": 26.65
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "over": 4.515,
+  "score": 7.22,
+  "auction": 11.71,
+  "series": 18.236,
+  "cta": 22.86
+ },
+ "numbers": [],
+ "heard": [
+  "व्रिन्दा",
+  "दिनेश",
+  "कोन",
+  "है,",
+  "इसने",
+  "एकोवर",
+  "में",
+  "लगातार",
+  "पाहचचचके",
+  "मारे.",
+  "पूना",
+  "में",
+  "इंगलन्द",
+  "एक",
+  "एक",
+  "एक",
+  "एकोवर",
+  "से",
+  "एक",
+  "दिनेश",
+  "रन.",
+  "तुविस्ट",
+  "ये",
+  "है,",
+  "WPL",
+  "auction",
+  "में",
+  "पहले",
+  "कोई",
+  "ख़िदार",
+  "नहीं।",
+  "मिला,",
+  "आखर",
+  "मे",
+  "अर्सी",
+  "बीने",
+  "स्व",
+  "दस",
+  "लाक",
+  "में",
+  "लिया.",
+  "इंटिया",
+  "आईने",
+  "CD",
+  "स्तीन",
+  "जी",
+  "जी",
+  "ती.",
+  "और",
+  "व्रिंदाने",
+  "तीनो",
+  "मैच",
+  "में",
+  "फिल्ग.",
+  "मरी,",
+  "दस",
+  "लाकी",
+  "स्टील",
+  "या",
+  "बस",
+  "एक",
+  "दिन",
+  "का",
+  "तुफान",
+  "कोमिन",
+  "करो."
+ ]
+}
