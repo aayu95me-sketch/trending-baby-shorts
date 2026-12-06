@@ -1,0 +1,17 @@
+Lok Sabha 1 Dec 2026: 363 yes, 166 no (530 recorded, 1 abstain); two-thirds of 529 voting = 353; Rajya Sabha 3 Dec: 177-65; LS 543 -> about 816 (+50% per state), max 850 (815 states + 35 UTs); women 1/3 for 15 years, rotating; share frozen till first census after 2051; boundaries redrawn on 2011 census:
+  StudyIQ, Dec 2026 https://www.studyiq.com/articles/delimitation-bill-2026-passed-in-rajya-sabha/
+  LiveLaw, 1 Dec 2026 https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828
+PRS Legislative Research bill page: intro 30 Nov, LS 1 Dec, RS 3 Dec; seats rise 50%, odd allocations rounded up = 824; population counterfactual (2027 projected population): UP 120 vs 137, Bihar 60 vs 75, TN 59 vs 43, Kerala 30 vs 21; Commission chaired by a current/former SC judge; Rajya Sabha unchanged (245):
+  https://prsindia.org/billtrack/the-delimitation-second-bill-2026
+State-wise seats today (Delimitation Order 2008) and Government projection 816 (Law Minister, 28 Nov 2026; no state-wise table in the bills; MP 43.5->43, Odisha 31.5->31, Chhattisgarh 16.5->16, J&K 7.5->7 rounded down); people per MP (Census 2011): Rajasthan 27.4 -> 18.0 lakh, Kerala 16.7 -> 11.1 lakh:
+  https://delimitation.in/state-wise-seats/
+April 2026 131st Amendment defeated: 298 yes vs 352 needed:
+  Drishti IAS, 18 Apr 2026 https://www.drishtiias.com/daily-updates/daily-news-analysis/defeat-of-the-constitution-131st-amendment-bill-2026/print_manually
+DMK backed the revised bill because of the seat-share freeze; demanded a flat 50% rise written into the bill:
+  The Federal https://thefederal.com/category/states/south/tamil-nadu/dmk-support-for-delimitation-bill-around-a-single-point-seat-freeze-252839
+Ratification: half of 28 states needed; none ratified as of 5 Dec; sessions Bihar/Assam/AP/MP from 7 Dec, Rajasthan 9 Dec, Gujarat/Odisha 10 Dec, UP likely from 11 Dec; NDA governs 20 of 28 states:
+  ETV Bharat, 5 Dec 2026 https://www.etvbharat.com/en/bharat/bihar-to-become-first-state-to-ratify-delimitation-linked-women-reservation-bill-says-cm-samrat-choudhary-enn26120502519
+  Raisina Post, 4 Dec 2026 https://raisinapost.substack.com/p/parliament-clears-delimitation-and
+Background (well established): seat counts fixed in 1976 (42nd Amendment) on the 1971 census (population ~54.8 crore); 2011 census 121.1 crore; 74 women elected to Lok Sabha in 2024; new Lok Sabha chamber seats 888; Delimitation Commission 2002, final order 2008.
+Own maths: shares UP 80/543 = 14.73%, 120/816 = 14.71%; TN 39/543 = 7.18%, 59/816 = 7.23%; 121.1 crore / 543 = 22.3 lakh, / 816 = 14.8 lakh; 16.7/27.4 = 0.61 (Rajasthan vote ~39% lighter); joint sitting 543/(543+245) = 68.9%, 816/(816+245) = 76.9%; 816/3 = 272; 272/74 = 3.7x; UP assembly 403 x 1.5 = 604.5; RS 2/3 of 242 = 161.3 -> 162.
+Not said: exact 2029 date (not confirmed), state-wise final numbers (Commission decides), SC/ST seats, Council of Ministers cap, party-by-party votes.
