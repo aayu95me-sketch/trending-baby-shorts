@@ -1,0 +1,33 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [
+    "Line 1: shown 'Hazaar' but spoken text does not mention the amount 1000.",
+    "Line 4: shown 'Toh' but spoken starts with 'why', not matching the shown word.",
+    "Line 5: shown 'Twist' but spoken begins with 'plastic', not matching the shown word.",
+    "Line 6: shown 'Paanch' but spoken starts with 'cta', not matching the shown word."
+   ],
+   "compliance_flags": [
+    "Claim: RBI sent \"chaar sau saath crore\" (400.7 crore) new ten‑rupee notes last year – no source provided.",
+    "Claim: Bank staff say branch supply is low during wedding season – no source provided.",
+    "Claim: RBI will introduce plastic ten‑ and twenty‑rupee notes by next April if trial passes – no source provided."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "\"gaddi\" used for money amount (\"rupaye ki gaddi\") sounds odd.",
+    "\"das ki gaddi\" is unnatural phrasing.",
+    "\"chaar sau saath crore\" is a confusing way to express a number.",
+    "\"plastic ke das aur bees ke note\" mixes English and Hindi awkwardly.",
+    "\"cta\" is a placeholder and not understandable to the audience."
+   ],
+   "one_line_verdict": "The script has multiple shown/spoken mismatches, unverified numeric claims, and several Hinglish phrasing issues that need fixing before use."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

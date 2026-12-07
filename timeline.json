@@ -1,0 +1,631 @@
+{
+ "total": 28.389,
+ "voice": "20261207-note-gaddi/voice.wav",
+ "lines": [
+  {
+   "start": 0.241,
+   "text": "Hazaar rupaye ki gaddi, pandrah sau mein bik rahi hai. Bank mein das ke note khatam?",
+   "end": 3.523
+  },
+  {
+   "start": 4.104,
+   "text": "Noida aur Dilli ke bazaar mein, das ki gaddi pe paanch sau rupaye upar.",
+   "end": 7.142
+  },
+  {
+   "start": 7.484,
+   "text": "Lekin RBI ne pichhle saal chaar sau saath crore naye das ke note bheje. Pehle se dhai guna zyada.",
+   "end": 12.611
+  },
+  {
+   "start": 12.99,
+   "text": "Toh gaddi gayi kahan? Shaadi ka season hai, aur bank staff kehte hain branch tak supply hi kam aati hai.",
+   "end": 17.334
+  },
+  {
+   "start": 17.74,
+   "text": "Twist ye hai: RBI plastic ke das aur bees ke note la raha hai. Target agla April, agar trial pass hua.",
+   "end": 23.547
+  },
+  {
+   "start": 23.807,
+   "text": "Paanch sau extra doge, ya bank mein lad ke loge? Comment karo.",
+   "end": 26.912
+  }
+ ],
+ "words": [
+  {
+   "w": "Hazaar",
+   "start": 0.241,
+   "end": 0.463
+  },
+  {
+   "w": "rupaye",
+   "start": 0.483,
+   "end": 0.704
+  },
+  {
+   "w": "ki",
+   "start": 0.724,
+   "end": 0.946
+  },
+  {
+   "w": "gaddi,",
+   "start": 0.966,
+   "end": 1.187
+  },
+  {
+   "w": "pandrah",
+   "start": 1.207,
+   "end": 1.429
+  },
+  {
+   "w": "sau",
+   "start": 1.449,
+   "end": 1.67
+  },
+  {
+   "w": "mein",
+   "start": 1.69,
+   "end": 1.911
+  },
+  {
+   "w": "bik",
+   "start": 1.931,
+   "end": 2.153
+  },
+  {
+   "w": "rahi",
+   "start": 2.173,
+   "end": 2.394
+  },
+  {
+   "w": "hai.",
+   "start": 2.414,
+   "end": 2.636
+  },
+  {
+   "w": "Bank",
+   "start": 2.656,
+   "end": 2.877
+  },
+  {
+   "w": "mein",
+   "start": 2.897,
+   "end": 3.119
+  },
+  {
+   "w": "das",
+   "start": 3.139,
+   "end": 3.36
+  },
+  {
+   "w": "ke",
+   "start": 3.38,
+   "end": 3.601
+  },
+  {
+   "w": "note",
+   "start": 3.621,
+   "end": 3.843
+  },
+  {
+   "w": "khatam?",
+   "start": 3.863,
+   "end": 4.084
+  },
+  {
+   "w": "Noida",
+   "start": 4.104,
+   "end": 4.326
+  },
+  {
+   "w": "aur",
+   "start": 4.346,
+   "end": 4.567
+  },
+  {
+   "w": "Dilli",
+   "start": 4.587,
+   "end": 4.809
+  },
+  {
+   "w": "ke",
+   "start": 4.829,
+   "end": 5.05
+  },
+  {
+   "w": "bazaar",
+   "start": 5.07,
+   "end": 5.291
+  },
+  {
+   "w": "mein,",
+   "start": 5.311,
+   "end": 5.533
+  },
+  {
+   "w": "das",
+   "start": 5.553,
+   "end": 5.774
+  },
+  {
+   "w": "ki",
+   "start": 5.794,
+   "end": 6.016
+  },
+  {
+   "w": "gaddi",
+   "start": 6.036,
+   "end": 6.257
+  },
+  {
+   "w": "pe",
+   "start": 6.277,
+   "end": 6.499
+  },
+  {
+   "w": "paanch",
+   "start": 6.519,
+   "end": 6.74
+  },
+  {
+   "w": "sau",
+   "start": 6.76,
+   "end": 6.981
+  },
+  {
+   "w": "rupaye",
+   "start": 7.001,
+   "end": 7.223
+  },
+  {
+   "w": "upar.",
+   "start": 7.243,
+   "end": 7.464
+  },
+  {
+   "w": "Lekin",
+   "start": 7.484,
+   "end": 7.82
+  },
+  {
+   "w": "RBI",
+   "start": 7.84,
+   "end": 8.12
+  },
+  {
+   "w": "ne",
+   "start": 8.14,
+   "end": 8.36
+  },
+  {
+   "w": "pichhle",
+   "start": 8.38,
+   "end": 8.64
+  },
+  {
+   "w": "saal",
+   "start": 8.66,
+   "end": 8.92
+  },
+  {
+   "w": "chaar",
+   "start": 8.94,
+   "end": 9.2
+  },
+  {
+   "w": "sau",
+   "start": 9.22,
+   "end": 9.48
+  },
+  {
+   "w": "saath",
+   "start": 9.5,
+   "end": 9.76
+  },
+  {
+   "w": "crore",
+   "start": 9.78,
+   "end": 10.06
+  },
+  {
+   "w": "naye",
+   "start": 10.08,
+   "end": 10.24
+  },
+  {
+   "w": "das",
+   "start": 10.26,
+   "end": 10.42
+  },
+  {
+   "w": "ke",
+   "start": 10.44,
+   "end": 10.5
+  },
+  {
+   "w": "note",
+   "start": 10.52,
+   "end": 10.64
+  },
+  {
+   "w": "bheje.",
+   "start": 10.66,
+   "end": 11.104
+  },
+  {
+   "w": "Pehle",
+   "start": 11.124,
+   "end": 11.68
+  },
+  {
+   "w": "se",
+   "start": 11.7,
+   "end": 11.853
+  },
+  {
+   "w": "dhai",
+   "start": 11.873,
+   "end": 12.027
+  },
+  {
+   "w": "guna",
+   "start": 12.047,
+   "end": 12.2
+  },
+  {
+   "w": "zyada.",
+   "start": 12.22,
+   "end": 12.97
+  },
+  {
+   "w": "Toh",
+   "start": 12.99,
+   "end": 13.04
+  },
+  {
+   "w": "gaddi",
+   "start": 13.06,
+   "end": 13.36
+  },
+  {
+   "w": "gayi",
+   "start": 13.38,
+   "end": 13.54
+  },
+  {
+   "w": "kahan?",
+   "start": 13.56,
+   "end": 14.244
+  },
+  {
+   "w": "Shaadi",
+   "start": 14.264,
+   "end": 14.62
+  },
+  {
+   "w": "ka",
+   "start": 14.64,
+   "end": 14.7
+  },
+  {
+   "w": "season",
+   "start": 14.72,
+   "end": 15.0
+  },
+  {
+   "w": "hai,",
+   "start": 15.02,
+   "end": 15.1
+  },
+  {
+   "w": "aur",
+   "start": 15.12,
+   "end": 15.26
+  },
+  {
+   "w": "bank",
+   "start": 15.28,
+   "end": 15.52
+  },
+  {
+   "w": "staff",
+   "start": 15.54,
+   "end": 15.72
+  },
+  {
+   "w": "kehte",
+   "start": 15.74,
+   "end": 15.96
+  },
+  {
+   "w": "hain",
+   "start": 15.98,
+   "end": 16.08
+  },
+  {
+   "w": "branch",
+   "start": 16.1,
+   "end": 16.32
+  },
+  {
+   "w": "tak",
+   "start": 16.34,
+   "end": 16.44
+  },
+  {
+   "w": "supply",
+   "start": 16.46,
+   "end": 16.76
+  },
+  {
+   "w": "hi",
+   "start": 16.78,
+   "end": 16.86
+  },
+  {
+   "w": "kam",
+   "start": 16.88,
+   "end": 17.02
+  },
+  {
+   "w": "aati",
+   "start": 17.04,
+   "end": 17.24
+  },
+  {
+   "w": "hai.",
+   "start": 17.26,
+   "end": 17.72
+  },
+  {
+   "w": "Twist",
+   "start": 17.74,
+   "end": 18.06
+  },
+  {
+   "w": "ye",
+   "start": 18.08,
+   "end": 18.18
+  },
+  {
+   "w": "hai:",
+   "start": 18.2,
+   "end": 18.809
+  },
+  {
+   "w": "RBI",
+   "start": 18.829,
+   "end": 19.26
+  },
+  {
+   "w": "plastic",
+   "start": 19.28,
+   "end": 19.68
+  },
+  {
+   "w": "ke",
+   "start": 19.7,
+   "end": 19.92
+  },
+  {
+   "w": "das",
+   "start": 19.94,
+   "end": 20.16
+  },
+  {
+   "w": "aur",
+   "start": 20.18,
+   "end": 20.38
+  },
+  {
+   "w": "bees",
+   "start": 20.4,
+   "end": 20.6
+  },
+  {
+   "w": "ke",
+   "start": 20.62,
+   "end": 20.66
+  },
+  {
+   "w": "note",
+   "start": 20.68,
+   "end": 20.82
+  },
+  {
+   "w": "la",
+   "start": 20.84,
+   "end": 21.0
+  },
+  {
+   "w": "raha",
+   "start": 21.02,
+   "end": 21.521
+  },
+  {
+   "w": "hai.",
+   "start": 21.541,
+   "end": 21.521
+  },
+  {
+   "w": "Target",
+   "start": 21.541,
+   "end": 21.9
+  },
+  {
+   "w": "agla",
+   "start": 21.92,
+   "end": 22.14
+  },
+  {
+   "w": "April,",
+   "start": 22.16,
+   "end": 22.662
+  },
+  {
+   "w": "agar",
+   "start": 22.682,
+   "end": 22.94
+  },
+  {
+   "w": "trial",
+   "start": 22.96,
+   "end": 23.2
+  },
+  {
+   "w": "pass",
+   "start": 23.22,
+   "end": 23.4
+  },
+  {
+   "w": "hua.",
+   "start": 23.42,
+   "end": 23.787
+  },
+  {
+   "w": "Paanch",
+   "start": 23.807,
+   "end": 24.173
+  },
+  {
+   "w": "sau",
+   "start": 24.193,
+   "end": 24.56
+  },
+  {
+   "w": "extra",
+   "start": 24.58,
+   "end": 24.88
+  },
+  {
+   "w": "doge,",
+   "start": 24.9,
+   "end": 25.05
+  },
+  {
+   "w": "ya",
+   "start": 25.07,
+   "end": 25.22
+  },
+  {
+   "w": "bank",
+   "start": 25.24,
+   "end": 25.46
+  },
+  {
+   "w": "mein",
+   "start": 25.48,
+   "end": 25.58
+  },
+  {
+   "w": "lad",
+   "start": 25.6,
+   "end": 25.8
+  },
+  {
+   "w": "ke",
+   "start": 25.82,
+   "end": 25.86
+  },
+  {
+   "w": "loge?",
+   "start": 25.88,
+   "end": 26.439
+  },
+  {
+   "w": "Comment",
+   "start": 26.459,
+   "end": 26.76
+  },
+  {
+   "w": "karo.",
+   "start": 26.78,
+   "end": 27.389
+  }
+ ],
+ "cues": {
+  "hook": 0.241,
+  "market": 4.104,
+  "rbi": 7.484,
+  "why": 12.99,
+  "plastic": 17.74,
+  "cta": 23.807
+ },
+ "numbers": [],
+ "heard": [
+  "ॐ",
+  "ॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐॐ�",
+  "लेकिन",
+  "आर्भी।",
+  "ने",
+  "पिछले",
+  "साल",
+  "460",
+  "करोड",
+  "नहीं",
+  "10",
+  "के",
+  "नोट",
+  "भेजे",
+  "पहले",
+  "से",
+  "2",
+  ".5",
+  "जादा",
+  "तो",
+  "गड़ी",
+  "गई",
+  "कहां?",
+  "शादी",
+  "का",
+  "सीजन",
+  "है",
+  "और",
+  "बैंग",
+  "स्टाफ",
+  "कहते",
+  "हैं",
+  "ब्रांच",
+  "तक",
+  "सप्लाई",
+  "ही",
+  "कम",
+  "आती",
+  "हैं",
+  "ट्विस्ट",
+  "यह",
+  "है",
+  "RBI",
+  "प्लास्टिक",
+  "के",
+  "10",
+  "और",
+  "20",
+  "के",
+  "नोट",
+  "ला",
+  "रहा",
+  "है",
+  "टागेट",
+  "अगला",
+  "रहा",
+  "अप्रैल",
+  "अगर",
+  "ट्राइल",
+  "पास",
+  "हुआ",
+  "500",
+  "एक्स्ट्रा",
+  "दोगे",
+  "और",
+  "बैंक",
+  "में",
+  "लड़",
+  "के",
+  "लोगे",
+  "कमेंट",
+  "करो"
+ ]
+}
