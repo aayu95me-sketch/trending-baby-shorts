@@ -3,12 +3,83 @@
  "note": "SOURCES: AAJ TAK, RBI ANNUAL REPORT, OUTLOOK MONEY · 7 DEC",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "₹1,000 KI GADDI ₹1,500 MEIN", "color": "red", "tag": "BANK MEIN ₹10 KE NOTE KHATAM?", "img": "20261207-note-gaddi/real/news-1.jpg", "credit": "PHOTO: RASHTRIYA UJALA", "fit": "blur"},
-  {"at": "market", "tag": "NOIDA · DILLI BAZAAR (AAJ TAK, 7 DEC)", "counter": {"from": 0, "to": 500, "prefix": "₹", "label": "UPAR, ₹10 KI GADDI PE"}, "img": "20261207-note-gaddi/real/news-0.jpg", "credit": "PHOTO: AAJ TAK", "fit": "blur"},
-  {"at": "rbi", "tag": "NAYE ₹10 NOTE, RBI NE BHEJE (CRORE)", "bars": [["FY25", 180], ["FY26", 460]], "barUnit": " CR", "img": "20261207-note-gaddi/real/news-5.jpg", "credit": "PHOTO: GOODRETURNS", "fit": "blur"},
-  {"at": "why", "big": "SHAADI SEASON", "color": "gold", "tag": "BANK STAFF: BRANCH TAK SUPPLY KAM", "img": "20261207-note-gaddi/real/news-1.jpg", "credit": "PHOTO: RASHTRIYA UJALA", "fit": "blur"},
-  {"at": "plastic", "big": "PLASTIC KE ₹10, ₹20", "color": "green", "tag": "TARGET APRIL 2027, AGAR TRIAL PASS · PURANE NOTE BAND NAHI", "img": "20261207-note-gaddi/real/news-4.jpg", "credit": "IMAGE: NAVBHARAT LIVE (CONCEPT)", "fit": "blur"},
-  {"at": "cta", "big": "₹500 EXTRA YA BANK?", "color": "gold", "tag": "COMMENT KARO", "img": "20261207-note-gaddi/real/news-0.jpg", "credit": "PHOTO: AAJ TAK", "fit": "blur"},
-  {"at": "end", "big": "₹1,000 KI GADDI ₹1,500 MEIN", "color": "red", "tag": "BANK MEIN ₹10 KE NOTE KHATAM?", "img": "20261207-note-gaddi/real/news-1.jpg", "credit": "PHOTO: RASHTRIYA UJALA", "fit": "blur"}
+  {
+   "at": 0,
+   "big": "₹1,000 KI GADDI ₹1,500 MEIN",
+   "color": "red",
+   "tag": "BANK MEIN ₹10 KE NOTE KHATAM?",
+   "img": "20261207-note-gaddi/real/news-1.jpg",
+   "credit": "PHOTO: RASHTRIYA UJALA",
+   "fit": "blur"
+  },
+  {
+   "at": "market",
+   "tag": "NOIDA · DILLI BAZAAR (AAJ TAK, 7 DEC)",
+   "counter": {
+    "from": 0,
+    "to": 500,
+    "prefix": "₹",
+    "label": "UPAR, ₹10 KI GADDI PE"
+   },
+   "img": "20261207-note-gaddi/real/news-0.jpg",
+   "credit": "PHOTO: AAJ TAK",
+   "fit": "cover",
+   "focus": "85% 60%"
+  },
+  {
+   "at": "rbi",
+   "tag": "NAYE ₹10 NOTE, RBI NE BHEJE (CRORE)",
+   "bars": [
+    [
+     "FY25",
+     180
+    ],
+    [
+     "FY26",
+     460
+    ]
+   ],
+   "barUnit": " CR",
+   "img": "20261207-note-gaddi/real/news-5.jpg",
+   "credit": "PHOTO: GOODRETURNS",
+   "fit": "blur"
+  },
+  {
+   "at": "why",
+   "big": "SHAADI SEASON",
+   "color": "gold",
+   "tag": "BANK STAFF: BRANCH TAK SUPPLY KAM",
+   "img": "20261207-note-gaddi/real/news-1.jpg",
+   "credit": "PHOTO: RASHTRIYA UJALA",
+   "fit": "blur"
+  },
+  {
+   "at": "plastic",
+   "big": "PLASTIC KE ₹10, ₹20",
+   "color": "green",
+   "tag": "TARGET APRIL 2027, AGAR TRIAL PASS · PURANE NOTE BAND NAHI",
+   "img": "20261207-note-gaddi/real/news-4.jpg",
+   "credit": "IMAGE: NAVBHARAT LIVE (CONCEPT)",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "₹500 EXTRA YA BANK?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261207-note-gaddi/real/news-0.jpg",
+   "credit": "PHOTO: AAJ TAK",
+   "fit": "cover",
+   "focus": "85% 60%"
+  },
+  {
+   "at": "end",
+   "big": "₹1,000 KI GADDI ₹1,500 MEIN",
+   "color": "red",
+   "tag": "BANK MEIN ₹10 KE NOTE KHATAM?",
+   "img": "20261207-note-gaddi/real/news-1.jpg",
+   "credit": "PHOTO: RASHTRIYA UJALA",
+   "fit": "blur"
+  }
  ]
 }
