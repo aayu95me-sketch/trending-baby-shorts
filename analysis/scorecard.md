@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 07 Dec 2026 20:39 IST from the YouTube Data API (public counts). Median latest views: 256. A hit is about 5x the median (playbook rule; re-test).
+Updated 07 Dec 2026 21:26 IST from the YouTube Data API (public counts). Median latest views: 256. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -52,10 +52,11 @@ Updated 07 Dec 2026 20:39 IST from the YouTube Data API (public counts). Median 
 | 2026-11-28 08:00 | [Rohit MI captain 2027](https://youtube.com/shorts/udpIG5BJm3Q) | - | - | - | 176 | 176 | 1 | 0 |  |
 | 2026-11-28 12:00 | [Drishyam 3 OTT](https://youtube.com/shorts/UNXQn4nAUJg) | - | - | - | 282 | 291 | 4 | 0 |  |
 | 2026-11-30 12:00 | [Ramayana 1000 Cr vs Pushpa 2](https://youtube.com/shorts/bpYP1IsT7pk) | - | - | - | 959 | 962 | 19 | 0 |  |
-| 2026-12-02 08:00 | [Delimitation bill passed 363 vs 353](https://youtube.com/shorts/DkzggLBk8Es) | - | - | 1575 | - | 1638 | 20 | 0 | yes |
+| 2026-12-02 08:00 | [Delimitation bill passed 363 vs 353](https://youtube.com/shorts/DkzggLBk8Es) | - | - | 1575 | - | 1638 | 20 | 1 | yes |
 | 2026-12-03 12:30 | [Buffett 160B kisko](https://youtube.com/shorts/4bYj_6en-ck) | - | - | - | 261 | 261 | 3 | 0 |  |
 | 2026-12-03 15:30 | [Punjab 326 record](https://youtube.com/shorts/11Ikj_uNYdk) | - | - | - | 81 | 81 | 1 | 0 |  |
 | 2026-12-04 12:00 | [Bitcoin crash AI ne tod diya](https://youtube.com/shorts/LhzT5wGe3pQ) | - | - | - | 17 | 17 | 1 | 0 |  |
 | 2026-12-06 22:30 | [Vrinda Dinesh 5 sixes kaun hai](https://youtube.com/shorts/amaRcnkPqBA) | - | - | 1651 | - | 1651 | 19 | 0 | yes |
+| 2026-12-08 09:30 | [Rs 1000 ki gaddi Rs 1500 note shortage](https://youtube.com/shorts/eI0l3Lh8080) | - | - | - | - | - | - | - |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.
