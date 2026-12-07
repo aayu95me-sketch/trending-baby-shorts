@@ -1,6 +1,6 @@
 # Dec 7 picks: evidence table (7 Dec 20:34 IST Maharashtra 1d CSV, 21 rows)
 
-Stats: analysis/scorecard.md (54 Shorts, median 256). Recent: Delimitation 1,638 (hit, lane b), Buffett 261, Punjab 326 81, Bitcoin 17, Vrinda Dinesh (posted 6 Dec 22:30, first numbers in the 7 Dec stats run).
+Stats: analysis/scorecard.md (54 Shorts, median 256). Recent: Delimitation 1,638 (hit, lane b), Buffett 261, Punjab 326 81, Bitcoin 17, **Vrinda Dinesh 1,651 at ~22 h (hit, lane c)**; stats run 7 Dec 20:39 IST.
 Read: recent wins are Indian, mass-audience, one-number stories (Delimitation, Sooryavanshi 204, Ramayana 1000 Cr, Gold 11000 sasta). Most of today's CSV is non-India cricket and European football, so only one row fits.
 
 ## Pick (1 Short)
