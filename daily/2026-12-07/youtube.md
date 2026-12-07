@@ -4,7 +4,7 @@ Pick (evidence table in picks.md): ₹10 note gaddi (lane e mass-item price + f 
 Skipped (reasons in picks.md): foreign football, BAN vs SA and other non-India cricket, Kohli (preview only, ODI on 13 Dec), Sharanu reunion, Nipah, celebs, Accenture, Flipkart, vague rows.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; one news concept image is credited as a concept).
 
-## 1. ₹10 note gaddi, 8 Dec 09:30 IST (lane e+f: mass money number)
+## 1. ₹10 note gaddi, 8 Dec 09:30 IST (eI0l3Lh8080) (lane e+f: mass money number)
 File: 20261207-note-gaddi
 Title: ₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts
 Description:
