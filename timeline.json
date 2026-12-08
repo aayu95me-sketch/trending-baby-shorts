@@ -1,0 +1,635 @@
+{
+ "total": 32.329,
+ "voice": "20261208-whatsapp-sim/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Ek January se WhatsApp band? SIM nikala, toh saari chat gayi?",
+   "end": 3.373
+  },
+  {
+   "start": 3.741,
+   "text": "Sarkar ka rule: WhatsApp sirf usi phone mein chalega, jismein registered SIM lagi ho. Deadline, ikattees December.",
+   "end": 9.584
+  },
+  {
+   "start": 9.96,
+   "text": "Matlab tablet, doosra phone, ya videsh mein local SIM. Wahan WhatsApp ruk sakta hai.",
+   "end": 14.486
+  },
+  {
+   "start": 14.865,
+   "text": "Kyun bhai? Is saal baais hazaar se zyada digital arrest scam. Fraud wale Indian number, videsh se chalate hain.",
+   "end": 20.485
+  },
+  {
+   "start": 20.842,
+   "text": "Twist ye hai: WhatsApp ne kaha, sirf teen-chaar percent users pe lagao. Sarkar ke panel ne mana kar diya.",
+   "end": 25.832
+  },
+  {
+   "start": 26.212,
+   "text": "Toh band nahi hoga, bas SIM phone mein rakho. Aapke ghar mein kiska WhatsApp rukega? Comment karo.",
+   "end": 30.916
+  }
+ ],
+ "words": [
+  {
+   "w": "Ek",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "January",
+   "start": 0.3,
+   "end": 0.66
+  },
+  {
+   "w": "se",
+   "start": 0.68,
+   "end": 0.82
+  },
+  {
+   "w": "WhatsApp",
+   "start": 0.84,
+   "end": 1.26
+  },
+  {
+   "w": "band?",
+   "start": 1.28,
+   "end": 1.861
+  },
+  {
+   "w": "SIM",
+   "start": 1.881,
+   "end": 2.12
+  },
+  {
+   "w": "nikala,",
+   "start": 2.14,
+   "end": 2.46
+  },
+  {
+   "w": "toh",
+   "start": 2.48,
+   "end": 2.62
+  },
+  {
+   "w": "saari",
+   "start": 2.64,
+   "end": 2.9
+  },
+  {
+   "w": "chat",
+   "start": 2.92,
+   "end": 3.12
+  },
+  {
+   "w": "gayi?",
+   "start": 3.14,
+   "end": 3.721
+  },
+  {
+   "w": "Sarkar",
+   "start": 3.741,
+   "end": 4.1
+  },
+  {
+   "w": "ka",
+   "start": 4.12,
+   "end": 4.26
+  },
+  {
+   "w": "rule:",
+   "start": 4.28,
+   "end": 4.648
+  },
+  {
+   "w": "WhatsApp",
+   "start": 4.668,
+   "end": 5.16
+  },
+  {
+   "w": "sirf",
+   "start": 5.18,
+   "end": 5.44
+  },
+  {
+   "w": "usi",
+   "start": 5.46,
+   "end": 5.72
+  },
+  {
+   "w": "phone",
+   "start": 5.74,
+   "end": 5.94
+  },
+  {
+   "w": "mein",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "w": "chalega,",
+   "start": 6.1,
+   "end": 6.4
+  },
+  {
+   "w": "jismein",
+   "start": 6.42,
+   "end": 6.7
+  },
+  {
+   "w": "registered",
+   "start": 6.72,
+   "end": 7.14
+  },
+  {
+   "w": "SIM",
+   "start": 7.16,
+   "end": 7.4
+  },
+  {
+   "w": "lagi",
+   "start": 7.42,
+   "end": 7.64
+  },
+  {
+   "w": "ho.",
+   "start": 7.66,
+   "end": 8.07
+  },
+  {
+   "w": "Deadline,",
+   "start": 8.09,
+   "end": 8.8
+  },
+  {
+   "w": "ikattees",
+   "start": 8.82,
+   "end": 9.12
+  },
+  {
+   "w": "December.",
+   "start": 9.14,
+   "end": 9.94
+  },
+  {
+   "w": "Matlab",
+   "start": 9.96,
+   "end": 10.442
+  },
+  {
+   "w": "tablet,",
+   "start": 10.462,
+   "end": 11.112
+  },
+  {
+   "w": "doosra",
+   "start": 11.132,
+   "end": 11.54
+  },
+  {
+   "w": "phone,",
+   "start": 11.56,
+   "end": 11.82
+  },
+  {
+   "w": "ya",
+   "start": 11.84,
+   "end": 12.06
+  },
+  {
+   "w": "videsh",
+   "start": 12.08,
+   "end": 12.36
+  },
+  {
+   "w": "mein",
+   "start": 12.38,
+   "end": 12.5
+  },
+  {
+   "w": "local",
+   "start": 12.52,
+   "end": 12.76
+  },
+  {
+   "w": "SIM.",
+   "start": 12.78,
+   "end": 13.26
+  },
+  {
+   "w": "Wahan",
+   "start": 13.28,
+   "end": 13.48
+  },
+  {
+   "w": "WhatsApp",
+   "start": 13.5,
+   "end": 13.88
+  },
+  {
+   "w": "ruk",
+   "start": 13.9,
+   "end": 14.1
+  },
+  {
+   "w": "sakta",
+   "start": 14.12,
+   "end": 14.4
+  },
+  {
+   "w": "hai.",
+   "start": 14.42,
+   "end": 14.845
+  },
+  {
+   "w": "Kyun",
+   "start": 14.865,
+   "end": 15.0
+  },
+  {
+   "w": "bhai?",
+   "start": 15.02,
+   "end": 15.568
+  },
+  {
+   "w": "Is",
+   "start": 15.588,
+   "end": 15.72
+  },
+  {
+   "w": "saal",
+   "start": 15.74,
+   "end": 15.96
+  },
+  {
+   "w": "baais",
+   "start": 15.98,
+   "end": 16.3
+  },
+  {
+   "w": "hazaar",
+   "start": 16.32,
+   "end": 16.66
+  },
+  {
+   "w": "se",
+   "start": 16.68,
+   "end": 16.8
+  },
+  {
+   "w": "zyada",
+   "start": 16.82,
+   "end": 17.12
+  },
+  {
+   "w": "digital",
+   "start": 17.14,
+   "end": 17.36
+  },
+  {
+   "w": "arrest",
+   "start": 17.38,
+   "end": 17.6
+  },
+  {
+   "w": "scam.",
+   "start": 17.62,
+   "end": 18.296
+  },
+  {
+   "w": "Fraud",
+   "start": 18.316,
+   "end": 18.6
+  },
+  {
+   "w": "wale",
+   "start": 18.62,
+   "end": 18.88
+  },
+  {
+   "w": "Indian",
+   "start": 18.9,
+   "end": 19.28
+  },
+  {
+   "w": "number,",
+   "start": 19.3,
+   "end": 19.6
+  },
+  {
+   "w": "videsh",
+   "start": 19.62,
+   "end": 19.96
+  },
+  {
+   "w": "se",
+   "start": 19.98,
+   "end": 20.08
+  },
+  {
+   "w": "chalate",
+   "start": 20.1,
+   "end": 20.4
+  },
+  {
+   "w": "hain.",
+   "start": 20.42,
+   "end": 20.822
+  },
+  {
+   "w": "Twist",
+   "start": 20.842,
+   "end": 21.12
+  },
+  {
+   "w": "ye",
+   "start": 21.14,
+   "end": 21.28
+  },
+  {
+   "w": "hai:",
+   "start": 21.3,
+   "end": 21.58
+  },
+  {
+   "w": "WhatsApp",
+   "start": 21.6,
+   "end": 21.82
+  },
+  {
+   "w": "ne",
+   "start": 21.84,
+   "end": 22.06
+  },
+  {
+   "w": "kaha,",
+   "start": 22.08,
+   "end": 22.333
+  },
+  {
+   "w": "sirf",
+   "start": 22.353,
+   "end": 22.605
+  },
+  {
+   "w": "teen-chaar",
+   "start": 22.625,
+   "end": 23.04
+  },
+  {
+   "w": "percent",
+   "start": 23.06,
+   "end": 23.38
+  },
+  {
+   "w": "users",
+   "start": 23.4,
+   "end": 23.64
+  },
+  {
+   "w": "pe",
+   "start": 23.66,
+   "end": 23.74
+  },
+  {
+   "w": "lagao.",
+   "start": 23.76,
+   "end": 24.422
+  },
+  {
+   "w": "Sarkar",
+   "start": 24.442,
+   "end": 24.76
+  },
+  {
+   "w": "ke",
+   "start": 24.78,
+   "end": 24.88
+  },
+  {
+   "w": "panel",
+   "start": 24.9,
+   "end": 25.14
+  },
+  {
+   "w": "ne",
+   "start": 25.16,
+   "end": 25.22
+  },
+  {
+   "w": "mana",
+   "start": 25.24,
+   "end": 25.48
+  },
+  {
+   "w": "kar",
+   "start": 25.5,
+   "end": 25.62
+  },
+  {
+   "w": "diya.",
+   "start": 25.64,
+   "end": 26.192
+  },
+  {
+   "w": "Toh",
+   "start": 26.212,
+   "end": 26.32
+  },
+  {
+   "w": "band",
+   "start": 26.34,
+   "end": 26.62
+  },
+  {
+   "w": "nahi",
+   "start": 26.64,
+   "end": 26.74
+  },
+  {
+   "w": "hoga,",
+   "start": 26.76,
+   "end": 27.0
+  },
+  {
+   "w": "bas",
+   "start": 27.02,
+   "end": 27.34
+  },
+  {
+   "w": "SIM",
+   "start": 27.36,
+   "end": 27.82
+  },
+  {
+   "w": "phone",
+   "start": 27.84,
+   "end": 28.02
+  },
+  {
+   "w": "mein",
+   "start": 28.04,
+   "end": 28.14
+  },
+  {
+   "w": "rakho.",
+   "start": 28.16,
+   "end": 28.771
+  },
+  {
+   "w": "Aapke",
+   "start": 28.791,
+   "end": 29.02
+  },
+  {
+   "w": "ghar",
+   "start": 29.04,
+   "end": 29.18
+  },
+  {
+   "w": "mein",
+   "start": 29.2,
+   "end": 29.34
+  },
+  {
+   "w": "kiska",
+   "start": 29.36,
+   "end": 29.54
+  },
+  {
+   "w": "WhatsApp",
+   "start": 29.56,
+   "end": 29.86
+  },
+  {
+   "w": "rukega?",
+   "start": 29.88,
+   "end": 30.435
+  },
+  {
+   "w": "Comment",
+   "start": 30.455,
+   "end": 30.7
+  },
+  {
+   "w": "karo.",
+   "start": 30.72,
+   "end": 31.329
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "rule": 3.741,
+  "who": 9.96,
+  "why": 14.865,
+  "twist": 20.842,
+  "cta": 26.212
+ },
+ "numbers": [],
+ "heard": [
+  "एक",
+  "जन्वरी",
+  "से",
+  "वाट्साप",
+  "बन्त,",
+  "सीम",
+  "निकाला",
+  "तो",
+  "सारी",
+  "चैट",
+  "ग़ाई.",
+  "सरकार",
+  "का",
+  "रूल,",
+  "वाट्साप",
+  "सर्फ",
+  "उसी",
+  "फोन",
+  "में",
+  "चलेगा",
+  "जिस",
+  "में",
+  "रजिस्टर्ट",
+  "सीम",
+  "लगी",
+  "हो.",
+  "देडलाई",
+  "एक",
+  "अट्टिस",
+  "दिसम्वर,",
+  "मतलब",
+  "टाबलेट",
+  "दूसरा",
+  "फोन",
+  "या",
+  "विदेश",
+  "में",
+  "लोकल",
+  "सिम,",
+  "महां",
+  "वाट्साप",
+  "रुक",
+  "सकता",
+  "है.",
+  "क्यों।",
+  "भाई?",
+  "इस",
+  "साल",
+  "बाई",
+  "सहसार",
+  "से",
+  "जादा",
+  "दिजिलरे",
+  "स्कैं.",
+  "फ्रोट",
+  "वाले",
+  "अंदियन",
+  "नमबर",
+  "विदेज",
+  "से",
+  "चलाते",
+  "है.",
+  "तूस्ट",
+  "ये",
+  "है,",
+  "वाँट",
+  "साभ्ट",
+  "शाभ्ट.",
+  "कास",
+  "रिव",
+  "तीन",
+  "चार",
+  "परसेंट",
+  "युज़़स",
+  "पि",
+  "लगाव,",
+  "सरकार",
+  "के",
+  "पनल",
+  "ने",
+  "मना",
+  "कर",
+  "दिया.",
+  "तो",
+  "बन",
+  "नी",
+  "होगा",
+  "बस",
+  "सिम",
+  "फोन",
+  "में",
+  "रख",
+  "हो.",
+  "अपके",
+  "गर",
+  "में",
+  "किसका",
+  "वाट्साप",
+  "रोकेगा",
+  "कमेंट",
+  "करो"
+ ]
+}
