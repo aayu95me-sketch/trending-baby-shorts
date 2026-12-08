@@ -14,7 +14,7 @@ Kyun: Reuters (via Business Today) ke mutaabik 2026 mein ab tak 22,151 digital a
 Twist: WhatsApp ne prastaav diya ki rule sirf "high-risk" users (lagbhag 3-4%) par lage. Home ministry ki adhyakshta wale panel ne ise thukra diya.
 Web logout timer par reports alag-alag hain (pehle 6 ghante, baad mein "risk-based"), isliye video mein nahi bataya.
 Sources: Business Today (3 Dec 2026, Reuters), Digit (22 Oct 2026), News24 (2 Dec 2026).
-Photos: PHOTO_CREDITS
+Photos: Business Today, Digit (news images); Coleman Donaldson, CC BY-SA 4.0, Wikimedia Commons (phone photo); Wikimedia Commons (SIM card, WhatsApp logo).
 #whatsapp #simbinding #shorts
 Tags: whatsapp sim binding, whatsapp sim binding india rule, whatsapp new rule 1 january, whatsapp band hoga, whatsapp sim rule, dot sim binding, telegram sim binding, whatsapp web logout, whatsapp new rule 2027, sim nikala whatsapp, digital arrest scam, whatsapp india news
 Pinned comment: Aapke ghar mein kiska WhatsApp rukega? 👇 Tablet wale, doosre phone wale, videsh wale, sab bolo.

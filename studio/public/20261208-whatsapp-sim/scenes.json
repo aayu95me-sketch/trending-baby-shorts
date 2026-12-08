@@ -1,0 +1,14 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: DoT, REUTERS VIA BUSINESS TODAY, DIGIT · 8 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "1 JAN SE WHATSAPP BAND?", "color": "red", "tag": "SIM NIKALA TOH CHAT GAYI?", "img": "20261208-whatsapp-sim/real/news-0.jpg", "credit": "IMAGE: BUSINESS TODAY", "fit": "blur"},
+  {"at": "rule", "big": "SIRF REGISTERED SIM", "color": "gold", "tag": "DEADLINE 31 DEC · RULE 1 JAN 2027 (DoT)", "img": "20261208-whatsapp-sim/real/news-1.jpg", "credit": "IMAGE: DIGIT", "fit": "blur"},
+  {"at": "who", "big": "YAHAN RUK SAKTA HAI", "color": "red", "tag": "TABLET · DOOSRA PHONE · VIDESH KI LOCAL SIM", "img": "20261208-whatsapp-sim/real/wk-4.jpg", "credit": "PHOTO: COLEMAN DONALDSON, CC BY-SA 4.0", "fit": "cover"},
+  {"at": "why", "tag": "REUTERS VIA BUSINESS TODAY", "counter": {"from": 0, "to": 22151, "prefix": "", "label": "DIGITAL ARREST SCAM, 2026"}, "img": "20261208-whatsapp-sim/real/wk-1.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "cover"},
+  {"at": "twist", "tag": "WHATSAPP: SIRF 3-4% PE · SARKARI PANEL NE MANA KIYA", "bars": [["WHATSAPP", 4], ["SARKAR", 100]], "barUnit": "%", "img": "20261208-whatsapp-sim/real/news-0.jpg", "credit": "IMAGE: BUSINESS TODAY", "fit": "blur"},
+  {"at": "cta", "big": "BAND NAHI, SIM PHONE MEIN RAKHO", "color": "green", "tag": "AAPKE GHAR MEIN KISKA RUKEGA? COMMENT", "img": "20261208-whatsapp-sim/real/wk-0.jpg", "credit": "LOGO: WHATSAPP (WIKIMEDIA)", "fit": "blur"},
+  {"at": "end", "big": "1 JAN SE WHATSAPP BAND?", "color": "red", "tag": "SIM NIKALA TOH CHAT GAYI?", "img": "20261208-whatsapp-sim/real/news-0.jpg", "credit": "IMAGE: BUSINESS TODAY", "fit": "blur"}
+ ]
+}
