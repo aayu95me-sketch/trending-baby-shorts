@@ -1,0 +1,7 @@
+Who: people in Maharashtra searching "whatsapp sim binding india rule" on 8 Dec (IN-MH CSV, 5K+, top row, started 08:40 IST); family WhatsApp users, people with a second phone or tablet, NRIs' families.
+Doubt: 1 January se WhatsApp band ho jaayega? SIM nikala toh chat chali jaayegi?
+Answer (confirmed / attributed): DoT directive (Nov 2025) to 8 apps: WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Arattai, Josh. Account must stay tied to the registered SIM; app stops if that SIM is removed, replaced or deactivated. Compliance deadline 31 Dec 2026, live 1 Jan 2027 (Business Today 3 Dec citing Reuters; Digit; News24 2 Dec). Affected: second phones/Wi-Fi-only tablets without the SIM, people using a local SIM abroad. Reason: 22,151 digital-arrest scams reported in 2026 so far; fraudsters often overseas (Reuters via BT). Twist: WhatsApp proposed SIM binding only for "high-risk" users, ~3-4% of Indian users; a home-ministry-chaired panel rejected it (Reuters via BT). Ministry at 16 Nov meeting: "Despite repeated reminders, WhatsApp has not implemented the directions."
+Not said: that WhatsApp will shut down in India; exact web-logout timer (reports conflict: 6 h originally, later "risk-based"); that it is final law beyond the DoT directive; anything WhatsApp hasn't confirmed.
+Second-1 feeling: "Ek January se WhatsApp band?!"
+Ask: aapke ghar mein kiska WhatsApp rukega? comment / share to family group.
+Lane: (b) #1 trend with a number doubt (Delimitation 363 vs 353, 1,638). Evidence: daily/2026-12-08/picks.md.

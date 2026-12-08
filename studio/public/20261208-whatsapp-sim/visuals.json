@@ -1,0 +1,18 @@
+{
+ "news": [
+  {"og": "https://www.businesstoday.in/technology/news/story/indias-sim-binding-mandate-this-new-rule-could-change-how-you-use-your-phone-570890-2026-12-03"},
+  {"og": "https://www.digit.in/news/general/whatsapp-telegram-and-other-apps-to-enforce-sim-binding-from-jan-1-2027-what-it-means.html"},
+  {"og": "https://news24online.com/tech/whatsapp-telegram-to-stop-working-on-these-devices-from-next-month-heres-what-you-need-to-do/958891/"},
+  {"og": "https://www.freepressjournal.in/amp/tech/dept-of-telecommunications-mandates-six-hour-logout-for-whatsapp-other-messaging-apps-ties-access-to-sim-cards"},
+  {"og": "https://gadgets.beebom.com/guides/sim-binding-in-india-explained"},
+  {"og": "https://gulfnews.com/technology/no-whatsapp-or-telegram-without-sim-in-india-what-expats-and-travellers-need-to-know-1.500364650"}
+ ],
+ "wk": [
+  {"og": "https://en.wikipedia.org/wiki/WhatsApp"},
+  {"og": "https://en.wikipedia.org/wiki/SIM_card"},
+  {"og": "https://en.wikipedia.org/wiki/Department_of_Telecommunications"},
+  {"og": "https://en.wikipedia.org/wiki/Digital_arrest_scam"},
+  {"wiki": "SIM card mobile phone", "n": 3},
+  {"wiki": "WhatsApp smartphone", "n": 2}
+ ]
+}
