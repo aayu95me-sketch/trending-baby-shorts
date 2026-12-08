@@ -1,0 +1,5 @@
+# Council decision, WhatsApp SIM rule (8 Dec ~23:00 IST). Claude leads.
+Scores: Gemini final 8.5/8/8.2/8.3 (all gates pass, viral 68%). gpt-oss 8/6/6/7 (viral 12%), its visuals/stop fails rest on items already in the reel (counter exists) or not doable/free (DoT screenshots don't exist for the latest reports; music/whoosh; motion tools).
+Taken: 1) rule tag "DEADLINE 31 DEC 2026 · LIVE 1 JAN 2027 (DoT)" (both); 2) twist tag stresses the panel rejected WhatsApp's exemption, not a new rule (gpt-oss fact-wording point): "WHATSAPP: SIRF 3-4% PE LAGAO · SARKARI PANEL: NAHI, SAB PE"; 3) CTA tag adds the family-group share ask (Gemini), short so it isn't cut.
+Rejected: 1.08x voice speed (new voice take, number-check risk, Charon is clear per Gemini); bar colours (renderer has one style); music under voice (channel style, copyright); DoT screenshots (no public doc for these facts).
+Ship: scenes-only re-render locally with the same voice (32.1 s). Final in project files trending-baby/2026-12-08/whatsapp-sim.mp4.
