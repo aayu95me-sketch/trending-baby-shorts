@@ -1,0 +1,53 @@
+{
+ "news-0.jpg": {
+  "page": "https://www.businesstoday.in/technology/news/story/indias-sim-binding-mandate-this-new-rule-could-change-how-you-use-your-phone-570890-2026-12-03",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b10dfbbe175a-whatsapp-----sim-013701676-16x9.jpg"
+ },
+ "news-1.jpg": {
+  "page": "https://www.digit.in/news/general/whatsapp-telegram-and-other-apps-to-enforce-sim-binding-from-jan-1-2027-what-it-means.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://static.digit.in/WhatsApp-Telegram-and-other-apps-to-enforce-SIM-binding-from-Jan-1-2027-What-it-means.png"
+ },
+ "news-2.jpg": {
+  "page": "https://news24online.com/tech/whatsapp-telegram-to-stop-working-on-these-devices-from-next-month-heres-what-you-need-to-do/958891/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://news24online.com/wp-content/uploads/2026/12/WhatsApp-Telegram.jpg"
+ },
+ "wk-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/WhatsApp",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/1280px-WhatsApp_Logo_green.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "wk-1.jpg": {
+  "page": "https://en.wikipedia.org/wiki/SIM_card",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/SIM-Karte_von_Telef%C3%B3nica_O2_Europe_-_Standard_und_Micro.jpg/1280px-SIM-Karte_von_Telef%C3%B3nica_O2_Europe_-_Standard_und_Micro.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "wk-2.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Department_of_Telecommunications",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ministry_of_Communications_India.svg/1280px-Ministry_of_Communications_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "wk-3.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:SIM_card_Virgin_Mobile_Polska.jpg",
+  "title": "File:SIM card Virgin Mobile Polska.jpg",
+  "lic": "CC0",
+  "author": "Warszawska róg Szerokiej w Tomaszowie Mazowieckim, w województwie łódzkim, PL, EU",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/SIM_card_Virgin_Mobile_Polska.jpg/1920px-SIM_card_Virgin_Mobile_Polska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "wk-4.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Online_N%27ko_classroom_via_WhatsApp_(cropped).jpg",
+  "title": "File:Online N'ko classroom via WhatsApp (cropped).jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Coleman Donaldson",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Online_N%27ko_classroom_via_WhatsApp_%28cropped%29.jpg/1920px-Online_N%27ko_classroom_via_WhatsApp_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "wk-5.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Online_N%27ko_classroom_via_WhatsApp.jpg",
+  "title": "File:Online N'ko classroom via WhatsApp.jpg",
+  "lic": "CC BY-SA 4.0",
+  "author": "Coleman Donaldson",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Online_N%27ko_classroom_via_WhatsApp.jpg/1920px-Online_N%27ko_classroom_via_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
+}
