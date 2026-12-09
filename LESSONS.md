@@ -85,3 +85,11 @@ and AQI/Vande-Bharat size. Gaming/auto/phone launches are no longer auto-skip wh
 - Phone/car price stays paused (Hycross 146, vivo X500 32).
 New order from 3 Dec: (a) viral real/AI, (b) #1 trend + number doubt, (c) India cricket record/result, (d) Bollywood money,
 (e) mass-item India price (phones/cars paused), (f) civic. Tests running 3 Dec: Buffett $160B (b), Punjab 326 record check (c). Re-check 9 Dec.
+
+## 9 Dec lane re-check (Data API 19:11 IST; 6 Shorts since 3 Dec; Studio analytics stale since 28 Nov, sign-in expired)
+- **India rule/number doubt that touches the viewer keeps working:** WhatsApp SIM rule 709 at ~10 h (2.8x median already), Rs 1500 note/gaddi 789 at ~34 h. With Delimitation 1,639 this is now the most reliable lane.
+- **India cricket works only with an Indian player's feat:** Vrinda Dinesh "5 sixes kaun hai" 1,739 (hit); Punjab 326 domestic record check 81 (flop).
+- **Global money/markets fail:** Buffett $160B 261, Bitcoin crash 17. Non-India sport stays avoided (Beardman 84).
+New order from 10 Dec: (a) viral real/AI (no new data), (b) India #1 trend with a rule/number doubt that hits the viewer,
+(c) Indian player feat or record (incl. women's cricket "kaun hai"), (d) Bollywood money, (e) mass-item India price (gold only; phones/cars paused),
+(f) civic. Drop global finance and non-India sport even when #1. Re-check 16 Dec.
