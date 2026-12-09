@@ -28,6 +28,10 @@ const COLORS: Record<string, string> = { gold: GOLD, red: RED, green: GREEN, whi
 const fontCss = `@font-face{font-family:Anton;src:url(${staticFile("fonts/Anton.ttf")}) format("truetype");}@font-face{font-family:Baloo;font-weight:800;src:url(${staticFile("fonts/Baloo2-ExtraBold.ttf")}) format("truetype");}`;
 const HINDI = "Baloo, Anton, sans-serif";
 const BLUE = "#4db8ff";
+// Safe area (9 Dec, Ayush saw tags cut at the left edge): every text block stays SAFE_X px inside the frame,
+// and long text shrinks instead of running off-screen. fitSize keeps `base` up to `chars` characters, then scales down.
+const SAFE_X = 60;
+const fitSize = (txt: string, base: number, chars: number) => Math.max(Math.round(base * 0.6), Math.round(base * Math.min(1, chars / Math.max(1, txt.length))));
 const stroke: React.CSSProperties = { WebkitTextStroke: "14px #000", paintOrder: "stroke fill", textShadow: "0 10px 0 #000" };
 const XF = 0.4; // crossfade between shots, seconds
 const SAVE = 2.4; // seconds the save card stays (council 9 Nov: long enough to screenshot)
@@ -75,7 +79,7 @@ const Big: React.FC<{ s: Scene; at: number }> = ({ s, at }) => {
   const size = big.length <= 6 ? 230 : big.length <= 10 ? 180 : 140;
   return (
     <div style={{ position: "absolute", top: 1020, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 20, padding: "0 50px", boxSizing: "border-box", textAlign: "center" }}>
-      {s.tag && <div style={{ fontFamily: DISPLAY, fontSize: 70, color: "#000", background: GOLD, borderRadius: 16, padding: "4px 28px", opacity: Math.min(1, p * 1.5), transform: `translateY(${(1 - Math.min(1, p)) * 30}px)` }}>{s.tag}</div>}
+      {s.tag && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(s.tag, 70, 26), lineHeight: 1.1, maxWidth: "100%", boxSizing: "border-box", color: "#000", background: GOLD, borderRadius: 16, padding: "4px 28px", opacity: Math.min(1, p * 1.5), transform: `translateY(${(1 - Math.min(1, p)) * 30}px)` }}>{s.tag}</div>}
       {big && <div style={{ fontFamily: DISPLAY, fontSize: size, color: c, lineHeight: 0.95, transform: `scale(${1.18 - 0.18 * Math.min(1, p)})`, opacity: Math.min(1, p * 1.6), ...stroke, textShadow: `0 10px 0 #000, 0 0 60px ${c}aa` }}>{big}</div>}
     </div>
   );
@@ -94,10 +98,10 @@ const Melt: React.FC<{ c: Counter; from: number; to: number; tag?: string }> = (
   const col = `rgb(255, ${Math.round(255 - 178 * red)}, ${Math.round(255 - 178 * red)})`;
   const colour = c.to > c.from ? GOLD : col; // a number that grows stays gold; one that melts turns red
   return (
-    <div style={{ position: "absolute", top: 380, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 26 }}>
-      {tag && <div style={{ fontFamily: DISPLAY, fontSize: 80, color: "#000", background: GOLD, borderRadius: 16, padding: "4px 30px", transform: "rotate(-3deg)" }}>{tag}</div>}
+    <div style={{ position: "absolute", top: 380, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 26, padding: `0 ${SAFE_X}px`, boxSizing: "border-box", textAlign: "center" }}>
+      {tag && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(tag, 80, 22), lineHeight: 1.1, color: "#000", background: GOLD, borderRadius: 16, padding: "4px 30px", maxWidth: "100%", boxSizing: "border-box", transform: "rotate(-3deg)" }}>{tag}</div>}
       <div style={{ fontFamily: DISPLAY, fontSize: 150, color: colour, transform: `translateX(${shake}px)`, ...stroke, textShadow: `0 10px 0 #000, 0 0 50px ${colour}88` }}>{c.prefix ?? "₹"}{inr(v)}{c.suffix ?? ""}</div>
-      {c.label && done && <div style={{ fontFamily: DISPLAY, fontSize: 120, color: GOLD, transform: `scale(${1.6 - 0.6 * Math.min(1.1, p)})`, ...stroke }}>{c.label}</div>}
+      {c.label && done && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(c.label, 120, 14), lineHeight: 1, maxWidth: "100%", color: GOLD, transform: `scale(${1.25 - 0.25 * Math.min(1, p)})`, ...stroke }}>{c.label}</div>}
     </div>
   );
 };

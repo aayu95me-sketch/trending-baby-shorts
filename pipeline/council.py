@@ -52,7 +52,7 @@ PARTS = """Judge 4 parts, each 0-10 (10 = best possible for going viral) with th
   ("send this to the friend who said X"), surprise early with no flat middle, one ask only, no branding early.
 2 VOICE (Indian accent, energy, clarity, numbers and names said right, speed)
 3 VISUALS (Ayush, 9 Nov: realistic visuals OF THE TOPIC that sync with each line, no generic stock; effects must be eye-pleasing.
-  Judge: does every line show the real person/place/thing being said, frame 1 scroll-stop, smoothness, captions readable, faces not covered by text; no word captions (Ayush 10 Nov: removed; beat text sits low so photos stay clean), small photo credits + a beat progress bar at the bottom)
+  Judge: does every line show the real person/place/thing being said, frame 1 scroll-stop, smoothness, captions readable, faces not covered by text; NO tag, label or text cut off at the left/right edge of the frame (Ayush 9 Dec: tags were clipped at the left edge; name the second if you see one); no word captions (Ayush 10 Nov: removed; beat text sits low so photos stay clean), small photo credits + a beat progress bar at the bottom)
 4 WHOLE REEL (would a stranger watch to the end, comment, share, follow?). Give a FIRST-SECOND STOP score 0-10.
 PASS BARS (playbook gates): script 7+ with zero fact issues and viewer card 8+; visuals 7+; stop score 8+. Say PASS or FAIL per gate."""
 FORMAT = """Answer in this exact shape:
