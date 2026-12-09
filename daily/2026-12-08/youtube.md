@@ -4,7 +4,7 @@ Pick (evidence table in picks.md): WhatsApp SIM binding (lane b: #1 trend with a
 Skipped (reasons in picks.md): Leopold Cafe (offered, not chosen), Adani Power, Encube IPO, Mahindra XEV 9e, UGC NET, foreign football, celebs, vague rows.
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; news images credited).
 
-## 1. WhatsApp SIM rule, 9 Dec 09:30 IST (lane b: top trend, date + number doubt)
+## 1. WhatsApp SIM rule, 9 Dec 09:30 IST (vZdk_rV7qIA) (lane b: top trend, date + number doubt)
 File: 20261208-whatsapp-sim
 Title: 1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts
 Description:
