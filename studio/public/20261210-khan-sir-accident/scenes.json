@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: PTI, BRUT, PUNECITYLIVE · 10 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "HADSA YA SAAZISH?",
+   "color": "red",
+   "tag": "KHAN SIR KA ACCIDENT",
+   "img": "20261210-khan-sir-accident/real/news-2.jpg",
+   "credit": "PHOTO: PUNECITYLIVE",
+   "fit": "blur"
+  },
+  {
+   "at": "crash",
+   "big": "2:30 AM",
+   "color": "red",
+   "tag": "BHOJPUR · FORTUNER vs RET TRUCK",
+   "img": "20261210-khan-sir-accident/real/news-0.jpg",
+   "credit": "PHOTO: BRUT",
+   "fit": "blur"
+  },
+  {
+   "at": "health",
+   "big": "STABLE",
+   "color": "green",
+   "tag": "KHATRE SE BAHAR · PATNA MEIN ILAAJ",
+   "img": "20261210-khan-sir-accident/real/news-3.jpg",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "blur"
+  },
+  {
+   "at": "cause",
+   "big": "WAJAH: JAANCH JAARI",
+   "color": "gold",
+   "tag": "SHURUAATI REPORTS: GHANA KOHRA",
+   "img": "20261210-khan-sir-accident/real/news-5.jpg",
+   "credit": "PHOTO: GULF NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "court",
+   "big": "HC SE SURAKSHA MAANGI",
+   "color": "red",
+   "tag": "SUNWAAI: 15 DECEMBER",
+   "img": "20261210-khan-sir-accident/real/news-1.jpg",
+   "credit": "PHOTO: DECCAN HERALD",
+   "fit": "blur"
+  },
+  {
+   "at": "proof",
+   "big": "SAAZISH KA SABOOT: NAHI",
+   "color": "green",
+   "tag": "ABHI TAK KOI OFFICIAL LINK NAHI",
+   "img": "20261210-khan-sir-accident/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIPEDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "KOHRA YA KUCH AUR?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261210-khan-sir-accident/real/news-2.jpg",
+   "credit": "PHOTO: PUNECITYLIVE",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "HADSA YA SAAZISH?",
+   "color": "red",
+   "tag": "KHAN SIR KA ACCIDENT",
+   "img": "20261210-khan-sir-accident/real/news-2.jpg",
+   "credit": "PHOTO: PUNECITYLIVE",
+   "fit": "blur"
+  }
+ ]
+}
