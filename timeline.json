@@ -1,0 +1,601 @@
+{
+ "total": 28.786,
+ "voice": "20261210-harmanpreet-test-100/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Teeno format mein century, kitni Indian khiladiyon ke paas? Ab tak sirf ek thi.",
+   "end": 4.519
+  },
+  {
+   "start": 4.801,
+   "text": "Gqeberha mein Harmanpreet Kaur ne pehla Test shatak maara, naabaad ek sau baais.",
+   "end": 8.991
+  },
+  {
+   "start": 9.1,
+   "text": "Ab Smriti Mandhana ke baad woh doosri Indian hain, jinke Test, ODI aur T20, teeno mein sau hain.",
+   "end": 14.879
+  },
+  {
+   "start": 15.32,
+   "text": "Richa Ghosh ke saath ek sau saath run, chhathe wicket par India ka Test record.",
+   "end": 18.953
+  },
+  {
+   "start": 19.32,
+   "text": "Twist ye hai: debut baarah saal pehle hua tha, aur pehla sau aaya nauve Test mein.",
+   "end": 23.408
+  },
+  {
+   "start": 23.7,
+   "text": "India ab ek sau baarah run aage hai.",
+   "end": 25.298
+  },
+  {
+   "start": 25.541,
+   "text": "Ye Test jeetegi India? Comment karo.",
+   "end": 27.4
+  }
+ ],
+ "words": [
+  {
+   "w": "Teeno",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "format",
+   "start": 0.34,
+   "end": 0.68
+  },
+  {
+   "w": "mein",
+   "start": 0.7,
+   "end": 1.145
+  },
+  {
+   "w": "century,",
+   "start": 1.165,
+   "end": 1.609
+  },
+  {
+   "w": "kitni",
+   "start": 1.629,
+   "end": 1.98
+  },
+  {
+   "w": "Indian",
+   "start": 2.0,
+   "end": 2.26
+  },
+  {
+   "w": "khiladiyon",
+   "start": 2.28,
+   "end": 2.74
+  },
+  {
+   "w": "ke",
+   "start": 2.76,
+   "end": 3.38
+  },
+  {
+   "w": "paas?",
+   "start": 3.4,
+   "end": 3.503
+  },
+  {
+   "w": "Ab",
+   "start": 3.523,
+   "end": 3.626
+  },
+  {
+   "w": "tak",
+   "start": 3.646,
+   "end": 3.78
+  },
+  {
+   "w": "sirf",
+   "start": 3.8,
+   "end": 4.12
+  },
+  {
+   "w": "ek",
+   "start": 4.14,
+   "end": 4.38
+  },
+  {
+   "w": "thi.",
+   "start": 4.4,
+   "end": 4.781
+  },
+  {
+   "w": "Gqeberha",
+   "start": 4.801,
+   "end": 5.42
+  },
+  {
+   "w": "mein",
+   "start": 5.44,
+   "end": 5.64
+  },
+  {
+   "w": "Harmanpreet",
+   "start": 5.66,
+   "end": 6.18
+  },
+  {
+   "w": "Kaur",
+   "start": 6.2,
+   "end": 6.3
+  },
+  {
+   "w": "ne",
+   "start": 6.32,
+   "end": 6.555
+  },
+  {
+   "w": "pehla",
+   "start": 6.575,
+   "end": 6.88
+  },
+  {
+   "w": "Test",
+   "start": 6.9,
+   "end": 7.12
+  },
+  {
+   "w": "shatak",
+   "start": 7.14,
+   "end": 7.34
+  },
+  {
+   "w": "maara,",
+   "start": 7.36,
+   "end": 7.96
+  },
+  {
+   "w": "naabaad",
+   "start": 7.98,
+   "end": 8.4
+  },
+  {
+   "w": "ek",
+   "start": 8.42,
+   "end": 8.5
+  },
+  {
+   "w": "sau",
+   "start": 8.52,
+   "end": 8.64
+  },
+  {
+   "w": "baais.",
+   "start": 8.66,
+   "end": 9.08
+  },
+  {
+   "w": "Ab",
+   "start": 9.1,
+   "end": 9.52
+  },
+  {
+   "w": "Smriti",
+   "start": 9.54,
+   "end": 9.96
+  },
+  {
+   "w": "Mandhana",
+   "start": 9.98,
+   "end": 10.38
+  },
+  {
+   "w": "ke",
+   "start": 10.4,
+   "end": 10.5
+  },
+  {
+   "w": "baad",
+   "start": 10.52,
+   "end": 10.66
+  },
+  {
+   "w": "woh",
+   "start": 10.68,
+   "end": 10.76
+  },
+  {
+   "w": "doosri",
+   "start": 10.78,
+   "end": 11.14
+  },
+  {
+   "w": "Indian",
+   "start": 11.16,
+   "end": 11.4
+  },
+  {
+   "w": "hain,",
+   "start": 11.42,
+   "end": 11.88
+  },
+  {
+   "w": "jinke",
+   "start": 11.9,
+   "end": 12.08
+  },
+  {
+   "w": "Test,",
+   "start": 12.1,
+   "end": 12.68
+  },
+  {
+   "w": "ODI",
+   "start": 12.7,
+   "end": 13.216
+  },
+  {
+   "w": "aur",
+   "start": 13.236,
+   "end": 13.38
+  },
+  {
+   "w": "T20,",
+   "start": 13.4,
+   "end": 14.153
+  },
+  {
+   "w": "teeno",
+   "start": 14.173,
+   "end": 14.46
+  },
+  {
+   "w": "mein",
+   "start": 14.48,
+   "end": 14.6
+  },
+  {
+   "w": "sau",
+   "start": 14.62,
+   "end": 14.74
+  },
+  {
+   "w": "hain.",
+   "start": 14.76,
+   "end": 15.3
+  },
+  {
+   "w": "Richa",
+   "start": 15.32,
+   "end": 15.56
+  },
+  {
+   "w": "Ghosh",
+   "start": 15.58,
+   "end": 15.72
+  },
+  {
+   "w": "ke",
+   "start": 15.74,
+   "end": 15.88
+  },
+  {
+   "w": "saath",
+   "start": 15.9,
+   "end": 16.04
+  },
+  {
+   "w": "ek",
+   "start": 16.06,
+   "end": 16.2
+  },
+  {
+   "w": "sau",
+   "start": 16.22,
+   "end": 16.36
+  },
+  {
+   "w": "saath",
+   "start": 16.38,
+   "end": 16.52
+  },
+  {
+   "w": "run,",
+   "start": 16.54,
+   "end": 17.12
+  },
+  {
+   "w": "chhathe",
+   "start": 17.14,
+   "end": 17.44
+  },
+  {
+   "w": "wicket",
+   "start": 17.46,
+   "end": 17.74
+  },
+  {
+   "w": "par",
+   "start": 17.76,
+   "end": 17.92
+  },
+  {
+   "w": "India",
+   "start": 17.94,
+   "end": 18.32
+  },
+  {
+   "w": "ka",
+   "start": 18.34,
+   "end": 18.4
+  },
+  {
+   "w": "Test",
+   "start": 18.42,
+   "end": 18.72
+  },
+  {
+   "w": "record.",
+   "start": 18.74,
+   "end": 19.3
+  },
+  {
+   "w": "Twist",
+   "start": 19.32,
+   "end": 19.72
+  },
+  {
+   "w": "ye",
+   "start": 19.74,
+   "end": 19.82
+  },
+  {
+   "w": "hai:",
+   "start": 19.84,
+   "end": 20.28
+  },
+  {
+   "w": "debut",
+   "start": 20.3,
+   "end": 20.56
+  },
+  {
+   "w": "baarah",
+   "start": 20.58,
+   "end": 20.88
+  },
+  {
+   "w": "saal",
+   "start": 20.9,
+   "end": 21.04
+  },
+  {
+   "w": "pehle",
+   "start": 21.06,
+   "end": 21.26
+  },
+  {
+   "w": "hua",
+   "start": 21.28,
+   "end": 21.46
+  },
+  {
+   "w": "tha,",
+   "start": 21.48,
+   "end": 21.818
+  },
+  {
+   "w": "aur",
+   "start": 21.838,
+   "end": 22.04
+  },
+  {
+   "w": "pehla",
+   "start": 22.06,
+   "end": 22.36
+  },
+  {
+   "w": "sau",
+   "start": 22.38,
+   "end": 22.44
+  },
+  {
+   "w": "aaya",
+   "start": 22.46,
+   "end": 22.74
+  },
+  {
+   "w": "nauve",
+   "start": 22.76,
+   "end": 23.02
+  },
+  {
+   "w": "Test",
+   "start": 23.04,
+   "end": 23.28
+  },
+  {
+   "w": "mein.",
+   "start": 23.3,
+   "end": 23.68
+  },
+  {
+   "w": "India",
+   "start": 23.7,
+   "end": 24.08
+  },
+  {
+   "w": "ab",
+   "start": 24.1,
+   "end": 24.28
+  },
+  {
+   "w": "ek",
+   "start": 24.3,
+   "end": 24.42
+  },
+  {
+   "w": "sau",
+   "start": 24.44,
+   "end": 24.62
+  },
+  {
+   "w": "baarah",
+   "start": 24.64,
+   "end": 24.84
+  },
+  {
+   "w": "run",
+   "start": 24.86,
+   "end": 24.98
+  },
+  {
+   "w": "aage",
+   "start": 25.0,
+   "end": 25.22
+  },
+  {
+   "w": "hai.",
+   "start": 25.24,
+   "end": 25.521
+  },
+  {
+   "w": "Ye",
+   "start": 25.541,
+   "end": 25.78
+  },
+  {
+   "w": "Test",
+   "start": 25.8,
+   "end": 26.0
+  },
+  {
+   "w": "jeetegi",
+   "start": 26.02,
+   "end": 26.3
+  },
+  {
+   "w": "India?",
+   "start": 26.32,
+   "end": 26.844
+  },
+  {
+   "w": "Comment",
+   "start": 26.864,
+   "end": 27.2
+  },
+  {
+   "w": "karo.",
+   "start": 27.22,
+   "end": 27.786
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "ton": 4.801,
+  "two": 9.1,
+  "stand": 15.32,
+  "debut": 19.32,
+  "lead": 23.7,
+  "cta": 25.541
+ },
+ "numbers": [
+  {
+   "show": "T20,",
+   "spoken": "T20,",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "तीनो",
+  "फॉमाइट",
+  "में",
+  "संचुरी",
+  "कितनी",
+  "इंडियन",
+  "खिलाडियों",
+  "के",
+  "अप",
+  "तक",
+  "सिर्फ",
+  "एक",
+  "थी",
+  "गकेबेरा",
+  "में",
+  "हर्मन",
+  "पीट",
+  "कौर",
+  "ने",
+  "पहला",
+  "टेस्ट",
+  "चतक",
+  "मारा",
+  "नाबाद",
+  "एक",
+  "सो",
+  "बाईस।",
+  "अप",
+  "स्मृती",
+  "मंधाना",
+  "के",
+  "बाद",
+  "वो",
+  "दूसरी",
+  "इंडियन",
+  "हैं,",
+  "जिनके",
+  "तेस्ट,",
+  "ODI",
+  "और",
+  "T20",
+  "तीनों",
+  "में",
+  "साओ",
+  "हैं।",
+  "रिचा",
+  "गोश",
+  "के",
+  "साथ",
+  "160",
+  "रं,",
+  "चटे",
+  "विकेड",
+  "पर",
+  "इंडिया",
+  "का",
+  "टैस्ट",
+  "रेकोड।",
+  "तुइस्ट",
+  "यह",
+  "है,",
+  "देवू",
+  "बारा",
+  "सार",
+  "पहले",
+  "हुआ",
+  "था।",
+  "और",
+  "पहला",
+  "सॉ",
+  "आया",
+  "नौवे",
+  "तेस्ट",
+  "में",
+  "इंडिया",
+  "अब",
+  "एक",
+  "सूब",
+  "बारा",
+  "रन",
+  "आगे",
+  "है",
+  "ये",
+  "तेस्ट",
+  "जीते",
+  "की",
+  "इंडिया",
+  "कमेंट",
+  "करो"
+ ]
+}

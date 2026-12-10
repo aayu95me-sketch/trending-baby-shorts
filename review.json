@@ -1,0 +1,33 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Harmanpreet Kaur ne pehla Test shatak maara (no source provided)",
+    "naabaad ek sau baais claim lacks verification",
+    "Smriti Mandhana ke baad woh doosri Indian hain, jinke Test, ODI aur T20, teeno mein sau hain (unsubstantiated)",
+    "Richa Ghosh ke saath ek sau saath run, chhathe wicket par India ka Test record (unverified)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Teeno (unnatural)",
+    "format mein (awkward)",
+    "kitni Indian khiladiyon ke paas (unnatural)",
+    "Gqeberha (nonsense)",
+    "naabaad (incorrect spelling)",
+    "Ab@two (confusing)",
+    "doosri Indian (should be ‘doosri Indian khiladi’)",
+    "chhathe wicket (should be ‘chhathi wicket’)",
+    "ek sau baarah run aage (awkward phrasing)"
+   ],
+   "one_line_verdict": "No number mismatches, but several unverified factual claims and multiple Hinglish phrasing issues; no hook options provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
