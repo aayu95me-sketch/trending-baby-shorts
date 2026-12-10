@@ -1,0 +1,610 @@
+{
+ "total": 29.458,
+ "voice": "20261210-khan-sir-accident/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai, woh suno.",
+   "end": 4.092
+  },
+  {
+   "start": 4.415,
+   "text": "Raat dhaai baje, Bhojpur mein unki Fortuner ret se bhare truck se takraayi.",
+   "end": 7.916
+  },
+  {
+   "start": 7.916,
+   "text": "Haalat ab stable hai, khatre se bahar. Aankh ke paas taanke lage, Patna mein ilaaj chal raha hai.",
+   "end": 12.676
+  },
+  {
+   "start": 12.92,
+   "text": "Wajah abhi pakki nahi. Shuruaati reports mein ghana kohra, aur police CCTV dekh rahi hai.",
+   "end": 17.38
+  },
+  {
+   "start": 17.38,
+   "text": "Twist ye hai: isi hafte unhone dhamkiyon ki wajah se High Court se suraksha maangi thi. Sunwaai pandrah December ko.",
+   "end": 23.461
+  },
+  {
+   "start": 23.674,
+   "text": "Saazish ka koi saboot abhi tak saamne nahi aaya.",
+   "end": 25.811
+  },
+  {
+   "start": 26.196,
+   "text": "Kohra ya kuch aur? Comment karo.",
+   "end": 28.458
+  }
+ ],
+ "words": [
+  {
+   "w": "Khan",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "Sir",
+   "start": 0.26,
+   "end": 0.42
+  },
+  {
+   "w": "ka",
+   "start": 0.44,
+   "end": 0.58
+  },
+  {
+   "w": "accident:",
+   "start": 0.6,
+   "end": 1.4
+  },
+  {
+   "w": "hadsa",
+   "start": 1.452,
+   "end": 1.9
+  },
+  {
+   "w": "ya",
+   "start": 1.92,
+   "end": 2.08
+  },
+  {
+   "w": "saazish?",
+   "start": 2.1,
+   "end": 2.84
+  },
+  {
+   "w": "Jo",
+   "start": 2.86,
+   "end": 3.08
+  },
+  {
+   "w": "pakka",
+   "start": 3.1,
+   "end": 3.36
+  },
+  {
+   "w": "pata",
+   "start": 3.38,
+   "end": 3.6
+  },
+  {
+   "w": "hai,",
+   "start": 3.62,
+   "end": 3.7
+  },
+  {
+   "w": "woh",
+   "start": 3.72,
+   "end": 3.8
+  },
+  {
+   "w": "suno.",
+   "start": 3.82,
+   "end": 4.395
+  },
+  {
+   "w": "Raat",
+   "start": 4.415,
+   "end": 4.708
+  },
+  {
+   "w": "dhaai",
+   "start": 4.728,
+   "end": 5.02
+  },
+  {
+   "w": "baje,",
+   "start": 5.04,
+   "end": 5.38
+  },
+  {
+   "w": "Bhojpur",
+   "start": 5.4,
+   "end": 5.96
+  },
+  {
+   "w": "mein",
+   "start": 5.98,
+   "end": 6.14
+  },
+  {
+   "w": "unki",
+   "start": 6.16,
+   "end": 6.28
+  },
+  {
+   "w": "Fortuner",
+   "start": 6.3,
+   "end": 6.78
+  },
+  {
+   "w": "ret",
+   "start": 6.8,
+   "end": 7.02
+  },
+  {
+   "w": "se",
+   "start": 7.04,
+   "end": 7.16
+  },
+  {
+   "w": "bhare",
+   "start": 7.18,
+   "end": 7.36
+  },
+  {
+   "w": "truck",
+   "start": 7.38,
+   "end": 7.52
+  },
+  {
+   "w": "se",
+   "start": 7.54,
+   "end": 7.68
+  },
+  {
+   "w": "takraayi.",
+   "start": 7.7,
+   "end": 7.896
+  },
+  {
+   "w": "Haalat",
+   "start": 7.916,
+   "end": 8.112
+  },
+  {
+   "w": "ab",
+   "start": 8.132,
+   "end": 8.328
+  },
+  {
+   "w": "stable",
+   "start": 8.348,
+   "end": 8.544
+  },
+  {
+   "w": "hai,",
+   "start": 8.564,
+   "end": 8.76
+  },
+  {
+   "w": "khatre",
+   "start": 8.78,
+   "end": 9.23
+  },
+  {
+   "w": "se",
+   "start": 9.25,
+   "end": 9.7
+  },
+  {
+   "w": "bahar.",
+   "start": 9.72,
+   "end": 10.07
+  },
+  {
+   "w": "Aankh",
+   "start": 10.09,
+   "end": 10.44
+  },
+  {
+   "w": "ke",
+   "start": 10.46,
+   "end": 10.56
+  },
+  {
+   "w": "paas",
+   "start": 10.58,
+   "end": 10.74
+  },
+  {
+   "w": "taanke",
+   "start": 10.76,
+   "end": 11.04
+  },
+  {
+   "w": "lage,",
+   "start": 11.06,
+   "end": 11.416
+  },
+  {
+   "w": "Patna",
+   "start": 11.436,
+   "end": 11.92
+  },
+  {
+   "w": "mein",
+   "start": 11.94,
+   "end": 12.04
+  },
+  {
+   "w": "ilaaj",
+   "start": 12.06,
+   "end": 12.24
+  },
+  {
+   "w": "chal",
+   "start": 12.26,
+   "end": 12.42
+  },
+  {
+   "w": "raha",
+   "start": 12.44,
+   "end": 12.66
+  },
+  {
+   "w": "hai.",
+   "start": 12.68,
+   "end": 12.9
+  },
+  {
+   "w": "Wajah",
+   "start": 12.92,
+   "end": 13.24
+  },
+  {
+   "w": "abhi",
+   "start": 13.26,
+   "end": 13.42
+  },
+  {
+   "w": "pakki",
+   "start": 13.44,
+   "end": 13.76
+  },
+  {
+   "w": "nahi.",
+   "start": 13.78,
+   "end": 14.158
+  },
+  {
+   "w": "Shuruaati",
+   "start": 14.178,
+   "end": 14.6
+  },
+  {
+   "w": "reports",
+   "start": 14.62,
+   "end": 14.94
+  },
+  {
+   "w": "mein",
+   "start": 14.96,
+   "end": 15.08
+  },
+  {
+   "w": "ghana",
+   "start": 15.1,
+   "end": 15.38
+  },
+  {
+   "w": "kohra,",
+   "start": 15.4,
+   "end": 15.921
+  },
+  {
+   "w": "aur",
+   "start": 15.941,
+   "end": 16.18
+  },
+  {
+   "w": "police",
+   "start": 16.2,
+   "end": 16.72
+  },
+  {
+   "w": "CCTV",
+   "start": 16.74,
+   "end": 16.92
+  },
+  {
+   "w": "dekh",
+   "start": 16.94,
+   "end": 17.1
+  },
+  {
+   "w": "rahi",
+   "start": 17.12,
+   "end": 17.26
+  },
+  {
+   "w": "hai.",
+   "start": 17.28,
+   "end": 17.36
+  },
+  {
+   "w": "Twist",
+   "start": 17.38,
+   "end": 18.1
+  },
+  {
+   "w": "ye",
+   "start": 18.12,
+   "end": 18.2
+  },
+  {
+   "w": "hai:",
+   "start": 18.22,
+   "end": 18.84
+  },
+  {
+   "w": "isi",
+   "start": 18.86,
+   "end": 19.06
+  },
+  {
+   "w": "hafte",
+   "start": 19.08,
+   "end": 19.42
+  },
+  {
+   "w": "unhone",
+   "start": 19.44,
+   "end": 19.74
+  },
+  {
+   "w": "dhamkiyon",
+   "start": 19.76,
+   "end": 20.18
+  },
+  {
+   "w": "ki",
+   "start": 20.2,
+   "end": 20.24
+  },
+  {
+   "w": "wajah",
+   "start": 20.26,
+   "end": 20.48
+  },
+  {
+   "w": "se",
+   "start": 20.5,
+   "end": 20.62
+  },
+  {
+   "w": "High",
+   "start": 20.64,
+   "end": 20.82
+  },
+  {
+   "w": "Court",
+   "start": 20.84,
+   "end": 21.0
+  },
+  {
+   "w": "se",
+   "start": 21.02,
+   "end": 21.12
+  },
+  {
+   "w": "suraksha",
+   "start": 21.14,
+   "end": 21.46
+  },
+  {
+   "w": "maangi",
+   "start": 21.48,
+   "end": 21.74
+  },
+  {
+   "w": "thi.",
+   "start": 21.76,
+   "end": 22.123
+  },
+  {
+   "w": "Sunwaai",
+   "start": 22.143,
+   "end": 22.505
+  },
+  {
+   "w": "pandrah",
+   "start": 22.525,
+   "end": 22.888
+  },
+  {
+   "w": "December",
+   "start": 22.908,
+   "end": 23.271
+  },
+  {
+   "w": "ko.",
+   "start": 23.291,
+   "end": 23.654
+  },
+  {
+   "w": "Saazish",
+   "start": 23.674,
+   "end": 24.16
+  },
+  {
+   "w": "ka",
+   "start": 24.18,
+   "end": 24.3
+  },
+  {
+   "w": "koi",
+   "start": 24.32,
+   "end": 24.54
+  },
+  {
+   "w": "saboot",
+   "start": 24.56,
+   "end": 24.86
+  },
+  {
+   "w": "abhi",
+   "start": 24.88,
+   "end": 25.02
+  },
+  {
+   "w": "tak",
+   "start": 25.04,
+   "end": 25.14
+  },
+  {
+   "w": "saamne",
+   "start": 25.16,
+   "end": 25.46
+  },
+  {
+   "w": "nahi",
+   "start": 25.48,
+   "end": 25.6
+  },
+  {
+   "w": "aaya.",
+   "start": 25.62,
+   "end": 26.176
+  },
+  {
+   "w": "Kohra",
+   "start": 26.196,
+   "end": 26.6
+  },
+  {
+   "w": "ya",
+   "start": 26.62,
+   "end": 26.94
+  },
+  {
+   "w": "kuch",
+   "start": 26.96,
+   "end": 27.18
+  },
+  {
+   "w": "aur?",
+   "start": 27.2,
+   "end": 27.82
+  },
+  {
+   "w": "Comment",
+   "start": 27.84,
+   "end": 28.06
+  },
+  {
+   "w": "karo.",
+   "start": 28.08,
+   "end": 28.458
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "crash": 4.415,
+  "health": 7.916,
+  "cause": 12.92,
+  "court": 17.38,
+  "proof": 23.674,
+  "cta": 26.196
+ },
+ "numbers": [],
+ "heard": [
+  "खान",
+  "सर",
+  "का",
+  "अक्सिरंट,",
+  "हाजसा",
+  "या",
+  "साजच,",
+  "जो",
+  "पक्का",
+  "पता",
+  "है",
+  "सनो,",
+  "राद",
+  "ताही",
+  "बजे",
+  "भोजपूर",
+  "में",
+  "उनकी",
+  "फोर्चुनर",
+  "रेथ",
+  "से",
+  "बहरे",
+  "ट्रक",
+  "से",
+  "तकराई.",
+  "अगर,",
+  "और",
+  "आद",
+  "के",
+  "पास",
+  "ताके",
+  "लगे",
+  "पतना",
+  "में",
+  "लाज",
+  "छ़ल",
+  "रहें।",
+  "वजे",
+  "आपी",
+  "पकी",
+  "नहीं।",
+  "शुर्वाती",
+  "रिपोट्स",
+  "में",
+  "गना",
+  "कहुरा",
+  "और",
+  "पूले",
+  "सिसी",
+  "टीवी",
+  "देख",
+  "रही",
+  "है",
+  "तूस्टी",
+  "ये",
+  "है,",
+  "इसी",
+  "हबते",
+  "उनो",
+  "ने",
+  "दम्क्यों",
+  "की",
+  "बजे",
+  "से",
+  "हाई",
+  "कोट",
+  "से",
+  "सुरक्षा",
+  "मांगी",
+  "ती",
+  "साजिश",
+  "का",
+  "कोई",
+  "सबूत",
+  "अबी",
+  "तक",
+  "सामने",
+  "नहीं",
+  "आया",
+  "कोरा",
+  "या",
+  "कुछ",
+  "और",
+  "कोमेंट",
+  "करो"
+ ]
+}

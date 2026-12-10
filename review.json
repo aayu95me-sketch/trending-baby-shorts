@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified claim that Khan’s accident was a \"hadsa\" or \"saazish\" – speculative and potentially defamatory without source",
+    "Statement that the crash occurred at 2:30 am in Bhojpur with a Fortuner hitting a sand‑filled truck – no citation",
+    "Health update that his condition is stable and eye injury – presented as fact without verification",
+    "Assertion that the court was approached for protection due to threats and that the hearing is on 15 Dec – no source cited"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "\"ret se bhare truck\" (unnatural phrasing)",
+    "\"taanke lage\" (awkward expression)",
+    "use of English word \"cause\" in Hindi line",
+    "abbreviation \"cta\" unclear for target audience"
+   ],
+   "one_line_verdict": "The script contains several unverified, potentially defamatory claims about a real person and lacks a clear hook, with minor Hinglish phrasing issues."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
