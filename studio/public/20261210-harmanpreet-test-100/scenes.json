@@ -1,0 +1,87 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: ICC, REVSPORTZ, CREX · 10 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "TEENO FORMAT MEIN 100",
+   "color": "gold",
+   "tag": "KITNI INDIAN KE PAAS?",
+   "img": "20261210-harmanpreet-test-100/real/news-2.jpg",
+   "credit": "PHOTO: CREX",
+   "fit": "blur"
+  },
+  {
+   "at": "ton",
+   "tag": "GQEBERHA · PEHLA TEST 100",
+   "counter": {
+    "from": 0,
+    "to": 122,
+    "prefix": "",
+    "label": "NAABAAD, 190 GEND"
+   },
+   "img": "20261210-harmanpreet-test-100/real/news-4.jpg",
+   "credit": "PHOTO: BJ SPORTS",
+   "fit": "blur"
+  },
+  {
+   "at": "two",
+   "big": "SIRF 2 INDIAN",
+   "color": "green",
+   "tag": "MANDHANA + HARMANPREET",
+   "img": "20261210-harmanpreet-test-100/real/wk-1.jpg",
+   "credit": "PHOTO: PMO INDIA (GODL)",
+   "fit": "blur"
+  },
+  {
+   "at": "stand",
+   "tag": "RICHA GHOSH 88 · 6TH WICKET",
+   "counter": {
+    "from": 0,
+    "to": 160,
+    "prefix": "",
+    "label": "RUN, INDIA KA TEST RECORD"
+   },
+   "img": "20261210-harmanpreet-test-100/real/news-0.jpg",
+   "credit": "PHOTO: REVSPORTZ",
+   "fit": "blur"
+  },
+  {
+   "at": "debut",
+   "big": "12 SAAL, 9VA TEST",
+   "color": "red",
+   "tag": "DEBUT 2014 · PEHLE BEST 69",
+   "img": "20261210-harmanpreet-test-100/real/news-1.jpg",
+   "credit": "PHOTO: CRICKET TIMES",
+   "fit": "blur"
+  },
+  {
+   "at": "lead",
+   "big": "+112 RUN AAGE",
+   "color": "green",
+   "tag": "INDIA 388/6 · DAY 2",
+   "img": "20261210-harmanpreet-test-100/real/wk-2.jpg",
+   "credit": "PHOTO: PMO INDIA (GODL)",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "JEETEGI INDIA?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261210-harmanpreet-test-100/real/news-3.jpg",
+   "credit": "PHOTO: OMMCOM NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "TEENO FORMAT MEIN 100",
+   "color": "gold",
+   "tag": "KITNI INDIAN KE PAAS?",
+   "img": "20261210-harmanpreet-test-100/real/news-2.jpg",
+   "credit": "PHOTO: CREX",
+   "fit": "blur"
+  }
+ ]
+}
