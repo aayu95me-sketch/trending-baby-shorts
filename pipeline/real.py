@@ -28,7 +28,11 @@ def get(url, **kw):
 
 
 def save_img(url, out, headers=UA):
-    r = get(url, headers=headers)
+    for wait in (8, 20, 45, 0):  # Wikimedia answers 429 to bursts from cloud runners; back off and retry
+        r = get(url, headers=headers)
+        if r.status_code != 429 or not wait:
+            break
+        print("  429, waiting", wait, flush=True); time.sleep(wait)
     if r.status_code != 200 or len(r.content) < 15_000:
         print("  skip", r.status_code, len(r.content), url[:120], flush=True)
         return False
@@ -54,9 +58,14 @@ def og(url):
 
 
 def wiki(q, n=3):
-    r = get("https://commons.wikimedia.org/w/api.php", headers=WUA, params={
-        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": n,
-        "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600}).json()
+    for wait in (8, 20, 45, 0):
+        resp = get("https://commons.wikimedia.org/w/api.php", headers=WUA, params={
+            "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": n,
+            "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1280})
+        if resp.status_code == 200 or not wait:
+            break
+        print("  api", resp.status_code, "waiting", wait, flush=True); time.sleep(wait)
+    r = resp.json()
     pages = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
     for p in pages:
@@ -129,7 +138,7 @@ def main():
                     out = OUT / f"{slot}-{n}.jpg"
                     if url and save_img(url, out, WUA if "wikimedia" in url else UA):
                         cands[out.name] = {**meta, "url": url}; n += 1
-                    time.sleep(1)
+                    time.sleep(3)
             except Exception as e:  # noqa: BLE001
                 print("  error", e, flush=True)
     (OUT / "candidates.json").write_text(json.dumps(cands, indent=1, ensure_ascii=False), encoding="utf-8")

@@ -1,50 +1,31 @@
 {
- "auc27": [
-  {"og": "https://www.crictracker.com/cricket-news/ipl-2027-auction-to-be-held-on-december-16-in-goa-7060/"},
-  {"og": "https://www.businesstoday.in/latest/trends/photo/ipl-2027-auction-on-december-16-77-of-the-money-was-spent-before-bidding-began-571669-2026-12-07"},
-  {"og": "https://www.newsx.com/sports/ipl-2027-auction-7-days-to-go-full-282-players-list-base-prices-top-stars-and-all-you-need-to-know-297994/"},
-  {"og": "https://www.businesstoday.in/sports/photo/ipl-2027-auction-on-16-december-which-teams-can-afford-to-break-rishabh-pants-rs27-crore-record-569130-2026-11-23"}
- ],
- "auc26": [
-  {"og": "https://gulfnews.com/sport/cricket/ipl/ipl-auction-2026-in-abu-dhabi-cameron-green-sold-for-rs252m-becomes-most-expensive-overseas-player-1.500381398"},
-  {"og": "https://www.espncricinfo.com/ci/content/story/1515945.html"},
-  {"og": "https://www.thestatesman.com/sports/ipl-2026-auction-franchises-go-young-as-kkr-lead-big-spend-strategy-1503527035.html"}
- ],
- "purse": [
-  {"og": "https://www.crictracker.com/cricket-news/ipl-2027-auction-team-wise-remaining-purse-and-available-slots-5978/"},
-  {"og": "https://cricketaddictor.com/cricket-news/ipl-2027-auction-full-breakdown-of-remaining-purse-and-overseas-slots-for-all-teams-466149/"}
- ],
- "p": [
-  {"wiki": "Rishabh Pant batting", "n": 2},
-  {"wiki": "Shreyas Iyer cricketer", "n": 1},
-  {"wiki": "Cameron Green cricketer", "n": 1},
-  {"wiki": "Mitchell Starc bowling", "n": 1},
+ "pl": [
+  {"wiki": "Shreyas Iyer", "n": 1},
+  {"wiki": "Mitchell Starc", "n": 1},
   {"wiki": "Matheesha Pathirana", "n": 1},
-  {"wiki": "Ben Stokes batting", "n": 1},
-  {"wiki": "Trent Boult bowling", "n": 1},
-  {"wiki": "Travis Head batting", "n": 1},
+  {"wiki": "Ben Stokes", "n": 1},
+  {"wiki": "Trent Boult", "n": 1},
   {"wiki": "Ajinkya Rahane", "n": 1},
-  {"wiki": "Avesh Khan cricketer", "n": 1},
+  {"wiki": "Avesh Khan", "n": 1},
   {"wiki": "Deepak Chahar", "n": 1},
-  {"wiki": "MS Dhoni Chennai Super Kings", "n": 1},
+  {"wiki": "MS Dhoni", "n": 1},
   {"wiki": "Shimron Hetmyer", "n": 1},
-  {"wiki": "Liam Livingstone batting", "n": 1},
-  {"wiki": "Daryl Mitchell cricketer", "n": 1},
+  {"wiki": "Liam Livingstone", "n": 1},
   {"wiki": "Wanindu Hasaranga", "n": 1},
-  {"wiki": "Anrich Nortje", "n": 1}
+  {"wiki": "Anrich Nortje", "n": 1},
+  {"wiki": "Cameron Green cricketer portrait", "n": 1}
  ],
- "place": [
-  {"wiki": "Ekana Cricket Stadium Lucknow", "n": 1},
-  {"wiki": "Eden Gardens Kolkata", "n": 1},
-  {"wiki": "Rajiv Gandhi International Cricket Stadium Hyderabad", "n": 1},
-  {"wiki": "Arun Jaitley Stadium Delhi", "n": 1},
-  {"wiki": "Wankhede Stadium Mumbai", "n": 1},
-  {"wiki": "M. A. Chidambaram Stadium Chepauk", "n": 1},
-  {"wiki": "Sawai Mansingh Stadium Jaipur", "n": 1},
-  {"wiki": "M. Chinnaswamy Stadium Bengaluru", "n": 1},
-  {"wiki": "Narendra Modi Stadium Ahmedabad", "n": 1},
-  {"wiki": "Mullanpur cricket stadium Punjab", "n": 1},
-  {"wiki": "Goa beach sunset Candolim", "n": 1},
-  {"wiki": "IPL match crowd stadium night", "n": 2}
+ "st": [
+  {"wiki": "Ekana Cricket Stadium", "n": 1},
+  {"wiki": "Eden Gardens", "n": 1},
+  {"wiki": "Rajiv Gandhi International Cricket Stadium", "n": 1},
+  {"wiki": "Arun Jaitley Stadium", "n": 1},
+  {"wiki": "Wankhede Stadium", "n": 1},
+  {"wiki": "Chepauk stadium", "n": 1},
+  {"wiki": "Sawai Mansingh Stadium", "n": 1},
+  {"wiki": "Chinnaswamy Stadium", "n": 1},
+  {"wiki": "Narendra Modi Stadium", "n": 1},
+  {"wiki": "IPL crowd stadium", "n": 2},
+  {"wiki": "Goa beach", "n": 1}
  ]
 }
