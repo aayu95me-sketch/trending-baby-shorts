@@ -1,7 +1,7 @@
 Gauri@hook Khan ka restaurant Torii band: FDA sahi ya zyaadti? Jo pakka hai, woh suno.
-FDA@fda ne licence turant suspend kiya. Report mein keede, khula khaana, aur fridge ka galat temperature.
-Twist@score ye hai: Torii ki petition kehti hai, inspector ne chauraasi percent diye the, phir bhi notice ki jagah seedha taala.
+FDA@fda ne licence turant suspend kiya: keede, khula khaana, galat temperature.
+Twist@score ye hai: Torii ki petition kehti hai, inspector ne chauraasi percent diye, phir bhi seedha taala.
 Commissioner@mundhe Tukaram Mundhe kehte hain: hum naam dekhkar action nahi lete.
-Akela@list Torii nahi. Karan Johar ka Neuma, Malaika ka Scarlett House, aur Leopold Cafe bhi suspend hue.
-Faisla@court ab Bombay High Court karega. Sunwaai chaudah December ko.
+Akela@list Torii nahi: Karan Johar ka Neuma aur Leopold Cafe bhi suspend.
+Faisla@court ab Bombay High Court mein, chaudah December ko.
 FDA@cta sahi ya zyaadti? Comment karo.
