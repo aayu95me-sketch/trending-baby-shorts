@@ -109,7 +109,7 @@ const HBars: React.FC<{ rows: [string, number, string?][]; at: number; unit?: st
             <div style={{ width: 380, fontFamily: BODY, fontSize: 38, color: "#fff", textAlign: "right" }}>{l}</div>
             <div style={{ flex: 1, position: "relative", height: 58 }}>
               <div style={{ width: `${(v / max) * 100 * p}%`, height: "100%", background: col(c ?? "white"), borderRadius: 8 }} />
-              <div style={{ position: "absolute", left: `calc(${(v / max) * 100 * p}% + 14px)`, top: 4, fontFamily: DISPLAY, fontSize: 40, color: col(c ?? "white"), opacity: p }}>{inr(v * p)}{unit ?? ""}</div>
+              <div style={{ position: "absolute", left: `calc(${(v / max) * 100 * p}% + 14px)`, top: 4, fontFamily: DISPLAY, fontSize: 40, color: col(c ?? "white"), opacity: p }}>{inr(v * p, v % 1 ? 2 : 0)}{unit ?? ""}</div>
             </div>
           </div>
         );

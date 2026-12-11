@@ -1,0 +1,13 @@
+{
+ "mixkit": {"calc": ["calculator", "accounting"], "money": ["money", "cash"], "stadium": ["stadium", "stadium-lights"], "cricket": ["cricket"]},
+ "ai": {
+  "paddle": "an auction hall with a raised wooden bidding paddle in the foreground, blurred rows of seated bidders at round tables with laptops behind, warm stage lights, cinematic, no text, no logos",
+  "chairs": "sixty six empty plastic stadium seats in a row under floodlights at night, one seat lit by a spotlight, cinematic, no people, no text, no logos",
+  "crowd": "a long line of young Indian cricketers in plain white kits holding bats, seen from behind, walking toward a bright stadium tunnel, cinematic, no text, no logos",
+  "vault": "an open steel safe stacked with bundles of Indian rupee notes, warm dramatic light, cinematic, no readable text",
+  "gavel": "an auctioneer's wooden gavel striking a block on a dark table, motion blur, warm spotlight, cinematic, no text",
+  "lottery": "a cricket ball glowing gold on a green pitch at night, sparkles around it, cinematic, no text, no logos",
+  "scale": "an antique brass balance scale holding a cricket ball on one pan and a stack of rupee notes on the other, dark background, warm light, cinematic, no text",
+  "cap": "a transparent glass ceiling over a pile of gold coins, light from above, dark background, cinematic, no text"
+ }
+}

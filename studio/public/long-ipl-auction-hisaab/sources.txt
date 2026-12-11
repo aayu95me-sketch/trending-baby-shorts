@@ -1,0 +1,16 @@
+Date, venue, 11 AM IST, 282 shortlisted from 1,220 (208 Indian / 74 overseas; capped Indian 12, uncapped Indian 196), base-price slab Rs 2 Cr names, Star Sports / JioHotstar:
+  https://www.newsx.com/sports/ipl-2027-auction-7-days-to-go-full-282-players-list-base-prices-top-stars-and-all-you-need-to-know-297994/ (9 Dec 2026)
+Rs 130 Cr purse each, Rs 1,300 Cr total, Rs 1,002.05 Cr retained, Rs 297.95 Cr left, 77%, 66 slots, team purses/slots, Green 25.20 -> 18 + 7.20 to BCCI:
+  https://www.businesstoday.in/latest/trends/photo/ipl-2027-auction-on-december-16-77-of-the-money-was-spent-before-bidding-began-571669-2026-12-07 (7 Dec 2026)
+Team purses, slots, overseas slots (sum 25):
+  https://www.crictracker.com/cricket-news/ipl-2027-auction-team-wise-remaining-purse-and-available-slots-5978/ (18 Nov, updated 11 Dec)
+  https://cricketaddictor.com/cricket-news/ipl-2027-auction-full-breakdown-of-remaining-purse-and-overseas-slots-for-all-teams-466149/ (18 Nov)
+Record bids (Pant 27 LSG, Shreyas 26.75 PBKS, Green 25.20 KKR, Starc 24.75 KKR), overseas Rs 18 Cr cap in mini auction, released players (Starc DC, Boult MI, Rahane+Pathirana KKR, Avesh/Nortje/Hasaranga LSG, Hetmyer RR, Head SRH), Dhoni retired -> CSK mentor:
+  https://www.businesstoday.in/sports/photo/ipl-2027-auction-on-16-december-which-teams-can-afford-to-break-rishabh-pants-rs27-crore-record-569130-2026-11-23 (23 Nov 2026)
+Deepak Chahar released by MI: cricketaddictor (above); Chahar also listed at Rs 2 Cr base in NewsX list.
+IPL 2026 auction: 77 sold, Rs 215.45 Cr, Pathirana Rs 18 Cr KKR, Prashant Veer + Kartik Sharma (uncapped, 30 lakh base) to CSK, Livingstone unsold then SRH Rs 13 Cr:
+  https://www.espncricinfo.com/ci/content/story/1515945.html
+  https://gulfnews.com/sport/cricket/ipl/ipl-auction-2026-in-abu-dhabi-cameron-green-sold-for-rs252m-becomes-most-expensive-overseas-player-1.500381398 (CSK Rs 284m = 28.4 Cr on uncapped duo)
+Squad rules: max 25, min 18, max 8 overseas: Business Today 7 Dec (above).
+Own maths: max single bid = purse - (slots-1) x 0.30 Cr; 66/282 = 23%; 25/74 ~ 1 in 3; 41/208 ~ 1 in 5; LSG+KKR+SRH 129.25 = 43% of 297.95; 297.95/66 = 4.5.
+Conflicts left out: CricTracker says Rs 157 Cr cap (BT maths gives 130, bet365 says 130); bet365 says 30 players at Rs 2 Cr (NewsX lists 25), RTM claim (single source).

@@ -1,0 +1,65 @@
+## hook
+IPL@open 2027 auction. Solah December, Goa. [282|do sau bayaasi] khiladi, aur kursiyaan sirf [66|chhiyaasath]. Das teamon ki jeb mein kul [298|do sau atthaanve] crore.
+Sabse@ans bada sawaal: kya Rishabh Pant ka [27|sattaais] crore ka record tootega? Seedha jawab pehle. Kisi videshi khiladi ke liye ye record todna lagbhag namumkin hai.
+Kyunki@cap mini auction mein videshi khiladi ko zyada se zyada [18|athaarah] crore hi mil sakte hain. Record sirf ek Indian khiladi tod sakta hai.
+Lekin@twist ruko. Paanch teamein aisi hain jo agar chahein, to ek hi khiladi par [27|sattaais] crore se zyada laga sakti hain. Aur ek badi team bas thode se reh gayi. Wo hisaab hum chapter teen mein khud lagayenge.
+Aaj@plan hum auction ka time, har team ka paisa, record ka sach, khiladiyon ke chance, team-wise zaroorat, aur hamara anumaan, sab ginenge.
+## ch1
+Chapter@c1 ek. Auction kab, kahan, aur kaise?
+Tareekh@when solah December, Budhvaar. Jagah ITC Grand Goa. Bidding subah gyaarah baje shuru hogi.
+Live@tv dekhna hai to TV par Star Sports, aur phone par JioHotstar.
+Ye@mini mega auction nahi, mini auction hai. Matlab teamon ne apne zyaadatar khiladi pehle hi retain kar liye. Ab sirf khaali jagah bharni hai.
+Is@reg baar [1220|ek hazaar, do sau bees] khiladiyon ne naam diya tha. Teamon ki pasand ke baad list chhoti hui. Final list mein bache [282|do sau bayaasi].
+Inme@split [208|do sau aath] Indian hain, aur [74|chauhattar] videshi. Aur dhyaan dena, capped Indian sirf [12|baarah] hain. Baaki [196|ek sau chhiyaanve] Indian uncapped, yaani jo abhi tak India ke liye nahi khele.
+Sabse@base oonchi base price hai do crore. Is list mein Ben Stokes, Daryl Mitchell, Trent Boult, Matheesha Pathirana, Avesh Khan aur Deepak Chahar jaise naam hain.
+Aur@path Pathirana ki kahani yaad rakhna. Pichhle saal KKR ne unhe [18|athaarah] crore mein khareeda tha. Ek saal baad wo phir auction mein hain, do crore ki base price par.
+## ch2
+Chapter@c2 do. Kis team ke paas kitna paisa?
+Har@purse team ka kul budget [130|ek sau tees] crore hai. Das teamein, yaani kul [1300|terah sau] crore.
+Lekin@spent auction se pehle hi teamon ne retain kiye khiladiyon par lagbhag [1002|ek hazaar do] crore kharch kar diye. Yaani [77|satattar] percent paisa bidding shuru hone se pehle hi chala gaya.
+Bacha@left kitna? [297.95|do sau sattaanve crore, pachaanve lakh]. Is paise se [66|chhiyaasath] khaali jagah bharni hain.
+Agar@even ye paisa barabar baant dein, to har khaali jagah par lagbhag [4.5|saadhe chaar] crore. Lekin auction mein paisa aksar barabar nahi bat-ta. Do-teen bade naam bada hissa le jaate hain, aur baaki kaafi khiladi base price ke aas-paas bikte hain.
+Ab@rich team-wise dekho. Sabse ameer Lucknow Super Giants. [47.45|saintaalis crore, paintaalis lakh], aur saat jagah.
+Phir@top Kolkata Knight Riders [41.65|ikataalis crore, painsath lakh], Sunrisers Hyderabad [40.15|chaalis crore, pandrah lakh], aur Delhi Capitals [39.5|untaalis crore, pachaas lakh].
+Beech@mid mein Mumbai Indians [32.6|battees crore, saath lakh], Chennai Super Kings [28.05|atthaais crore, paanch lakh], aur Rajasthan Royals [27.05|sattaais crore, paanch lakh].
+Aur@poor neeche Punjab Kings [18.6|athaarah crore, saath lakh], RCB [14.15|chaudah crore, pandrah lakh], aur sabse kam Gujarat Titans. Sirf [8.75|aath crore, pachhattar lakh], teen jagah ke liye.
+Ab@per hamara apna hisaab. Purse ko khaali jagah se bhaag do. Lucknow ke paas har jagah ke liye lagbhag [6.8|paune saat] crore. Gujarat ke paas sirf [2.9|teen] crore ke aas-paas. Matlab Lucknow ek khiladi par jitna laga sakti hai, Gujarat utne mein poori team bharegi.
+## ch3
+Chapter@c3 teen. Kya Pant ka record tootega?
+Pehle@rec record dekho. Sabse mehenga khiladi Rishabh Pant, [27|sattaais] crore, Lucknow. Doosre Shreyas Iyer, [26.75|chhabbees crore, pachhattar lakh], Punjab. Teesre Cameron Green, [25.2|pacchees crore, bees lakh], KKR, pichhle saal.
+Aur@starc chautha naam bhi dekho. Mitchell Starc, [24.75|chaubees crore, pachhattar lakh], wo bhi KKR. Yaani top chaar mein se do bid akeli KKR ki thi.
+Lekin@green Green ki kahani mein ek twist hai. KKR ne bid [25.2|pacchees crore, bees lakh] ki. Par Green ko mile sirf [18|athaarah] crore. Baaki [7.2|saat crore, bees lakh] BCCI ke paas gaye, khiladiyon ki bhalaai ke fund mein.
+Ye@rule naya niyam hai. Mini auction mein videshi khiladi ki fees [18|athaarah] crore par ruk jaati hai. Team bid zyada laga sakti hai, par khiladi ki jeb mein [18|athaarah] crore se zyada nahi jaata.
+Isliye@indian Pant ka record agar tootega, to ek Indian khiladi hi todega. Aur yaad rakho, is list mein capped Indian sirf [12|baarah] hain.
+Ab@calc wo hisaab jo maine shuru mein bola tha. Ek team ek khiladi par zyada se zyada kitna laga sakti hai? Agar baaki saari jagah sabse saste khiladi se bharein, yaani [30|tees] lakh waale, to jo bachta hai, wahi ek bid ki had hai.
+Lucknow@lsg ke paas saat jagah. Chhe jagah tees lakh se, to ek khiladi par lagbhag [45.65|paintaalis crore, painsath lakh] tak.
+KKR@five lagbhag [39.55|untaalis crore, pachpan lakh], Sunrisers [38.35|adtees crore, paintees lakh], Delhi [37.1|saintees crore, das lakh], aur Mumbai [30.2|tees crore, bees lakh]. Ye paanch teamein Pant ka record tod sakti hain.
+Aur@csk Chennai? [26.55|chhabbees crore, pachpan lakh]. Record se sirf paintaalis lakh kam. Rajasthan [25.55|pacchees crore, pachpan lakh]. Punjab, RCB aur Gujarat to race mein hi nahi.
+Ek@caveat baat saaf kar doon. Team ko saari jagah bharna zaroori nahi, kam se kam athaarah khiladi chahiye. To ye had thodi upar-neeche ho sakti hai. Par mote taur pe tasveer yahi hai.
+## ch4
+Chapter@c4 chaar. Kursi kam, khiladi zyada. Kiska chance kitna?
+[282|Do sau bayaasi]@odds khiladi, [66|chhiyaasath] jagah. Yaani sau mein se sirf [23|teyees] ka number lagega. Kam se kam [216|do sau solah] khiladi khaali haath laut-enge.
+Haan@again, ek raasta aur hai. Jo pehle round mein nahi bikte, unka naam baad mein dobara aa sakta hai. Pichhle saal Liam Livingstone pehle unsold rahe, phir Hyderabad ne unhe [13|terah] crore mein liya.
+Ab@os videshi dekho. Har team mein zyada se zyada aath videshi. Khaali videshi jagah kul [25|pacchees]. Aur videshi khiladi [74|chauhattar]. Yaani lagbhag har teen mein se ek.
+Indian@ind jagah bachi [41|ikataalis], aur Indian khiladi [208|do sau aath]. Yaani har paanch mein se ek. Indian khiladi ke liye muqaabla zyada tough hai.
+Lekin@ustory uncapped ladkon ke liye yahi auction lottery bhi hai. Pichhle saal Chennai ne do uncapped khiladi, Prashant Veer aur Kartik Sharma, par kul [28.4|atthaais crore, chaalis lakh] laga diye. Dono ki base price sirf [30|tees] lakh thi.
+Pichhle@last saal ka poora hisaab bhi dekh lo. Kul [77|satattar] khiladi bike, aur teamon ne [215.45|do sau pandrah crore, paintaalis lakh] kharch kiye. Is baar jeb mein [298|do sau atthaanve] crore hai. Yaani paisa zyada, aur jagah kam.
+## ch5
+Chapter@c5 paanch. Kis team ko kya chahiye?
+Ye@rel hum un khiladiyon se samjhenge jinhe teamon ne chhoda. Kyunki jo chhoda, wahi jagah bharni hai.
+Delhi@dc ne Mitchell Starc ko release kiya. Matlab Delhi ko ek bada tez gendbaaz chahiye. Aur Delhi ke paas sabse zyada, chaar, videshi jagah khaali hain.
+Sunrisers@srh ne Travis Head ko chhoda. Head unki opening ki jaan the. To Hyderabad ki nazar ek dhamakedaar opener par hogi.
+Kolkata@kkr ne Ajinkya Rahane aur Pathirana dono ko chhoda. Aath jagah, ikataalis crore se zyada. Aur yaad rakho, Starc aur Green waali record bid dono KKR ki thi.
+Lucknow@lsg2 ne Avesh Khan, Anrich Nortje aur Wanindu Hasaranga ko chhoda. Sabse bada purse, aur teen videshi jagah khaali.
+Mumbai@mi ne Trent Boult aur Deepak Chahar ko chhoda. Nau jagah, lekin videshi sirf do. To Mumbai ka zyaadatar paisa Indian khiladiyon par jaayega.
+Chennai@csk2 mein Dhoni ab khiladi nahi, mentor hain. Chhe jagah, atthaais crore. Aur pichhle saal ne dikhaya ki Chennai uncapped ladkon par bhi bada daav laga sakti hai.
+Rajasthan@rr ne Shimron Hetmyer ko chhoda, yaani finisher ki jagah khaali. RCB aur Gujarat ke paas paisa kam hai, to wo sasti, samajhdaar khareed karenge.
+## ch6
+Chapter@c6 chhe. Hamara anumaan.
+Ye@guess anumaan hai, pakki khabar nahi. Lekin aankdon se.
+Ek@g1 Sabse mehenga videshi [18|athaarah] crore ki had se upar bid le sakta hai, lekin jeb mein athaarah hi jaayega.
+Do@g2 Pant ka record todne ke liye kisi capped Indian ke peeche do ameer teamon ki zid chahiye. Sirf baarah capped Indian hain, aur do crore base waale Indian naam hain Avesh Khan aur Deepak Chahar. Hamara anumaan, record is baar bach jaayega.
+Teen@g3 Sabse zyada paisa Lucknow, KKR aur Hyderabad lagayenge. In teeno ke paas milke [129|ek sau untees] crore hain, yaani bache hue paise ka lagbhag [43|taintaalis] percent.
+Chaar@g4 Koi na koi uncapped ladka phir se crore-pati banega. Pichhle saal do bane the.
+Solah@end December, subah gyaarah baje se dekhna, aur auction ke baad hum yahi hisaab asli aankdon se milayenge.
+Ab@ask aapki baari. Comment mein likho: A, Pant ka record tootega. Ya B, record bachega. Aur aapki team kis khiladi ko le, wo bhi likho. Aise aur poore hisaab ke liye channel subscribe kar lo.
