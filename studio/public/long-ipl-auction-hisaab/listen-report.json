@@ -1,0 +1,37 @@
+{
+ "ch1": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch2": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch3": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch4": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch5": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch6": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch7": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ }
+}
