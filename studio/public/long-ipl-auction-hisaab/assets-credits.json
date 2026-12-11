@@ -1,0 +1,42 @@
+{
+ "ft/calc.mp4": {
+  "src": "https://assets.mixkit.co/videos/47416/47416-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/money.mp4": {
+  "src": "https://assets.mixkit.co/videos/18296/18296-1080.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/stadium.mp4": {
+  "src": "https://assets.mixkit.co/videos/9585/9585-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/cricket.mp4": {
+  "src": "https://assets.mixkit.co/videos/12233/12233-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ai/paddle.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "an auction hall with a raised wooden bidding paddle in the foreground, blurred rows of seated bidders at round tables with laptops behind, warm stage lights, cinematic, no text, no logos"
+ },
+ "ai/crowd.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a long line of young Indian cricketers in plain white kits holding bats, seen from behind, walking toward a bright stadium tunnel, cinematic, no text, no logos"
+ },
+ "ai/vault.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "an open steel safe stacked with bundles of Indian rupee notes, warm dramatic light, cinematic, no readable text"
+ },
+ "ai/gavel.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "an auctioneer's wooden gavel striking a block on a dark table, motion blur, warm spotlight, cinematic, no text"
+ },
+ "ai/lottery.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a cricket ball glowing gold on a green pitch at night, sparkles around it, cinematic, no text, no logos"
+ },
+ "ai/cap.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a transparent glass ceiling over a pile of gold coins, light from above, dark background, cinematic, no text"
+ }
+}
