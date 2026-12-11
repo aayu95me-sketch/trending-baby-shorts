@@ -1,0 +1,972 @@
+{
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sawaal"
+  },
+  {
+   "at": "c1",
+   "title": "Kab-kahan"
+  },
+  {
+   "at": "c2",
+   "title": "Paisa"
+  },
+  {
+   "at": "c3",
+   "title": "Record"
+  },
+  {
+   "at": "c4",
+   "title": "Chance"
+  },
+  {
+   "at": "c5",
+   "title": "Teamein"
+  },
+  {
+   "at": "c6",
+   "title": "Anumaan"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "big": "IPL 2027 AUCTION",
+   "color": "gold",
+   "tag": "16 DEC · GOA",
+   "img": "long-ipl-auction-hisaab/real/auc27-0.jpg",
+   "credit": "PHOTO: VIA CRICTRACKER.COM"
+  },
+  {
+   "at": "open",
+   "chart": {
+    "type": "numbers",
+    "title": "16 December, Goa",
+    "items": [
+     [
+      "Khiladi",
+      "282",
+      "white"
+     ],
+     [
+      "Kursiyaan",
+      "66",
+      "gold"
+     ],
+     [
+      "Kul paisa",
+      "₹298 Cr",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "282",
+    "66",
+    "298"
+   ],
+   "img": "long-ipl-auction-hisaab/real/auc26-1.jpg",
+   "credit": "PHOTO: VIA THESTATESMAN.COM"
+  },
+  {
+   "at": "ans",
+   "big": "PANT ₹27 CR: TOOTEGA?",
+   "color": "gold",
+   "tag": "SEEDHA JAWAB",
+   "img": "long-ipl-auction-hisaab/real/p-0.jpg",
+   "credit": "PHOTO: BEN SUTHERLAND, CC BY 2.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "cap",
+   "big": "VIDESHI MAX ₹18 CR",
+   "color": "red",
+   "tag": "RECORD SIRF INDIAN TODEGA",
+   "img": "long-ipl-auction-hisaab/real/auc26-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "twist",
+   "big": "5 TEAMEIN DE SAKTI HAIN ₹27 CR+",
+   "color": "gold",
+   "tag": "CHAPTER 3 MEIN HISAAB",
+   "img": "long-ipl-auction-hisaab/ai/vault.jpg"
+  },
+  {
+   "at": "plan",
+   "chart": {
+    "type": "steps",
+    "title": "Aaj ka hisaab",
+    "items": [
+     "Kab, kahan, kaise",
+     "Kis team ke paas kitna",
+     "Pant ka record",
+     "Kiska chance kitna",
+     "Team-wise zaroorat",
+     "Hamara anumaan"
+    ]
+   },
+   "say": [
+    "time",
+    "paisa",
+    "record",
+    "chance",
+    "zaroorat",
+    "anumaan"
+   ],
+   "video": "long-ipl-auction-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "c1",
+   "chapter": "Kab, kahan, kaise",
+   "img": "long-ipl-auction-hisaab/real/st-9.jpg",
+   "credit": "PHOTO: VYACHESLAV ARGENBERG, CC BY 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "when",
+   "chart": {
+    "type": "numbers",
+    "title": "IPL 2027 Auction",
+    "items": [
+     [
+      "Tareekh",
+      "16 Dec, Budhvaar",
+      "gold"
+     ],
+     [
+      "Jagah",
+      "ITC Grand Goa",
+      "white"
+     ],
+     [
+      "Bidding",
+      "11:00 AM",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "solah",
+    "ITC",
+    "gyaarah"
+   ],
+   "img": "long-ipl-auction-hisaab/real/st-9.jpg",
+   "credit": "PHOTO: VYACHESLAV ARGENBERG, CC BY 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "tv",
+   "big": "TV: STAR SPORTS",
+   "color": "white",
+   "tag": "PHONE: JIOHOTSTAR",
+   "img": "long-ipl-auction-hisaab/real/auc27-0.jpg",
+   "credit": "PHOTO: VIA CRICTRACKER.COM"
+  },
+  {
+   "at": "mini",
+   "big": "MINI AUCTION",
+   "color": "gold",
+   "tag": "SIRF KHAALI JAGAH BHARNI HAI",
+   "img": "long-ipl-auction-hisaab/real/auc26-1.jpg",
+   "credit": "PHOTO: VIA THESTATESMAN.COM"
+  },
+  {
+   "at": "reg",
+   "chart": {
+    "type": "bars",
+    "title": "Kitne khiladi?",
+    "bars": [
+     [
+      "Naam diye",
+      1220
+     ],
+     [
+      "Final list",
+      282
+     ]
+    ],
+    "hi": [
+     1
+    ]
+   },
+   "say": [
+    "1220",
+    "282"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/crowd.jpg"
+  },
+  {
+   "at": "split",
+   "chart": {
+    "type": "stack",
+    "title": "282 ki list",
+    "parts": [
+     [
+      "Capped Indian",
+      12,
+      "gold"
+     ],
+     [
+      "Uncapped Indian",
+      196,
+      "white"
+     ],
+     [
+      "Videshi",
+      74,
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "12",
+    "196",
+    "74"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/crowd.jpg"
+  },
+  {
+   "at": "base",
+   "big": "BASE PRICE ₹2 CR",
+   "color": "gold",
+   "tag": "STOKES · MITCHELL · BOULT · PATHIRANA · AVESH · CHAHAR",
+   "img": "long-ipl-auction-hisaab/real/pl-1.jpg",
+   "credit": "PHOTO: NAPARAZZI, CC BY-SA 2.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "path",
+   "chart": {
+    "type": "scale",
+    "left": [
+     "Pichhle saal (KKR)",
+     18
+    ],
+    "right": [
+     "Ab base price",
+     2
+    ],
+    "title": "Pathirana"
+   },
+   "say": [
+    "18",
+    "do"
+   ],
+   "img": "long-ipl-auction-hisaab/real/st-7.jpg",
+   "credit": "PHOTO: PARTHA BHAUMIK, CC BY-SA 2.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "c2",
+   "chapter": "Kis team ke paas kitna",
+   "img": "long-ipl-auction-hisaab/ai/vault.jpg"
+  },
+  {
+   "at": "purse",
+   "chart": {
+    "type": "numbers",
+    "title": "Budget",
+    "items": [
+     [
+      "Har team",
+      "₹130 Cr",
+      "white"
+     ],
+     [
+      "10 teamein",
+      "₹1,300 Cr",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "130",
+    "1300"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/vault.jpg"
+  },
+  {
+   "at": "spent",
+   "chart": {
+    "type": "stack",
+    "title": "₹1,300 Cr kahan gaye?",
+    "unit": " Cr",
+    "parts": [
+     [
+      "Retain par kharch",
+      1002.05,
+      "white"
+     ],
+     [
+      "Auction ke liye bacha",
+      297.95,
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "1002",
+    "77"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/cap.jpg"
+  },
+  {
+   "at": "left",
+   "big": "₹297.95 CR · 66 JAGAH",
+   "color": "gold",
+   "tag": "AUCTION KA POORA PAISA",
+   "img": "long-ipl-auction-hisaab/ai/cap.jpg"
+  },
+  {
+   "at": "even",
+   "big": "~₹4.5 CR / JAGAH",
+   "color": "white",
+   "tag": "AGAR BARABAR BAATEIN",
+   "img": "long-ipl-auction-hisaab/ai/gavel.jpg"
+  },
+  {
+   "at": "rich",
+   "chart": {
+    "type": "compare",
+    "title": "Bacha hua purse (₹ Cr)",
+    "rows": [
+     [
+      "LSG (7 jagah)",
+      47.45,
+      "gold"
+     ],
+     [
+      "KKR (8)",
+      41.65,
+      "gold"
+     ],
+     [
+      "SRH (7)",
+      40.15,
+      "gold"
+     ],
+     [
+      "DC (9)",
+      39.5,
+      "gold"
+     ],
+     [
+      "MI (9)",
+      32.6,
+      "white"
+     ],
+     [
+      "CSK (6)",
+      28.05,
+      "white"
+     ],
+     [
+      "RR (6)",
+      27.05,
+      "white"
+     ],
+     [
+      "PBKS (6)",
+      18.6,
+      "red"
+     ],
+     [
+      "RCB (5)",
+      14.15,
+      "red"
+     ],
+     [
+      "GT (3)",
+      8.75,
+      "red"
+     ]
+    ],
+    "max": 50
+   },
+   "say": [
+    "Lucknow",
+    "Kolkata",
+    "Sunrisers",
+    "Delhi",
+    "Mumbai",
+    "Chennai",
+    "Rajasthan",
+    "Punjab",
+    "RCB",
+    "Gujarat"
+   ],
+   "img": "long-ipl-auction-hisaab/real/st-0.jpg",
+   "credit": "PHOTO: ESCPL, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "per",
+   "chart": {
+    "type": "bars",
+    "title": "Har khaali jagah ke liye (₹ Cr)",
+    "bars": [
+     [
+      "LSG",
+      6.78
+     ],
+     [
+      "SRH",
+      5.74
+     ],
+     [
+      "KKR",
+      5.21
+     ],
+     [
+      "CSK",
+      4.67
+     ],
+     [
+      "RR",
+      4.51
+     ],
+     [
+      "DC",
+      4.39
+     ],
+     [
+      "MI",
+      3.62
+     ],
+     [
+      "PBKS",
+      3.1
+     ],
+     [
+      "GT",
+      2.92
+     ],
+     [
+      "RCB",
+      2.83
+     ]
+    ],
+    "hi": [
+     0
+    ],
+    "dim": [
+     8,
+     9
+    ],
+    "unit": "Hamara hisaab: purse ÷ khaali jagah"
+   },
+   "say": [
+    "Lucknow"
+   ],
+   "video": "long-ipl-auction-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "c3",
+   "chapter": "Pant ka record",
+   "img": "long-ipl-auction-hisaab/real/p-0.jpg",
+   "credit": "PHOTO: BEN SUTHERLAND, CC BY 2.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "rec",
+   "chart": {
+    "type": "compare",
+    "title": "Sabse mehengi bid (₹ Cr)",
+    "rows": [
+     [
+      "Pant, LSG 2025",
+      27,
+      "gold"
+     ],
+     [
+      "Shreyas Iyer, PBKS 2025",
+      26.75,
+      "white"
+     ],
+     [
+      "Green, KKR 2026",
+      25.2,
+      "white"
+     ],
+     [
+      "Starc, KKR 2024",
+      24.75,
+      "white"
+     ]
+    ],
+    "max": 30
+   },
+   "say": [
+    "Pant",
+    "Shreyas",
+    "Cameron",
+    "Cameron"
+   ],
+   "img": "long-ipl-auction-hisaab/real/p-0.jpg",
+   "credit": "PHOTO: BEN SUTHERLAND, CC BY 2.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "starc",
+   "big": "TOP 4 MEIN 2 BID KKR KI",
+   "color": "gold",
+   "tag": "STARC + GREEN",
+   "img": "long-ipl-auction-hisaab/real/pl-0.jpg",
+   "credit": "PHOTO: PRIME VIDEO AU & NZ, CC BY 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "green",
+   "chart": {
+    "type": "stack",
+    "title": "Green: KKR ki bid ₹25.2 Cr",
+    "unit": " Cr",
+    "parts": [
+     [
+      "Green ko mile",
+      18,
+      "gold"
+     ],
+     [
+      "BCCI welfare fund",
+      7.2,
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "18",
+    "7"
+   ],
+   "img": "long-ipl-auction-hisaab/real/auc26-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "rule",
+   "big": "MINI AUCTION NIYAM",
+   "color": "red",
+   "tag": "VIDESHI FEES MAX ₹18 CR",
+   "img": "long-ipl-auction-hisaab/real/p-1.jpg",
+   "credit": "PHOTO: CALISTEMON, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "indian",
+   "big": "RECORD = SIRF INDIAN",
+   "color": "gold",
+   "tag": "CAPPED INDIAN SIRF 12",
+   "img": "long-ipl-auction-hisaab/real/p-0.jpg",
+   "credit": "PHOTO: BEN SUTHERLAND, CC BY 2.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "calc",
+   "big": "EK BID KI HAD?",
+   "color": "white",
+   "tag": "PURSE − BAAKI JAGAH × ₹30 LAKH",
+   "video": "long-ipl-auction-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "lsg",
+   "chart": {
+    "type": "numbers",
+    "title": "Lucknow: ₹47.45 Cr, 7 jagah",
+    "items": [
+     [
+      "6 jagah × ₹30 lakh",
+      "₹1.8 Cr",
+      "white"
+     ],
+     [
+      "Ek khiladi par max",
+      "₹45.65 Cr",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "chhe",
+    "45"
+   ],
+   "img": "long-ipl-auction-hisaab/real/st-0.jpg",
+   "credit": "PHOTO: ESCPL, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "five",
+   "chart": {
+    "type": "board",
+    "title": "Ek khiladi par max bid (₹ Cr)",
+    "rows": [
+     [
+      "LSG",
+      45.65,
+      "gold"
+     ],
+     [
+      "KKR",
+      39.55,
+      "gold"
+     ],
+     [
+      "SRH",
+      38.35,
+      "gold"
+     ],
+     [
+      "DC",
+      37.1,
+      "gold"
+     ],
+     [
+      "MI",
+      30.2,
+      "gold"
+     ],
+     [
+      "CSK",
+      26.55,
+      "red"
+     ],
+     [
+      "RR",
+      25.55,
+      "red"
+     ],
+     [
+      "PBKS",
+      17.1,
+      "red"
+     ],
+     [
+      "RCB",
+      12.95,
+      "red"
+     ],
+     [
+      "GT",
+      8.15,
+      "red"
+     ]
+    ],
+    "markers": [
+     [
+      "Pant ₹27 Cr",
+      27,
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "KKR",
+    "KKR",
+    "Sunrisers",
+    "Delhi",
+    "Mumbai",
+    "teamein",
+    "teamein",
+    "teamein",
+    "teamein",
+    "teamein"
+   ],
+   "video": "long-ipl-auction-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "csk",
+   "big": "CSK: ₹26.55 CR",
+   "color": "red",
+   "tag": "RECORD SE ₹45 LAKH KAM",
+   "img": "long-ipl-auction-hisaab/real/st-5.jpg",
+   "credit": "PHOTO: PINAKPANI, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "caveat",
+   "big": "MIN 18 KHILADI ZAROORI",
+   "color": "white",
+   "tag": "HAD THODI UPAR-NEECHE HO SAKTI HAI",
+   "img": "long-ipl-auction-hisaab/ai/cap.jpg"
+  },
+  {
+   "at": "c4",
+   "chapter": "Kiska chance kitna",
+   "img": "long-ipl-auction-hisaab/ai/crowd.jpg"
+  },
+  {
+   "at": "odds",
+   "chart": {
+    "type": "bars",
+    "title": "282 khiladi, 66 jagah",
+    "bars": [
+     [
+      "Bikenge (max)",
+      66
+     ],
+     [
+      "Khaali haath (min)",
+      216
+     ]
+    ],
+    "hi": [
+     0
+    ],
+    "dim": [
+     1
+    ],
+    "unit": "Sau mein se sirf 23"
+   },
+   "say": [
+    "66",
+    "216"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/paddle.jpg"
+  },
+  {
+   "at": "again",
+   "big": "UNSOLD → PHIR BOLI",
+   "color": "gold",
+   "tag": "LIVINGSTONE: SRH, ₹13 CR (2026)",
+   "img": "long-ipl-auction-hisaab/ai/gavel.jpg"
+  },
+  {
+   "at": "os",
+   "chart": {
+    "type": "numbers",
+    "title": "Videshi",
+    "items": [
+     [
+      "Khaali jagah",
+      "25",
+      "gold"
+     ],
+     [
+      "Khiladi",
+      "74",
+      "white"
+     ],
+     [
+      "Chance",
+      "~1 in 3",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "25",
+    "74",
+    "teen"
+   ],
+   "img": "long-ipl-auction-hisaab/real/pl-1.jpg",
+   "credit": "PHOTO: NAPARAZZI, CC BY-SA 2.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "ind",
+   "chart": {
+    "type": "numbers",
+    "title": "Indian",
+    "items": [
+     [
+      "Khaali jagah",
+      "41",
+      "gold"
+     ],
+     [
+      "Khiladi",
+      "208",
+      "white"
+     ],
+     [
+      "Chance",
+      "~1 in 5",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "41",
+    "208",
+    "paanch"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/crowd.jpg"
+  },
+  {
+   "at": "ustory",
+   "big": "2 UNCAPPED · ₹28.4 CR",
+   "color": "gold",
+   "tag": "CSK 2026 · BASE SIRF ₹30 LAKH",
+   "img": "long-ipl-auction-hisaab/ai/lottery.jpg"
+  },
+  {
+   "at": "last",
+   "chart": {
+    "type": "bars",
+    "title": "Paisa (₹ Cr)",
+    "bars": [
+     [
+      "2026 mein kharch",
+      215.45
+     ],
+     [
+      "2027 jeb mein",
+      297.95
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "2026: 77 khiladi bike"
+   },
+   "say": [
+    "215",
+    "298"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/vault.jpg"
+  },
+  {
+   "at": "c5",
+   "chapter": "Kis team ko kya chahiye",
+   "img": "long-ipl-auction-hisaab/real/auc27-0.jpg",
+   "credit": "PHOTO: VIA CRICTRACKER.COM"
+  },
+  {
+   "at": "rel",
+   "chart": {
+    "type": "steps",
+    "title": "Teen group",
+    "items": [
+     "Bade kharchile: LSG, KKR, SRH, DC",
+     "Beech waale: MI, CSK, RR",
+     "Sasti khareed: PBKS, RCB, GT"
+    ]
+   },
+   "say": [
+    "chaar",
+    "beech",
+    "sasti"
+   ],
+   "img": "long-ipl-auction-hisaab/real/auc26-1.jpg",
+   "credit": "PHOTO: VIA THESTATESMAN.COM"
+  },
+  {
+   "at": "lsg2",
+   "big": "LSG: ₹47.45 CR · 7 JAGAH",
+   "color": "gold",
+   "tag": "CHHODA: AVESH · NORTJE · HASARANGA",
+   "img": "long-ipl-auction-hisaab/real/pl-6.jpg",
+   "credit": "PHOTO: 04 ATM 04, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "kkr",
+   "big": "KKR: ₹41.65 CR · 8 JAGAH",
+   "color": "gold",
+   "tag": "CHHODA: RAHANE · PATHIRANA",
+   "img": "long-ipl-auction-hisaab/real/st-8.jpg",
+   "credit": "PHOTO: SRIJITDUTTA.10, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "srh",
+   "big": "SRH: ₹40.15 CR · 7 JAGAH",
+   "color": "gold",
+   "tag": "CHHODA: TRAVIS HEAD → OPENER CHAHIYE",
+   "img": "long-ipl-auction-hisaab/real/p-2.jpg",
+   "credit": "PHOTO: NEB, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "dc",
+   "big": "DC: ₹39.5 CR · 9 JAGAH",
+   "color": "gold",
+   "tag": "CHHODA: STARC → 4 VIDESHI JAGAH",
+   "img": "long-ipl-auction-hisaab/real/st-3.jpg",
+   "credit": "PHOTO: PARAMGOEL, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "mi",
+   "big": "MI: ₹32.6 CR · 9 JAGAH",
+   "color": "white",
+   "tag": "CHHODA: BOULT · CHAHAR · VIDESHI SIRF 2",
+   "img": "long-ipl-auction-hisaab/real/st-4.jpg",
+   "credit": "PHOTO: G PATKAR, CC BY-SA 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "csk2",
+   "big": "CSK: ₹28.05 CR · 6 JAGAH",
+   "color": "white",
+   "tag": "DHONI AB MENTOR",
+   "img": "long-ipl-auction-hisaab/real/st-5.jpg",
+   "credit": "PHOTO: PINAKPANI, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "rr",
+   "big": "RR: ₹27.05 CR · 6 JAGAH",
+   "color": "white",
+   "tag": "CHHODA: HETMYER → FINISHER",
+   "img": "long-ipl-auction-hisaab/real/pl-4.jpg",
+   "credit": "PHOTO: CRICKETNEXT, CC BY 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "c6",
+   "chapter": "Hamara anumaan",
+   "img": "long-ipl-auction-hisaab/ai/paddle.jpg"
+  },
+  {
+   "at": "guess",
+   "big": "ANUMAAN, PAKKI KHABAR NAHI",
+   "color": "white",
+   "tag": "AANKDON SE",
+   "img": "long-ipl-auction-hisaab/ai/paddle.jpg"
+  },
+  {
+   "at": "g1",
+   "big": "1. VIDESHI: MAX ₹18 CR JEB MEIN",
+   "color": "gold",
+   "tag": "BID UPAR JA SAKTI HAI",
+   "img": "long-ipl-auction-hisaab/real/p-1.jpg",
+   "credit": "PHOTO: CALISTEMON, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "g2",
+   "big": "2. PANT KA RECORD BACHEGA",
+   "color": "gold",
+   "tag": "12 CAPPED INDIAN · AVESH · CHAHAR",
+   "img": "long-ipl-auction-hisaab/real/pl-2.jpg",
+   "credit": "PHOTO: G. D. GOENKA SCHOOL, CC BY 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "g3",
+   "chart": {
+    "type": "stack",
+    "title": "3. Sabse bade kharchile",
+    "unit": " Cr",
+    "parts": [
+     [
+      "LSG + KKR + SRH",
+      129.25,
+      "gold"
+     ],
+     [
+      "Baaki 7 teamein",
+      168.7,
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "Lucknow",
+    "43"
+   ],
+   "img": "long-ipl-auction-hisaab/ai/vault.jpg"
+  },
+  {
+   "at": "g4",
+   "big": "4. KOI UNCAPPED CROREPATI BANEGA",
+   "color": "gold",
+   "tag": "2026 MEIN 2 BANE",
+   "img": "long-ipl-auction-hisaab/ai/lottery.jpg"
+  },
+  {
+   "at": "end",
+   "big": "16 DEC · 11 AM",
+   "color": "gold",
+   "tag": "AUCTION KE BAAD ASLI AANKDE",
+   "img": "long-ipl-auction-hisaab/real/auc27-3.jpg",
+   "credit": "PHOTO: VIA BUSINESSTODAY.IN"
+  },
+  {
+   "at": "ask",
+   "big": "A: RECORD TOOTEGA · B: BACHEGA",
+   "color": "gold",
+   "tag": "COMMENT KARO + SUBSCRIBE",
+   "img": "long-ipl-auction-hisaab/real/purse-0.jpg",
+   "credit": "PHOTO: VIA CRICTRACKER.COM"
+  }
+ ]
+}
