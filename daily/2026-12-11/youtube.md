@@ -1,6 +1,7 @@
 # YouTube metadata, 12 Dec 00:17 IST Maharashtra CSV 1d (to schedule Sat 12 Dec 2026, IST)
 Rule: max 3 a day, 3 h apart. Nothing else is scheduled for 12 Dec Shorts.
 Picks (evidence in picks.md): Gauri Khan Torii (b, debate), Kasab biryani (a, debate), Punch monkey (labelled test, no pin).
+Final lengths: Torii 28.7 s, Kasab 31.0 s, Punch 25.3 s. Council passed all three (decision.md per folder).
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; news images credited).
 
 ## 1. Torii FDA, 12 Dec 09:30 IST (lane b, debate)
