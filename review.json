@@ -1,0 +1,31 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Well-researched, punchy script with an admitted factual confession, completely safe and engaging for Shorts."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Ujjwal Nikam ke alleged statement that Kasab ne biryani maangi thi (unverified rumor)",
+    "Nikam ke alleged motive ki ye kahani sympathy ke liye banayi gayi (defamatory allegation)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Kasab@hook (mix of name and English word ‘hook’)",
+    "Aisa@why (mix of Hindi ‘kyun’ and English ‘why’)",
+    "Ye@cta (mix of Hindi ‘Ye’ and English ‘CTA’)",
+    "Prahaar (unlikely title for a Netflix film)"
+   ],
+   "one_line_verdict": "Script contains unverified, potentially defamatory claims about Ujjwal Nikam and uses several awkward Hinglish mixes, but no number mismatches or hook options."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

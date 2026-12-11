@@ -1,0 +1,589 @@
+{
+ "total": 31.269,
+ "voice": "20261211-kasab-biryani/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Kasab ne jail mein biryani maangi thi? Sach ya jhooth? Suno.",
+   "end": 4.13
+  },
+  {
+   "start": 4.382,
+   "text": "Ye baat sarkaari vakil Ujjwal Nikam ne trial mein kahi thi, aur desh bhar mein phail gayi.",
+   "end": 8.74
+  },
+  {
+   "start": 9.124,
+   "text": "Lekin saalon baad, Jaipur mein khud Nikam ne maana: Kasab ne na biryani maangi, na use di gayi.",
+   "end": 14.883
+  },
+  {
+   "start": 15.271,
+   "text": "Aisa kyun? Raksha Bandhan par Kasab ke aansu ki khabar chali. Nikam bole, sympathy rokne ke liye ye baat banaayi.",
+   "end": 21.544
+  },
+  {
+   "start": 21.73,
+   "text": "Kasab ko tab tak phaansi ho chuki thi.",
+   "end": 23.529
+  },
+  {
+   "start": 23.891,
+   "text": "Aaj Netflix par aayi Prahaar, Nikam ki kahaani.",
+   "end": 26.638
+  },
+  {
+   "start": 27.0,
+   "text": "Ye jhooth sahi tha ya galat? Comment karo.",
+   "end": 30.269
+  }
+ ],
+ "words": [
+  {
+   "w": "Kasab",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "ne",
+   "start": 0.34,
+   "end": 0.66
+  },
+  {
+   "w": "jail",
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "w": "mein",
+   "start": 0.98,
+   "end": 1.18
+  },
+  {
+   "w": "biryani",
+   "start": 1.2,
+   "end": 1.58
+  },
+  {
+   "w": "maangi",
+   "start": 1.6,
+   "end": 1.86
+  },
+  {
+   "w": "thi?",
+   "start": 1.88,
+   "end": 2.421
+  },
+  {
+   "w": "Sach",
+   "start": 2.441,
+   "end": 2.92
+  },
+  {
+   "w": "ya",
+   "start": 2.94,
+   "end": 3.1
+  },
+  {
+   "w": "jhooth?",
+   "start": 3.12,
+   "end": 3.767
+  },
+  {
+   "w": "Suno.",
+   "start": 3.787,
+   "end": 4.362
+  },
+  {
+   "w": "Ye",
+   "start": 4.382,
+   "end": 4.62
+  },
+  {
+   "w": "baat",
+   "start": 4.64,
+   "end": 4.82
+  },
+  {
+   "w": "sarkaari",
+   "start": 4.84,
+   "end": 5.24
+  },
+  {
+   "w": "vakil",
+   "start": 5.26,
+   "end": 5.56
+  },
+  {
+   "w": "Ujjwal",
+   "start": 5.58,
+   "end": 5.96
+  },
+  {
+   "w": "Nikam",
+   "start": 5.98,
+   "end": 6.232
+  },
+  {
+   "w": "ne",
+   "start": 6.252,
+   "end": 6.505
+  },
+  {
+   "w": "trial",
+   "start": 6.525,
+   "end": 6.78
+  },
+  {
+   "w": "mein",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "kahi",
+   "start": 6.98,
+   "end": 7.18
+  },
+  {
+   "w": "thi,",
+   "start": 7.2,
+   "end": 7.632
+  },
+  {
+   "w": "aur",
+   "start": 7.652,
+   "end": 7.76
+  },
+  {
+   "w": "desh",
+   "start": 7.78,
+   "end": 7.97
+  },
+  {
+   "w": "bhar",
+   "start": 7.99,
+   "end": 8.18
+  },
+  {
+   "w": "mein",
+   "start": 8.2,
+   "end": 8.36
+  },
+  {
+   "w": "phail",
+   "start": 8.38,
+   "end": 8.54
+  },
+  {
+   "w": "gayi.",
+   "start": 8.56,
+   "end": 9.104
+  },
+  {
+   "w": "Lekin",
+   "start": 9.124,
+   "end": 9.38
+  },
+  {
+   "w": "saalon",
+   "start": 9.4,
+   "end": 9.9
+  },
+  {
+   "w": "baad,",
+   "start": 9.92,
+   "end": 10.365
+  },
+  {
+   "w": "Jaipur",
+   "start": 10.385,
+   "end": 10.84
+  },
+  {
+   "w": "mein",
+   "start": 10.86,
+   "end": 11.1
+  },
+  {
+   "w": "khud",
+   "start": 11.12,
+   "end": 11.28
+  },
+  {
+   "w": "Nikam",
+   "start": 11.3,
+   "end": 11.46
+  },
+  {
+   "w": "ne",
+   "start": 11.48,
+   "end": 11.64
+  },
+  {
+   "w": "maana:",
+   "start": 11.66,
+   "end": 12.12
+  },
+  {
+   "w": "Kasab",
+   "start": 12.14,
+   "end": 12.78
+  },
+  {
+   "w": "ne",
+   "start": 12.8,
+   "end": 12.94
+  },
+  {
+   "w": "na",
+   "start": 12.96,
+   "end": 13.02
+  },
+  {
+   "w": "biryani",
+   "start": 13.04,
+   "end": 13.52
+  },
+  {
+   "w": "maangi,",
+   "start": 13.54,
+   "end": 14.213
+  },
+  {
+   "w": "na",
+   "start": 14.233,
+   "end": 14.28
+  },
+  {
+   "w": "use",
+   "start": 14.3,
+   "end": 14.5
+  },
+  {
+   "w": "di",
+   "start": 14.52,
+   "end": 14.68
+  },
+  {
+   "w": "gayi.",
+   "start": 14.7,
+   "end": 15.251
+  },
+  {
+   "w": "Aisa",
+   "start": 15.271,
+   "end": 15.48
+  },
+  {
+   "w": "kyun?",
+   "start": 15.5,
+   "end": 16.12
+  },
+  {
+   "w": "Raksha",
+   "start": 16.14,
+   "end": 16.56
+  },
+  {
+   "w": "Bandhan",
+   "start": 16.58,
+   "end": 16.94
+  },
+  {
+   "w": "par",
+   "start": 16.96,
+   "end": 17.12
+  },
+  {
+   "w": "Kasab",
+   "start": 17.14,
+   "end": 17.48
+  },
+  {
+   "w": "ke",
+   "start": 17.5,
+   "end": 17.7
+  },
+  {
+   "w": "aansu",
+   "start": 17.72,
+   "end": 18.06
+  },
+  {
+   "w": "ki",
+   "start": 18.08,
+   "end": 18.18
+  },
+  {
+   "w": "khabar",
+   "start": 18.2,
+   "end": 18.4
+  },
+  {
+   "w": "chali.",
+   "start": 18.42,
+   "end": 18.708
+  },
+  {
+   "w": "Nikam",
+   "start": 18.728,
+   "end": 19.017
+  },
+  {
+   "w": "bole,",
+   "start": 19.037,
+   "end": 19.52
+  },
+  {
+   "w": "sympathy",
+   "start": 19.54,
+   "end": 20.22
+  },
+  {
+   "w": "rokne",
+   "start": 20.24,
+   "end": 20.66
+  },
+  {
+   "w": "ke",
+   "start": 20.68,
+   "end": 20.8
+  },
+  {
+   "w": "liye",
+   "start": 20.82,
+   "end": 20.88
+  },
+  {
+   "w": "ye",
+   "start": 20.9,
+   "end": 20.96
+  },
+  {
+   "w": "baat",
+   "start": 20.98,
+   "end": 21.22
+  },
+  {
+   "w": "banaayi.",
+   "start": 21.24,
+   "end": 21.71
+  },
+  {
+   "w": "Kasab",
+   "start": 21.73,
+   "end": 22.2
+  },
+  {
+   "w": "ko",
+   "start": 22.22,
+   "end": 22.3
+  },
+  {
+   "w": "tab",
+   "start": 22.32,
+   "end": 22.45
+  },
+  {
+   "w": "tak",
+   "start": 22.47,
+   "end": 22.6
+  },
+  {
+   "w": "phaansi",
+   "start": 22.62,
+   "end": 22.94
+  },
+  {
+   "w": "ho",
+   "start": 22.96,
+   "end": 23.06
+  },
+  {
+   "w": "chuki",
+   "start": 23.08,
+   "end": 23.34
+  },
+  {
+   "w": "thi.",
+   "start": 23.36,
+   "end": 23.871
+  },
+  {
+   "w": "Aaj",
+   "start": 23.891,
+   "end": 24.1
+  },
+  {
+   "w": "Netflix",
+   "start": 24.12,
+   "end": 24.62
+  },
+  {
+   "w": "par",
+   "start": 24.64,
+   "end": 24.81
+  },
+  {
+   "w": "aayi",
+   "start": 24.83,
+   "end": 25.001
+  },
+  {
+   "w": "Prahaar,",
+   "start": 25.021,
+   "end": 25.8
+  },
+  {
+   "w": "Nikam",
+   "start": 25.82,
+   "end": 26.12
+  },
+  {
+   "w": "ki",
+   "start": 26.14,
+   "end": 26.28
+  },
+  {
+   "w": "kahaani.",
+   "start": 26.3,
+   "end": 26.98
+  },
+  {
+   "w": "Ye",
+   "start": 27.0,
+   "end": 27.34
+  },
+  {
+   "w": "jhooth",
+   "start": 27.36,
+   "end": 27.68
+  },
+  {
+   "w": "sahi",
+   "start": 27.7,
+   "end": 28.16
+  },
+  {
+   "w": "tha",
+   "start": 28.18,
+   "end": 28.38
+  },
+  {
+   "w": "ya",
+   "start": 28.4,
+   "end": 28.84
+  },
+  {
+   "w": "galat?",
+   "start": 28.86,
+   "end": 29.604
+  },
+  {
+   "w": "Comment",
+   "start": 29.624,
+   "end": 29.86
+  },
+  {
+   "w": "karo.",
+   "start": 29.88,
+   "end": 30.269
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "claim": 4.382,
+  "admit": 9.124,
+  "why": 15.271,
+  "hang": 21.73,
+  "film": 23.891,
+  "cta": 27.0
+ },
+ "numbers": [],
+ "heard": [
+  "कषाबने",
+  "जेल",
+  "में",
+  "भीर्यानी",
+  "मांगी",
+  "थी",
+  "सच्छ",
+  "या",
+  "जुट",
+  "सूनो",
+  "ये",
+  "बाज",
+  "सरकारी",
+  "वकिल",
+  "उज्वल",
+  "निकमने",
+  "ट्रायल",
+  "में",
+  "कही",
+  "ती",
+  "और",
+  "देख़े",
+  "ग़े",
+  "में",
+  "बहल",
+  "गय.",
+  "लेकिन",
+  "सालों",
+  "बाद",
+  "जैपूर",
+  "में",
+  "खुद",
+  "निकम",
+  "निमाना",
+  "कसाब",
+  "ने",
+  "न",
+  "भिर्यानी",
+  "मांगी.",
+  "न",
+  "उसे",
+  "दी",
+  "गय.",
+  "एसा",
+  "क्यों।",
+  "रक्षा",
+  "बन्दन",
+  "पर",
+  "कसाप",
+  "के",
+  "आसो",
+  "की",
+  "खबर",
+  "चली।",
+  "निकंबोले",
+  "सिंपती",
+  "रोकने",
+  "के",
+  "लिए",
+  "बात",
+  "बनाई।",
+  "को",
+  "तब",
+  "दब",
+  "फाह",
+  "सी",
+  "हो",
+  "चुकी",
+  "ती",
+  "आज",
+  "नेट्फलिकस",
+  "पराई",
+  "प्रहार,",
+  "निकम",
+  "की",
+  "कहनी",
+  "ये",
+  "जुट",
+  "सही",
+  "ता",
+  "या",
+  "गुट",
+  "कमेंट",
+  "करो"
+ ]
+}
