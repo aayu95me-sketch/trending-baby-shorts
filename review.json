@@ -1,0 +1,34 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "'chauraasi percent' sounds formal; a young Delhi speaker would naturally say 'eighty-four percent'"
+   ],
+   "one_line_verdict": "Well-balanced and engaging script that covers both sides of the FDA action cleanly."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "FDA ne licence turant suspend kiya (no source cited)",
+    "Inspector ne chauraasi percent diye (specific number without source)",
+    "Karan Johar ka Neuma aur Leopold Cafe bhi suspend (allegation without source)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "zyaadti (unnatural, should be ‘zyaada’)",
+    "pakkha (should be ‘pakka’)",
+    "chauraasi percent (mixes Hindi word with English ‘percent’, better to say ‘84%’)",
+    "Akela@list Torii nahi (awkward phrasing)"
+   ],
+   "one_line_verdict": "Script contains unverified factual claims and a few unnatural Hinglish expressions; no number mismatches and no hook options provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

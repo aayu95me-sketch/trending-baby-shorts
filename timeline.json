@@ -1,0 +1,546 @@
+{
+ "total": 28.862,
+ "voice": "20261211-torii-fda/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Gauri Khan ka restaurant Torii band: FDA sahi ya zyaadti? Jo pakka hai, woh suno.",
+   "end": 5.027
+  },
+  {
+   "start": 5.381,
+   "text": "FDA ne licence turant suspend kiya: keede, khula khaana, galat temperature.",
+   "end": 9.565
+  },
+  {
+   "start": 9.796,
+   "text": "Twist ye hai: Torii ki petition kehti hai, inspector ne chauraasi percent diye, phir bhi seedha taala.",
+   "end": 14.839
+  },
+  {
+   "start": 15.229,
+   "text": "Commissioner Tukaram Mundhe kehte hain: hum naam dekhkar action nahi lete.",
+   "end": 18.206
+  },
+  {
+   "start": 18.602,
+   "text": "Akela Torii nahi: Karan Johar ka Neuma aur Leopold Cafe bhi suspend.",
+   "end": 22.1
+  },
+  {
+   "start": 22.1,
+   "text": "Faisla ab Bombay High Court mein, chaudah December ko.",
+   "end": 24.859
+  },
+  {
+   "start": 25.23,
+   "text": "FDA sahi ya zyaadti? Comment karo.",
+   "end": 27.862
+  }
+ ],
+ "words": [
+  {
+   "w": "Gauri",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "Khan",
+   "start": 0.38,
+   "end": 0.64
+  },
+  {
+   "w": "ka",
+   "start": 0.66,
+   "end": 0.78
+  },
+  {
+   "w": "restaurant",
+   "start": 0.8,
+   "end": 1.18
+  },
+  {
+   "w": "Torii",
+   "start": 1.2,
+   "end": 1.54
+  },
+  {
+   "w": "band:",
+   "start": 1.56,
+   "end": 1.946
+  },
+  {
+   "w": "FDA",
+   "start": 1.966,
+   "end": 2.66
+  },
+  {
+   "w": "sahi",
+   "start": 2.68,
+   "end": 2.98
+  },
+  {
+   "w": "ya",
+   "start": 3.0,
+   "end": 3.12
+  },
+  {
+   "w": "zyaadti?",
+   "start": 3.14,
+   "end": 3.854
+  },
+  {
+   "w": "Jo",
+   "start": 3.874,
+   "end": 4.14
+  },
+  {
+   "w": "pakka",
+   "start": 4.16,
+   "end": 4.5
+  },
+  {
+   "w": "hai,",
+   "start": 4.52,
+   "end": 4.64
+  },
+  {
+   "w": "woh",
+   "start": 4.66,
+   "end": 4.8
+  },
+  {
+   "w": "suno.",
+   "start": 4.82,
+   "end": 5.361
+  },
+  {
+   "w": "FDA",
+   "start": 5.381,
+   "end": 5.8
+  },
+  {
+   "w": "ne",
+   "start": 5.82,
+   "end": 5.96
+  },
+  {
+   "w": "licence",
+   "start": 5.98,
+   "end": 6.38
+  },
+  {
+   "w": "turant",
+   "start": 6.4,
+   "end": 6.58
+  },
+  {
+   "w": "suspend",
+   "start": 6.6,
+   "end": 6.98
+  },
+  {
+   "w": "kiya:",
+   "start": 7.0,
+   "end": 7.572
+  },
+  {
+   "w": "keede,",
+   "start": 7.592,
+   "end": 8.12
+  },
+  {
+   "w": "khula",
+   "start": 8.14,
+   "end": 8.42
+  },
+  {
+   "w": "khaana,",
+   "start": 8.44,
+   "end": 8.9
+  },
+  {
+   "w": "galat",
+   "start": 8.92,
+   "end": 9.08
+  },
+  {
+   "w": "temperature.",
+   "start": 9.1,
+   "end": 9.776
+  },
+  {
+   "w": "Twist",
+   "start": 9.796,
+   "end": 10.14
+  },
+  {
+   "w": "ye",
+   "start": 10.16,
+   "end": 10.32
+  },
+  {
+   "w": "hai:",
+   "start": 10.34,
+   "end": 10.9
+  },
+  {
+   "w": "Torii",
+   "start": 10.92,
+   "end": 11.12
+  },
+  {
+   "w": "ki",
+   "start": 11.14,
+   "end": 11.26
+  },
+  {
+   "w": "petition",
+   "start": 11.28,
+   "end": 11.62
+  },
+  {
+   "w": "kehti",
+   "start": 11.64,
+   "end": 11.92
+  },
+  {
+   "w": "hai,",
+   "start": 11.94,
+   "end": 12.1
+  },
+  {
+   "w": "inspector",
+   "start": 12.12,
+   "end": 12.6
+  },
+  {
+   "w": "ne",
+   "start": 12.62,
+   "end": 12.74
+  },
+  {
+   "w": "chauraasi",
+   "start": 12.76,
+   "end": 13.18
+  },
+  {
+   "w": "percent",
+   "start": 13.2,
+   "end": 13.44
+  },
+  {
+   "w": "diye,",
+   "start": 13.46,
+   "end": 14.052
+  },
+  {
+   "w": "phir",
+   "start": 14.072,
+   "end": 14.18
+  },
+  {
+   "w": "bhi",
+   "start": 14.2,
+   "end": 14.3
+  },
+  {
+   "w": "seedha",
+   "start": 14.32,
+   "end": 14.54
+  },
+  {
+   "w": "taala.",
+   "start": 14.56,
+   "end": 15.209
+  },
+  {
+   "w": "Commissioner",
+   "start": 15.229,
+   "end": 15.58
+  },
+  {
+   "w": "Tukaram",
+   "start": 15.6,
+   "end": 15.9
+  },
+  {
+   "w": "Mundhe",
+   "start": 15.92,
+   "end": 16.18
+  },
+  {
+   "w": "kehte",
+   "start": 16.2,
+   "end": 16.48
+  },
+  {
+   "w": "hain:",
+   "start": 16.5,
+   "end": 16.78
+  },
+  {
+   "w": "hum",
+   "start": 16.8,
+   "end": 16.98
+  },
+  {
+   "w": "naam",
+   "start": 17.0,
+   "end": 17.28
+  },
+  {
+   "w": "dekhkar",
+   "start": 17.3,
+   "end": 17.56
+  },
+  {
+   "w": "action",
+   "start": 17.58,
+   "end": 17.78
+  },
+  {
+   "w": "nahi",
+   "start": 17.8,
+   "end": 17.94
+  },
+  {
+   "w": "lete.",
+   "start": 17.96,
+   "end": 18.582
+  },
+  {
+   "w": "Akela",
+   "start": 18.602,
+   "end": 18.88
+  },
+  {
+   "w": "Torii",
+   "start": 18.9,
+   "end": 19.08
+  },
+  {
+   "w": "nahi:",
+   "start": 19.1,
+   "end": 19.67
+  },
+  {
+   "w": "Karan",
+   "start": 19.69,
+   "end": 19.9
+  },
+  {
+   "w": "Johar",
+   "start": 19.92,
+   "end": 20.18
+  },
+  {
+   "w": "ka",
+   "start": 20.2,
+   "end": 20.34
+  },
+  {
+   "w": "Neuma",
+   "start": 20.36,
+   "end": 20.66
+  },
+  {
+   "w": "aur",
+   "start": 20.68,
+   "end": 20.86
+  },
+  {
+   "w": "Leopold",
+   "start": 20.88,
+   "end": 21.21
+  },
+  {
+   "w": "Cafe",
+   "start": 21.23,
+   "end": 21.56
+  },
+  {
+   "w": "bhi",
+   "start": 21.58,
+   "end": 21.66
+  },
+  {
+   "w": "suspend.",
+   "start": 21.68,
+   "end": 22.08
+  },
+  {
+   "w": "Faisla",
+   "start": 22.1,
+   "end": 22.84
+  },
+  {
+   "w": "ab",
+   "start": 22.86,
+   "end": 23.0
+  },
+  {
+   "w": "Bombay",
+   "start": 23.02,
+   "end": 23.32
+  },
+  {
+   "w": "High",
+   "start": 23.34,
+   "end": 23.5
+  },
+  {
+   "w": "Court",
+   "start": 23.52,
+   "end": 23.68
+  },
+  {
+   "w": "mein,",
+   "start": 23.7,
+   "end": 24.165
+  },
+  {
+   "w": "chaudah",
+   "start": 24.185,
+   "end": 24.42
+  },
+  {
+   "w": "December",
+   "start": 24.44,
+   "end": 24.74
+  },
+  {
+   "w": "ko.",
+   "start": 24.76,
+   "end": 25.21
+  },
+  {
+   "w": "FDA",
+   "start": 25.23,
+   "end": 25.68
+  },
+  {
+   "w": "sahi",
+   "start": 25.7,
+   "end": 26.1
+  },
+  {
+   "w": "ya",
+   "start": 26.12,
+   "end": 26.42
+  },
+  {
+   "w": "zyaadti?",
+   "start": 26.44,
+   "end": 27.24
+  },
+  {
+   "w": "Comment",
+   "start": 27.285,
+   "end": 27.5
+  },
+  {
+   "w": "karo.",
+   "start": 27.52,
+   "end": 27.862
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "fda": 5.381,
+  "score": 9.796,
+  "mundhe": 15.229,
+  "list": 18.602,
+  "court": 22.1,
+  "cta": 25.23
+ },
+ "numbers": [],
+ "heard": [
+  "गोरी",
+  "कान",
+  "का",
+  "रेस्टों",
+  "तोरी",
+  "बन्द",
+  "अफ्ट्टीए",
+  "सही",
+  "या",
+  "जादती",
+  "जो",
+  "पका",
+  "है",
+  "वो",
+  "सुनो",
+  "अफ्ट्टीए",
+  "ने",
+  "लिसेंस",
+  "तुर्ण",
+  "सस्पन्ट",
+  "किया",
+  "कीडे",
+  "कीडे,",
+  "खुला",
+  "खाना,",
+  "गलड",
+  "तेमठ्रच्र,",
+  "तूस्ट",
+  "यह",
+  "है,",
+  "तोरी",
+  "की",
+  "प्रटिषन",
+  "कहती",
+  "है,",
+  "अन्स्पक्तर",
+  "ने",
+  "चोरासी",
+  "परस्ट",
+  "दी",
+  "है,",
+  "फिर",
+  "भी",
+  "सीथा",
+  "ताला?",
+  "कमशनर",
+  "तुकारा",
+  "मुणदे",
+  "केतें",
+  "है,",
+  "हम",
+  "नाम",
+  "देखक्कर",
+  "आक्छन",
+  "नहीं",
+  "लेते.",
+  "अकेला",
+  "तोरी",
+  "नहीं",
+  "करन",
+  "जोहर",
+  "कर",
+  "निमा",
+  "और",
+  "लियो",
+  "पोल्ट",
+  "क्यटे",
+  "भी",
+  "ससप्प्रन्ठुई.",
+  "पैस्ला",
+  "अब",
+  "भामबे",
+  "हाई",
+  "कोट",
+  "में",
+  "चोडा",
+  "जसमबर",
+  "को",
+  "अग,",
+  "अग",
+  "बदिये",
+  "सही",
+  "या",
+  "जआदती",
+  "कोमेंट",
+  "करो"
+ ]
+}
