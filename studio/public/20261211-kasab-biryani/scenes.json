@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: PTI 2015, DAWN, DAILY JAGRAN · 11 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "KASAB KI BIRYANI: SACH YA JHOOTH?",
+   "color": "red",
+   "tag": "26/11 KA SABSE MASHHOOR 'FACT'",
+   "img": "20261211-kasab-biryani/real/news-4.jpg",
+   "credit": "PHOTO: THE NEWS MINUTE",
+   "fit": "blur"
+  },
+  {
+   "at": "claim",
+   "big": "\"BIRYANI MAANGI\"",
+   "color": "gold",
+   "tag": "SARKAARI VAKIL UJJWAL NIKAM, TRIAL KE DAURAAN",
+   "img": "20261211-kasab-biryani/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "admit",
+   "big": "JHOOTH THA",
+   "color": "red",
+   "tag": "NIKAM KHUD, JAIPUR · MARCH 2015",
+   "img": "20261211-kasab-biryani/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "why",
+   "big": "HAMDARDI ROKNE KE LIYE",
+   "color": "gold",
+   "tag": "RAKSHA BANDHAN · 'AANSU' KI KHABAR",
+   "img": "20261211-kasab-biryani/real/news-4.jpg",
+   "credit": "PHOTO: THE NEWS MINUTE",
+   "fit": "blur"
+  },
+  {
+   "at": "hang",
+   "big": "PHAANSI: NOV 2012",
+   "color": "red",
+   "tag": "VAKIL: BIRYANI KABHI MAANGI HI NAHI",
+   "img": "20261211-kasab-biryani/real/news-5.jpg",
+   "credit": "PHOTO: IBTIMES",
+   "fit": "blur"
+  },
+  {
+   "at": "film",
+   "big": "PRAHAAR · NETFLIX",
+   "color": "green",
+   "tag": "AAJ SE STREAMING · NIKAM KI KAHAANI",
+   "img": "20261211-kasab-biryani/real/news-2.jpg",
+   "credit": "PHOTO: CUTMIRCHI",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "JHOOTH SAHI YA GALAT?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261211-kasab-biryani/real/news-3.jpg",
+   "credit": "PHOTO: DNA",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "KASAB KI BIRYANI: SACH YA JHOOTH?",
+   "color": "red",
+   "tag": "26/11 KA SABSE MASHHOOR 'FACT'",
+   "img": "20261211-kasab-biryani/real/news-4.jpg",
+   "credit": "PHOTO: THE NEWS MINUTE",
+   "fit": "blur"
+  }
+ ]
+}

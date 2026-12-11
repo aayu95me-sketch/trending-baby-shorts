@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: BUSINESS STANDARD, ASIANET, IANS · 11 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "TORII BAND: SAHI YA ZYAADTI?",
+   "color": "red",
+   "tag": "GAURI KHAN KA RESTAURANT",
+   "img": "20261211-torii-fda/real/news-1.jpg",
+   "credit": "PHOTO: ASIANET NEWSABLE",
+   "fit": "blur"
+  },
+  {
+   "at": "fda",
+   "big": "LICENCE SUSPEND",
+   "color": "red",
+   "tag": "KEEDE · KHULA KHAANA · FRIDGE TEMP",
+   "img": "20261211-torii-fda/real/news-0.jpg",
+   "credit": "PHOTO: BUSINESS STANDARD",
+   "fit": "blur"
+  },
+  {
+   "at": "score",
+   "big": "84% FIR BHI TAALA?",
+   "color": "gold",
+   "tag": "TORII KI PETITION KA DAAVA",
+   "img": "20261211-torii-fda/real/news-2.jpg",
+   "credit": "PHOTO: ARGUS",
+   "fit": "blur"
+  },
+  {
+   "at": "mundhe",
+   "big": "\"NAAM DEKHKAR NAHI\"",
+   "color": "green",
+   "tag": "FDA COMMISSIONER TUKARAM MUNDHE",
+   "img": "20261211-torii-fda/real/news-4.jpg",
+   "credit": "PHOTO: BUSINESS TODAY",
+   "fit": "blur"
+  },
+  {
+   "at": "list",
+   "big": "AKELA TORII NAHI",
+   "color": "gold",
+   "tag": "NEUMA · SCARLETT HOUSE · LEOPOLD",
+   "img": "20261211-torii-fda/real/news-0.jpg",
+   "credit": "PHOTO: BUSINESS STANDARD",
+   "fit": "blur"
+  },
+  {
+   "at": "court",
+   "big": "HC SUNWAAI: 14 DEC",
+   "color": "red",
+   "tag": "BOMBAY HIGH COURT",
+   "img": "20261211-torii-fda/real/news-2.jpg",
+   "credit": "PHOTO: ARGUS",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "FDA SAHI YA ZYAADTI?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261211-torii-fda/real/news-1.jpg",
+   "credit": "PHOTO: ASIANET NEWSABLE",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "TORII BAND: SAHI YA ZYAADTI?",
+   "color": "red",
+   "tag": "GAURI KHAN KA RESTAURANT",
+   "img": "20261211-torii-fda/real/news-1.jpg",
+   "credit": "PHOTO: ASIANET NEWSABLE",
+   "fit": "blur"
+  }
+ ]
+}

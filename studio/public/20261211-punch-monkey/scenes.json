@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCES: AP/CBS, MALAY MAIL, PHYS.ORG · 11 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "PUNCH KI MAUT KAISE HUI?",
+   "color": "red",
+   "tag": "KHILONE WALA BANDAR",
+   "img": "20261211-punch-monkey/real/news-3.jpg",
+   "credit": "PHOTO: THE NATIONAL",
+   "fit": "blur"
+  },
+  {
+   "at": "zoo",
+   "big": "SIRF 1 SAAL",
+   "color": "red",
+   "tag": "ICHIKAWA ZOO, JAPAN · 11 DEC",
+   "img": "20261211-punch-monkey/real/news-0.jpg",
+   "credit": "PHOTO: MALAY MAIL",
+   "fit": "blur"
+  },
+  {
+   "at": "toy",
+   "big": "MAA NE CHHODA",
+   "color": "gold",
+   "tag": "ORANGUTAN KHILONA BANA SAHARA",
+   "img": "20261211-punch-monkey/real/news-1.jpg",
+   "credit": "PHOTO: TOKYO WEEKENDER",
+   "fit": "blur"
+  },
+  {
+   "at": "sick",
+   "big": "AANTON KA INFECTION",
+   "color": "gold",
+   "tag": "BUDHVAAR SE KAMZOR, KHAANA CHHODA",
+   "img": "20261211-punch-monkey/real/news-2.jpg",
+   "credit": "PHOTO: CBS NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "drip",
+   "big": "DIL KAMZOR PADA",
+   "color": "red",
+   "tag": "GURUVAAR DRIP · SHUKRAVAAR ANT",
+   "img": "20261211-punch-monkey/real/news-4.jpg",
+   "credit": "PHOTO: WJLA",
+   "fit": "blur"
+  },
+  {
+   "at": "cause",
+   "big": "WAJAH: JAANCH JAARI",
+   "color": "gold",
+   "tag": "ZOO NE PAKKA NAHI BATAYA",
+   "img": "20261211-punch-monkey/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "PHOTO DEKHI THI?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261211-punch-monkey/real/news-0.jpg",
+   "credit": "PHOTO: MALAY MAIL",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "PUNCH KI MAUT KAISE HUI?",
+   "color": "red",
+   "tag": "KHILONE WALA BANDAR",
+   "img": "20261211-punch-monkey/real/news-3.jpg",
+   "credit": "PHOTO: THE NATIONAL",
+   "fit": "blur"
+  }
+ ]
+}
