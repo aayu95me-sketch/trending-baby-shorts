@@ -1,2 +1,2 @@
 20261211-kasab-biryani
-# retry: whisper heard 2015 with small and 2012 with medium, each missed one
+# retry 2: ffmpeg missing on runner
