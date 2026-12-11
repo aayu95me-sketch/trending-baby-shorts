@@ -98,6 +98,6 @@ New order from 10 Dec: (a) viral real/AI (no new data), (b) India #1 trend with 
 - Viewer comments 8 total (0.13 per 1,000 views). 12 channel pins, 0 answers. Comments only come on contested either/or titles about a person or scare
   (Khan Sir "hadsa ya saazish?" 2 in 35 min, Delhi AQI 4, Ananya 3); utility Shorts get views, no talk (WhatsApp 1,098 / 0, gaddi 1,003 / 0).
 - Likes: Indian player feats (Harmanpreet 6.9%, Ramayana 3.4%, Tilak 3.1%). Subs: India cricket results only.
-- Pinned links to long videos send ~0 (Delimitation Short 1,639 -> long 6; GTA Short 12,970 -> long 26). Use the Related video field instead.
+- Shorts do not feed long videos: Delimitation Short (1,639) has Related video = the long AND a pinned link, long still 6. GTA Short 12,970 -> long 26. Grow longs via search titles. Related video mismatches found 11 Dec: GTA 6 -> Pattinson, Khan Sir -> Vande Bharat, WhatsApp -> Delimitation.
 - Rules from 11 Dec (re-check 16 Dec): debate picks get an either/or title; pin only on debate Shorts (facts + same binary), none on utility;
   reply + heart every viewer comment within ~2 h. Success = 1+ viewer comment per 1,000 views. Plan doc: https://claude.ai/artifact/AvAf3KiCELuSTkzd1KuazU
