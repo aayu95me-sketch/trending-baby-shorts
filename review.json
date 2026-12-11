@@ -1,0 +1,30 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Crisp and emotionally engaging script covering the trending news accurately with natural Hinglish delivery."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Test mein aanton ka infection mila – no source cited, appears as unverified medical claim",
+    "drip ko dil kamzor pada, bachaaya nahi ja saka – no source cited, appears as unverified medical claim"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "chipka rehne wala (unnatural phrasing)",
+    "aanton ka infection (unnatural phrasing)",
+    "drip ko dil kamzor pada (unnatural phrasing)"
+   ],
+   "one_line_verdict": "No numeric mismatches, but two unverified medical claims raise compliance flags and several Hinglish phrases sound unnatural for a young Delhi audience; no hook options provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

@@ -1,0 +1,494 @@
+{
+ "total": 25.574,
+ "voice": "20261211-punch-monkey/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Punch ki maut kaise hui? Woh khilone se chipka rehne wala bandar.",
+   "end": 3.86
+  },
+  {
+   "start": 4.218,
+   "text": "Japan ke Ichikawa zoo ne bataya: Punch nahi raha. Umar sirf ek saal.",
+   "end": 8.672
+  },
+  {
+   "start": 8.67,
+   "text": "Maa ne chhoda tha, isliye woh orangutan khilone ko gale lagaata tha. Yahi photo viral hui.",
+   "end": 13.418
+  },
+  {
+   "start": 13.812,
+   "text": "Budhvaar se kamzor tha. Test mein aanton ka infection mila.",
+   "end": 16.743
+  },
+  {
+   "start": 17.123,
+   "text": "Shukravaar ko dil kamzor pada, bachaaya nahi ja saka.",
+   "end": 19.794
+  },
+  {
+   "start": 20.177,
+   "text": "Asli wajah abhi jaanch mein hai.",
+   "end": 21.505
+  },
+  {
+   "start": 22.011,
+   "text": "Punch ki photo aapne dekhi thi? Comment karo.",
+   "end": 24.574
+  }
+ ],
+ "words": [
+  {
+   "w": "Punch",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "w": "ki",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "w": "maut",
+   "start": 0.5,
+   "end": 0.9
+  },
+  {
+   "w": "kaise",
+   "start": 0.92,
+   "end": 1.22
+  },
+  {
+   "w": "hui?",
+   "start": 1.24,
+   "end": 1.849
+  },
+  {
+   "w": "Woh",
+   "start": 1.869,
+   "end": 2.182
+  },
+  {
+   "w": "khilone",
+   "start": 2.202,
+   "end": 2.6
+  },
+  {
+   "w": "se",
+   "start": 2.62,
+   "end": 2.8
+  },
+  {
+   "w": "chipka",
+   "start": 2.82,
+   "end": 3.1
+  },
+  {
+   "w": "rehne",
+   "start": 3.12,
+   "end": 3.3
+  },
+  {
+   "w": "wala",
+   "start": 3.32,
+   "end": 3.5
+  },
+  {
+   "w": "bandar.",
+   "start": 3.52,
+   "end": 4.198
+  },
+  {
+   "w": "Japan",
+   "start": 4.218,
+   "end": 4.74
+  },
+  {
+   "w": "ke",
+   "start": 4.76,
+   "end": 4.88
+  },
+  {
+   "w": "Ichikawa",
+   "start": 4.9,
+   "end": 5.14
+  },
+  {
+   "w": "zoo",
+   "start": 5.16,
+   "end": 5.4
+  },
+  {
+   "w": "ne",
+   "start": 5.42,
+   "end": 5.58
+  },
+  {
+   "w": "bataya:",
+   "start": 5.6,
+   "end": 6.374
+  },
+  {
+   "w": "Punch",
+   "start": 6.394,
+   "end": 6.64
+  },
+  {
+   "w": "nahi",
+   "start": 6.66,
+   "end": 7.009
+  },
+  {
+   "w": "raha.",
+   "start": 7.029,
+   "end": 7.378
+  },
+  {
+   "w": "Umar",
+   "start": 7.398,
+   "end": 7.74
+  },
+  {
+   "w": "sirf",
+   "start": 7.76,
+   "end": 8.092
+  },
+  {
+   "w": "ek",
+   "start": 8.112,
+   "end": 8.3
+  },
+  {
+   "w": "saal.",
+   "start": 8.32,
+   "end": 8.65
+  },
+  {
+   "w": "Maa",
+   "start": 8.67,
+   "end": 9.0
+  },
+  {
+   "w": "ne",
+   "start": 9.02,
+   "end": 9.34
+  },
+  {
+   "w": "chhoda",
+   "start": 9.36,
+   "end": 9.62
+  },
+  {
+   "w": "tha,",
+   "start": 9.64,
+   "end": 9.78
+  },
+  {
+   "w": "isliye",
+   "start": 9.8,
+   "end": 10.06
+  },
+  {
+   "w": "woh",
+   "start": 10.08,
+   "end": 10.403
+  },
+  {
+   "w": "orangutan",
+   "start": 10.423,
+   "end": 10.96
+  },
+  {
+   "w": "khilone",
+   "start": 10.98,
+   "end": 11.28
+  },
+  {
+   "w": "ko",
+   "start": 11.3,
+   "end": 11.42
+  },
+  {
+   "w": "gale",
+   "start": 11.44,
+   "end": 11.6
+  },
+  {
+   "w": "lagaata",
+   "start": 11.62,
+   "end": 11.94
+  },
+  {
+   "w": "tha.",
+   "start": 11.96,
+   "end": 12.467
+  },
+  {
+   "w": "Yahi",
+   "start": 12.487,
+   "end": 12.594
+  },
+  {
+   "w": "photo",
+   "start": 12.614,
+   "end": 12.72
+  },
+  {
+   "w": "viral",
+   "start": 12.74,
+   "end": 13.26
+  },
+  {
+   "w": "hui.",
+   "start": 13.28,
+   "end": 13.792
+  },
+  {
+   "w": "Budhvaar",
+   "start": 13.812,
+   "end": 14.16
+  },
+  {
+   "w": "se",
+   "start": 14.18,
+   "end": 14.32
+  },
+  {
+   "w": "kamzor",
+   "start": 14.34,
+   "end": 14.66
+  },
+  {
+   "w": "tha.",
+   "start": 14.68,
+   "end": 15.162
+  },
+  {
+   "w": "Test",
+   "start": 15.182,
+   "end": 15.56
+  },
+  {
+   "w": "mein",
+   "start": 15.58,
+   "end": 15.7
+  },
+  {
+   "w": "aanton",
+   "start": 15.72,
+   "end": 15.94
+  },
+  {
+   "w": "ka",
+   "start": 15.96,
+   "end": 16.06
+  },
+  {
+   "w": "infection",
+   "start": 16.08,
+   "end": 16.46
+  },
+  {
+   "w": "mila.",
+   "start": 16.48,
+   "end": 17.103
+  },
+  {
+   "w": "Shukravaar",
+   "start": 17.123,
+   "end": 17.48
+  },
+  {
+   "w": "ko",
+   "start": 17.5,
+   "end": 17.6
+  },
+  {
+   "w": "dil",
+   "start": 17.62,
+   "end": 17.74
+  },
+  {
+   "w": "kamzor",
+   "start": 17.76,
+   "end": 18.14
+  },
+  {
+   "w": "pada,",
+   "start": 18.16,
+   "end": 18.786
+  },
+  {
+   "w": "bachaaya",
+   "start": 18.806,
+   "end": 19.18
+  },
+  {
+   "w": "nahi",
+   "start": 19.2,
+   "end": 19.25
+  },
+  {
+   "w": "ja",
+   "start": 19.27,
+   "end": 19.32
+  },
+  {
+   "w": "saka.",
+   "start": 19.34,
+   "end": 20.14
+  },
+  {
+   "w": "Asli",
+   "start": 20.177,
+   "end": 20.46
+  },
+  {
+   "w": "wajah",
+   "start": 20.48,
+   "end": 20.7
+  },
+  {
+   "w": "abhi",
+   "start": 20.72,
+   "end": 20.88
+  },
+  {
+   "w": "jaanch",
+   "start": 20.9,
+   "end": 21.2
+  },
+  {
+   "w": "mein",
+   "start": 21.22,
+   "end": 21.862
+  },
+  {
+   "w": "hai.",
+   "start": 21.882,
+   "end": 21.991
+  },
+  {
+   "w": "Punch",
+   "start": 22.011,
+   "end": 22.12
+  },
+  {
+   "w": "ki",
+   "start": 22.14,
+   "end": 22.22
+  },
+  {
+   "w": "photo",
+   "start": 22.24,
+   "end": 22.56
+  },
+  {
+   "w": "aapne",
+   "start": 22.58,
+   "end": 23.1
+  },
+  {
+   "w": "dekhi",
+   "start": 23.12,
+   "end": 23.34
+  },
+  {
+   "w": "thi?",
+   "start": 23.36,
+   "end": 23.93
+  },
+  {
+   "w": "Comment",
+   "start": 23.95,
+   "end": 24.16
+  },
+  {
+   "w": "karo.",
+   "start": 24.18,
+   "end": 24.574
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "zoo": 4.218,
+  "toy": 8.67,
+  "sick": 13.812,
+  "drip": 17.123,
+  "cause": 20.177,
+  "cta": 22.011
+ },
+ "numbers": [],
+ "heard": [
+  "पच्छ",
+  "की",
+  "मुद्त",
+  "कैसे",
+  "हुई?",
+  "वो",
+  "खिलोने",
+  "से",
+  "चिपका",
+  "रहने",
+  "वाला",
+  "बन्दर",
+  "जापान",
+  "के",
+  "इचिकावाज",
+  "उने",
+  "बताया",
+  "पच्छ",
+  "नहीरा",
+  "अम्रस",
+  "सर्फ",
+  "एक",
+  "साल,",
+  "माने",
+  "चोडा",
+  "ता",
+  "इस",
+  "लिए",
+  "वो",
+  "उरांगुटान",
+  "खिलाउने",
+  "को",
+  "कले",
+  "लगाता",
+  "ता.",
+  "यही",
+  "फोटोवारल",
+  "होई.",
+  "बूद्वार",
+  "से",
+  "कमजोर",
+  "ता...",
+  "टेस्ट",
+  "में",
+  "आतो",
+  "का",
+  "इन्फक्छन",
+  "मिला",
+  "सुक्रवार",
+  "को",
+  "दिल",
+  "कमजोर",
+  "पडा",
+  "बचाय",
+  "नी",
+  "जासका",
+  "अस्ली",
+  "बज़ा",
+  "अभी",
+  "जाज",
+  "में",
+  "है",
+  "की",
+  "फुटो",
+  "आपने",
+  "देखी",
+  "ती",
+  "कमेंट",
+  "करो"
+ ]
+}
