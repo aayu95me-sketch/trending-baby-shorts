@@ -1,0 +1,126 @@
+# Doubt Clear comments and engagement
+
+Updated 11 Dec 2026 17:14 IST from the YouTube Data API. 60 public uploads, 59,260 views, 852 likes, 26 comments.
+
+| Posted (IST) | Video | Views | Likes | Comments | Like % |
+|---|---|---|---|---|---|
+| 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1411 | 34 | 2 | 2.4 |
+| 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 248 | 17 | 0 | 6.9 |
+| 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1098 | 7 | 0 | 0.6 |
+| 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1003 | 5 | 0 | 0.5 |
+| 2026-12-07 10:00 | [Delimitation Bill: Kis State Ko Kitni Seats? UP 80 se 120, South Ka Nuksaan? Poora Hisaab](https://youtu.be/tueCDxfrgp0) | 6 | 0 | 1 | 0.0 |
+| 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1749 | 20 | 0 | 1.1 |
+| 2026-12-04 12:00 | [AI ne Bitcoin TOD diya? Seedha jawab: NAHI 📉 #shorts](https://youtu.be/LhzT5wGe3pQ) | 18 | 1 | 0 | 5.6 |
+| 2026-12-03 15:30 | [T20 mein 326! RECORD hai ya NAHI? Abhishek 140 off 52 🏏 #shorts](https://youtu.be/11Ikj_uNYdk) | 81 | 1 | 0 | 1.2 |
+| 2026-12-03 12:30 | [Warren Buffett ke $160 Billion ab KISKO milenge? Bachchon ko NAHI 💰 #shorts](https://youtu.be/4bYj_6en-ck) | 261 | 3 | 0 | 1.1 |
+| 2026-12-02 08:00 | [Delimitation Bill PASS hua ya nahi? 363 vote, chahiye the 353 🗳️ #shorts](https://youtu.be/DkzggLBk8Es) | 1639 | 20 | 1 | 1.2 |
+| 2026-11-30 12:00 | [Ramayana ₹1000 Crore PAAR! Pushpa 2 ko hara payegi? Poora hisaab 🏹 #shorts](https://youtu.be/bpYP1IsT7pk) | 962 | 19 | 0 | 2.0 |
+| 2026-11-29 12:00 | [GTA 6 Price in India: ₹70,989 se shuru? Poora Hisaab (PS5, Disc, PC Wait)](https://youtu.be/ULN5DXj-VCA) | 26 | 0 | 0 | 0.0 |
+| 2026-11-28 12:00 | [Drishyam 3 OTT pe aa gayi! Hit thi ya flop? Kamaai ka sach 🎬 #shorts](https://youtu.be/UNXQn4nAUJg) | 291 | 4 | 0 | 1.4 |
+| 2026-11-28 08:00 | [MI Captain 2027: Rohit Sharma WAPAS! Hardik kahan gaye? 🏏 #shorts](https://youtu.be/udpIG5BJm3Q) | 176 | 1 | 0 | 0.6 |
+| 2026-11-27 12:30 | [India A 317 banake bhi kaise HAARA? Sri Lanka A ne 8 wicket se semi-final jeeta 🏏 #shorts](https://youtu.be/I3gSDYAohYM) | 434 | 9 | 0 | 2.1 |
+| 2026-11-27 09:30 | [vivo X500 Price in India: ₹1.2 Lakh se ₹2.3 Lakh tak! Kaunsa kitne ka? 📱 #shorts](https://youtu.be/UCuA2HOgt0k) | 33 | 0 | 0 | 0.0 |
+| 2026-11-26 09:30 | [Innova Hycross Facelift ₹19.59 Lakh mein HYBRID? Price ka sach 🚗 #shorts](https://youtu.be/AXZrxK6PCVQ) | 146 | 1 | 0 | 0.7 |
+| 2026-11-25 09:30 | [15 saal, 53 ball mein 204! ODI WORLD RECORD hai ya NAHI? 🏏 #shorts](https://youtu.be/zO0hFKy5K94) | 1639 | 34 | 2 | 2.1 |
+| 2026-11-24 16:00 | [720 run banake bhi DRAW! India WTC Final se BAHAR? Poora hisaab 🏏 #shorts](https://youtu.be/FreOsmPuZEQ) | 599 | 6 | 0 | 1.0 |
+| 2026-11-24 13:00 | [Bisleri ka paani UNSAFE? Bottle phenkne se pehle yeh sach suno 💧 #shorts](https://youtu.be/QIkDxfkG8Lk) | 255 | 3 | 0 | 1.2 |
+| 2026-11-23 17:00 | [Gratuity ab 1 saal mein? SABKO nahi! 5 saal ka rule kiske liye 💼 #shorts](https://youtu.be/zTKaOn2_QC0) | 203 | 3 | 0 | 1.5 |
+| 2026-11-23 14:00 | [Tilak ki CENTURY, phir bhi Pakistan A se haar! Galti kiski? 🏏 #shorts](https://youtu.be/reEGffpKle4) | 1262 | 39 | 0 | 3.1 |
+| 2026-11-21 15:00 | [1977 ka yaan, jawab 2 DIN baad! Voyager 1 sach mein itna door? 🚀 #shorts](https://youtu.be/b1FETka_dRw) | 92 | 0 | 0 | 0.0 |
+| 2026-11-21 12:00 | [10 din mein SONA Rs 11,000 sasta! Ab kharidein ya aur girega? 🪙 #shorts](https://youtu.be/GGCvptk1WoE) | 2133 | 16 | 0 | 0.8 |
+| 2026-11-21 09:30 | [India A 332, Nepal 26 ALL OUT! Record hai ya mazaak? 🏏 #shorts](https://youtu.be/CSo03EKtQ7U) | 640 | 16 | 0 | 2.5 |
+| 2026-11-20 15:00 | [PS5 pe GTA 6 dekh bhai! Par PS5 Rs 15,000 mehenga kyun? 🎮 #shorts](https://youtu.be/argEAZpmXY8) | 1478 | 26 | 1 | 1.8 |
+| 2026-11-20 12:00 | [Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts](https://youtu.be/Z-sDvDlHaTY) | 1374 | 12 | 3 | 0.9 |
+| 2026-11-20 08:00 | [Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts](https://youtu.be/kDSXPNq8IUs) | 189 | 0 | 1 | 0.0 |
+| 2026-11-19 20:00 | [Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab](https://youtu.be/fnR6xSH7lSo) | 12 | 0 | 2 | 0.0 |
+| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 12970 | 187 | 3 | 1.4 |
+| 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1256 | 17 | 1 | 1.4 |
+| 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 115 | 1 | 0 | 0.9 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12562 | 132 | 2 | 1.1 |
+| 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1205 | 28 | 0 | 2.3 |
+| 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
+| 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |
+| 2026-11-17 08:00 | [12 crore Diwali Bumper: aapka number lagne ka asli chance kitna tha? 🎟️ #shorts](https://youtu.be/gLQFF1Y72o8) | 227 | 0 | 0 | 0.0 |
+| 2026-11-16 19:00 | [Tower ne space se lauta rocket hawa mein pakda? Sach ya AI 🚀 #shorts](https://youtu.be/DC3poMXoCbI) | 51 | 2 | 0 | 3.9 |
+| 2026-11-16 12:00 | [USCIRF ne Sharjeel Imam par kya kaha, India ne kya jawab diya? Court record dekho ⚖️ #shorts](https://youtu.be/Ebi0n3w3qTI) | 150 | 0 | 0 | 0.0 |
+| 2026-11-16 08:00 | [89 pe all out, phir bhi series jeet li? India ne NZ mein kaise kiya 🏏 #shorts](https://youtu.be/Y4nzY_Z9V8c) | 1105 | 13 | 0 | 1.2 |
+| 2026-11-15 19:00 | [Ramayana ne Jawan ko peeche chhod diya? India mein haan, lekin... 🎬 #shorts](https://youtu.be/yVQv1Q7KSMI) | 5 | 0 | 0 | 0.0 |
+| 2026-11-15 15:30 | [Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho 🎬 #shorts](https://youtu.be/Fp7cRSWnBeI) | 2344 | 21 | 0 | 0.9 |
+| 2026-11-15 12:00 | [Last ball, 3 run, 1 wicket: India ne Pakistan se final kaise jeeta? 🏏 #shorts](https://youtu.be/weJrF82U5H8) | 77 | 3 | 0 | 3.9 |
+| 2026-11-14 19:00 | [89 all out India ka sabse kam score? Record sirf 1 run se bacha 🏏 #shorts](https://youtu.be/pilgp9OG3t4) | 256 | 5 | 1 | 2.0 |
+| 2026-11-14 12:00 | [India ko U19 final mein haraane wala ab England ka kaal 😳 #shorts](https://youtu.be/YcyewhPtrcQ) | 84 | 2 | 1 | 2.4 |
+| 2026-11-14 08:00 | [Indore ab sabse saaf shehar nahi? Navi Mumbai ka sach 🏙️ #shorts](https://youtu.be/W-9HEgZ5TJY) | 256 | 1 | 1 | 0.4 |
+| 2026-11-13 21:30 | [India 89 all out: series haath se gayi? 🏏 #shorts](https://youtu.be/A1svyXN193o) | 1926 | 36 | 0 | 1.9 |
+| 2026-11-13 18:45 | [Outlook sirf aapka down hai? Sach kya hai 📧 #shorts](https://youtu.be/iT88Z04DTlQ) | 220 | 3 | 0 | 1.4 |
+| 2026-11-12 19:00 | [Kavya Maran Anirudh shaadi sach ya afwaah? 💍 #shorts](https://youtu.be/L_H20ETB-l0) | 270 | 3 | 0 | 1.1 |
+| 2026-11-12 11:00 | [India vs Maldives: semi final pakka? SAFF Championship ⚽ #shorts](https://youtu.be/5YcF_zWZtgo) | 36 | 2 | 0 | 5.6 |
+| 2026-11-12 08:00 | [Air India Kolkata flight hijack hui? Sach kya hai ✈️ #shorts](https://youtu.be/j6SlVEmNHkc) | 82 | 5 | 0 | 6.1 |
+| 2026-11-11 21:00 | [Claude Fable 5.2 kya GPT aur Gemini se aage hai? Sach #shorts](https://youtu.be/ftky5SubEFc) | 44 | 0 | 0 | 0.0 |
+| 2026-11-11 19:30 | [Sehwag ke bete ke 160 run, sach ya sirf naam? #shorts](https://youtu.be/L3FEY6_BmTo) | 237 | 9 | 0 | 3.8 |
+| 2026-11-11 18:00 | [Pawan Kalyan ka divorce? Sach kya hai #shorts](https://youtu.be/sFd2gwMKgEc) | 16 | 2 | 0 | 12.5 |
+| 2026-11-11 13:00 | [Smog kohra hai ya zeher? Har November Dilli mein hi kyun 😷 #shorts](https://youtu.be/mbBW1y0uLoA) | 82 | 4 | 0 | 4.9 |
+| 2026-11-11 11:00 | [IND vs NZ 3rd ODI live score kyun nahi? Series khatam? 🏏 #shorts](https://youtu.be/Gxs4LX8Ymjw) | 359 | 9 | 0 | 2.5 |
+| 2026-11-10 22:30 | [Galaxy S27 launch ho gaya? Price ka sach #shorts](https://youtu.be/f7L1fPKeW8U) | 22 | 0 | 0 | 0.0 |
+| 2026-11-10 21:00 | [Nvidia CEO aur jasoos? Alice Huang kaun hai #shorts](https://youtu.be/itz33bGDRBM) | 715 | 8 | 0 | 1.1 |
+| 2026-11-10 19:30 | [Ramayana ne 5 din mein kitna kamaya? ₹4000 crore ka sach #shorts](https://youtu.be/tTnvM77v7Zc) | 1554 | 53 | 0 | 3.4 |
+| 2026-11-10 18:00 | [Delhi AQI 1700 ya 500? Sach kya hai #shorts](https://youtu.be/CfKz6Qj1-tI) | 1333 | 9 | 4 | 0.7 |
+
+## Comment threads
+
+### Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts (2026-12-11 12:30, https://youtu.be/DbGcn4YM10Y)
+- [2026-12-11 13:05] **@sudeshkanta5807** (0 likes, 0 replies, id UgzYlH7bk3dxdGcEeeB4AaABAg): Bhai sajash hi gal rahi hai bjp ki
+- [2026-12-11 13:04] **@punamyadav1759** (0 likes, 0 replies, id Ugx10U-_kMxWmz-c_ZZ4AaABAg): Saajish
+
+### Delimitation Bill: Kis State Ko Kitni Seats? UP 80 se 120, South Ka Nuksaan? Poora Hisaab (2026-12-07 10:00, https://youtu.be/tueCDxfrgp0)
+- [2026-12-07 20:39] **CHANNEL** (0 likes, 0 replies, id UgzZFwuEfnyz4Jukf3R4AaABAg): Hisaab ek line mein: har state x1.5 (UP 80→120, TN 39→59), kul ~816 (aakhri number Commission tay karega). South ka hissa nahi ghata, lekin Rajasthan aur Kerala ke vote ke wazan mein ~1.6 guna farak abhi bhi hai. Ab 28 mein se 14 rajyon ki haan chahiye.
+Aapke state ki seats? A = formula sahi, B = galat 👇
+
+### Delimitation Bill PASS hua ya nahi? 363 vote, chahiye the 353 🗳️ #shorts (2026-12-02 08:00, https://youtu.be/DkzggLBk8Es)
+- [2026-12-07 20:41] **CHANNEL** (0 likes, 0 replies, id UgwTSOPTAgA8rpesZ9d4AaABAg): Har state ki seats ka poora hisaab (8 min): https://youtu.be/tueCDxfrgp0
+
+### 15 saal, 53 ball mein 204! ODI WORLD RECORD hai ya NAHI? 🏏 #shorts (2026-11-25 09:30, https://youtu.be/zO0hFKy5K94)
+- [2026-11-25 11:22] **@dragonfarmer7** (0 likes, 1 replies, id Ugxb-FR8vUJ3gWJh9-V4AaABAg): Big yess
+  - [2026-11-25 22:09] **CHANNEL**: Haan bhai, List A ka world record pakka 🔥
+
+### PS5 pe GTA 6 dekh bhai! Par PS5 Rs 15,000 mehenga kyun? 🎮 #shorts (2026-11-20 15:00, https://youtu.be/argEAZpmXY8)
+- [2026-11-20 18:04] **CHANNEL** (0 likes, 0 replies, id Ugxbfo7UrVIw66dFnqp4AaABAg): PS5 abhi loge ya wait? Us dost ko tag karo jo GTA ke liye PS5 lene wala hai 👇
+
+### Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts (2026-11-20 12:00, https://youtu.be/Z-sDvDlHaTY)
+- [2026-11-20 18:04] **CHANNEL** (0 likes, 0 replies, id UgzZxoGNVqSLAb-9c4F4AaABAg): Aap unki jagah hote toh kya gift karte? 👇
+- [2026-11-20 14:38] **@SpiderHaroon** (0 likes, 1 replies, id Ugy9r1NyN7ueOKppcIp4AaABAg): Use mera kya fayda!??
+  - [2026-11-20 18:03] **CHANNEL**: Seedha fayda toh kuch nahi bhai 😄 Par hisaab yeh hai: unke liye Rs 1 lakh ki ghadi utni hi hai jitna aam aadmi ke liye 1 rupaya. Aap unki jagah hote toh kya gift karte?
+
+### Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts (2026-11-20 08:00, https://youtu.be/kDSXPNq8IUs)
+- [2026-11-20 18:04] **CHANNEL** (0 likes, 0 replies, id UgyISWQ6b8W9Fh2XiHt4AaABAg): Aapne phone cash liya ya EMI pe? 👇
+
+### Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab (2026-11-19 20:00, https://youtu.be/fnR6xSH7lSo)
+- [2026-11-25 22:10] **CHANNEL** (0 likes, 0 replies, id UgyTuKBa8bgQsrL-paB4AaABAg): Week 3 update (Sacnilk): Day 16-21 mein Ramayana ne India mein ₹112.73 Cr net kamaye. 21 din ka total ₹976.48 Cr net, worldwide ~₹1,737 Cr (Day 20 tak). Dangal ke ₹2,070 Cr abhi door hain. Kisi ne guess nahi kiya, toh naya sawaal: India net ₹1,000 Cr paar karegi? HAAN ya NA 👇
+- [2026-11-19 23:39] **CHANNEL** (0 likes, 0 replies, id Ugz9DZhboCzIbOL_Q8V4AaABAg): Teesre hafte (Day 15-21) mein Ramayana India net kitna karegi? Number likho. Agle hafte asli number pin karenge, sabse paas wale ka naam bhi.
+
+### GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts (2026-11-19 15:00, https://youtu.be/5yPFfXIUo28)
+- [2026-11-20 18:05] **CHANNEL** (0 likes, 0 replies, id Ugxag5-eftXfsNGxICh4AaABAg): Abhi khareedoge ya PC version ka wait? 👇
+- [2026-11-19 15:26] **@mastiwalikissi** (0 likes, 1 replies, id UgxFpO4phZLbGc9uDVt4AaABAg): Xbox 1
+  - [2026-11-19 23:38] **CHANNEL**: Bhai GTA 6 sirf PS5 aur Xbox Series X|S pe aaya hai, purane Xbox One pe nahi chalega 🎮 Aapke paas kaunsa console hai?
+
+### Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts (2026-11-19 12:00, https://youtu.be/54XFyTdPbrI)
+- [2026-11-19 23:40] **CHANNEL** (0 likes, 0 replies, id UgwbTgAF2WdRkTLIpt94AaABAg): Aap bhi train ke andar tak chhodne jaate ho? 👇
+
+### Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts (2026-11-18 12:00, https://youtu.be/QQ5mUOKvQY0)
+- [2026-11-18 13:49] **@ZuberMd-s2h** (0 likes, 1 replies, id UgzdWnNkYi6C3RR9Ztl4AaABAg): Qutzalquatles me bird wo khali skin phatva mil to bird uske andar chale gayi
+  - [2026-11-18 15:48] **CHANNEL**: 😂 Mast theory bhai! Quetzalcoatlus sach mein tha, sabse bade udne wale reptile mein se ek (pankh lagbhag 10-11 meter). Par woh 6.6 crore saal pehle khatam ho gaye, aur yeh viral clip AI wala nikla. Agla viral video kaunsa check karein?
+
+### 89 all out India ka sabse kam score? Record sirf 1 run se bacha 🏏 #shorts (2026-11-14 19:00, https://youtu.be/pilgp9OG3t4)
+- [2026-11-14 22:24] **CHANNEL** (0 likes, 0 replies, id Ugz-4SjNakHKBptuigp4AaABAg): 54 wala Sharjah match live dekha tha? 👇
+
+### India ko U19 final mein haraane wala ab England ka kaal 😳 #shorts (2026-11-14 12:00, https://youtu.be/YcyewhPtrcQ)
+- [2026-11-14 22:23] **CHANNEL** (0 likes, 0 replies, id UgwUfVBYKwgDRX3kCeF4AaABAg): Beardman agla Starc banega ya nahi? 👇
+
+### Indore ab sabse saaf shehar nahi? Navi Mumbai ka sach 🏙️ #shorts (2026-11-14 08:00, https://youtu.be/W-9HEgZ5TJY)
+- [2026-11-14 22:22] **CHANNEL** (0 likes, 0 replies, id UgxEIyHvue4Y5l3Q5gx4AaABAg): Indore ya Navi Mumbai, aapke hisaab se asli number one kaun? 👇
+
+### Delhi AQI 1700 ya 500? Sach kya hai #shorts (2026-11-10 18:00, https://youtu.be/CfKz6Qj1-tI)
+- [2026-11-10 19:19] **@khauf_storytelling** (0 likes, 3 replies, id Ugyj7n943ncYAyd7nz94AaABAg): Hi broo how u do itt
+  - [2026-11-11 10:38] **CHANNEL**: Thanks bhai! Har din trending sawal pick karte hain, sources check karte hain, aur 30 sec mein sach batate hain. Kal ka doubt kya ho? Comment karo 🙌
+  - [2026-11-11 11:14] **@khauf_storytelling**: ​@doubtclearytbro matlab kis ai use krte ho paid ya free
+  - [2026-11-11 15:05] **CHANNEL**: Voice AI se banti hai, aur research/script AI ki madad se. Visuals asli news aur footage se hote hain. Har video mein sources description mein diye hain 🙌
+
