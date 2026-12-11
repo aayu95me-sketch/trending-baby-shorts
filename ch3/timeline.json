@@ -1,0 +1,1446 @@
+{
+ "total": 92.944,
+ "voice": "long-ipl-auction-hisaab/ch3/voice.wav",
+ "lines": [
+  {
+   "start": 0.389,
+   "text": "Chapter do. Kis team ke paas kitna paisa?",
+   "end": 2.627
+  },
+  {
+   "start": 3.22,
+   "text": "Har team ka kul budget 130 crore hai. Das teamein, yaani kul 1300 crore.",
+   "end": 6.436
+  },
+  {
+   "start": 6.436,
+   "text": "Lekin auction se pehle hi teamon ne retain kiye khiladiyon par lagbhag 1002 crore kharch kar diye. Yaani 77 percent paisa bidding shuru hone se pehle hi chala gaya.",
+   "end": 18.001
+  },
+  {
+   "start": 18.53,
+   "text": "Bacha kitna? 297.95 . Is paise se 66 khaali jagah bharni hain.",
+   "end": 24.337
+  },
+  {
+   "start": 24.934,
+   "text": "Agar ye paisa barabar baant dein, to har khaali jagah par lagbhag 4.5 crore. Lekin auction mein paisa aksar barabar nahi bat-ta. Do-teen bade naam bada hissa le jaate hain, aur baaki kaafi khiladi base price ke aas-paas bikte hain.",
+   "end": 36.157
+  },
+  {
+   "start": 36.567,
+   "text": "Ab team-wise dekho. Sabse ameer Lucknow Super Giants. 47.45 , aur saat jagah.",
+   "end": 44.007
+  },
+  {
+   "start": 44.477,
+   "text": "Phir Kolkata Knight Riders 41.65 , Sunrisers Hyderabad 40.15 , aur Delhi Capitals 39.5 .",
+   "end": 55.211
+  },
+  {
+   "start": 55.649,
+   "text": "Beech mein Mumbai Indians 32.6 , Chennai Super Kings 28.05 , aur Rajasthan Royals 27.05 .",
+   "end": 69.653
+  },
+  {
+   "start": 70.2,
+   "text": "Aur neeche Punjab Kings 18.6 , RCB 14.15 , aur sabse kam Gujarat Titans. Sirf 8.75 , teen jagah ke liye.",
+   "end": 77.909
+  },
+  {
+   "start": 77.909,
+   "text": "Ab hamara apna hisaab. Purse ko khaali jagah se bhaag do. Lucknow ke paas har jagah ke liye lagbhag 6.8 crore. Gujarat ke paas sirf 2.9 crore ke aas-paas. Matlab Lucknow ek khiladi par jitna laga sakti hai, Gujarat utne mein poori team bharegi.",
+   "end": 91.944
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.389,
+   "end": 0.759
+  },
+  {
+   "w": "do.",
+   "start": 0.779,
+   "end": 1.148
+  },
+  {
+   "w": "Kis",
+   "start": 1.168,
+   "end": 1.34
+  },
+  {
+   "w": "team",
+   "start": 1.36,
+   "end": 1.58
+  },
+  {
+   "w": "ke",
+   "start": 1.6,
+   "end": 1.72
+  },
+  {
+   "w": "paas",
+   "start": 1.74,
+   "end": 1.98
+  },
+  {
+   "w": "kitna",
+   "start": 2.0,
+   "end": 2.3
+  },
+  {
+   "w": "paisa?",
+   "start": 2.32,
+   "end": 3.12
+  },
+  {
+   "w": "Har",
+   "start": 3.22,
+   "end": 3.4
+  },
+  {
+   "w": "team",
+   "start": 3.42,
+   "end": 3.62
+  },
+  {
+   "w": "ka",
+   "start": 3.64,
+   "end": 3.78
+  },
+  {
+   "w": "kul",
+   "start": 3.8,
+   "end": 3.94
+  },
+  {
+   "w": "budget",
+   "start": 3.96,
+   "end": 4.224
+  },
+  {
+   "w": "130",
+   "start": 4.244,
+   "end": 5.044
+  },
+  {
+   "w": "crore",
+   "start": 5.1,
+   "end": 5.4
+  },
+  {
+   "w": "hai.",
+   "start": 5.42,
+   "end": 6.041
+  },
+  {
+   "w": "Das",
+   "start": 6.061,
+   "end": 6.26
+  },
+  {
+   "w": "teamein,",
+   "start": 6.28,
+   "end": 6.286
+  },
+  {
+   "w": "yaani",
+   "start": 6.306,
+   "end": 6.312
+  },
+  {
+   "w": "kul",
+   "start": 6.332,
+   "end": 6.338
+  },
+  {
+   "w": "1300",
+   "start": 6.358,
+   "end": 6.39
+  },
+  {
+   "w": "crore.",
+   "start": 6.41,
+   "end": 6.416
+  },
+  {
+   "w": "Lekin",
+   "start": 6.436,
+   "end": 6.442
+  },
+  {
+   "w": "auction",
+   "start": 6.462,
+   "end": 6.468
+  },
+  {
+   "w": "se",
+   "start": 6.488,
+   "end": 6.494
+  },
+  {
+   "w": "pehle",
+   "start": 6.514,
+   "end": 6.52
+  },
+  {
+   "w": "hi",
+   "start": 6.54,
+   "end": 6.61
+  },
+  {
+   "w": "teamon",
+   "start": 6.63,
+   "end": 6.7
+  },
+  {
+   "w": "ne",
+   "start": 6.72,
+   "end": 6.81
+  },
+  {
+   "w": "retain",
+   "start": 6.83,
+   "end": 6.92
+  },
+  {
+   "w": "kiye",
+   "start": 6.94,
+   "end": 7.04
+  },
+  {
+   "w": "khiladiyon",
+   "start": 7.06,
+   "end": 7.16
+  },
+  {
+   "w": "par",
+   "start": 7.18,
+   "end": 7.32
+  },
+  {
+   "w": "lagbhag",
+   "start": 7.34,
+   "end": 7.48
+  },
+  {
+   "w": "1002",
+   "start": 7.5,
+   "end": 7.576
+  },
+  {
+   "w": "crore",
+   "start": 7.596,
+   "end": 7.608
+  },
+  {
+   "w": "kharch",
+   "start": 7.628,
+   "end": 7.64
+  },
+  {
+   "w": "kar",
+   "start": 7.66,
+   "end": 8.46
+  },
+  {
+   "w": "diye.",
+   "start": 11.08,
+   "end": 11.88
+  },
+  {
+   "w": "Yaani",
+   "start": 14.5,
+   "end": 14.813
+  },
+  {
+   "w": "77",
+   "start": 14.833,
+   "end": 15.147
+  },
+  {
+   "w": "percent",
+   "start": 15.167,
+   "end": 15.48
+  },
+  {
+   "w": "paisa",
+   "start": 15.5,
+   "end": 16.02
+  },
+  {
+   "w": "bidding",
+   "start": 16.04,
+   "end": 16.76
+  },
+  {
+   "w": "shuru",
+   "start": 16.78,
+   "end": 16.98
+  },
+  {
+   "w": "hone",
+   "start": 17.0,
+   "end": 17.16
+  },
+  {
+   "w": "se",
+   "start": 17.18,
+   "end": 17.3
+  },
+  {
+   "w": "pehle",
+   "start": 17.32,
+   "end": 17.58
+  },
+  {
+   "w": "hi",
+   "start": 17.6,
+   "end": 17.71
+  },
+  {
+   "w": "chala",
+   "start": 17.73,
+   "end": 17.84
+  },
+  {
+   "w": "gaya.",
+   "start": 17.86,
+   "end": 18.51
+  },
+  {
+   "w": "Bacha",
+   "start": 18.53,
+   "end": 18.78
+  },
+  {
+   "w": "kitna?",
+   "start": 18.8,
+   "end": 19.164
+  },
+  {
+   "w": "297.95",
+   "start": 19.184,
+   "end": 19.984
+  },
+  {
+   "w": ".",
+   "start": 20.975,
+   "end": 21.033
+  },
+  {
+   "w": "Is",
+   "start": 21.053,
+   "end": 21.11
+  },
+  {
+   "w": "paise",
+   "start": 21.13,
+   "end": 21.187
+  },
+  {
+   "w": "se",
+   "start": 21.207,
+   "end": 21.265
+  },
+  {
+   "w": "66",
+   "start": 21.285,
+   "end": 21.343
+  },
+  {
+   "w": "khaali",
+   "start": 21.363,
+   "end": 21.42
+  },
+  {
+   "w": "jagah",
+   "start": 21.44,
+   "end": 22.24
+  },
+  {
+   "w": "bharni",
+   "start": 22.605,
+   "end": 23.405
+  },
+  {
+   "w": "hain.",
+   "start": 23.769,
+   "end": 24.569
+  },
+  {
+   "w": "Agar",
+   "start": 24.934,
+   "end": 25.18
+  },
+  {
+   "w": "ye",
+   "start": 25.2,
+   "end": 25.28
+  },
+  {
+   "w": "paisa",
+   "start": 25.3,
+   "end": 25.56
+  },
+  {
+   "w": "barabar",
+   "start": 25.58,
+   "end": 25.96
+  },
+  {
+   "w": "baant",
+   "start": 25.98,
+   "end": 26.14
+  },
+  {
+   "w": "dein,",
+   "start": 26.16,
+   "end": 26.36
+  },
+  {
+   "w": "to",
+   "start": 26.38,
+   "end": 26.6
+  },
+  {
+   "w": "har",
+   "start": 26.62,
+   "end": 26.8
+  },
+  {
+   "w": "khaali",
+   "start": 26.82,
+   "end": 27.08
+  },
+  {
+   "w": "jagah",
+   "start": 27.1,
+   "end": 27.36
+  },
+  {
+   "w": "par",
+   "start": 27.38,
+   "end": 27.5
+  },
+  {
+   "w": "lagbhag",
+   "start": 27.52,
+   "end": 27.82
+  },
+  {
+   "w": "4.5",
+   "start": 27.84,
+   "end": 28.32
+  },
+  {
+   "w": "crore.",
+   "start": 28.34,
+   "end": 29.088
+  },
+  {
+   "w": "Lekin",
+   "start": 29.108,
+   "end": 29.34
+  },
+  {
+   "w": "auction",
+   "start": 29.36,
+   "end": 29.6
+  },
+  {
+   "w": "mein",
+   "start": 29.62,
+   "end": 29.74
+  },
+  {
+   "w": "paisa",
+   "start": 29.76,
+   "end": 30.0
+  },
+  {
+   "w": "aksar",
+   "start": 30.02,
+   "end": 30.22
+  },
+  {
+   "w": "barabar",
+   "start": 30.24,
+   "end": 30.58
+  },
+  {
+   "w": "nahi",
+   "start": 30.6,
+   "end": 30.78
+  },
+  {
+   "w": "bat-ta.",
+   "start": 30.8,
+   "end": 31.6
+  },
+  {
+   "w": "Do-teen",
+   "start": 31.72,
+   "end": 31.9
+  },
+  {
+   "w": "bade",
+   "start": 31.92,
+   "end": 32.08
+  },
+  {
+   "w": "naam",
+   "start": 32.1,
+   "end": 32.34
+  },
+  {
+   "w": "bada",
+   "start": 32.36,
+   "end": 32.62
+  },
+  {
+   "w": "hissa",
+   "start": 32.64,
+   "end": 32.75
+  },
+  {
+   "w": "le",
+   "start": 32.77,
+   "end": 32.88
+  },
+  {
+   "w": "jaate",
+   "start": 32.9,
+   "end": 33.312
+  },
+  {
+   "w": "hain,",
+   "start": 33.332,
+   "end": 33.744
+  },
+  {
+   "w": "aur",
+   "start": 33.764,
+   "end": 33.88
+  },
+  {
+   "w": "baaki",
+   "start": 33.9,
+   "end": 34.14
+  },
+  {
+   "w": "kaafi",
+   "start": 34.16,
+   "end": 34.4
+  },
+  {
+   "w": "khiladi",
+   "start": 34.42,
+   "end": 34.8
+  },
+  {
+   "w": "base",
+   "start": 34.82,
+   "end": 35.12
+  },
+  {
+   "w": "price",
+   "start": 35.14,
+   "end": 35.34
+  },
+  {
+   "w": "ke",
+   "start": 35.36,
+   "end": 35.48
+  },
+  {
+   "w": "aas-paas",
+   "start": 35.5,
+   "end": 35.8
+  },
+  {
+   "w": "bikte",
+   "start": 35.82,
+   "end": 36.173
+  },
+  {
+   "w": "hain.",
+   "start": 36.193,
+   "end": 36.547
+  },
+  {
+   "w": "Ab",
+   "start": 36.567,
+   "end": 36.92
+  },
+  {
+   "w": "team-wise",
+   "start": 36.94,
+   "end": 37.46
+  },
+  {
+   "w": "dekho.",
+   "start": 37.48,
+   "end": 38.2
+  },
+  {
+   "w": "Sabse",
+   "start": 38.22,
+   "end": 38.54
+  },
+  {
+   "w": "ameer",
+   "start": 38.56,
+   "end": 39.201
+  },
+  {
+   "w": "Lucknow",
+   "start": 39.221,
+   "end": 39.56
+  },
+  {
+   "w": "Super",
+   "start": 39.58,
+   "end": 39.82
+  },
+  {
+   "w": "Giants.",
+   "start": 39.84,
+   "end": 40.64
+  },
+  {
+   "w": "47.45",
+   "start": 40.777,
+   "end": 41.577
+  },
+  {
+   "w": ",",
+   "start": 42.73,
+   "end": 42.88
+  },
+  {
+   "w": "aur",
+   "start": 42.9,
+   "end": 43.34
+  },
+  {
+   "w": "saat",
+   "start": 43.36,
+   "end": 43.68
+  },
+  {
+   "w": "jagah.",
+   "start": 43.7,
+   "end": 44.457
+  },
+  {
+   "w": "Phir",
+   "start": 44.477,
+   "end": 44.58
+  },
+  {
+   "w": "Kolkata",
+   "start": 44.6,
+   "end": 45.078
+  },
+  {
+   "w": "Knight",
+   "start": 45.098,
+   "end": 45.575
+  },
+  {
+   "w": "Riders",
+   "start": 45.595,
+   "end": 46.073
+  },
+  {
+   "w": "41.65",
+   "start": 46.093,
+   "end": 46.893
+  },
+  {
+   "w": ",",
+   "start": 47.97,
+   "end": 48.4
+  },
+  {
+   "w": "Sunrisers",
+   "start": 48.42,
+   "end": 48.88
+  },
+  {
+   "w": "Hyderabad",
+   "start": 48.9,
+   "end": 49.321
+  },
+  {
+   "w": "40.15",
+   "start": 49.341,
+   "end": 50.141
+  },
+  {
+   "w": ",",
+   "start": 52.649,
+   "end": 52.99
+  },
+  {
+   "w": "aur",
+   "start": 53.01,
+   "end": 53.351
+  },
+  {
+   "w": "Delhi",
+   "start": 53.371,
+   "end": 53.475
+  },
+  {
+   "w": "Capitals",
+   "start": 53.495,
+   "end": 53.599
+  },
+  {
+   "w": "39.5",
+   "start": 53.619,
+   "end": 54.419
+  },
+  {
+   "w": ".",
+   "start": 55.234,
+   "end": 55.629
+  },
+  {
+   "w": "Beech",
+   "start": 55.649,
+   "end": 55.9
+  },
+  {
+   "w": "mein",
+   "start": 55.92,
+   "end": 56.12
+  },
+  {
+   "w": "Mumbai",
+   "start": 56.14,
+   "end": 56.44
+  },
+  {
+   "w": "Indians",
+   "start": 56.46,
+   "end": 57.26
+  },
+  {
+   "w": "32.6",
+   "start": 59.92,
+   "end": 60.72
+  },
+  {
+   "w": ",",
+   "start": 67.517,
+   "end": 67.735
+  },
+  {
+   "w": "Chennai",
+   "start": 67.755,
+   "end": 67.973
+  },
+  {
+   "w": "Super",
+   "start": 67.993,
+   "end": 68.21
+  },
+  {
+   "w": "Kings",
+   "start": 68.23,
+   "end": 68.448
+  },
+  {
+   "w": "28.05",
+   "start": 68.468,
+   "end": 69.268
+  },
+  {
+   "w": ",",
+   "start": 69.29,
+   "end": 69.38
+  },
+  {
+   "w": "aur",
+   "start": 69.4,
+   "end": 69.5
+  },
+  {
+   "w": "Rajasthan",
+   "start": 69.52,
+   "end": 69.62
+  },
+  {
+   "w": "Royals",
+   "start": 69.64,
+   "end": 69.74
+  },
+  {
+   "w": "27.05",
+   "start": 69.76,
+   "end": 70.14
+  },
+  {
+   "w": ".",
+   "start": 70.16,
+   "end": 70.18
+  },
+  {
+   "w": "Aur",
+   "start": 70.2,
+   "end": 70.26
+  },
+  {
+   "w": "neeche",
+   "start": 70.28,
+   "end": 70.34
+  },
+  {
+   "w": "Punjab",
+   "start": 70.36,
+   "end": 70.42
+  },
+  {
+   "w": "Kings",
+   "start": 70.44,
+   "end": 70.5
+  },
+  {
+   "w": "18.6",
+   "start": 70.52,
+   "end": 70.777
+  },
+  {
+   "w": ",",
+   "start": 70.797,
+   "end": 70.813
+  },
+  {
+   "w": "RCB",
+   "start": 70.833,
+   "end": 70.85
+  },
+  {
+   "w": "14.15",
+   "start": 70.87,
+   "end": 71.262
+  },
+  {
+   "w": ",",
+   "start": 71.282,
+   "end": 71.565
+  },
+  {
+   "w": "aur",
+   "start": 71.585,
+   "end": 71.68
+  },
+  {
+   "w": "sabse",
+   "start": 71.7,
+   "end": 72.02
+  },
+  {
+   "w": "kam",
+   "start": 72.04,
+   "end": 72.28
+  },
+  {
+   "w": "Gujarat",
+   "start": 72.3,
+   "end": 73.08
+  },
+  {
+   "w": "Titans.",
+   "start": 73.1,
+   "end": 73.834
+  },
+  {
+   "w": "Sirf",
+   "start": 73.854,
+   "end": 74.367
+  },
+  {
+   "w": "8.75",
+   "start": 74.387,
+   "end": 75.187
+  },
+  {
+   "w": ",",
+   "start": 76.156,
+   "end": 76.531
+  },
+  {
+   "w": "teen",
+   "start": 76.551,
+   "end": 76.74
+  },
+  {
+   "w": "jagah",
+   "start": 76.76,
+   "end": 76.92
+  },
+  {
+   "w": "ke",
+   "start": 76.94,
+   "end": 77.08
+  },
+  {
+   "w": "liye.",
+   "start": 77.1,
+   "end": 77.889
+  },
+  {
+   "w": "Ab",
+   "start": 77.909,
+   "end": 78.04
+  },
+  {
+   "w": "hamara",
+   "start": 78.06,
+   "end": 78.28
+  },
+  {
+   "w": "apna",
+   "start": 78.3,
+   "end": 78.54
+  },
+  {
+   "w": "hisaab.",
+   "start": 78.56,
+   "end": 79.285
+  },
+  {
+   "w": "Purse",
+   "start": 79.305,
+   "end": 79.52
+  },
+  {
+   "w": "ko",
+   "start": 79.54,
+   "end": 79.7
+  },
+  {
+   "w": "khaali",
+   "start": 79.72,
+   "end": 79.98
+  },
+  {
+   "w": "jagah",
+   "start": 80.0,
+   "end": 80.18
+  },
+  {
+   "w": "se",
+   "start": 80.2,
+   "end": 80.34
+  },
+  {
+   "w": "bhaag",
+   "start": 80.36,
+   "end": 80.56
+  },
+  {
+   "w": "do.",
+   "start": 80.58,
+   "end": 81.323
+  },
+  {
+   "w": "Lucknow",
+   "start": 81.343,
+   "end": 81.76
+  },
+  {
+   "w": "ke",
+   "start": 81.78,
+   "end": 81.82
+  },
+  {
+   "w": "paas",
+   "start": 81.84,
+   "end": 82.12
+  },
+  {
+   "w": "har",
+   "start": 82.14,
+   "end": 82.28
+  },
+  {
+   "w": "jagah",
+   "start": 82.3,
+   "end": 82.52
+  },
+  {
+   "w": "ke",
+   "start": 82.54,
+   "end": 82.64
+  },
+  {
+   "w": "liye",
+   "start": 82.66,
+   "end": 82.82
+  },
+  {
+   "w": "lagbhag",
+   "start": 82.84,
+   "end": 83.2
+  },
+  {
+   "w": "6.8",
+   "start": 83.22,
+   "end": 83.9
+  },
+  {
+   "w": "crore.",
+   "start": 83.92,
+   "end": 84.72
+  },
+  {
+   "w": "Gujarat",
+   "start": 84.794,
+   "end": 85.16
+  },
+  {
+   "w": "ke",
+   "start": 85.18,
+   "end": 85.32
+  },
+  {
+   "w": "paas",
+   "start": 85.34,
+   "end": 85.765
+  },
+  {
+   "w": "sirf",
+   "start": 85.785,
+   "end": 86.127
+  },
+  {
+   "w": "2.9",
+   "start": 86.147,
+   "end": 86.28
+  },
+  {
+   "w": "crore",
+   "start": 86.3,
+   "end": 86.52
+  },
+  {
+   "w": "ke",
+   "start": 86.54,
+   "end": 86.64
+  },
+  {
+   "w": "aas-paas.",
+   "start": 86.66,
+   "end": 87.46
+  },
+  {
+   "w": "Matlab",
+   "start": 87.605,
+   "end": 87.88
+  },
+  {
+   "w": "Lucknow",
+   "start": 87.9,
+   "end": 88.32
+  },
+  {
+   "w": "ek",
+   "start": 88.34,
+   "end": 88.56
+  },
+  {
+   "w": "khiladi",
+   "start": 88.58,
+   "end": 88.86
+  },
+  {
+   "w": "par",
+   "start": 88.88,
+   "end": 89.02
+  },
+  {
+   "w": "jitna",
+   "start": 89.04,
+   "end": 89.3
+  },
+  {
+   "w": "laga",
+   "start": 89.32,
+   "end": 89.5
+  },
+  {
+   "w": "sakti",
+   "start": 89.52,
+   "end": 89.8
+  },
+  {
+   "w": "hai,",
+   "start": 89.82,
+   "end": 90.182
+  },
+  {
+   "w": "Gujarat",
+   "start": 90.202,
+   "end": 90.56
+  },
+  {
+   "w": "utne",
+   "start": 90.58,
+   "end": 90.76
+  },
+  {
+   "w": "mein",
+   "start": 90.78,
+   "end": 90.9
+  },
+  {
+   "w": "poori",
+   "start": 90.92,
+   "end": 91.08
+  },
+  {
+   "w": "team",
+   "start": 91.1,
+   "end": 91.34
+  },
+  {
+   "w": "bharegi.",
+   "start": 91.36,
+   "end": 91.944
+  }
+ ],
+ "cues": {
+  "c2": 0.389,
+  "purse": 3.22,
+  "spent": 6.436,
+  "left": 18.53,
+  "even": 24.934,
+  "rich": 36.567,
+  "top": 44.477,
+  "mid": 55.649,
+  "poor": 70.2,
+  "per": 77.909
+ },
+ "numbers": [
+  {
+   "show": "130",
+   "spoken": "ek sau tees",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "1300",
+   "spoken": "terah sau",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "1002",
+   "spoken": "ek hazaar do",
+   "heard": 0.33,
+   "digit_diff": null
+  },
+  {
+   "show": "77",
+   "spoken": "satattar",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "297.95",
+   "spoken": "do sau sattaanve crore, pachaanve lakh",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "66",
+   "spoken": "chhiyaasath",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "4.5",
+   "spoken": "saadhe chaar",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "47.45",
+   "spoken": "saintaalis crore, paintaalis lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "41.65",
+   "spoken": "ikataalis crore, painsath lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "40.15",
+   "spoken": "chaalis crore, pandrah lakh",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "39.5",
+   "spoken": "untaalis crore, pachaas lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "32.6",
+   "spoken": "battees crore, saath lakh",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "28.05",
+   "spoken": "atthaais crore, paanch lakh",
+   "heard": 0.25,
+   "digit_diff": null
+  },
+  {
+   "show": "27.05",
+   "spoken": "sattaais crore, paanch lakh",
+   "heard": 0.25,
+   "digit_diff": null
+  },
+  {
+   "show": "18.6",
+   "spoken": "athaarah crore, saath lakh",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "14.15",
+   "spoken": "chaudah crore, pandrah lakh",
+   "heard": 0.25,
+   "digit_diff": null
+  },
+  {
+   "show": "8.75",
+   "spoken": "aath crore, pachhattar lakh",
+   "heard": 0.75,
+   "digit_diff": null
+  },
+  {
+   "show": "6.8",
+   "spoken": "paune saat",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "2.9",
+   "spoken": "teen",
+   "heard": 1.0,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "2.",
+  "किस",
+  "टीम",
+  "के",
+  "पास",
+  "कितना",
+  "पैसा?",
+  "हर",
+  "टीम",
+  "का",
+  "कुल",
+  "बज्यत",
+  "एकसो",
+  "टीस",
+  "करोड",
+  "है.",
+  "दस",
+  "टीम",
+  "है,",
+  "यानी",
+  "कुल",
+  "तेरा",
+  "सो",
+  "करोड.",
+  "अँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँ�",
+  "अवावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावावाव",
+  "पैसा",
+  "बीटिंग",
+  "शुर्वो",
+  "होने",
+  "से",
+  "पहले",
+  "ही",
+  "गया",
+  "बचा",
+  "गितना,",
+  "दोसो",
+  "सतानवे",
+  "करोल",
+  "पन्चानवे",
+  "लाग",
+  "अगर",
+  "ये",
+  "पैसा",
+  "बराबर",
+  "बाद",
+  "दें",
+  "तो",
+  "हर",
+  "खाली",
+  "जगेगे",
+  "पर",
+  "लगभक",
+  "साधे",
+  "चार",
+  "करोड",
+  "लेकिन",
+  "अक्षिन",
+  "में",
+  "पैसा",
+  "अकसर",
+  "बराभर",
+  "नहीं",
+  "बड़ता,",
+  "दो",
+  "तीन",
+  "बड़े",
+  "नाम",
+  "बड़ा",
+  "हिस्सा",
+  "लेजातें।",
+  "और",
+  "बागी",
+  "काफी",
+  "खिलाडी",
+  "बेस",
+  "प्रैस",
+  "के",
+  "आस्पास",
+  "बिक्त।",
+  "अप",
+  "तीमवाईस",
+  "देखो,",
+  "सब",
+  "से",
+  "आमीर",
+  "लखना",
+  "उ",
+  "सुपर",
+  "जाँन्स,",
+  "सेंतालिस",
+  "करोड,",
+  "पैंतालिस",
+  "लाक,",
+  "और",
+  "साज",
+  "जगे",
+  "फिर",
+  "कोलकाता",
+  "राटविडर",
+  "देटार",
+  "उख्तालिस",
+  "करोड",
+  "पेन्सेत",
+  "लाक",
+  "सुन्वाँचा",
+  "जैद्रबाद",
+  "चाँथ",
+  "अदिल्ली",
+  "केपिटल्स",
+  "उन",
+  "तालिस",
+  "करोड",
+  "पच्चास",
+  "लाक",
+  "बीच",
+  "मेरे",
+  "मुमबा",
+  "एंदियन्स",
+  "ॐ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "ौ",
+  "और",
+  "सबसे",
+  "कम",
+  "गुज़ा",
+  "ताइटन्स",
+  "जर्फ",
+  "आप",
+  "करोड",
+  "पचच्टर",
+  "लाक",
+  "तीन",
+  "जगे",
+  "के",
+  "लिए",
+  "तब",
+  "हमार",
+  "आपना",
+  "हिसाब,",
+  "परस",
+  "को",
+  "खारी",
+  "जगय",
+  "से",
+  "बहाग",
+  "दो.",
+  "लखनों",
+  "के",
+  "पास",
+  "हर",
+  "जगय",
+  "के",
+  "लिए",
+  "लगबग",
+  "पने",
+  "साथ",
+  "करोड,",
+  "गुजराद",
+  "के",
+  "पास",
+  "सर्फ",
+  "तीं",
+  "करोड",
+  "के",
+  "आस्पास",
+  "मतलब",
+  "लखना",
+  "हो",
+  "एक",
+  "खिलाडे",
+  "पर",
+  "जितना",
+  "लगा",
+  "सकती",
+  "है",
+  "गुजराद",
+  "उतने",
+  "में",
+  "पुरी",
+  "तीम",
+  "बहरेगी"
+ ]
+}

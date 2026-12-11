@@ -1,0 +1,5 @@
+chapter 1: number/sync check failed twice, listen
+chapter 2: number/sync check failed twice, listen
+chapter 3: number/sync check failed twice, listen
+chapter 4: number/sync check failed twice, listen
+chapter 5: number/sync check failed twice, listen
