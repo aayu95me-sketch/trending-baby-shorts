@@ -1,1 +1,2 @@
+# shorter script + faster style (first take 43.8 s)
 20261212-royal-stag

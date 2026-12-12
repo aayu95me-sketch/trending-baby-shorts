@@ -15,7 +15,12 @@
   {
    "at": "sales",
    "tag": "2025 MEIN BIKI (REUTERS)",
-   "counter": {"from": 0, "to": 40, "prefix": "", "label": "CRORE BOTTLE"},
+   "counter": {
+    "from": 0,
+    "to": 40,
+    "prefix": "",
+    "label": "CRORE BOTTLE"
+   },
    "img": "20261212-royal-stag/real/news-3.jpg",
    "credit": "PHOTO: GLOBAL BANKING & FINANCE",
    "fit": "blur"
@@ -42,7 +47,7 @@
    "at": "aging",
    "big": "EUROPE: PEEPE ZAROORI",
    "color": "red",
-   "tag": "INDIA MEIN AGEING KA NIYAM NAHI",
+   "tag": "INDIA MEIN AGEING ZAROORI NAHI",
    "img": "20261212-royal-stag/real/wk-0.jpg",
    "credit": "PHOTO: YVESCOSENTINO, CC BY 2.5",
    "fit": "cover"
@@ -51,7 +56,7 @@
    "at": "port",
    "big": "80+ CONTAINER ATKE",
    "color": "red",
-   "tag": "SCOTCH PAR 162.5% TAX · UK NARAAZ",
+   "tag": "BULK SCOTCH PAR 162.5% TAX · UK NARAAZ",
    "img": "20261212-royal-stag/real/wk-1.jpg",
    "credit": "PHOTO: WIKIMEDIA, CC BY-SA 2.5 (SANKETIK)",
    "fit": "cover"
