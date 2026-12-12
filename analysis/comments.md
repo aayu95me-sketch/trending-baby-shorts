@@ -1,13 +1,13 @@
 # Doubt Clear comments and engagement
 
-Updated 11 Dec 2026 17:14 IST from the YouTube Data API. 60 public uploads, 59,260 views, 852 likes, 26 comments.
+Updated 12 Dec 2026 10:09 IST from the YouTube Data API. 60 public uploads, 59,634 views, 860 likes, 30 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1411 | 34 | 2 | 2.4 |
-| 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 248 | 17 | 0 | 6.9 |
-| 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1098 | 7 | 0 | 0.6 |
-| 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1003 | 5 | 0 | 0.5 |
+| 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1607 | 38 | 6 | 2.4 |
+| 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 401 | 21 | 0 | 5.2 |
+| 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1097 | 7 | 0 | 0.6 |
+| 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1010 | 5 | 0 | 0.5 |
 | 2026-12-07 10:00 | [Delimitation Bill: Kis State Ko Kitni Seats? UP 80 se 120, South Ka Nuksaan? Poora Hisaab](https://youtu.be/tueCDxfrgp0) | 6 | 0 | 1 | 0.0 |
 | 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1749 | 20 | 0 | 1.1 |
 | 2026-12-04 12:00 | [AI ne Bitcoin TOD diya? Seedha jawab: NAHI 📉 #shorts](https://youtu.be/LhzT5wGe3pQ) | 18 | 1 | 0 | 5.6 |
@@ -33,10 +33,10 @@ Updated 11 Dec 2026 17:14 IST from the YouTube Data API. 60 public uploads, 59,2
 | 2026-11-20 12:00 | [Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts](https://youtu.be/Z-sDvDlHaTY) | 1374 | 12 | 3 | 0.9 |
 | 2026-11-20 08:00 | [Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts](https://youtu.be/kDSXPNq8IUs) | 189 | 0 | 1 | 0.0 |
 | 2026-11-19 20:00 | [Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab](https://youtu.be/fnR6xSH7lSo) | 12 | 0 | 2 | 0.0 |
-| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 12970 | 187 | 3 | 1.4 |
+| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 12981 | 187 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1256 | 17 | 1 | 1.4 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 115 | 1 | 0 | 0.9 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12562 | 132 | 2 | 1.1 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12570 | 132 | 2 | 1.1 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1205 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |
@@ -68,8 +68,12 @@ Updated 11 Dec 2026 17:14 IST from the YouTube Data API. 60 public uploads, 59,2
 ## Comment threads
 
 ### Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts (2026-12-11 12:30, https://youtu.be/DbGcn4YM10Y)
-- [2026-12-11 13:05] **@sudeshkanta5807** (0 likes, 0 replies, id UgzYlH7bk3dxdGcEeeB4AaABAg): Bhai sajash hi gal rahi hai bjp ki
-- [2026-12-11 13:04] **@punamyadav1759** (0 likes, 0 replies, id Ugx10U-_kMxWmz-c_ZZ4AaABAg): Saajish
+- [2026-12-11 18:18] **@dl2520** (0 likes, 1 replies, id Ugw8CWUhK6WNcNGitFd4AaABAg): Hadsa
+  - [2026-12-12 00:21] **CHANNEL**: Abhi tak saazish ka koi saboot nahi aaya, aur shuruaati reports ghane kohre ki baat karti hain. Par police jaanch abhi chal rahi hai, toh aakhri wajah pakki nahi. HC sunwai 15 Dec ko hai, update yahin denge 🙏
+- [2026-12-11 13:05] **@sudeshkanta5807** (0 likes, 1 replies, id UgzYlH7bk3dxdGcEeeB4AaABAg): Bhai sajash hi gal rahi hai bjp ki
+  - [2026-12-11 17:19] **CHANNEL**: Bhai, abhi tak saazish ka koi saboot saamne nahi aaya. Police CCTV aur truck wali jaanch kar rahi hai, aur suraksha wali yaachika par High Court sunwai 15 Dec ko hai. Jo bhi pakka aayega, yahin update karenge 🙏
+- [2026-12-11 13:04] **@punamyadav1759** (0 likes, 1 replies, id Ugx10U-_kMxWmz-c_ZZ4AaABAg): Saajish
+  - [2026-12-11 17:19] **CHANNEL**: Shak samajh aata hai, kyunki dhamkiyon wali baat isi hafte aayi thi. Par official wajah abhi pakki nahi, shuruaati reports mein ghana kohra bataya gaya hai. Jaanch ka result aate hi yahin batayenge 🙏
 
 ### Delimitation Bill: Kis State Ko Kitni Seats? UP 80 se 120, South Ka Nuksaan? Poora Hisaab (2026-12-07 10:00, https://youtu.be/tueCDxfrgp0)
 - [2026-12-07 20:39] **CHANNEL** (0 likes, 0 replies, id UgzZFwuEfnyz4Jukf3R4AaABAg): Hisaab ek line mein: har state x1.5 (UP 80→120, TN 39→59), kul ~816 (aakhri number Commission tay karega). South ka hissa nahi ghata, lekin Rajasthan aur Kerala ke vote ke wazan mein ~1.6 guna farak abhi bhi hai. Ab 28 mein se 14 rajyon ki haan chahiye.

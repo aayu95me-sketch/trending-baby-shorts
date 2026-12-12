@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 11 Dec 2026 17:14 IST from the YouTube Analytics API (2026-11-10 to 2026-12-11). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 12 Dec 2026 10:09 IST from the YouTube Analytics API (2026-11-10 to 2026-12-12). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -25,16 +25,16 @@ Updated 11 Dec 2026 17:14 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho | 2344 | 77% | 19.0 | 2 | 0 | 21 | 0 | SHORTS 1869, YT_SEARCH 453, YT_OTHER_PAGE 11 |
 | Ramayana ne Jawan ko peeche chhod diya? India mein haan, lekin... | 5 | 53% | 15.0 | 0 | 0 | 0 | 0 | YT_SEARCH 3, YT_CHANNEL 2 |
 | IND vs NZ series win | 1105 | 71% | 21.0 | 3 | 0 | 13 | 0 | SHORTS 1080, YT_SEARCH 16, YT_CHANNEL 5 |
-| Sharjeel Imam vs USCIRF | 147 | 49% | 19.0 | 0 | 0 | 0 | 0 | SHORTS 135, YT_SEARCH 7, YT_OTHER_PAGE 3 |
+| Sharjeel Imam vs USCIRF | 150 | 49% | 19.0 | 0 | 0 | 0 | 0 | SHORTS 135, YT_SEARCH 10, YT_OTHER_PAGE 3 |
 | Starship tower catch | 51 | 39% | 12.0 | 0 | 0 | 2 | 0 | SHORTS 39, YT_SEARCH 5, SHORTS_CONTENT_LINKS 5 |
 | Diwali Bumper odds | 227 | 88% | 36.0 | 1 | 0 | 0 | 0 | YT_SEARCH 204, SHORTS 20, YT_CHANNEL 2 |
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1205 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 54, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12532 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10807, SHORTS 1650, YT_CHANNEL 33 |
+| Mexico pterodactyl real or AI | 12548 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10823, SHORTS 1650, YT_CHANNEL 33 |
 | Dhoni retires CSK mentor | 115 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 3 |
 | Vande Bharat 36000 fine | 1254 | 64% | 21.0 | 0 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 81, YT_CHANNEL 6 |
-| GTA 6 India price | 12930 | 73% | 27.0 | 9 | 13 | 188 | 2 | YT_SEARCH 10094, SHORTS 2770, YT_CHANNEL 30 |
+| GTA 6 India price | 12947 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10109, SHORTS 2770, YT_CHANNEL 32 |
 | Phone loans warning | 189 | 46% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 38, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
@@ -55,10 +55,15 @@ Updated 11 Dec 2026 17:14 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Delimitation bill passed 363 vs 353 | 1639 | 86% | 22.0 | 2 | 2 | 20 | 1 | SHORTS 997, YT_SEARCH 633, YT_OTHER_PAGE 6 |
 | Buffett 160B kisko | 261 | 80% | 21.0 | 0 | 0 | 3 | 0 | SHORTS 252, YT_SEARCH 8, YT_CHANNEL 1 |
 | Punjab 326 record | 81 | 61% | 17.0 | 0 | 0 | 1 | 0 | SHORTS 69, YT_SEARCH 10, YT_CHANNEL 2 |
-| Bitcoin crash AI ne tod diya | 17 | 75% | 22.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, NO_LINK_OTHER 0 |
-| Vrinda Dinesh 5 sixes kaun hai | 1738 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1291, YT_SEARCH 436, YT_OTHER_PAGE 6 |
-| Rs 1000 ki gaddi Rs 1500 note shortage | 644 | 51% | 14.0 | 1 | 0 | 2 | 0 | SHORTS 628, YT_SEARCH 15, YT_CHANNEL 1 |
-| WhatsApp SIM rule 1 Jan band | 459 | 53% | 17.0 | 0 | 1 | 2 | 0 | SHORTS 441, YT_SEARCH 11, EXT_URL 5 |
+| Bitcoin crash AI ne tod diya | 18 | 79% | 23.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, YT_CHANNEL 1 |
+| Vrinda Dinesh 5 sixes kaun hai | 1743 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 439, YT_OTHER_PAGE 6 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 1004 | 51% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 972, YT_SEARCH 28, YT_CHANNEL 2 |
+| WhatsApp SIM rule 1 Jan band | 994 | 58% | 19.0 | 0 | 2 | 6 | 0 | SHORTS 953, YT_SEARCH 21, EXT_URL 8 |
+| Harmanpreet Test 100 teeno format | - | - | - | - | - | - | - | - |
+| Khan Sir accident hadsa ya saazish | - | - | - | - | - | - | - | - |
+| Gauri Khan Torii FDA sahi ya zyaadti | - | - | - | - | - | - | - | - |
+| Kasab biryani sach ya jhooth | - | - | - | - | - | - | - | - |
+| Punch monkey maut kaise hui | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -91,7 +96,7 @@ Updated 11 Dec 2026 17:14 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 128 | 111 | 92 | 78 | 67 | 56 | 56 | 47 | 47 | 44 | 39 |
 | Robert Pattinson as James Bond | 112 | 105 | 51 | 39 | 37 | 34 | 29 | 22 | 22 | 20 | 12 |
 | India vs Pakistan SAFF final | 131 | 124 | 106 | 90 | 75 | 68 | 65 | 62 | 57 | 56 | 47 |
-| Mexico pterodactyl real or AI | 114 | 96 | 83 | 75 | 70 | 65 | 57 | 52 | 50 | 45 | 26 |
+| Mexico pterodactyl real or AI | 114 | 96 | 83 | 75 | 70 | 65 | 56 | 52 | 50 | 44 | 26 |
 | Dhoni retires CSK mentor | 100 | 100 | 80 | 70 | 50 | 47 | 43 | 33 | 27 | 23 | 3 |
 | Vande Bharat 36000 fine | 112 | 107 | 84 | 69 | 64 | 62 | 60 | 56 | 53 | 36 | 16 |
 | GTA 6 India price | 118 | 108 | 93 | 86 | 80 | 75 | 71 | 67 | 62 | 41 | 25 |
@@ -116,8 +121,13 @@ Updated 11 Dec 2026 17:14 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Buffett 160B kisko | 124 | 115 | 98 | 93 | 82 | 80 | 76 | 74 | 63 | 60 | 36 |
 | Punjab 326 record | 109 | 106 | 88 | 66 | 59 | 50 | 50 | 50 | 47 | 41 | 31 |
 | Bitcoin crash AI ne tod diya | - | - | - | - | - | - | - | - | - | - | - |
-| Vrinda Dinesh 5 sixes kaun hai | 113 | 104 | 92 | 67 | 58 | 54 | 46 | 44 | 42 | 37 | 22 |
-| Rs 1000 ki gaddi Rs 1500 note shortage | 110 | 102 | 83 | 71 | 54 | 44 | 34 | 29 | 26 | 22 | 12 |
-| WhatsApp SIM rule 1 Jan band | 112 | 109 | 88 | 68 | 55 | 52 | 40 | 31 | 30 | 29 | 13 |
+| Vrinda Dinesh 5 sixes kaun hai | 113 | 104 | 92 | 66 | 58 | 54 | 46 | 44 | 42 | 37 | 22 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 109 | 103 | 83 | 69 | 53 | 43 | 34 | 29 | 26 | 24 | 12 |
+| WhatsApp SIM rule 1 Jan band | 112 | 107 | 90 | 73 | 63 | 58 | 44 | 37 | 36 | 32 | 14 |
+| Harmanpreet Test 100 teeno format | - | - | - | - | - | - | - | - | - | - | - |
+| Khan Sir accident hadsa ya saazish | - | - | - | - | - | - | - | - | - | - | - |
+| Gauri Khan Torii FDA sahi ya zyaadti | - | - | - | - | - | - | - | - | - | - | - |
+| Kasab biryani sach ya jhooth | - | - | - | - | - | - | - | - | - | - | - |
+| Punch monkey maut kaise hui | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
