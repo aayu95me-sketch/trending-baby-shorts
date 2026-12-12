@@ -1,0 +1,78 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: REUTERS (DECCAN HERALD, 11 DEC)",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "₹570 WALI NO.1 WHISKY?",
+   "color": "gold",
+   "tag": "ROYAL STAG · SCOTCH HAI BHI?",
+   "img": "20261212-royal-stag/real/news-0.jpg",
+   "credit": "PHOTO: DECCAN HERALD",
+   "fit": "blur"
+  },
+  {
+   "at": "sales",
+   "tag": "2025 MEIN BIKI (REUTERS)",
+   "counter": {"from": 0, "to": 40, "prefix": "", "label": "CRORE BOTTLE"},
+   "img": "20261212-royal-stag/real/news-3.jpg",
+   "credit": "PHOTO: GLOBAL BANKING & FINANCE",
+   "fit": "blur"
+  },
+  {
+   "at": "jw",
+   "big": "JOHNNIE WALKER SE 60% ZYADA",
+   "color": "green",
+   "tag": "McDOWELL'S NO.1 BHI PEECHE (~38 CR)",
+   "img": "20261212-royal-stag/real/news-4.jpg",
+   "credit": "PHOTO: WHALESBOOK",
+   "fit": "blur"
+  },
+  {
+   "at": "scotch",
+   "big": "SCOTCH: THODA SA",
+   "color": "gold",
+   "tag": "INDIAN GRAIN SPIRIT + IMPORTED SCOTCH MALT",
+   "img": "20261212-royal-stag/real/news-1.jpg",
+   "credit": "PHOTO: TIMESLIVE",
+   "fit": "blur"
+  },
+  {
+   "at": "aging",
+   "big": "EUROPE: PEEPE ZAROORI",
+   "color": "red",
+   "tag": "INDIA MEIN AGEING KA NIYAM NAHI",
+   "img": "20261212-royal-stag/real/wk-0.jpg",
+   "credit": "PHOTO: YVESCOSENTINO, CC BY 2.5",
+   "fit": "cover"
+  },
+  {
+   "at": "port",
+   "big": "80+ CONTAINER ATKE",
+   "color": "red",
+   "tag": "SCOTCH PAR 162.5% TAX · UK NARAAZ",
+   "img": "20261212-royal-stag/real/wk-1.jpg",
+   "credit": "PHOTO: WIKIMEDIA, CC BY-SA 2.5 (SANKETIK)",
+   "fit": "cover"
+  },
+  {
+   "at": "cta",
+   "big": "ASLI WHISKY YA NAHI?",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261212-royal-stag/real/news-0.jpg",
+   "credit": "PHOTO: DECCAN HERALD",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "₹570 WALI NO.1 WHISKY?",
+   "color": "gold",
+   "tag": "ROYAL STAG · SCOTCH HAI BHI?",
+   "img": "20261212-royal-stag/real/news-0.jpg",
+   "credit": "PHOTO: DECCAN HERALD",
+   "fit": "blur"
+  }
+ ]
+}
