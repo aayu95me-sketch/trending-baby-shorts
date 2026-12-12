@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 12 Dec 2026 21:31 IST from the YouTube Analytics API (2026-11-10 to 2026-12-12). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 12 Dec 2026 22:35 IST from the YouTube Analytics API (2026-11-10 to 2026-12-12). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -64,6 +64,7 @@ Updated 12 Dec 2026 21:31 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Gauri Khan Torii FDA sahi ya zyaadti | - | - | - | - | - | - | - | - |
 | Kasab biryani sach ya jhooth | - | - | - | - | - | - | - | - |
 | Punch monkey maut kaise hui | - | - | - | - | - | - | - | - |
+| Royal Stag No.1 whisky Scotch hai bhi | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -129,5 +130,6 @@ Updated 12 Dec 2026 21:31 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Gauri Khan Torii FDA sahi ya zyaadti | - | - | - | - | - | - | - | - | - | - | - |
 | Kasab biryani sach ya jhooth | - | - | - | - | - | - | - | - | - | - | - |
 | Punch monkey maut kaise hui | - | - | - | - | - | - | - | - | - | - | - |
+| Royal Stag No.1 whisky Scotch hai bhi | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).

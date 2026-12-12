@@ -1,12 +1,12 @@
 # Doubt Clear comments and engagement
 
-Updated 12 Dec 2026 21:31 IST from the YouTube Data API. 63 public uploads, 62,700 views, 934 likes, 30 comments.
+Updated 12 Dec 2026 22:35 IST from the YouTube Data API. 63 public uploads, 62,894 views, 941 likes, 31 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 1480 | 61 | 0 | 4.1 |
+| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 1644 | 67 | 1 | 4.1 |
 | 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 171 | 2 | 0 | 1.2 |
-| 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1345 | 11 | 0 | 0.8 |
+| 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1369 | 12 | 0 | 0.9 |
 | 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1635 | 38 | 6 | 2.3 |
 | 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 410 | 21 | 0 | 5.1 |
 | 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1102 | 7 | 0 | 0.6 |
@@ -39,7 +39,7 @@ Updated 12 Dec 2026 21:31 IST from the YouTube Data API. 63 public uploads, 62,7
 | 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 12996 | 187 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1256 | 17 | 1 | 1.4 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 115 | 1 | 0 | 0.9 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12578 | 132 | 2 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12584 | 132 | 2 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1205 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |
@@ -69,6 +69,9 @@ Updated 12 Dec 2026 21:31 IST from the YouTube Data API. 63 public uploads, 62,7
 | 2026-11-10 18:00 | [Delhi AQI 1700 ya 500? Sach kya hai #shorts](https://youtu.be/CfKz6Qj1-tI) | 1333 | 9 | 4 | 0.7 |
 
 ## Comment threads
+
+### Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts (2026-12-12 17:00, https://youtu.be/w1T_aQfOkAg)
+- [2026-12-12 21:45] **@JivikaChandrakar** (0 likes, 0 replies, id UgzAgYAfGTB0T35Ed394AaABAg): Ha
 
 ### Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts (2026-12-11 12:30, https://youtu.be/DbGcn4YM10Y)
 - [2026-12-11 18:18] **@dl2520** (0 likes, 1 replies, id Ugw8CWUhK6WNcNGitFd4AaABAg): Hadsa
