@@ -3,7 +3,7 @@ Rule: max 3 a day, 3 h apart. Only 1 pick tonight (evidence in picks.md).
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; news images credited).
 Age/ads: alcohol topic, kept as business news. If Studio asks, it is NOT made for kids; if YouTube age-restricts it, note it in LESSONS.
 
-## 1. Royal Stag, 13 Dec 09:30 IST (lane b/e, debate)
+## 1. Royal Stag, 13 Dec 09:30 IST (scheduled COWPWlvhQOE) (lane b/e, debate)
 File: 20261212-royal-stag
 Title: ₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts
 Description:
