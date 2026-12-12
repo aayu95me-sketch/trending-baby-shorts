@@ -1,0 +1,527 @@
+{
+ "total": 27.808,
+ "voice": "20261212-royal-stag/voice.wav",
+ "lines": [
+  {
+   "start": 0.137,
+   "text": "Paanch sau sattar ki Royal Stag duniya ki number one whisky? Isme Scotch hai bhi?",
+   "end": 4.22
+  },
+  {
+   "start": 4.564,
+   "text": "Reuters ke mutaabik pichhle saal chaalis crore bottle biki.",
+   "end": 8.047
+  },
+  {
+   "start": 8.438,
+   "text": "Johnnie Walker se saath percent zyada, McDowell's bhi peeche.",
+   "end": 11.227
+  },
+  {
+   "start": 11.623,
+   "text": "Scotch hai, par thoda sa: Indian grain spirit mein imported Scotch malt.",
+   "end": 15.497
+  },
+  {
+   "start": 15.497,
+   "text": "Twist ye: Europe mein whisky ko peepe mein purana karna zaroori, India mein nahi.",
+   "end": 19.764
+  },
+  {
+   "start": 20.158,
+   "text": "Aur wahi Scotch ab port par atka hai: assi se zyada container.",
+   "end": 23.121
+  },
+  {
+   "start": 23.486,
+   "text": "Royal Stag asli whisky hai ya nahi? Comment karo.",
+   "end": 26.808
+  }
+ ],
+ "words": [
+  {
+   "w": "Paanch",
+   "start": 0.137,
+   "end": 0.253
+  },
+  {
+   "w": "sau",
+   "start": 0.273,
+   "end": 0.39
+  },
+  {
+   "w": "sattar",
+   "start": 0.41,
+   "end": 0.526
+  },
+  {
+   "w": "ki",
+   "start": 0.546,
+   "end": 0.82
+  },
+  {
+   "w": "Royal",
+   "start": 0.84,
+   "end": 1.24
+  },
+  {
+   "w": "Stag",
+   "start": 1.26,
+   "end": 1.66
+  },
+  {
+   "w": "duniya",
+   "start": 1.68,
+   "end": 2.04
+  },
+  {
+   "w": "ki",
+   "start": 2.06,
+   "end": 2.16
+  },
+  {
+   "w": "number",
+   "start": 2.18,
+   "end": 2.52
+  },
+  {
+   "w": "one",
+   "start": 2.54,
+   "end": 2.97
+  },
+  {
+   "w": "whisky?",
+   "start": 2.99,
+   "end": 3.42
+  },
+  {
+   "w": "Isme",
+   "start": 3.44,
+   "end": 3.52
+  },
+  {
+   "w": "Scotch",
+   "start": 3.54,
+   "end": 3.84
+  },
+  {
+   "w": "hai",
+   "start": 3.86,
+   "end": 3.98
+  },
+  {
+   "w": "bhi?",
+   "start": 4.0,
+   "end": 4.544
+  },
+  {
+   "w": "Reuters",
+   "start": 4.564,
+   "end": 4.9
+  },
+  {
+   "w": "ke",
+   "start": 4.92,
+   "end": 5.02
+  },
+  {
+   "w": "mutaabik",
+   "start": 5.04,
+   "end": 5.5
+  },
+  {
+   "w": "pichhle",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "w": "saal",
+   "start": 5.86,
+   "end": 6.22
+  },
+  {
+   "w": "chaalis",
+   "start": 6.24,
+   "end": 6.6
+  },
+  {
+   "w": "crore",
+   "start": 6.62,
+   "end": 7.42
+  },
+  {
+   "w": "bottle",
+   "start": 7.46,
+   "end": 7.74
+  },
+  {
+   "w": "biki.",
+   "start": 7.76,
+   "end": 8.418
+  },
+  {
+   "w": "Johnnie",
+   "start": 8.438,
+   "end": 8.7
+  },
+  {
+   "w": "Walker",
+   "start": 8.72,
+   "end": 8.94
+  },
+  {
+   "w": "se",
+   "start": 8.96,
+   "end": 9.06
+  },
+  {
+   "w": "saath",
+   "start": 9.08,
+   "end": 9.26
+  },
+  {
+   "w": "percent",
+   "start": 9.28,
+   "end": 9.54
+  },
+  {
+   "w": "zyada,",
+   "start": 9.56,
+   "end": 10.255
+  },
+  {
+   "w": "McDowell's",
+   "start": 10.275,
+   "end": 10.82
+  },
+  {
+   "w": "bhi",
+   "start": 10.84,
+   "end": 10.9
+  },
+  {
+   "w": "peeche.",
+   "start": 10.92,
+   "end": 11.603
+  },
+  {
+   "w": "Scotch",
+   "start": 11.623,
+   "end": 11.92
+  },
+  {
+   "w": "hai,",
+   "start": 11.94,
+   "end": 12.32
+  },
+  {
+   "w": "par",
+   "start": 12.34,
+   "end": 12.496
+  },
+  {
+   "w": "thoda",
+   "start": 12.516,
+   "end": 12.9
+  },
+  {
+   "w": "sa:",
+   "start": 12.92,
+   "end": 13.424
+  },
+  {
+   "w": "Indian",
+   "start": 13.444,
+   "end": 13.74
+  },
+  {
+   "w": "grain",
+   "start": 13.76,
+   "end": 13.94
+  },
+  {
+   "w": "spirit",
+   "start": 13.96,
+   "end": 14.26
+  },
+  {
+   "w": "mein",
+   "start": 14.28,
+   "end": 14.44
+  },
+  {
+   "w": "imported",
+   "start": 14.46,
+   "end": 14.786
+  },
+  {
+   "w": "Scotch",
+   "start": 14.806,
+   "end": 15.131
+  },
+  {
+   "w": "malt.",
+   "start": 15.151,
+   "end": 15.477
+  },
+  {
+   "w": "Twist",
+   "start": 15.497,
+   "end": 15.823
+  },
+  {
+   "w": "ye:",
+   "start": 15.843,
+   "end": 16.169
+  },
+  {
+   "w": "Europe",
+   "start": 16.189,
+   "end": 16.514
+  },
+  {
+   "w": "mein",
+   "start": 16.534,
+   "end": 16.86
+  },
+  {
+   "w": "whisky",
+   "start": 16.88,
+   "end": 17.38
+  },
+  {
+   "w": "ko",
+   "start": 17.4,
+   "end": 17.54
+  },
+  {
+   "w": "peepe",
+   "start": 17.56,
+   "end": 17.84
+  },
+  {
+   "w": "mein",
+   "start": 17.86,
+   "end": 17.92
+  },
+  {
+   "w": "purana",
+   "start": 17.94,
+   "end": 18.22
+  },
+  {
+   "w": "karna",
+   "start": 18.24,
+   "end": 18.48
+  },
+  {
+   "w": "zaroori,",
+   "start": 18.5,
+   "end": 19.169
+  },
+  {
+   "w": "India",
+   "start": 19.189,
+   "end": 19.44
+  },
+  {
+   "w": "mein",
+   "start": 19.46,
+   "end": 19.6
+  },
+  {
+   "w": "nahi.",
+   "start": 19.62,
+   "end": 20.138
+  },
+  {
+   "w": "Aur",
+   "start": 20.158,
+   "end": 20.24
+  },
+  {
+   "w": "wahi",
+   "start": 20.26,
+   "end": 20.5
+  },
+  {
+   "w": "Scotch",
+   "start": 20.52,
+   "end": 20.754
+  },
+  {
+   "w": "ab",
+   "start": 20.774,
+   "end": 21.009
+  },
+  {
+   "w": "port",
+   "start": 21.029,
+   "end": 21.2
+  },
+  {
+   "w": "par",
+   "start": 21.22,
+   "end": 21.42
+  },
+  {
+   "w": "atka",
+   "start": 21.44,
+   "end": 21.56
+  },
+  {
+   "w": "hai:",
+   "start": 21.58,
+   "end": 22.053
+  },
+  {
+   "w": "assi",
+   "start": 22.073,
+   "end": 22.34
+  },
+  {
+   "w": "se",
+   "start": 22.36,
+   "end": 22.48
+  },
+  {
+   "w": "zyada",
+   "start": 22.5,
+   "end": 22.7
+  },
+  {
+   "w": "container.",
+   "start": 22.72,
+   "end": 23.466
+  },
+  {
+   "w": "Royal",
+   "start": 23.486,
+   "end": 23.84
+  },
+  {
+   "w": "Stag",
+   "start": 23.86,
+   "end": 24.02
+  },
+  {
+   "w": "asli",
+   "start": 24.04,
+   "end": 24.4
+  },
+  {
+   "w": "whisky",
+   "start": 24.42,
+   "end": 24.7
+  },
+  {
+   "w": "hai",
+   "start": 24.72,
+   "end": 24.94
+  },
+  {
+   "w": "ya",
+   "start": 24.96,
+   "end": 25.32
+  },
+  {
+   "w": "nahi?",
+   "start": 25.34,
+   "end": 25.915
+  },
+  {
+   "w": "Comment",
+   "start": 25.935,
+   "end": 26.28
+  },
+  {
+   "w": "karo.",
+   "start": 26.3,
+   "end": 26.808
+  }
+ ],
+ "cues": {
+  "hook": 0.137,
+  "sales": 4.564,
+  "jw": 8.438,
+  "scotch": 11.623,
+  "aging": 15.497,
+  "port": 20.158,
+  "cta": 23.486
+ },
+ "numbers": [],
+ "heard": [
+  "570",
+  "की",
+  "रोयल्स्टाग,",
+  "दून्या",
+  "की",
+  "नमबरों",
+  "विस्की,",
+  "इस",
+  "में",
+  "स्कोछ",
+  "है",
+  "भी.",
+  "रोयतस",
+  "के",
+  "मुताबेक",
+  "पिछले",
+  "साल",
+  "40",
+  "करोड",
+  "बोतल्बिकी.",
+  "बिखें",
+  "जोनी",
+  "वाखर",
+  "से",
+  "साथ",
+  "परसें",
+  "ज्यादा",
+  "मैग्दावल्स",
+  "भी",
+  "पीछे",
+  "स्कोछ",
+  "है,",
+  "पर",
+  "थोड़ा",
+  "सा",
+  "इंगें",
+  "ग्रेएं",
+  "स्पिरेट",
+  "में",
+  "इंपोटेट",
+  "स्वागें",
+  "विस्की",
+  "को",
+  "पीपे",
+  "में",
+  "पुराना",
+  "करना",
+  "जरूरी,",
+  "इंट्या",
+  "में",
+  "नहीं,",
+  "और",
+  "वही",
+  "स्कोच",
+  "अप",
+  "पुर्ट",
+  "परद",
+  "का",
+  "है।",
+  "अस्थी",
+  "से",
+  "जादा",
+  "कंटेनर.",
+  "प्रोयल्स",
+  "टाग",
+  "अस्ली",
+  "विस्की",
+  "है",
+  "या",
+  "नहीं?",
+  "कोमविंट",
+  "करो."
+ ]
+}

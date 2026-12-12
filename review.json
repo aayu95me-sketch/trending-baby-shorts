@@ -1,0 +1,30 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [
+    "Line 1: Shown 'Paanch' (5) vs spoken 'hook sau sattar' (570) mismatch."
+   ],
+   "compliance_flags": [
+    "Unattributed claim: Royal Stag is 'duniya ki number one whisky' without source.",
+    "Unattributed statistic: 'chaalis crore bottle' sold last year without verifiable source.",
+    "Unattributed statistic: 'saath percent' higher than Johnnie Walker without source.",
+    "Unattributed statistic: 'assi se zyada' containers without source."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "'hook' for 500 is unnatural; usually say 'paanch sau'.",
+    "'saath percent' should be 'saat percent'.",
+    "'peepe mein' is unnatural; should be 'peene mein' or 'ageing mein'.",
+    "'port par atka hai' phrasing is awkward."
+   ],
+   "one_line_verdict": "Multiple number mismatches and several unverified claims; script needs factual sourcing and smoother Hinglish."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
