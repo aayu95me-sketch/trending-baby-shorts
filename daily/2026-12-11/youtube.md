@@ -4,7 +4,7 @@ Picks (evidence in picks.md): Gauri Khan Torii (b, debate), Kasab biryani (a, de
 Final lengths: Torii 28.7 s, Kasab 31.0 s, Punch 25.3 s. Council passed all three (decision.md per folder).
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; news images credited).
 
-## 1. Torii FDA, 12 Dec 09:30 IST (lane b, debate)
+## 1. Torii FDA, 12 Dec 11:00 IST (scheduled KYaAPc3pQ_M; moved from 09:30, OK came 09:58) (lane b, debate)
 File: 20261211-torii-fda
 Title: Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts
 Description:
@@ -19,7 +19,7 @@ Tags: gauri khan, gauri khan restaurant, torii restaurant, torii licence suspend
 Pinned comment: Pakka: FDA ne licence suspend kiya, Torii kehta hai inspector ne 84% diya tha, HC sunwaai 14 Dec. Aapki raay: FDA SAHI ya ZYAADTI? 👇
 Related video: Khan Sir accident (DbGcn4YM10Y).
 
-## 2. Kasab biryani, 12 Dec 12:30 IST (lane a, debate)
+## 2. Kasab biryani, 12 Dec 14:00 IST (scheduled 8tCEubbzeuU) (lane a, debate)
 File: 20261211-kasab-biryani
 Title: Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts
 Description:
@@ -34,7 +34,7 @@ Tags: kasab biryani, ajmal kasab biryani, ujjwal nikam, ujjwal nikam biryani, pr
 Pinned comment: Pakka: Nikam ne 2015 mein khud maana ki biryani wali baat banaayi thi. Aapki raay: ye jhooth SAHI tha ya GALAT? 👇
 Related video: Khan Sir accident (DbGcn4YM10Y).
 
-## 3. Punch monkey, 12 Dec 15:30 IST (LANE TEST, no pin)
+## 3. Punch monkey, 12 Dec 17:00 IST (scheduled w1T_aQfOkAg) (LANE TEST, no pin)
 File: 20261211-punch-monkey
 Title: Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts
 Description:
