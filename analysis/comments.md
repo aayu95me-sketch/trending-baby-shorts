@@ -1,14 +1,14 @@
 # Doubt Clear comments and engagement
 
-Updated 13 Dec 2026 20:36 IST from the YouTube Data API. 65 public uploads, 71,398 views, 1,058 likes, 35 comments.
+Updated 13 Dec 2026 20:45 IST from the YouTube Data API. 65 public uploads, 71,435 views, 1,059 likes, 42 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
 | 2026-12-13 12:00 | [IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab](https://youtu.be/yqnF54Wb26c) | 52 | 1 | 0 | 1.9 |
-| 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 197 | 8 | 0 | 4.1 |
-| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 9543 | 174 | 5 | 1.8 |
-| 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 329 | 3 | 0 | 0.9 |
-| 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1477 | 12 | 0 | 0.8 |
+| 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 203 | 8 | 1 | 3.9 |
+| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 9569 | 175 | 9 | 1.8 |
+| 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 332 | 3 | 1 | 0.9 |
+| 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1479 | 12 | 1 | 0.8 |
 | 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1647 | 39 | 6 | 2.4 |
 | 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 426 | 21 | 0 | 4.9 |
 | 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1104 | 7 | 0 | 0.6 |
@@ -72,12 +72,25 @@ Updated 13 Dec 2026 20:36 IST from the YouTube Data API. 65 public uploads, 71,3
 
 ## Comment threads
 
+### ₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts (2026-12-13 09:30, https://youtu.be/COWPWlvhQOE)
+- [2026-12-13 20:44] **CHANNEL** (0 likes, 0 replies, id UgxUqCOdioTgGjhVpPN4AaABAg): Pakka: Reuters ke mutaabik 2025 mein ~40 crore bottle, Johnnie Walker se ~60% zyada. Andar Indian grain spirit + thoda imported Scotch malt. Aapki raay: Royal Stag ASLI whisky hai ya NAHI? 👇
+
 ### Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts (2026-12-12 17:00, https://youtu.be/w1T_aQfOkAg)
-- [2026-12-13 13:27] **@nareshmamidala9668** (0 likes, 0 replies, id Ugz689Zssqv_scIVcsB4AaABAg): No proper cate neglected
+- [2026-12-13 13:27] **@nareshmamidala9668** (0 likes, 1 replies, id Ugz689Zssqv_scIVcsB4AaABAg): No proper cate neglected
+  - [2026-12-13 20:40] **CHANNEL**: Aapka dukh samajh aata hai 🙏 Zoo ke mutaabik Punch ko aanton ka infection tha aur Shukravaar ko dil kamzor pada. Laaparwaahi hui ya nahi, aakhri wajah abhi jaanch mein hai.
 - [2026-12-13 13:10] **@PrakashCikne** (0 likes, 0 replies, id UgwTaV52oISYCsPHOAR4AaABAg): 😭😭
-- [2026-12-13 12:09] **@mrunalideshmukh1478** (0 likes, 0 replies, id UgyC6osjF0kaiIVQXG54AaABAg): 😭😭😭😭😭😭😭😭😓😭😓😓😓😓😓😓😓😓
-- [2026-12-13 11:25] **@Shakti-g7u** (0 likes, 0 replies, id UgwMikCYNgh3xYBxvH94AaABAg): Ha😢😢😢😢😢😢😢
-- [2026-12-12 21:45] **@JivikaChandrakar** (0 likes, 0 replies, id UgzAgYAfGTB0T35Ed394AaABAg): Ha
+- [2026-12-13 12:09] **@mrunalideshmukh1478** (0 likes, 1 replies, id UgyC6osjF0kaiIVQXG54AaABAg): 😭😭😭😭😭😭😭😭😓😭😓😓😓😓😓😓😓😓
+  - [2026-12-13 20:41] **CHANNEL**: 💔
+- [2026-12-13 11:25] **@Shakti-g7u** (0 likes, 1 replies, id UgwMikCYNgh3xYBxvH94AaABAg): Ha😢😢😢😢😢😢😢
+  - [2026-12-13 20:41] **CHANNEL**: Sach mein dil toot gaya 😢 Punch ki woh photo sabko yaad rahegi.
+- [2026-12-12 21:45] **@JivikaChandrakar** (0 likes, 1 replies, id UgzAgYAfGTB0T35Ed394AaABAg): Ha
+  - [2026-12-13 20:40] **CHANNEL**: Woh khilone wali photo bhoolna mushkil hai 💔
+
+### Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts (2026-12-12 14:00, https://youtu.be/8tCEubbzeuU)
+- [2026-12-13 20:43] **CHANNEL** (0 likes, 0 replies, id UgyfTSsWl7cedtloUtV4AaABAg): Pakka: Nikam ne 2015 mein khud maana ki biryani wali baat banaayi thi. Aapki raay: ye jhooth SAHI tha ya GALAT? 👇
+
+### Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts (2026-12-12 11:00, https://youtu.be/KYaAPc3pQ_M)
+- [2026-12-13 20:43] **CHANNEL** (0 likes, 0 replies, id UgxxHUC16iK4581tNGZ4AaABAg): Pakka: FDA ne licence suspend kiya, Torii kehta hai inspector ne 84% diya tha, HC sunwaai 14 Dec. Aapki raay: FDA SAHI ya ZYAADTI? 👇
 
 ### Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts (2026-12-11 12:30, https://youtu.be/DbGcn4YM10Y)
 - [2026-12-11 18:18] **@dl2520** (0 likes, 1 replies, id Ugw8CWUhK6WNcNGitFd4AaABAg): Hadsa

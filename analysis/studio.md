@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 13 Dec 2026 20:36 IST from the YouTube Analytics API (2026-11-10 to 2026-12-13). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 13 Dec 2026 20:45 IST from the YouTube Analytics API (2026-11-10 to 2026-12-13). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -109,7 +109,7 @@ Updated 13 Dec 2026 20:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Hycross facelift price | 122 | 104 | 102 | 90 | 80 | 69 | 65 | 63 | 63 | 59 | 24 |
 | vivo X500 price | 117 | 117 | 83 | 67 | 67 | 67 | 58 | 58 | 42 | 25 | 17 |
 | India A vs Sri Lanka A semi | 110 | 103 | 82 | 70 | 59 | 55 | 49 | 45 | 42 | 31 | 13 |
-| Rohit MI captain 2027 | 111 | 106 | 91 | 80 | 76 | 64 | 56 | 49 | 44 | 30 | 16 |
+| Rohit MI captain 2027 | - | - | - | - | - | - | - | - | - | - | - |
 | Drishyam 3 OTT | 181 | 168 | 153 | 136 | 126 | 116 | 111 | 111 | 109 | 102 | 95 |
 | Ramayana 1000 Cr vs Pushpa 2 | 116 | 111 | 88 | 75 | 70 | 62 | 59 | 53 | 48 | 36 | 22 |
 | Delimitation bill passed 363 vs 353 | 125 | 112 | 106 | 97 | 93 | 90 | 85 | 77 | 71 | 62 | 46 |
