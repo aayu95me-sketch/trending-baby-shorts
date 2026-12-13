@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: ESPNCRICINFO SCORECARD, 13 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "2 SHATAK, PHIR BHI HAAR?",
+   "color": "red",
+   "tag": "IND vs SL · 1ST ODI · VIZAG",
+   "img": "20261213-kohli-sachin/real/news-1.jpg",
+   "credit": "PHOTO: DECCAN CHRONICLE",
+   "fit": "blur"
+  },
+  {
+   "at": "kohli",
+   "big": "KOHLI 136 (96)",
+   "color": "gold",
+   "tag": "GHAR MEIN 43VA SHATAK · SACHIN 42",
+   "img": "20261213-kohli-sachin/real/news-0.jpg",
+   "credit": "PHOTO: CRICTRACKER",
+   "fit": "blur"
+  },
+  {
+   "at": "rohit",
+   "big": "ROHIT 116 (108)",
+   "color": "gold",
+   "tag": "39 SAAL KI UMAR MEIN ODI SHATAK",
+   "img": "20261213-kohli-sachin/real/wk-2.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "collapse",
+   "big": "276/2 SE 340 ALL OUT",
+   "color": "red",
+   "tag": "AAKHRI 8 WICKET, SIRF 64 RUN",
+   "img": "20261213-kohli-sachin/real/news-3.jpg",
+   "credit": "PHOTO: NATION PRESS",
+   "fit": "blur"
+  },
+  {
+   "at": "srilanka",
+   "big": "MENDIS 123 · RATHNAYAKE 119",
+   "color": "red",
+   "tag": "SRI LANKA 6 WICKET SE JEETA · 47 BALL BAAKI",
+   "img": "20261213-kohli-sachin/real/wk-3.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS (VIZAG STADIUM)",
+   "fit": "cover"
+  },
+  {
+   "at": "sachin",
+   "big": "SACHIN 100 · KOHLI 87",
+   "color": "green",
+   "tag": "INTERNATIONAL SHATAK · ABHI 13 DOOR",
+   "img": "20261213-kohli-sachin/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "BATTING YA BOWLING?",
+   "color": "gold",
+   "tag": "HAAR KA ZIMMEDAAR KAUN? COMMENT KARO",
+   "img": "20261213-kohli-sachin/real/news-1.jpg",
+   "credit": "PHOTO: DECCAN CHRONICLE",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "2 SHATAK, PHIR BHI HAAR?",
+   "color": "red",
+   "tag": "IND vs SL · 1ST ODI · VIZAG",
+   "img": "20261213-kohli-sachin/real/news-1.jpg",
+   "credit": "PHOTO: DECCAN CHRONICLE",
+   "fit": "blur"
+  }
+ ]
+}
