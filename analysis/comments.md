@@ -1,22 +1,23 @@
 # Doubt Clear comments and engagement
 
-Updated 13 Dec 2026 20:36 IST from the YouTube Data API. 65 public uploads, 71,398 views, 1,058 likes, 35 comments.
+Updated 14 Dec 2026 01:35 IST from the YouTube Data API. 66 public uploads, 74,928 views, 1,126 likes, 47 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-13 12:00 | [IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab](https://youtu.be/yqnF54Wb26c) | 52 | 1 | 0 | 1.9 |
-| 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 197 | 8 | 0 | 4.1 |
-| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 9543 | 174 | 5 | 1.8 |
-| 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 329 | 3 | 0 | 0.9 |
-| 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1477 | 12 | 0 | 0.8 |
-| 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1647 | 39 | 6 | 2.4 |
-| 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 426 | 21 | 0 | 4.9 |
-| 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1104 | 7 | 0 | 0.6 |
-| 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1014 | 5 | 0 | 0.5 |
+| 2026-12-13 23:00 | [Kohli-Rohit ke 2 shatak, phir bhi HAAR! Sachin ka record toota? 🏏 #shorts](https://youtu.be/GPpMb-JE6Vg) | 1709 | 33 | 3 | 1.9 |
+| 2026-12-13 12:00 | [IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab](https://youtu.be/yqnF54Wb26c) | 66 | 1 | 1 | 1.5 |
+| 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 456 | 12 | 1 | 2.6 |
+| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 11005 | 205 | 10 | 1.9 |
+| 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 368 | 3 | 1 | 0.8 |
+| 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1495 | 12 | 1 | 0.8 |
+| 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1659 | 39 | 6 | 2.4 |
+| 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 428 | 21 | 0 | 4.9 |
+| 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1105 | 7 | 0 | 0.6 |
+| 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1017 | 5 | 0 | 0.5 |
 | 2026-12-07 10:00 | [Delimitation Bill: Kis State Ko Kitni Seats? UP 80 se 120, South Ka Nuksaan? Poora Hisaab](https://youtu.be/tueCDxfrgp0) | 7 | 0 | 1 | 0.0 |
-| 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1750 | 20 | 0 | 1.1 |
-| 2026-12-04 12:00 | [AI ne Bitcoin TOD diya? Seedha jawab: NAHI 📉 #shorts](https://youtu.be/LhzT5wGe3pQ) | 18 | 1 | 0 | 5.6 |
-| 2026-12-03 15:30 | [T20 mein 326! RECORD hai ya NAHI? Abhishek 140 off 52 🏏 #shorts](https://youtu.be/11Ikj_uNYdk) | 81 | 1 | 0 | 1.2 |
+| 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1751 | 20 | 0 | 1.1 |
+| 2026-12-04 12:00 | [AI ne Bitcoin TOD diya? Seedha jawab: NAHI 📉 #shorts](https://youtu.be/LhzT5wGe3pQ) | 19 | 1 | 0 | 5.3 |
+| 2026-12-03 15:30 | [T20 mein 326! RECORD hai ya NAHI? Abhishek 140 off 52 🏏 #shorts](https://youtu.be/11Ikj_uNYdk) | 82 | 1 | 0 | 1.2 |
 | 2026-12-03 12:30 | [Warren Buffett ke $160 Billion ab KISKO milenge? Bachchon ko NAHI 💰 #shorts](https://youtu.be/4bYj_6en-ck) | 261 | 3 | 0 | 1.1 |
 | 2026-12-02 08:00 | [Delimitation Bill PASS hua ya nahi? 363 vote, chahiye the 353 🗳️ #shorts](https://youtu.be/DkzggLBk8Es) | 1639 | 20 | 1 | 1.2 |
 | 2026-11-30 12:00 | [Ramayana ₹1000 Crore PAAR! Pushpa 2 ko hara payegi? Poora hisaab 🏹 #shorts](https://youtu.be/bpYP1IsT7pk) | 962 | 19 | 0 | 2.0 |
@@ -32,16 +33,16 @@ Updated 13 Dec 2026 20:36 IST from the YouTube Data API. 65 public uploads, 71,3
 | 2026-11-23 17:00 | [Gratuity ab 1 saal mein? SABKO nahi! 5 saal ka rule kiske liye 💼 #shorts](https://youtu.be/zTKaOn2_QC0) | 203 | 3 | 0 | 1.5 |
 | 2026-11-23 14:00 | [Tilak ki CENTURY, phir bhi Pakistan A se haar! Galti kiski? 🏏 #shorts](https://youtu.be/reEGffpKle4) | 1262 | 39 | 0 | 3.1 |
 | 2026-11-21 15:00 | [1977 ka yaan, jawab 2 DIN baad! Voyager 1 sach mein itna door? 🚀 #shorts](https://youtu.be/b1FETka_dRw) | 92 | 0 | 0 | 0.0 |
-| 2026-11-21 12:00 | [10 din mein SONA Rs 11,000 sasta! Ab kharidein ya aur girega? 🪙 #shorts](https://youtu.be/GGCvptk1WoE) | 2133 | 16 | 0 | 0.8 |
+| 2026-11-21 12:00 | [10 din mein SONA Rs 11,000 sasta! Ab kharidein ya aur girega? 🪙 #shorts](https://youtu.be/GGCvptk1WoE) | 2134 | 16 | 0 | 0.7 |
 | 2026-11-21 09:30 | [India A 332, Nepal 26 ALL OUT! Record hai ya mazaak? 🏏 #shorts](https://youtu.be/CSo03EKtQ7U) | 640 | 16 | 0 | 2.5 |
 | 2026-11-20 15:00 | [PS5 pe GTA 6 dekh bhai! Par PS5 Rs 15,000 mehenga kyun? 🎮 #shorts](https://youtu.be/argEAZpmXY8) | 1478 | 26 | 1 | 1.8 |
 | 2026-11-20 12:00 | [Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts](https://youtu.be/Z-sDvDlHaTY) | 1374 | 12 | 3 | 0.9 |
 | 2026-11-20 08:00 | [Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts](https://youtu.be/kDSXPNq8IUs) | 191 | 0 | 1 | 0.0 |
 | 2026-11-19 20:00 | [Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab](https://youtu.be/fnR6xSH7lSo) | 12 | 0 | 2 | 0.0 |
-| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13019 | 186 | 3 | 1.4 |
+| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13022 | 186 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1256 | 17 | 1 | 1.4 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 115 | 1 | 0 | 0.9 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12618 | 132 | 2 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12622 | 132 | 2 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1205 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |
@@ -72,12 +73,35 @@ Updated 13 Dec 2026 20:36 IST from the YouTube Data API. 65 public uploads, 71,3
 
 ## Comment threads
 
+### Kohli-Rohit ke 2 shatak, phir bhi HAAR! Sachin ka record toota? 🏏 #shorts (2026-12-13 23:00, https://youtu.be/GPpMb-JE6Vg)
+- [2026-12-14 00:11] **@SHIVAREDDY-ih1ww** (0 likes, 0 replies, id UgwlGjYrjqtx8VFh2LR4AaABAg): Captaincy
+- [2026-12-13 23:42] **@ankitpal3962** (0 likes, 0 replies, id Ugzsjqtu9VrIIkZLdAR4AaABAg): Bhvi
+- [2026-12-13 23:41] **@tushar8938** (0 likes, 0 replies, id UgzWFLarzgCvtAqv7sR4AaABAg): Batting
+
+### IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab (2026-12-13 12:00, https://youtu.be/yqnF54Wb26c)
+- [2026-12-13 20:46] **CHANNEL** (0 likes, 0 replies, id UgzFJb-aY5Fxa7oJmht4AaABAg): Hisaab ek line mein: 16 Dec, Goa, 11 AM. ₹298 Cr, 66 jagah. Videshi ko max ₹18 Cr milte hain, to Pant ka ₹27 Cr record sirf Indian tod sakta hai. Ek khiladi par ₹27 Cr+ sirf 5 teamein laga sakti hain: LSG, KKR, SRH, DC, MI (CSK ₹45 lakh se chook gayi).
+A = record tootega, B = bachega 👇
+
+### ₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts (2026-12-13 09:30, https://youtu.be/COWPWlvhQOE)
+- [2026-12-13 20:44] **CHANNEL** (0 likes, 0 replies, id UgxUqCOdioTgGjhVpPN4AaABAg): Pakka: Reuters ke mutaabik 2025 mein ~40 crore bottle, Johnnie Walker se ~60% zyada. Andar Indian grain spirit + thoda imported Scotch malt. Aapki raay: Royal Stag ASLI whisky hai ya NAHI? 👇
+
 ### Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts (2026-12-12 17:00, https://youtu.be/w1T_aQfOkAg)
-- [2026-12-13 13:27] **@nareshmamidala9668** (0 likes, 0 replies, id Ugz689Zssqv_scIVcsB4AaABAg): No proper cate neglected
+- [2026-12-13 22:31] **@LuckyKumar-ym2wb** (0 likes, 0 replies, id Ugwnf6l7OwL6zt0iOPp4AaABAg): Ha deki hai dukh hota hai esa sunkar
+- [2026-12-13 13:27] **@nareshmamidala9668** (0 likes, 1 replies, id Ugz689Zssqv_scIVcsB4AaABAg): No proper cate neglected
+  - [2026-12-13 20:40] **CHANNEL**: Aapka dukh samajh aata hai 🙏 Zoo ke mutaabik Punch ko aanton ka infection tha aur Shukravaar ko dil kamzor pada. Laaparwaahi hui ya nahi, aakhri wajah abhi jaanch mein hai.
 - [2026-12-13 13:10] **@PrakashCikne** (0 likes, 0 replies, id UgwTaV52oISYCsPHOAR4AaABAg): 😭😭
-- [2026-12-13 12:09] **@mrunalideshmukh1478** (0 likes, 0 replies, id UgyC6osjF0kaiIVQXG54AaABAg): 😭😭😭😭😭😭😭😭😓😭😓😓😓😓😓😓😓😓
-- [2026-12-13 11:25] **@Shakti-g7u** (0 likes, 0 replies, id UgwMikCYNgh3xYBxvH94AaABAg): Ha😢😢😢😢😢😢😢
-- [2026-12-12 21:45] **@JivikaChandrakar** (0 likes, 0 replies, id UgzAgYAfGTB0T35Ed394AaABAg): Ha
+- [2026-12-13 12:09] **@mrunalideshmukh1478** (0 likes, 1 replies, id UgyC6osjF0kaiIVQXG54AaABAg): 😭😭😭😭😭😭😭😭😓😭😓😓😓😓😓😓😓😓
+  - [2026-12-13 20:41] **CHANNEL**: 💔
+- [2026-12-13 11:25] **@Shakti-g7u** (0 likes, 1 replies, id UgwMikCYNgh3xYBxvH94AaABAg): Ha😢😢😢😢😢😢😢
+  - [2026-12-13 20:41] **CHANNEL**: Sach mein dil toot gaya 😢 Punch ki woh photo sabko yaad rahegi.
+- [2026-12-12 21:45] **@JivikaChandrakar** (0 likes, 1 replies, id UgzAgYAfGTB0T35Ed394AaABAg): Ha
+  - [2026-12-13 20:40] **CHANNEL**: Woh khilone wali photo bhoolna mushkil hai 💔
+
+### Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts (2026-12-12 14:00, https://youtu.be/8tCEubbzeuU)
+- [2026-12-13 20:43] **CHANNEL** (0 likes, 0 replies, id UgyfTSsWl7cedtloUtV4AaABAg): Pakka: Nikam ne 2015 mein khud maana ki biryani wali baat banaayi thi. Aapki raay: ye jhooth SAHI tha ya GALAT? 👇
+
+### Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts (2026-12-12 11:00, https://youtu.be/KYaAPc3pQ_M)
+- [2026-12-13 20:43] **CHANNEL** (0 likes, 0 replies, id UgxxHUC16iK4581tNGZ4AaABAg): Pakka: FDA ne licence suspend kiya, Torii kehta hai inspector ne 84% diya tha, HC sunwaai 14 Dec. Aapki raay: FDA SAHI ya ZYAADTI? 👇
 
 ### Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts (2026-12-11 12:30, https://youtu.be/DbGcn4YM10Y)
 - [2026-12-11 18:18] **@dl2520** (0 likes, 1 replies, id Ugw8CWUhK6WNcNGitFd4AaABAg): Hadsa
