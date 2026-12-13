@@ -101,3 +101,5 @@ New order from 10 Dec: (a) viral real/AI (no new data), (b) India #1 trend with 
 - Shorts do not feed long videos: Delimitation Short (1,639) has Related video = the long AND a pinned link, long still 6. GTA Short 12,970 -> long 26. Grow longs via search titles. Related video mismatches found 11 Dec: GTA 6 -> Pattinson, Khan Sir -> Vande Bharat, WhatsApp -> Delimitation.
 - Rules from 11 Dec (re-check 16 Dec): debate picks get an either/or title; pin only on debate Shorts (facts + same binary), none on utility;
   reply + heart every viewer comment within ~2 h. Success = 1+ viewer comment per 1,000 views. Plan doc: https://claude.ai/artifact/AvAf3KiCELuSTkzd1KuazU
+- 13 Dec: Punch monkey Short (9,543 views) got 5 comments, 3 of them answering the SPOKEN closing ask "photo aapne dekhi thi? Comment karo".
+  A spoken yes/no ask in the last line draws answers; pinned questions still 0. Keep a one-word spoken ask on every Short.
