@@ -1,0 +1,549 @@
+{
+ "total": 25.717,
+ "voice": "20261213-kohli-sachin/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Kohli aur Rohit, dono ke shatak, phir bhi India haar gaya? Kaise?",
+   "end": 3.598
+  },
+  {
+   "start": 3.992,
+   "text": "Kohli ne ek sau chhattees maare: India mein taintaalisvaan shatak, Sachin se ek aage.",
+   "end": 8.143
+  },
+  {
+   "start": 8.143,
+   "text": "Par sau shatak wala record abhi bhi Sachin ka: Kohli sattaasi par, terah door.",
+   "end": 11.793
+  },
+  {
+   "start": 12.316,
+   "text": "Rohit ne ek sau solah maare, unchaalis saal ki umar mein.",
+   "end": 15.173
+  },
+  {
+   "start": 15.564,
+   "text": "Phir aakhri aath wicket sirf chausath run mein gire.",
+   "end": 17.54
+  },
+  {
+   "start": 17.54,
+   "text": "Aur Mendis aur Rathnayake ke shatak se Sri Lanka ne aaraam se chase kar liya.",
+   "end": 21.335
+  },
+  {
+   "start": 21.689,
+   "text": "Haar ka zimmedaar kaun: batting ya bowling? Comment karo.",
+   "end": 24.717
+  }
+ ],
+ "words": [
+  {
+   "w": "Kohli",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "aur",
+   "start": 0.38,
+   "end": 0.52
+  },
+  {
+   "w": "Rohit,",
+   "start": 0.54,
+   "end": 0.84
+  },
+  {
+   "w": "dono",
+   "start": 0.86,
+   "end": 1.2
+  },
+  {
+   "w": "ke",
+   "start": 1.22,
+   "end": 1.28
+  },
+  {
+   "w": "shatak,",
+   "start": 1.3,
+   "end": 1.62
+  },
+  {
+   "w": "phir",
+   "start": 1.64,
+   "end": 2.06
+  },
+  {
+   "w": "bhi",
+   "start": 2.08,
+   "end": 2.2
+  },
+  {
+   "w": "India",
+   "start": 2.22,
+   "end": 2.34
+  },
+  {
+   "w": "haar",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "w": "gaya?",
+   "start": 2.5,
+   "end": 3.144
+  },
+  {
+   "w": "Kaise?",
+   "start": 3.164,
+   "end": 3.964
+  },
+  {
+   "w": "Kohli",
+   "start": 3.992,
+   "end": 4.26
+  },
+  {
+   "w": "ne",
+   "start": 4.28,
+   "end": 4.33
+  },
+  {
+   "w": "ek",
+   "start": 4.35,
+   "end": 4.4
+  },
+  {
+   "w": "sau",
+   "start": 4.42,
+   "end": 4.62
+  },
+  {
+   "w": "chhattees",
+   "start": 4.64,
+   "end": 5.02
+  },
+  {
+   "w": "maare:",
+   "start": 5.04,
+   "end": 5.475
+  },
+  {
+   "w": "India",
+   "start": 5.495,
+   "end": 5.94
+  },
+  {
+   "w": "mein",
+   "start": 5.96,
+   "end": 6.1
+  },
+  {
+   "w": "taintaalisvaan",
+   "start": 6.12,
+   "end": 6.64
+  },
+  {
+   "w": "shatak,",
+   "start": 6.66,
+   "end": 7.178
+  },
+  {
+   "w": "Sachin",
+   "start": 7.198,
+   "end": 7.6
+  },
+  {
+   "w": "se",
+   "start": 7.62,
+   "end": 7.8
+  },
+  {
+   "w": "ek",
+   "start": 7.82,
+   "end": 7.96
+  },
+  {
+   "w": "aage.",
+   "start": 7.98,
+   "end": 8.123
+  },
+  {
+   "w": "Par",
+   "start": 8.143,
+   "end": 8.286
+  },
+  {
+   "w": "sau",
+   "start": 8.306,
+   "end": 8.449
+  },
+  {
+   "w": "shatak",
+   "start": 8.469,
+   "end": 8.611
+  },
+  {
+   "w": "wala",
+   "start": 8.631,
+   "end": 9.186
+  },
+  {
+   "w": "record",
+   "start": 9.206,
+   "end": 9.76
+  },
+  {
+   "w": "abhi",
+   "start": 9.78,
+   "end": 9.96
+  },
+  {
+   "w": "bhi",
+   "start": 9.98,
+   "end": 10.04
+  },
+  {
+   "w": "Sachin",
+   "start": 10.06,
+   "end": 10.34
+  },
+  {
+   "w": "ka:",
+   "start": 10.36,
+   "end": 10.852
+  },
+  {
+   "w": "Kohli",
+   "start": 10.872,
+   "end": 11.1
+  },
+  {
+   "w": "sattaasi",
+   "start": 11.12,
+   "end": 11.56
+  },
+  {
+   "w": "par,",
+   "start": 11.58,
+   "end": 11.876
+  },
+  {
+   "w": "terah",
+   "start": 11.896,
+   "end": 12.12
+  },
+  {
+   "w": "door.",
+   "start": 12.14,
+   "end": 12.296
+  },
+  {
+   "w": "Rohit",
+   "start": 12.316,
+   "end": 12.472
+  },
+  {
+   "w": "ne",
+   "start": 12.492,
+   "end": 12.648
+  },
+  {
+   "w": "ek",
+   "start": 12.668,
+   "end": 12.824
+  },
+  {
+   "w": "sau",
+   "start": 12.844,
+   "end": 13.0
+  },
+  {
+   "w": "solah",
+   "start": 13.02,
+   "end": 13.72
+  },
+  {
+   "w": "maare,",
+   "start": 13.74,
+   "end": 14.04
+  },
+  {
+   "w": "unchaalis",
+   "start": 14.06,
+   "end": 14.52
+  },
+  {
+   "w": "saal",
+   "start": 14.54,
+   "end": 14.72
+  },
+  {
+   "w": "ki",
+   "start": 14.74,
+   "end": 14.84
+  },
+  {
+   "w": "umar",
+   "start": 14.86,
+   "end": 15.0
+  },
+  {
+   "w": "mein.",
+   "start": 15.02,
+   "end": 15.544
+  },
+  {
+   "w": "Phir",
+   "start": 15.564,
+   "end": 15.62
+  },
+  {
+   "w": "aakhri",
+   "start": 15.64,
+   "end": 15.98
+  },
+  {
+   "w": "aath",
+   "start": 16.0,
+   "end": 16.2
+  },
+  {
+   "w": "wicket",
+   "start": 16.22,
+   "end": 16.5
+  },
+  {
+   "w": "sirf",
+   "start": 16.52,
+   "end": 16.7
+  },
+  {
+   "w": "chausath",
+   "start": 16.72,
+   "end": 16.96
+  },
+  {
+   "w": "run",
+   "start": 16.98,
+   "end": 17.22
+  },
+  {
+   "w": "mein",
+   "start": 17.24,
+   "end": 17.4
+  },
+  {
+   "w": "gire.",
+   "start": 17.42,
+   "end": 17.52
+  },
+  {
+   "w": "Aur",
+   "start": 17.54,
+   "end": 18.06
+  },
+  {
+   "w": "Mendis",
+   "start": 18.08,
+   "end": 18.48
+  },
+  {
+   "w": "aur",
+   "start": 18.5,
+   "end": 18.58
+  },
+  {
+   "w": "Rathnayake",
+   "start": 18.6,
+   "end": 18.9
+  },
+  {
+   "w": "ke",
+   "start": 18.92,
+   "end": 19.08
+  },
+  {
+   "w": "shatak",
+   "start": 19.1,
+   "end": 19.26
+  },
+  {
+   "w": "se",
+   "start": 19.28,
+   "end": 19.44
+  },
+  {
+   "w": "Sri",
+   "start": 19.46,
+   "end": 19.62
+  },
+  {
+   "w": "Lanka",
+   "start": 19.64,
+   "end": 19.916
+  },
+  {
+   "w": "ne",
+   "start": 19.936,
+   "end": 20.213
+  },
+  {
+   "w": "aaraam",
+   "start": 20.233,
+   "end": 20.58
+  },
+  {
+   "w": "se",
+   "start": 20.6,
+   "end": 20.7
+  },
+  {
+   "w": "chase",
+   "start": 20.72,
+   "end": 20.92
+  },
+  {
+   "w": "kar",
+   "start": 20.94,
+   "end": 21.06
+  },
+  {
+   "w": "liya.",
+   "start": 21.08,
+   "end": 21.669
+  },
+  {
+   "w": "Haar",
+   "start": 21.689,
+   "end": 21.9
+  },
+  {
+   "w": "ka",
+   "start": 21.92,
+   "end": 22.04
+  },
+  {
+   "w": "zimmedaar",
+   "start": 22.06,
+   "end": 22.4
+  },
+  {
+   "w": "kaun:",
+   "start": 22.42,
+   "end": 22.865
+  },
+  {
+   "w": "batting",
+   "start": 22.885,
+   "end": 23.28
+  },
+  {
+   "w": "ya",
+   "start": 23.3,
+   "end": 23.4
+  },
+  {
+   "w": "bowling?",
+   "start": 23.42,
+   "end": 23.92
+  },
+  {
+   "w": "Comment",
+   "start": 23.94,
+   "end": 24.3
+  },
+  {
+   "w": "karo.",
+   "start": 24.32,
+   "end": 24.717
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "kohli": 3.992,
+  "sachin": 8.143,
+  "rohit": 12.316,
+  "collapse": 15.564,
+  "srilanka": 17.54,
+  "cta": 21.689
+ },
+ "numbers": [],
+ "heard": [
+  "खोली",
+  "और",
+  "रोहित",
+  "दोनों",
+  "के",
+  "शतक",
+  "फिर",
+  "भी",
+  "आद्धिया",
+  "रागया?",
+  "कैसे?",
+  "खोली",
+  "ने",
+  "एकसो",
+  "चत्तेस",
+  "मारे",
+  "इंटिया",
+  "में",
+  "तैतालेस्वा",
+  "शतक",
+  "सच्छन",
+  "से",
+  "एक",
+  "अग़ा",
+  "वर",
+  "साव्शत्खवालरेकोरद",
+  "अभी",
+  "भी",
+  "सच्चिन",
+  "का",
+  "कोली",
+  "सताष्ट्चिः",
+  "पर",
+  "तेरा",
+  "दूर,",
+  "पूली",
+  "सोला",
+  "मारे",
+  "उंचाले",
+  "साल",
+  "की",
+  "उमर",
+  "में,",
+  "तिर",
+  "आख्री",
+  "आर्ट",
+  "विकेट",
+  "सरफ",
+  "चाँसाट्रन",
+  "में",
+  "गरे",
+  "और",
+  "मेंडिस",
+  "और",
+  "रत्नाय",
+  "के",
+  "के",
+  "शतक",
+  "से",
+  "शिलंकाने",
+  "आराम",
+  "से",
+  "चेस",
+  "कर",
+  "लिया",
+  "हार",
+  "का",
+  "जिम्यदार",
+  "कोन,",
+  "बैटिंग",
+  "या",
+  "बालिंग",
+  "कोमिद",
+  "करो."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified/inaccurate statistics presented as factual: Virat Kohli does not have 87 international centuries, Rohit Sharma is not 39, and the described match events appear fictionalized or factually incorrect without a cited source."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "'taintaalisvaan shatak' sounds overly formal; young Delhi speakers typically say '43rd shatak'",
+    "'sattaasi' and 'chausath' sound formal/unnatural in youth conversational Hinglish; '87' and '64' are preferred"
+   ],
+   "one_line_verdict": "Needs major factual correction regarding player statistics and natural English numbering for conversational Delhi Hinglish."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Kohli ne ek sau chhattees maare: India mein taintaalisvaan shatak, Sachin se ek aage (unverified statistical claim)",
+    "Sachin sau shatak wala record abhi bhi Sachin ka: Kohli sattaasi par, terah door (unverified/confusing claim)",
+    "Rohit ne ek sau solah maare, unchaalis saal ki umar mein (unlikely age and unverified claim)",
+    "aakhri aath wicket sirf chausath run mein gire (statistical claim without source)",
+    "Mendis aur Rathnayake ke shatak se Sri Lanka ne aaraam se chase kar liya (statistical claim without source)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "taintaalisvaan",
+    "sattaasi",
+    "terah door",
+    "unchaalis",
+    "aakhri aath wicket sirf chausath run mein gire (awkward phrasing)",
+    "CTA (unexplained acronym)"
+   ],
+   "one_line_verdict": "The script is riddled with unverifiable stats and several awkward Hinglish expressions, and it lacks a clear hook."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
