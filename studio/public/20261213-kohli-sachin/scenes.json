@@ -16,37 +16,10 @@
    "at": "kohli",
    "big": "KOHLI 136 (96)",
    "color": "gold",
-   "tag": "GHAR MEIN 43VA SHATAK · SACHIN 42",
+   "tag": "INDIA MEIN 43VA INTL SHATAK · SACHIN 42",
    "img": "20261213-kohli-sachin/real/news-0.jpg",
    "credit": "PHOTO: CRICTRACKER",
    "fit": "blur"
-  },
-  {
-   "at": "rohit",
-   "big": "ROHIT 116 (108)",
-   "color": "gold",
-   "tag": "39 SAAL KI UMAR MEIN ODI SHATAK",
-   "img": "20261213-kohli-sachin/real/wk-2.jpg",
-   "credit": "PHOTO: WIKIMEDIA COMMONS",
-   "fit": "blur"
-  },
-  {
-   "at": "collapse",
-   "big": "276/2 SE 340 ALL OUT",
-   "color": "red",
-   "tag": "AAKHRI 8 WICKET, SIRF 64 RUN",
-   "img": "20261213-kohli-sachin/real/news-3.jpg",
-   "credit": "PHOTO: NATION PRESS",
-   "fit": "blur"
-  },
-  {
-   "at": "srilanka",
-   "big": "MENDIS 123 · RATHNAYAKE 119",
-   "color": "red",
-   "tag": "SRI LANKA 6 WICKET SE JEETA · 47 BALL BAAKI",
-   "img": "20261213-kohli-sachin/real/wk-3.jpg",
-   "credit": "PHOTO: WIKIMEDIA COMMONS (VIZAG STADIUM)",
-   "fit": "cover"
   },
   {
    "at": "sachin",
@@ -55,6 +28,33 @@
    "tag": "INTERNATIONAL SHATAK · ABHI 13 DOOR",
    "img": "20261213-kohli-sachin/real/wk-0.jpg",
    "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "rohit",
+   "big": "ROHIT 116 (108)",
+   "color": "gold",
+   "tag": "39 SAAL KI UMAR MEIN ODI SHATAK",
+   "img": "20261213-kohli-sachin/real/news-3.jpg",
+   "credit": "PHOTO: NATION PRESS",
+   "fit": "blur"
+  },
+  {
+   "at": "collapse",
+   "big": "276/2 SE 340 ALL OUT",
+   "color": "red",
+   "tag": "AAKHRI 8 WICKET, SIRF 64 RUN",
+   "img": "20261213-kohli-sachin/real/news-4.jpg",
+   "credit": "PHOTO: AP7AM",
+   "fit": "blur"
+  },
+  {
+   "at": "srilanka",
+   "big": "MENDIS 123 · RATHNAYAKE 119",
+   "color": "red",
+   "tag": "SRI LANKA 6 WICKET SE JEETA · 47 BALL BAAKI",
+   "img": "20261213-kohli-sachin/real/news-6.jpg",
+   "credit": "PHOTO: CREX",
    "fit": "blur"
   },
   {
