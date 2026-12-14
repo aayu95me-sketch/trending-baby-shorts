@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 14 Dec 2026 01:35 IST from the YouTube Analytics API (2026-11-10 to 2026-12-13). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 14 Dec 2026 09:05 IST from the YouTube Analytics API (2026-11-10 to 2026-12-14). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -58,9 +58,9 @@ Updated 14 Dec 2026 01:35 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Bitcoin crash AI ne tod diya | 18 | 79% | 23.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, YT_CHANNEL 1 |
 | Vrinda Dinesh 5 sixes kaun hai | 1750 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 446, YT_OTHER_PAGE 6 |
 | Rs 1000 ki gaddi Rs 1500 note shortage | 1012 | 51% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 37, YT_CHANNEL 2 |
-| WhatsApp SIM rule 1 Jan band | 1100 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1067, YT_SEARCH 20, EXT_URL 8 |
-| Harmanpreet Test 100 teeno format | 407 | 67% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 398, YT_SEARCH 5, SUBSCRIBER 3 |
-| Khan Sir accident hadsa ya saazish | 1644 | 77% | 23.0 | 1 | 0 | 38 | 3 | SHORTS 1525, YT_SEARCH 111, SUBSCRIBER 3 |
+| WhatsApp SIM rule 1 Jan band | 1098 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1067, YT_SEARCH 20, EXT_URL 8 |
+| Harmanpreet Test 100 teeno format | 407 | 67% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 393, YT_SEARCH 5, SUBSCRIBER 3 |
+| Khan Sir accident hadsa ya saazish | 1644 | 77% | 23.0 | 1 | 0 | 38 | 3 | SHORTS 1516, YT_SEARCH 111, SUBSCRIBER 3 |
 | Gauri Khan Torii FDA sahi ya zyaadti | 1264 | 65% | 18.0 | 0 | 0 | 11 | 0 | SHORTS 1239, YT_SEARCH 19, YT_OTHER_PAGE 5 |
 | Kasab biryani sach ya jhooth | 1 | 22% | 6.0 | 0 | 0 | 0 | 0 | YT_CHANNEL 1 |
 | Punch monkey maut kaise hui | 1 | 87% | 22.0 | 0 | 0 | 0 | 0 | YT_CHANNEL 1 |
