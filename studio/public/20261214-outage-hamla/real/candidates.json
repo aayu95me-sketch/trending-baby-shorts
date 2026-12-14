@@ -1,0 +1,42 @@
+{
+ "news-0.jpg": {
+  "page": "https://www.ibtimes.co.in/microsoft-outage-hits-indigo-passengers-stranded-mumbai-delhi-pune-bengaluru-airports-flights-909142",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://data1.ibtimes.co.in/en/full/842872/microsoft-outage-hits-indigo-passengers-stranded-mumbai-delhi-pune-bengaluru-airports-flights.jpg"
+ },
+ "news-1.jpg": {
+  "page": "https://www.ibtimes.co.in/microsoft-outage-hits-indigo-passengers-stranded-mumbai-delhi-pune-bengaluru-airports-flights-909142",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://data1.ibtimes.co.in/en/full/842872/microsoft-outage-hits-indigo-passengers-stranded-mumbai-delhi-pune-bengaluru-airports-flights.jpg?w=800&h=420"
+ },
+ "news-2.jpg": {
+  "page": "https://www.newsband.in/article_detail/microsoft-azure-outage-disrupts-indigo-operations-287-flights-cancelled",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://www.newsband.in/uploads/blog_main_img/93cde9546f52f1e7d46ce348f0d18c05.jpg"
+ },
+ "news-3.jpg": {
+  "page": "https://www.thenationalnews.com/future/technology/2026/12/14/meta-platforms-whatsapp-and-instagram-hit-by-service-disruption/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://www.thenationalnews.com/resizer/v2/RGY2HSWUFI6ZTITLLRGR24F7NU.jpg?auth=81ca3d862e76dd87e01f49407ebc3b14b3c34689fee12373e811f1a0d40ef0f2&smart=true&width=1200&height=630"
+ },
+ "news-4.jpg": {
+  "page": "https://thetechportal.com/2026/12/14/meta-technical-issue-whatsapp-instagram-facebook-outage/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thetechportal.com/wp-content/uploads/2023/03/meta-hq-signboard-featured-e1678256657850.png"
+ },
+ "news-5.jpg": {
+  "page": "https://insighttechtalk.com/tech-news/azure-outage-december-2026/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://insighttechtalk.com/wp-content/uploads/2026/12/azure-outage-server-blades-data-center.jpg"
+ },
+ "wk-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/IndiGo",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg/1280px-IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "wk-1.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_International_Airport",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Chhatrapati_Shivaji_International_Airport_3.jpg/1280px-Chhatrapati_Shivaji_International_Airport_3.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ }
+}
