@@ -1,10 +1,10 @@
 # Doubt Clear: Studio numbers
 
-Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026-12-12). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 14 Dec 2026 10:11 IST from the YouTube Analytics API (2026-11-10 to 2026-12-14). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
-| Delhi AQI 1700 ya 500? Sach kya hai | 1332 | 50% | 14.0 | 1 | 0 | 9 | 1 | SHORTS 1185, YT_SEARCH 123, YT_CHANNEL 16 |
+| Delhi AQI 1700 ya 500? Sach kya hai | 1333 | 50% | 14.0 | 1 | 0 | 9 | 1 | SHORTS 1185, YT_SEARCH 124, YT_CHANNEL 16 |
 | Ramayana ne 5 din mein kitna kamaya? | 1554 | 80% | 22.0 | 0 | 0 | 53 | 1 | SHORTS 1469, YT_SEARCH 73, YT_CHANNEL 10 |
 | Nvidia CEO aur jasoos? Alice Huang kaun hai | 715 | 55% | 16.0 | 0 | 0 | 8 | 0 | SHORTS 688, YT_SEARCH 12, YT_CHANNEL 6 |
 | Galaxy S27 launch ho gaya? Price ka sach | 22 | 62% | 18.0 | 0 | 0 | 0 | 0 | YT_SEARCH 19, SUBSCRIBER 1, YT_CHANNEL 1 |
@@ -31,10 +31,10 @@ Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1205 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 54, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12548 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10823, SHORTS 1650, YT_CHANNEL 33 |
+| Mexico pterodactyl real or AI | 12576 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10850, SHORTS 1651, YT_CHANNEL 33 |
 | Dhoni retires CSK mentor | 115 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 3 |
-| Vande Bharat 36000 fine | 1254 | 64% | 21.0 | 0 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 81, YT_CHANNEL 6 |
-| GTA 6 India price | 12947 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10109, SHORTS 2770, YT_CHANNEL 32 |
+| Vande Bharat 36000 fine | 1256 | 64% | 21.0 | 1 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 82, YT_CHANNEL 6 |
+| GTA 6 India price | 12988 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10146, SHORTS 2773, YT_CHANNEL 32 |
 | Phone loans warning | 189 | 46% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 38, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
@@ -44,7 +44,7 @@ Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 | India A vs Pakistan A Tilak 100 | 1262 | 58% | 24.0 | 2 | 0 | 39 | 0 | SHORTS 1228, YT_SEARCH 29, YT_CHANNEL 3 |
 | Gratuity 1 saal ya 5 saal | 203 | 53% | 19.0 | 0 | 0 | 3 | 0 | SHORTS 142, YT_SEARCH 61, NO_LINK_OTHER 0 |
 | Bisleri unsafe | 255 | 41% | 15.0 | 0 | 0 | 3 | 0 | SHORTS 215, YT_SEARCH 37, YT_CHANNEL 3 |
-| WTC final India | 598 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 565, YT_SEARCH 33, NO_LINK_OTHER 0 |
+| WTC final India | 599 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 565, YT_SEARCH 34, NO_LINK_OTHER 0 |
 | Sooryavanshi 204 | 1639 | 72% | 32.0 | 2 | 0 | 34 | 1 | SHORTS 1370, YT_SEARCH 256, YT_CHANNEL 6 |
 | Hycross facelift price | 146 | 76% | 31.0 | 0 | 0 | 1 | 0 | SHORTS 103, YT_SEARCH 40, YT_OTHER_PAGE 2 |
 | vivo X500 price | 33 | 64% | 27.0 | 0 | 2 | 0 | 0 | SHORTS 25, YT_SEARCH 7, EXT_URL 1 |
@@ -61,7 +61,7 @@ Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 
 | Video | 0% | 10% | 20% | 30% | 40% | 50% | 60% | 70% | 80% | 90% | 100% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Delhi AQI 1700 ya 500? Sach kya hai | 103 | 102 | 80 | 62 | 55 | 47 | 43 | 36 | 31 | 10 | 5 |
+| Delhi AQI 1700 ya 500? Sach kya hai | 103 | 102 | 80 | 62 | 55 | 47 | 43 | 36 | 30 | 10 | 5 |
 | Ramayana ne 5 din mein kitna kamaya? | 118 | 111 | 101 | 93 | 88 | 84 | 82 | 80 | 70 | 34 | 20 |
 | Nvidia CEO aur jasoos? Alice Huang kaun hai | 108 | 105 | 89 | 65 | 55 | 48 | 43 | 39 | 37 | 17 | 8 |
 | Galaxy S27 launch ho gaya? Price ka sach | 120 | 100 | 90 | 80 | 70 | 60 | 40 | 40 | 40 | 30 | 30 |
