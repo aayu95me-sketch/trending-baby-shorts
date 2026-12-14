@@ -1,0 +1,40 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "IndiGo flight cancellations count ('do sau tees se zyada') is stated without source attribution (e.g., 'reports ke mutabik')."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "'sanyog' sounds overly formal and bookish for a young Delhi speaker; 'coincidence' would be more natural."
+   ],
+   "one_line_verdict": "Crisp and engaging debunking script, but needs a source attribution for the flight count and 'sanyog' replaced with 'coincidence'."
+  },
+  "groq": {
+   "number_mismatches": [
+    "Line 1: shown 'Ek' but spoken does not mention the number."
+   ],
+   "compliance_flags": [
+    "Claim that Microsoft Azure went down and Microsoft said it was not a cyber attack but a server fault, without source.",
+    "Claim that Meta said it was an internal technical issue, without source.",
+    "Claim that IndiGo cancelled over 200 flights, without source."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Use of '@' separator is confusing; not typical Hinglish script.",
+    "Phrase 'Microsoft Azure gira' mixes English product name with Hindi verb, sounds forced.",
+    "Term 'metasays' is unnatural.",
+    "Label 'cta' in Hindi context is jargony."
+   ],
+   "one_line_verdict": "The script has a number mismatch in the hook line and several unverified factual claims, plus a few awkward Hinglish phrases."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
