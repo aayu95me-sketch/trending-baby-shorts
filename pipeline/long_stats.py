@@ -41,6 +41,12 @@ ch = q("2026-11-09", metrics="views,estimatedMinutesWatched,subscribersGained,su
 out += ["## Channel since 9 Nov", "", f"views, minutes watched, subs gained, subs lost: {ch}", ""]
 ct = q("2026-11-09", dimensions="creatorContentType", metrics="views,estimatedMinutesWatched,averageViewDuration")
 out += [f"by content type (type, views, minutes, avg s): {ct}", ""]
+Y365 = (date.today() - timedelta(days=365)).isoformat()
+ct365 = q(Y365, dimensions="creatorContentType", metrics="views,estimatedMinutesWatched")
+out += [f"last 365 days by content type (YPP counts only public long-form hours): {ct365}", ""]
+top = q("2026-11-09", dimensions="video", filters="creatorContentType==VIDEO_ON_DEMAND",
+        metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage", sort="-views", maxResults=25)
+out += [f"all long-form (VIDEO_ON_DEMAND) videos (id, views, minutes, avg s, avg %): {top}", ""]
 
 for v in csv.DictReader((A / "long_videos.csv").open(encoding="utf-8")):
     vid, start = v["id"], v["posted_ist"][:10]
