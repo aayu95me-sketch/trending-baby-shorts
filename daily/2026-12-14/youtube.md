@@ -2,7 +2,7 @@
 Rule: max 3 a day, 3 h apart. 2 picks (evidence in picks.md).
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; news images credited).
 
-## 1. Sai Sudharsan 231 vs Sooryavanshi 42-ball 100, 15 Dec 09:30 IST (lane c, debate)
+## 1. Sai Sudharsan 231 vs Sooryavanshi 42-ball 100, 15 Dec 09:30 IST (lane c, debate), 27.7 s, council passed
 File: 20261214-sai-sooryavanshi
 Title: 840 run, sirf 4 run se faisla! Sai ya Sooryavanshi, asli hero kaun? 🏏 #shorts
 Description:
@@ -16,7 +16,7 @@ Tags: vaibhav sooryavanshi, sooryavanshi century, sai sudharsan, sai sudharsan 2
 Pinned comment: Pakka: Sai Sudharsan 231 vs Sooryavanshi 102 (42 ball), 840 run aur Tamil Nadu sirf 4 run se jeeta. Aapki raay: asli hero SAI ya VAIBHAV? 👇
 Related video: IPL 2027 auction hisaab long (yqnF54Wb26c) (feeder for the long).
 
-## 2. Outage: hacker ka hamla ya sanyog?, 15 Dec 12:30 IST (lane b, debate)
+## 2. Outage: hacker ka hamla ya sanyog?, 15 Dec 12:30 IST (lane b, debate), 29.6 s, council passed
 File: 20261214-outage-hamla
 Title: Ek hi din WhatsApp-Insta down aur IndiGo flights cancel: hacker ka hamla? 😳 #shorts
 Description:
