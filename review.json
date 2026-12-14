@@ -1,0 +1,29 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [
+    "Line 1: shown number 'Ek' not reflected in spoken text."
+   ],
+   "compliance_flags": [
+    "Unverified statistical claim: Sai Sudharsan scored 267 runs.",
+    "Unverified statistical claim: Vaibhav Sooryavanshi hit a century in 22 balls.",
+    "Unverified statistical claim: Piyush Singh remained not out on 123 runs."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "use of 'hook' as noun may sound odd",
+    "use of abbreviation 'cta' is unclear",
+    "phrase 'pandrah saal ke captain' sounds unnatural",
+    "mix of English 'not out' within Hindi sentence may feel forced"
+   ],
+   "one_line_verdict": "Script has a number mismatch, contains unverified sports stats, lacks hook options, and includes several Hinglish phrasing that sounds unnatural."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

@@ -1,0 +1,559 @@
+{
+ "total": 27.919,
+ "voice": "20261214-sai-sooryavanshi/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Ek match mein aath sau chaalis run kaise? Aur faisla sirf chaar run se!",
+   "end": 4.333
+  },
+  {
+   "start": 4.727,
+   "text": "Sai Sudharsan ne do sau iktees thoke, Tamil Nadu chaar sau baais tak pahuncha.",
+   "end": 8.917
+  },
+  {
+   "start": 9.246,
+   "text": "Jagadeesan ne bhi shatak maara, ek sau chaudah.",
+   "end": 11.62
+  },
+  {
+   "start": 11.922,
+   "text": "Phir pandrah saal ke captain Vaibhav Sooryavanshi ne sirf bayaalis ball mein shatak thok diya.",
+   "end": 16.12
+  },
+  {
+   "start": 16.12,
+   "text": "Piyush Singh ek sau teis not out rahe, Bihar chaar sau atharah tak aa gaya.",
+   "end": 20.384
+  },
+  {
+   "start": 20.684,
+   "text": "Par chaar run kam pad gaye, aur Tamil Nadu jeet gaya.",
+   "end": 23.409
+  },
+  {
+   "start": 23.785,
+   "text": "Asli hero kaun: Sai ya Vaibhav? Comment karo.",
+   "end": 26.919
+  }
+ ],
+ "words": [
+  {
+   "w": "Ek",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "match",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "w": "mein",
+   "start": 0.5,
+   "end": 0.75
+  },
+  {
+   "w": "aath",
+   "start": 0.77,
+   "end": 1.02
+  },
+  {
+   "w": "sau",
+   "start": 1.04,
+   "end": 1.29
+  },
+  {
+   "w": "chaalis",
+   "start": 1.31,
+   "end": 1.56
+  },
+  {
+   "w": "run",
+   "start": 1.58,
+   "end": 1.86
+  },
+  {
+   "w": "kaise?",
+   "start": 1.88,
+   "end": 2.68
+  },
+  {
+   "w": "Aur",
+   "start": 2.702,
+   "end": 2.84
+  },
+  {
+   "w": "faisla",
+   "start": 2.86,
+   "end": 3.32
+  },
+  {
+   "w": "sirf",
+   "start": 3.34,
+   "end": 3.52
+  },
+  {
+   "w": "chaar",
+   "start": 3.54,
+   "end": 3.9
+  },
+  {
+   "w": "run",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "w": "se!",
+   "start": 4.1,
+   "end": 4.707
+  },
+  {
+   "w": "Sai",
+   "start": 4.727,
+   "end": 4.96
+  },
+  {
+   "w": "Sudharsan",
+   "start": 4.98,
+   "end": 5.44
+  },
+  {
+   "w": "ne",
+   "start": 5.46,
+   "end": 5.6
+  },
+  {
+   "w": "do",
+   "start": 5.62,
+   "end": 5.76
+  },
+  {
+   "w": "sau",
+   "start": 5.78,
+   "end": 5.92
+  },
+  {
+   "w": "iktees",
+   "start": 5.94,
+   "end": 6.08
+  },
+  {
+   "w": "thoke,",
+   "start": 6.1,
+   "end": 6.9
+  },
+  {
+   "w": "Tamil",
+   "start": 6.98,
+   "end": 7.34
+  },
+  {
+   "w": "Nadu",
+   "start": 7.36,
+   "end": 7.58
+  },
+  {
+   "w": "chaar",
+   "start": 7.6,
+   "end": 7.82
+  },
+  {
+   "w": "sau",
+   "start": 7.84,
+   "end": 8.06
+  },
+  {
+   "w": "baais",
+   "start": 8.08,
+   "end": 8.3
+  },
+  {
+   "w": "tak",
+   "start": 8.32,
+   "end": 8.56
+  },
+  {
+   "w": "pahuncha.",
+   "start": 8.58,
+   "end": 9.226
+  },
+  {
+   "w": "Jagadeesan",
+   "start": 9.246,
+   "end": 9.72
+  },
+  {
+   "w": "ne",
+   "start": 9.74,
+   "end": 9.82
+  },
+  {
+   "w": "bhi",
+   "start": 9.84,
+   "end": 9.92
+  },
+  {
+   "w": "shatak",
+   "start": 9.94,
+   "end": 10.2
+  },
+  {
+   "w": "maara,",
+   "start": 10.22,
+   "end": 10.78
+  },
+  {
+   "w": "ek",
+   "start": 10.8,
+   "end": 11.02
+  },
+  {
+   "w": "sau",
+   "start": 11.04,
+   "end": 11.16
+  },
+  {
+   "w": "chaudah.",
+   "start": 11.18,
+   "end": 11.902
+  },
+  {
+   "w": "Phir",
+   "start": 11.922,
+   "end": 12.228
+  },
+  {
+   "w": "pandrah",
+   "start": 12.248,
+   "end": 12.5
+  },
+  {
+   "w": "saal",
+   "start": 12.52,
+   "end": 12.74
+  },
+  {
+   "w": "ke",
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "w": "captain",
+   "start": 12.9,
+   "end": 13.24
+  },
+  {
+   "w": "Vaibhav",
+   "start": 13.26,
+   "end": 13.7
+  },
+  {
+   "w": "Sooryavanshi",
+   "start": 13.72,
+   "end": 14.08
+  },
+  {
+   "w": "ne",
+   "start": 14.1,
+   "end": 14.22
+  },
+  {
+   "w": "sirf",
+   "start": 14.24,
+   "end": 14.6
+  },
+  {
+   "w": "bayaalis",
+   "start": 14.62,
+   "end": 15.12
+  },
+  {
+   "w": "ball",
+   "start": 15.14,
+   "end": 15.36
+  },
+  {
+   "w": "mein",
+   "start": 15.38,
+   "end": 15.53
+  },
+  {
+   "w": "shatak",
+   "start": 15.55,
+   "end": 15.7
+  },
+  {
+   "w": "thok",
+   "start": 15.72,
+   "end": 15.8
+  },
+  {
+   "w": "diya.",
+   "start": 15.82,
+   "end": 16.1
+  },
+  {
+   "w": "Piyush",
+   "start": 16.12,
+   "end": 16.4
+  },
+  {
+   "w": "Singh",
+   "start": 16.42,
+   "end": 16.7
+  },
+  {
+   "w": "ek",
+   "start": 16.72,
+   "end": 17.0
+  },
+  {
+   "w": "sau",
+   "start": 17.02,
+   "end": 17.29
+  },
+  {
+   "w": "teis",
+   "start": 17.31,
+   "end": 17.58
+  },
+  {
+   "w": "not",
+   "start": 17.6,
+   "end": 17.75
+  },
+  {
+   "w": "out",
+   "start": 17.77,
+   "end": 17.92
+  },
+  {
+   "w": "rahe,",
+   "start": 17.94,
+   "end": 18.267
+  },
+  {
+   "w": "Bihar",
+   "start": 18.287,
+   "end": 18.94
+  },
+  {
+   "w": "chaar",
+   "start": 18.96,
+   "end": 19.18
+  },
+  {
+   "w": "sau",
+   "start": 19.2,
+   "end": 19.42
+  },
+  {
+   "w": "atharah",
+   "start": 19.44,
+   "end": 19.86
+  },
+  {
+   "w": "tak",
+   "start": 19.88,
+   "end": 20.08
+  },
+  {
+   "w": "aa",
+   "start": 20.1,
+   "end": 20.2
+  },
+  {
+   "w": "gaya.",
+   "start": 20.22,
+   "end": 20.664
+  },
+  {
+   "w": "Par",
+   "start": 20.684,
+   "end": 20.982
+  },
+  {
+   "w": "chaar",
+   "start": 21.002,
+   "end": 21.28
+  },
+  {
+   "w": "run",
+   "start": 21.3,
+   "end": 21.44
+  },
+  {
+   "w": "kam",
+   "start": 21.46,
+   "end": 21.68
+  },
+  {
+   "w": "pad",
+   "start": 21.7,
+   "end": 21.84
+  },
+  {
+   "w": "gaye,",
+   "start": 21.86,
+   "end": 22.0
+  },
+  {
+   "w": "aur",
+   "start": 22.02,
+   "end": 22.38
+  },
+  {
+   "w": "Tamil",
+   "start": 22.4,
+   "end": 22.72
+  },
+  {
+   "w": "Nadu",
+   "start": 22.74,
+   "end": 22.98
+  },
+  {
+   "w": "jeet",
+   "start": 23.0,
+   "end": 23.2
+  },
+  {
+   "w": "gaya.",
+   "start": 23.22,
+   "end": 23.765
+  },
+  {
+   "w": "Asli",
+   "start": 23.785,
+   "end": 24.08
+  },
+  {
+   "w": "hero",
+   "start": 24.1,
+   "end": 24.28
+  },
+  {
+   "w": "kaun:",
+   "start": 24.3,
+   "end": 24.775
+  },
+  {
+   "w": "Sai",
+   "start": 24.795,
+   "end": 25.328
+  },
+  {
+   "w": "ya",
+   "start": 25.348,
+   "end": 25.48
+  },
+  {
+   "w": "Vaibhav?",
+   "start": 25.5,
+   "end": 26.238
+  },
+  {
+   "w": "Comment",
+   "start": 26.258,
+   "end": 26.52
+  },
+  {
+   "w": "karo.",
+   "start": 26.54,
+   "end": 26.919
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "sai": 4.727,
+  "jaga": 9.246,
+  "vaibhav": 11.922,
+  "piyush": 16.12,
+  "result": 20.684,
+  "cta": 23.785
+ },
+ "numbers": [],
+ "heard": [
+  "इक",
+  "मैच",
+  "में",
+  "840",
+  "रन",
+  "कैसे?",
+  "और",
+  "फैसला",
+  "सिझ",
+  "चार",
+  "रन",
+  "से?",
+  "साई",
+  "सुदर्शन",
+  "ने",
+  "231",
+  "तोके",
+  "तमिल",
+  "नादू",
+  "चार",
+  "सुदर्शन",
+  "ने",
+  "तक",
+  "पोचा",
+  "जग्दीशन",
+  "ने",
+  "भी",
+  "शाथक",
+  "मारा",
+  "एक",
+  "सो",
+  "चोदा",
+  "फिर",
+  "पन्द्रा",
+  "साल",
+  "के",
+  "कप्तान",
+  "वैबाउ",
+  "सो",
+  "रिवन्षी",
+  "ने",
+  "सिर्फ",
+  "भयाल",
+  "स्बवल",
+  "मेश",
+  "लग",
+  "थब",
+  "थब",
+  "दीा",
+  "प्योट्सिंच",
+  "एकसु",
+  "थैज्टेइः",
+  "नाधाओट",
+  "रहे",
+  "भीबहार",
+  "चारसो",
+  "अट्भाध्ड़ा",
+  "तख",
+  "आख",
+  "आगएं",
+  "पर",
+  "चार",
+  "रन",
+  "कम",
+  "पडगाएं",
+  "और",
+  "तमेल",
+  "नादू",
+  "जीद",
+  "गया",
+  "आसली",
+  "हीरो",
+  "कोन,",
+  "साई",
+  "या",
+  "वेब",
+  "होग,",
+  "कमेंट",
+  "करो"
+ ]
+}
