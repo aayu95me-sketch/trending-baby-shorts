@@ -1,0 +1,7 @@
+# Claude round 0, WhatsApp-Insta down + IndiGo flights cancel: hacker ka hamla ya sanyog? (written before any reply)
+Scores: script 8, voice 7.5, visuals 8, whole reel 7.5.
+Why it can win: "whatsapp down" 50K+ is the day's biggest MH row (breakdown "is meta down", "whatsapp not working today"), plus "microsoft outage" 20K+ (breakdown "indigo flight status", "mumbai airport"). Lane (b) India #1 trend + scare doubt: Khan Sir "hadsa ya saazish?" 1,659 / 7 comments; Delimitation 1,639. Built as a debate, unlike the Outlook "sirf aapka down?" utility Short (220). Frame 1 = IndiGo ticket-counter crowd + "HACKER KA HAMLA?".
+Facts (14 Dec 2026, after your training): Microsoft spokesperson to Reuters "not a cyberattack"; Azure status = Host Agent failure, ~17:20 UTC 13 Dec to ~04:30 UTC 14 Dec. IndiGo reservation/check-in hit; FlightAware (Reuters/Hindustan Times) 230-268 cancelled, ~870 delayed; Delhi ~90, Mumbai 53 (IBTimes). Meta's Andy Stone: "technical issue in an internal system", not a cyberattack; Downdetector peak ~10:30 IST. No link between the two reported. Voice uses the floor "230 se zyada" because sources differ (231/250+/268/287).
+Length 32.6 s, ~85 words: longer than our 25-29 s finals.
+Concerns: (1) length; is a line cuttable (airports line?); (2) "sanyog ya kuch aur?" invites conspiracy talk, but the reel itself states both firms' denial; (3) tech lane is usually avoided, the hook is India travel + scare, not tech.
+Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.

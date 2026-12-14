@@ -1,0 +1,7 @@
+# Claude round 0, Sai Sudharsan 231 vs Sooryavanshi 42-ball 100, TN beat Bihar by 4 (written before any reply)
+Scores: script 8, voice 7.5, visuals 7.5, whole reel 7.5.
+Why it can win: three 14 Dec MH CSV rows are this match (piyush singh 5K+, sai sudharsan 2K+ with breakdown "bihar vs tamil nadu", "vijay hazare trophy 2026", narayan jagadeesan 1K+). Lane (c) Indian player feat + result shock: Sooryavanshi 204 1,639; Vrinda 1,750; Tilak "phir bhi haar" 1,262; Kohli-Rohit "phir bhi haar" 2,087 with 5 comments. Frame 1 = Sooryavanshi in Bihar kit, bat raised + "840 RUN, 4 RUN SE FAISLA!". Either/or end "Sai ya Vaibhav?".
+Facts (BCCI scorecard, Nation Press/IANS, AIR News, 14 Dec 2026, after your training, so "unverified" flags only mean you can't see sources.txt): TN 422/6 (Sai Sudharsan 231 off 153, 26x4 9x6, captain, PoM; Jagadeesan 114). Bihar 418/8 (Sooryavanshi 102 off 42, 13x6, captain at 15 = youngest List A captain, breaking Lomror 2018; Piyush Singh 123* off 92). TN won by 4; Varun Chakaravarthy 3/62. 840 runs total. Rajkot.
+Length 25.9 s, ~75 words.
+Concerns: (1) risk = domestic match (Punjab 326 domestic record flopped at 81), mitigated by two star names; (2) TN photo (yellow kit) may not be Sai himself, so its big text is the team score, not a name; (3) Sooryavanshi photo is India U19 kit, tag says the Bihar feat; (4) no photo of Piyush Singh, Bihar team shot used.
+Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.
