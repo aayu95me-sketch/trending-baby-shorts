@@ -1,0 +1,40 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Pre-release commercial deals (665 crore deals, 250 cr India, 175 cr overseas, 150 cr Netflix, 400 cr budget) are trade rumors/speculative figures stated as confirmed facts without attribution like 'reports ke mutabik'."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Clear and punchy box-office breakdown, but pre-release trade estimates must be attributed to reports rather than stated as confirmed facts."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Line 1: claim of \"chhe sau painsath crore\" deals presented without source",
+    "Line 2: claim of \"do sau pachaas crore\" India distribution without source",
+    "Line 2: claim of \"ek sau pachattar\" overseas without source",
+    "Line 3: claim of \"ek sau pachaas crore\" Netflix deal without source",
+    "Line 4: claim of \"chaar sau crore\" production cost without source",
+    "Line 5: claim that film must earn \"paanch sau crore se zyada\" net to break‑even without source",
+    "Line 6: claim that \"Jawan\" earned \"chhe sau saintees crore\" net in India without source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "painsath (unnatural number word)",
+    "saintees (unnatural number word)",
+    "cta (unexplained abbreviation)",
+    "Chaubees@ (odd formatting)"
+   ],
+   "one_line_verdict": "Script has several unsupported financial claims and contains a few unnatural Hinglish terms; no hook option provided."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

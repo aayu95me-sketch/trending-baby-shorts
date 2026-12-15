@@ -1,0 +1,571 @@
+{
+ "total": 23.086,
+ "voice": "20261215-king-665-crore/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "King release se pehle hi chhe sau painsath crore ki deals! Toh film pehle hi hit?",
+   "end": 3.349
+  },
+  {
+   "start": 3.475,
+   "text": "India distribution ke do sau pachaas crore, overseas ke ek sau pachattar.",
+   "end": 7.515
+  },
+  {
+   "start": 7.78,
+   "text": "Netflix ne diye ek sau pachaas crore.",
+   "end": 9.409
+  },
+  {
+   "start": 9.803,
+   "text": "Film banane mein lagbhag chaar sau crore lage, toh producer release se pehle hi safe.",
+   "end": 13.279
+  },
+  {
+   "start": 13.367,
+   "text": "Par break-even ke liye film ko paanch sau crore se zyada net kamana hoga.",
+   "end": 16.174
+  },
+  {
+   "start": 16.58,
+   "text": "Jawan ne India mein chhe sau saintees crore net kiya tha.",
+   "end": 18.749
+  },
+  {
+   "start": 19.005,
+   "text": "Chaubees December ko King, Jawan ka record todegi ya nahi? Comment karo.",
+   "end": 22.086
+  }
+ ],
+ "words": [
+  {
+   "w": "King",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "release",
+   "start": 0.2,
+   "end": 0.46
+  },
+  {
+   "w": "se",
+   "start": 0.48,
+   "end": 0.6
+  },
+  {
+   "w": "pehle",
+   "start": 0.62,
+   "end": 0.7
+  },
+  {
+   "w": "hi",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "w": "chhe",
+   "start": 0.82,
+   "end": 0.9
+  },
+  {
+   "w": "sau",
+   "start": 0.92,
+   "end": 1.2
+  },
+  {
+   "w": "painsath",
+   "start": 1.22,
+   "end": 1.58
+  },
+  {
+   "w": "crore",
+   "start": 1.6,
+   "end": 1.78
+  },
+  {
+   "w": "ki",
+   "start": 1.8,
+   "end": 1.9
+  },
+  {
+   "w": "deals!",
+   "start": 1.92,
+   "end": 2.429
+  },
+  {
+   "w": "Toh",
+   "start": 2.449,
+   "end": 2.58
+  },
+  {
+   "w": "film",
+   "start": 2.6,
+   "end": 2.78
+  },
+  {
+   "w": "pehle",
+   "start": 2.8,
+   "end": 3.06
+  },
+  {
+   "w": "hi",
+   "start": 3.08,
+   "end": 3.12
+  },
+  {
+   "w": "hit?",
+   "start": 3.14,
+   "end": 3.455
+  },
+  {
+   "w": "India",
+   "start": 3.475,
+   "end": 4.275
+  },
+  {
+   "w": "distribution",
+   "start": 4.34,
+   "end": 4.8
+  },
+  {
+   "w": "ke",
+   "start": 4.82,
+   "end": 4.92
+  },
+  {
+   "w": "do",
+   "start": 4.94,
+   "end": 5.12
+  },
+  {
+   "w": "sau",
+   "start": 5.14,
+   "end": 5.26
+  },
+  {
+   "w": "pachaas",
+   "start": 5.28,
+   "end": 5.58
+  },
+  {
+   "w": "crore,",
+   "start": 5.6,
+   "end": 6.132
+  },
+  {
+   "w": "overseas",
+   "start": 6.152,
+   "end": 6.6
+  },
+  {
+   "w": "ke",
+   "start": 6.62,
+   "end": 6.78
+  },
+  {
+   "w": "ek",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "sau",
+   "start": 6.98,
+   "end": 7.08
+  },
+  {
+   "w": "pachattar.",
+   "start": 7.1,
+   "end": 7.76
+  },
+  {
+   "w": "Netflix",
+   "start": 7.78,
+   "end": 8.02
+  },
+  {
+   "w": "ne",
+   "start": 8.04,
+   "end": 8.28
+  },
+  {
+   "w": "diye",
+   "start": 8.3,
+   "end": 8.56
+  },
+  {
+   "w": "ek",
+   "start": 8.58,
+   "end": 8.64
+  },
+  {
+   "w": "sau",
+   "start": 8.66,
+   "end": 8.74
+  },
+  {
+   "w": "pachaas",
+   "start": 8.76,
+   "end": 9.1
+  },
+  {
+   "w": "crore.",
+   "start": 9.12,
+   "end": 9.783
+  },
+  {
+   "w": "Film",
+   "start": 9.803,
+   "end": 10.02
+  },
+  {
+   "w": "banane",
+   "start": 10.04,
+   "end": 10.32
+  },
+  {
+   "w": "mein",
+   "start": 10.34,
+   "end": 10.42
+  },
+  {
+   "w": "lagbhag",
+   "start": 10.44,
+   "end": 10.55
+  },
+  {
+   "w": "chaar",
+   "start": 10.57,
+   "end": 10.68
+  },
+  {
+   "w": "sau",
+   "start": 10.7,
+   "end": 11.06
+  },
+  {
+   "w": "crore",
+   "start": 11.08,
+   "end": 11.34
+  },
+  {
+   "w": "lage,",
+   "start": 11.36,
+   "end": 11.708
+  },
+  {
+   "w": "toh",
+   "start": 11.728,
+   "end": 11.86
+  },
+  {
+   "w": "producer",
+   "start": 11.88,
+   "end": 12.3
+  },
+  {
+   "w": "release",
+   "start": 12.32,
+   "end": 12.48
+  },
+  {
+   "w": "se",
+   "start": 12.5,
+   "end": 12.66
+  },
+  {
+   "w": "pehle",
+   "start": 12.68,
+   "end": 12.81
+  },
+  {
+   "w": "hi",
+   "start": 12.83,
+   "end": 12.96
+  },
+  {
+   "w": "safe.",
+   "start": 12.98,
+   "end": 13.347
+  },
+  {
+   "w": "Par",
+   "start": 13.367,
+   "end": 13.733
+  },
+  {
+   "w": "break-even",
+   "start": 13.753,
+   "end": 14.12
+  },
+  {
+   "w": "ke",
+   "start": 14.14,
+   "end": 14.24
+  },
+  {
+   "w": "liye",
+   "start": 14.26,
+   "end": 14.34
+  },
+  {
+   "w": "film",
+   "start": 14.36,
+   "end": 14.48
+  },
+  {
+   "w": "ko",
+   "start": 14.5,
+   "end": 14.6
+  },
+  {
+   "w": "paanch",
+   "start": 14.62,
+   "end": 14.84
+  },
+  {
+   "w": "sau",
+   "start": 14.86,
+   "end": 14.94
+  },
+  {
+   "w": "crore",
+   "start": 14.96,
+   "end": 15.14
+  },
+  {
+   "w": "se",
+   "start": 15.16,
+   "end": 15.26
+  },
+  {
+   "w": "zyada",
+   "start": 15.28,
+   "end": 15.45
+  },
+  {
+   "w": "net",
+   "start": 15.47,
+   "end": 15.64
+  },
+  {
+   "w": "kamana",
+   "start": 15.66,
+   "end": 15.94
+  },
+  {
+   "w": "hoga.",
+   "start": 15.96,
+   "end": 16.56
+  },
+  {
+   "w": "Jawan",
+   "start": 16.58,
+   "end": 16.9
+  },
+  {
+   "w": "ne",
+   "start": 16.92,
+   "end": 17.04
+  },
+  {
+   "w": "India",
+   "start": 17.06,
+   "end": 17.26
+  },
+  {
+   "w": "mein",
+   "start": 17.28,
+   "end": 17.34
+  },
+  {
+   "w": "chhe",
+   "start": 17.36,
+   "end": 17.42
+  },
+  {
+   "w": "sau",
+   "start": 17.44,
+   "end": 17.66
+  },
+  {
+   "w": "saintees",
+   "start": 17.68,
+   "end": 17.98
+  },
+  {
+   "w": "crore",
+   "start": 18.0,
+   "end": 18.16
+  },
+  {
+   "w": "net",
+   "start": 18.18,
+   "end": 18.34
+  },
+  {
+   "w": "kiya",
+   "start": 18.36,
+   "end": 18.52
+  },
+  {
+   "w": "tha.",
+   "start": 18.54,
+   "end": 18.985
+  },
+  {
+   "w": "Chaubees",
+   "start": 19.005,
+   "end": 19.26
+  },
+  {
+   "w": "December",
+   "start": 19.28,
+   "end": 19.72
+  },
+  {
+   "w": "ko",
+   "start": 19.74,
+   "end": 19.86
+  },
+  {
+   "w": "King,",
+   "start": 19.88,
+   "end": 20.06
+  },
+  {
+   "w": "Jawan",
+   "start": 20.08,
+   "end": 20.32
+  },
+  {
+   "w": "ka",
+   "start": 20.34,
+   "end": 20.51
+  },
+  {
+   "w": "record",
+   "start": 20.53,
+   "end": 20.7
+  },
+  {
+   "w": "todegi",
+   "start": 20.72,
+   "end": 21.04
+  },
+  {
+   "w": "ya",
+   "start": 21.06,
+   "end": 21.12
+  },
+  {
+   "w": "nahi?",
+   "start": 21.14,
+   "end": 21.402
+  },
+  {
+   "w": "Comment",
+   "start": 21.422,
+   "end": 21.7
+  },
+  {
+   "w": "karo.",
+   "start": 21.72,
+   "end": 22.086
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "india": 3.475,
+  "netflix": 7.78,
+  "cost": 9.803,
+  "twist": 13.367,
+  "jawan": 16.58,
+  "cta": 19.005
+ },
+ "numbers": [],
+ "heard": [
+  "किंग",
+  "रिलीज",
+  "से",
+  "पहली",
+  "चेसो",
+  "पैसेद",
+  "करोड",
+  "की",
+  "दील्स",
+  "तो",
+  "फिलम",
+  "पहले",
+  "ही",
+  "हिट",
+  "इंट्या",
+  "दिस्टिबुशन",
+  "के",
+  "तो",
+  "सो",
+  "पचास",
+  "करोड",
+  "अवर",
+  "सीस",
+  "के",
+  "एक",
+  "सो",
+  "पचत्तर",
+  "नध्फलिगज",
+  "निदिये",
+  "एक",
+  "सो",
+  "पचास",
+  "करोड,",
+  "फिल्न",
+  "मनाने",
+  "में",
+  "लक्बक",
+  "चासो",
+  "करोड",
+  "लगे,",
+  "तो",
+  "प्रदुशर",
+  "रिलीसे",
+  "पहले",
+  "सेफ.",
+  "ये",
+  "के",
+  "लिए",
+  "फिलम",
+  "को",
+  "पहाँ",
+  "सो",
+  "करोर",
+  "से",
+  "जादनेट",
+  "कमाना",
+  "होगा",
+  "जवान",
+  "ने",
+  "आईट्या",
+  "में",
+  "चेसो",
+  "सेटीस",
+  "करोर",
+  "नेट",
+  "की",
+  "आ",
+  "ता",
+  "चोब",
+  "बिस्समबर",
+  "को",
+  "किंग",
+  "जवान",
+  "का",
+  "लिए",
+  "कोट",
+  "तोडीग",
+  "या",
+  "नहीं",
+  "कोमेंट",
+  "करो"
+ ]
+}
