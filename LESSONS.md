@@ -104,4 +104,4 @@ New order from 10 Dec: (a) viral real/AI (no new data), (b) India #1 trend with 
 - 13 Dec: Punch monkey Short (9,543 views) got 5 comments, 3 of them answering the SPOKEN closing ask "photo aapne dekhi thi? Comment karo".
   A spoken yes/no ask in the last line draws answers; pinned questions still 0. Keep a one-word spoken ask on every Short.
 - 15 Dec: either/or title + spoken ask keeps drawing one-word answers before any pin: Kohli-Rohit "haar ki wajah?" 4 (Batting/Bowling/Captaincy),
-  Sai vs Sooryavanshi 2 (Vaibhav). Pins remain a backup; the title/spoken binary is what works. Channel 61 comments / 79k views (0.77 per 1,000, was 0.13 on 11 Dec).
+  Sai vs Sooryavanshi 2 (Vaibhav). Pins remain a backup; the title/spoken binary is what works. Viewer comments 23 / 79k views (0.29 per 1,000, was 0.13 on 11 Dec; target 1.0).
