@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 13 Dec 2026 20:45 IST from the YouTube Analytics API (2026-11-10 to 2026-12-13). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 15 Dec 2026 20:01 IST from the YouTube Analytics API (2026-11-10 to 2026-12-15). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -31,11 +31,11 @@ Updated 13 Dec 2026 20:45 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1205 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 54, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12562 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10837, SHORTS 1650, YT_CHANNEL 33 |
+| Mexico pterodactyl real or AI | 12606 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10877, SHORTS 1654, YT_CHANNEL 33 |
 | Dhoni retires CSK mentor | 115 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 3 |
 | Vande Bharat 36000 fine | 1256 | 64% | 21.0 | 1 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 82, YT_CHANNEL 6 |
-| GTA 6 India price | 12968 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10126, SHORTS 2773, YT_CHANNEL 32 |
-| Phone loans warning | 189 | 46% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 38, YT_CHANNEL 3 |
+| GTA 6 India price | 13014 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10169, SHORTS 2776, YT_CHANNEL 32 |
+| Phone loans warning | 191 | 45% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 40, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
 | India A 332 vs Nepal 26 | 640 | 73% | 27.0 | 1 | 0 | 16 | 0 | SHORTS 614, YT_SEARCH 25, YT_CHANNEL 1 |
@@ -44,7 +44,7 @@ Updated 13 Dec 2026 20:45 IST from the YouTube Analytics API (2026-11-10 to 2026
 | India A vs Pakistan A Tilak 100 | 1262 | 58% | 24.0 | 2 | 0 | 39 | 0 | SHORTS 1228, YT_SEARCH 29, YT_CHANNEL 3 |
 | Gratuity 1 saal ya 5 saal | 203 | 53% | 19.0 | 0 | 0 | 3 | 0 | SHORTS 142, YT_SEARCH 61, NO_LINK_OTHER 0 |
 | Bisleri unsafe | 255 | 41% | 15.0 | 0 | 0 | 3 | 0 | SHORTS 215, YT_SEARCH 37, YT_CHANNEL 3 |
-| WTC final India | 598 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 565, YT_SEARCH 33, NO_LINK_OTHER 0 |
+| WTC final India | 599 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 565, YT_SEARCH 34, NO_LINK_OTHER 0 |
 | Sooryavanshi 204 | 1639 | 72% | 32.0 | 2 | 0 | 34 | 1 | SHORTS 1370, YT_SEARCH 256, YT_CHANNEL 6 |
 | Hycross facelift price | 146 | 76% | 31.0 | 0 | 0 | 1 | 0 | SHORTS 103, YT_SEARCH 40, YT_OTHER_PAGE 2 |
 | vivo X500 price | 33 | 64% | 27.0 | 0 | 2 | 0 | 0 | SHORTS 25, YT_SEARCH 7, EXT_URL 1 |
@@ -56,9 +56,9 @@ Updated 13 Dec 2026 20:45 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Buffett 160B kisko | 261 | 80% | 21.0 | 0 | 0 | 3 | 0 | SHORTS 252, YT_SEARCH 8, YT_CHANNEL 1 |
 | Punjab 326 record | 81 | 61% | 17.0 | 0 | 0 | 1 | 0 | SHORTS 69, YT_SEARCH 10, YT_CHANNEL 2 |
 | Bitcoin crash AI ne tod diya | 18 | 79% | 23.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, YT_CHANNEL 1 |
-| Vrinda Dinesh 5 sixes kaun hai | 1749 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 445, YT_OTHER_PAGE 6 |
-| Rs 1000 ki gaddi Rs 1500 note shortage | 1003 | 51% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 972, YT_SEARCH 29, YT_CHANNEL 2 |
-| WhatsApp SIM rule 1 Jan band | 1099 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1066, YT_SEARCH 20, EXT_URL 8 |
+| Vrinda Dinesh 5 sixes kaun hai | 1750 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 446, YT_OTHER_PAGE 6 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 1013 | 51% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 38, YT_CHANNEL 2 |
+| WhatsApp SIM rule 1 Jan band | 1104 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1073, YT_SEARCH 20, EXT_URL 8 |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -109,7 +109,7 @@ Updated 13 Dec 2026 20:45 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Hycross facelift price | 122 | 104 | 102 | 90 | 80 | 69 | 65 | 63 | 63 | 59 | 24 |
 | vivo X500 price | 117 | 117 | 83 | 67 | 67 | 67 | 58 | 58 | 42 | 25 | 17 |
 | India A vs Sri Lanka A semi | 110 | 103 | 82 | 70 | 59 | 55 | 49 | 45 | 42 | 31 | 13 |
-| Rohit MI captain 2027 | - | - | - | - | - | - | - | - | - | - | - |
+| Rohit MI captain 2027 | 111 | 106 | 91 | 80 | 76 | 64 | 56 | 49 | 44 | 30 | 16 |
 | Drishyam 3 OTT | 181 | 168 | 153 | 136 | 126 | 116 | 111 | 111 | 109 | 102 | 95 |
 | Ramayana 1000 Cr vs Pushpa 2 | 116 | 111 | 88 | 75 | 70 | 62 | 59 | 53 | 48 | 36 | 22 |
 | Delimitation bill passed 363 vs 353 | 125 | 112 | 106 | 97 | 93 | 90 | 85 | 77 | 71 | 62 | 46 |
@@ -118,6 +118,6 @@ Updated 13 Dec 2026 20:45 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Bitcoin crash AI ne tod diya | - | - | - | - | - | - | - | - | - | - | - |
 | Vrinda Dinesh 5 sixes kaun hai | 113 | 104 | 92 | 67 | 58 | 54 | 46 | 44 | 42 | 37 | 22 |
 | Rs 1000 ki gaddi Rs 1500 note shortage | 109 | 103 | 83 | 69 | 53 | 43 | 34 | 29 | 26 | 23 | 12 |
-| WhatsApp SIM rule 1 Jan band | 112 | 107 | 88 | 72 | 63 | 57 | 45 | 37 | 36 | 33 | 14 |
+| WhatsApp SIM rule 1 Jan band | 112 | 107 | 88 | 72 | 63 | 57 | 44 | 37 | 36 | 33 | 14 |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
