@@ -3,7 +3,7 @@ Rule: max 3 a day, 3 h apart. 1 lane pick + 1 labelled test (evidence in picks.m
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; news images credited).
 
 ## 1. SRK King ₹665 Cr before release, tonight 22:30 IST if OK'd in time, else 16 Dec 09:30 (lane d, debate), ~23 s, council passed
-File: 20261215-king-665-crore
+File: 20261215-king-665-crore (project files: king-665-crore-v2.mp4)
 Title: King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts
 Description:
 Shah Rukh Khan ki King ka trailer 15 Dec 2026 ko aaya; release 24 December 2026.
@@ -17,7 +17,7 @@ Pinned comment: Reports: release se pehle ₹665 Cr ki deals, break-even ₹500 
 Related video: Toxic "flop thi?" (Fp7cRSWnBeI) (Bollywood money, our 2,344 hit).
 
 ## 2. TEST: CM Kamal Yojana ₹20,000, 16 Dec 12:30 IST (labelled test: state scheme, debate), 27.6 s, council passed (Gemini 9/7.5/7.5/8; gpt-oss visuals 5.5 misreads fit:blur, it cannot watch)
-File: 20261215-kamal-20000
+File: 20261215-kamal-20000 (project files: kamal-20000-v2.mp4)
 Title: CM Kamal Yojana ₹20,000 sabko muft? Shart kya hai, madad ya chunavi tohfa? #shorts
 Description:
 UP CM Yogi Adityanath ne 14 Dec 2026 ko CM-KAMAL (Mukhyamantri Karmasheel Atmanirbhar Mahila Yojana) portal launch kiya.
