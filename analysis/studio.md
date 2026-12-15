@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 15 Dec 2026 09:10 IST from the YouTube Analytics API (2026-11-10 to 2026-12-15). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 15 Dec 2026 21:48 IST from the YouTube Analytics API (2026-11-10 to 2026-12-15). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -61,13 +61,15 @@ Updated 15 Dec 2026 09:10 IST from the YouTube Analytics API (2026-11-10 to 2026
 | WhatsApp SIM rule 1 Jan band | 1104 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1073, YT_SEARCH 20, EXT_URL 8 |
 | Harmanpreet Test 100 teeno format | 422 | 66% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 412, YT_SEARCH 6, SUBSCRIBER 3 |
 | Khan Sir accident hadsa ya saazish | 1641 | 77% | 23.0 | 1 | 0 | 39 | 3 | SHORTS 1522, YT_SEARCH 111, YT_CHANNEL 4 |
-| Gauri Khan Torii FDA sahi ya zyaadti | 1466 | 67% | 19.0 | 0 | 0 | 12 | 0 | SHORTS 1412, YT_SEARCH 47, YT_OTHER_PAGE 6 |
+| Gauri Khan Torii FDA sahi ya zyaadti | 1466 | 67% | 19.0 | 0 | 0 | 12 | 0 | SHORTS 1400, YT_SEARCH 47, YT_OTHER_PAGE 6 |
 | Kasab biryani sach ya jhooth | 261 | 62% | 19.0 | 0 | 0 | 2 | 0 | SHORTS 248, YT_SEARCH 10, YT_CHANNEL 3 |
 | Punch monkey maut kaise hui | 7267 | 75% | 19.0 | 10 | 1 | 124 | 6 | SHORTS 6982, YT_SEARCH 262, YT_OTHER_PAGE 14 |
 | Royal Stag No.1 whisky Scotch hai bhi | 75 | 54% | 15.0 | 0 | 0 | 2 | 0 | SHORTS 69, YT_SEARCH 6, NO_LINK_OTHER 0 |
 | Kohli-Rohit 2 shatak phir bhi haar | - | - | - | - | - | - | - | - |
 | 840 run 4 run se faisla Sai ya Sooryavanshi | - | - | - | - | - | - | - | - |
 | WhatsApp-Insta down IndiGo flights hacker ka hamla | - | - | - | - | - | - | - | - |
+| King release se pehle 665 crore Jawan record todegi | - | - | - | - | - | - | - | - |
+| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -137,5 +139,7 @@ Updated 15 Dec 2026 09:10 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Kohli-Rohit 2 shatak phir bhi haar | - | - | - | - | - | - | - | - | - | - | - |
 | 840 run 4 run se faisla Sai ya Sooryavanshi | - | - | - | - | - | - | - | - | - | - | - |
 | WhatsApp-Insta down IndiGo flights hacker ka hamla | - | - | - | - | - | - | - | - | - | - | - |
+| King release se pehle 665 crore Jawan record todegi | - | - | - | - | - | - | - | - | - | - | - |
+| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
