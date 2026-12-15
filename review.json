@@ -1,0 +1,36 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Scheme benefits (₹20,000 payout, ₹10 lakh interest-free loan, December 15 launch) are stated as confirmed facts without naming the specific government scheme or citing an official source/report."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Clear and punchy breakdown, but needs attribution to a specific government scheme or official source to avoid spreading unverified scheme claims."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified claim that UP women will receive 20,000 rupees",
+    "Target of 3 crore women and ~6,000 crore rupees expenditure is presented without any source",
+    "Claim of a loan up to 10 lakh rupees with zero interest and no guarantee is unverified"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "use of English tags like \"who\", \"how\", \"catch\" instead of Hindi equivalents",
+    "redundant \"loan@loan\" phrasing",
+    "\"das hazaar loan\" sounds unnatural; better say \"das hazaar ka loan\"",
+    "\"bina guarantee\" should be \"bina guarantee ke\""
+   ],
+   "one_line_verdict": "Script has unverified financial claims and several Hinglish phrasing issues; no hook options were provided."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

@@ -1,0 +1,574 @@
+{
+ "total": 27.878,
+ "voice": "20261215-kamal-20000/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "UP ki mahilaon ko bees hazaar rupaye! Kya sabko muft milenge?",
+   "end": 3.01
+  },
+  {
+   "start": 3.5,
+   "text": "Shart UP ki voter ho, aur umar atharah se saath saal.",
+   "end": 6.656
+  },
+  {
+   "start": 6.98,
+   "text": "Form pandrah December se, CSC ya gram sachivalaya par, Aadhaar aur voter ID ke saath.",
+   "end": 11.424
+  },
+  {
+   "start": 11.74,
+   "text": "Par ye paisa business ke liye hai: das hazaar loan registration par, das hazaar loan manzoor hone par.",
+   "end": 16.177
+  },
+  {
+   "start": 16.44,
+   "text": "Loan das lakh tak, bina byaaj, bina guarantee.",
+   "end": 18.984
+  },
+  {
+   "start": 19.34,
+   "text": "Target teen crore mahilaayein, yaani lagbhag saath hazaar crore ka kharch.",
+   "end": 22.846
+  },
+  {
+   "start": 23.3,
+   "text": "Chunav agle saal hai. Ye madad hai ya chunavi tohfa? Comment karo.",
+   "end": 26.878
+  }
+ ],
+ "words": [
+  {
+   "w": "UP",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "w": "ki",
+   "start": 0.36,
+   "end": 0.44
+  },
+  {
+   "w": "mahilaon",
+   "start": 0.46,
+   "end": 0.7
+  },
+  {
+   "w": "ko",
+   "start": 0.72,
+   "end": 0.927
+  },
+  {
+   "w": "bees",
+   "start": 0.947,
+   "end": 1.153
+  },
+  {
+   "w": "hazaar",
+   "start": 1.173,
+   "end": 1.38
+  },
+  {
+   "w": "rupaye!",
+   "start": 1.4,
+   "end": 1.953
+  },
+  {
+   "w": "Kya",
+   "start": 1.973,
+   "end": 2.18
+  },
+  {
+   "w": "sabko",
+   "start": 2.2,
+   "end": 2.48
+  },
+  {
+   "w": "muft",
+   "start": 2.5,
+   "end": 2.7
+  },
+  {
+   "w": "milenge?",
+   "start": 2.72,
+   "end": 3.48
+  },
+  {
+   "w": "Shart",
+   "start": 3.5,
+   "end": 4.046
+  },
+  {
+   "w": "UP",
+   "start": 4.066,
+   "end": 4.46
+  },
+  {
+   "w": "ki",
+   "start": 4.48,
+   "end": 4.52
+  },
+  {
+   "w": "voter",
+   "start": 4.54,
+   "end": 4.8
+  },
+  {
+   "w": "ho,",
+   "start": 4.82,
+   "end": 5.115
+  },
+  {
+   "w": "aur",
+   "start": 5.135,
+   "end": 5.44
+  },
+  {
+   "w": "umar",
+   "start": 5.46,
+   "end": 5.73
+  },
+  {
+   "w": "atharah",
+   "start": 5.75,
+   "end": 6.02
+  },
+  {
+   "w": "se",
+   "start": 6.04,
+   "end": 6.22
+  },
+  {
+   "w": "saath",
+   "start": 6.24,
+   "end": 6.42
+  },
+  {
+   "w": "saal.",
+   "start": 6.44,
+   "end": 6.96
+  },
+  {
+   "w": "Form",
+   "start": 6.98,
+   "end": 7.25
+  },
+  {
+   "w": "pandrah",
+   "start": 7.27,
+   "end": 7.54
+  },
+  {
+   "w": "December",
+   "start": 7.56,
+   "end": 7.92
+  },
+  {
+   "w": "se,",
+   "start": 7.94,
+   "end": 8.3
+  },
+  {
+   "w": "CSC",
+   "start": 8.32,
+   "end": 8.88
+  },
+  {
+   "w": "ya",
+   "start": 8.9,
+   "end": 9.0
+  },
+  {
+   "w": "gram",
+   "start": 9.02,
+   "end": 9.24
+  },
+  {
+   "w": "sachivalaya",
+   "start": 9.26,
+   "end": 9.64
+  },
+  {
+   "w": "par,",
+   "start": 9.66,
+   "end": 10.08
+  },
+  {
+   "w": "Aadhaar",
+   "start": 10.1,
+   "end": 10.54
+  },
+  {
+   "w": "aur",
+   "start": 10.56,
+   "end": 10.62
+  },
+  {
+   "w": "voter",
+   "start": 10.64,
+   "end": 10.94
+  },
+  {
+   "w": "ID",
+   "start": 10.96,
+   "end": 11.14
+  },
+  {
+   "w": "ke",
+   "start": 11.16,
+   "end": 11.26
+  },
+  {
+   "w": "saath.",
+   "start": 11.28,
+   "end": 11.72
+  },
+  {
+   "w": "Par",
+   "start": 11.74,
+   "end": 11.88
+  },
+  {
+   "w": "ye",
+   "start": 11.9,
+   "end": 11.98
+  },
+  {
+   "w": "paisa",
+   "start": 12.0,
+   "end": 12.26
+  },
+  {
+   "w": "business",
+   "start": 12.28,
+   "end": 12.58
+  },
+  {
+   "w": "ke",
+   "start": 12.6,
+   "end": 12.78
+  },
+  {
+   "w": "liye",
+   "start": 12.8,
+   "end": 12.86
+  },
+  {
+   "w": "hai:",
+   "start": 12.88,
+   "end": 13.173
+  },
+  {
+   "w": "das",
+   "start": 13.193,
+   "end": 13.487
+  },
+  {
+   "w": "hazaar",
+   "start": 13.507,
+   "end": 13.8
+  },
+  {
+   "w": "loan",
+   "start": 13.82,
+   "end": 14.06
+  },
+  {
+   "w": "registration",
+   "start": 14.08,
+   "end": 14.54
+  },
+  {
+   "w": "par,",
+   "start": 14.56,
+   "end": 14.87
+  },
+  {
+   "w": "das",
+   "start": 14.89,
+   "end": 15.2
+  },
+  {
+   "w": "hazaar",
+   "start": 15.22,
+   "end": 15.4
+  },
+  {
+   "w": "loan",
+   "start": 15.42,
+   "end": 15.6
+  },
+  {
+   "w": "manzoor",
+   "start": 15.62,
+   "end": 15.9
+  },
+  {
+   "w": "hone",
+   "start": 15.92,
+   "end": 16.08
+  },
+  {
+   "w": "par.",
+   "start": 16.1,
+   "end": 16.42
+  },
+  {
+   "w": "Loan",
+   "start": 16.44,
+   "end": 16.84
+  },
+  {
+   "w": "das",
+   "start": 16.86,
+   "end": 17.1
+  },
+  {
+   "w": "lakh",
+   "start": 17.12,
+   "end": 17.34
+  },
+  {
+   "w": "tak,",
+   "start": 17.36,
+   "end": 17.76
+  },
+  {
+   "w": "bina",
+   "start": 17.78,
+   "end": 18.12
+  },
+  {
+   "w": "byaaj,",
+   "start": 18.14,
+   "end": 18.4
+  },
+  {
+   "w": "bina",
+   "start": 18.42,
+   "end": 18.68
+  },
+  {
+   "w": "guarantee.",
+   "start": 18.7,
+   "end": 19.32
+  },
+  {
+   "w": "Target",
+   "start": 19.34,
+   "end": 19.84
+  },
+  {
+   "w": "teen",
+   "start": 19.86,
+   "end": 20.08
+  },
+  {
+   "w": "crore",
+   "start": 20.1,
+   "end": 20.3
+  },
+  {
+   "w": "mahilaayein,",
+   "start": 20.32,
+   "end": 20.96
+  },
+  {
+   "w": "yaani",
+   "start": 20.98,
+   "end": 21.18
+  },
+  {
+   "w": "lagbhag",
+   "start": 21.2,
+   "end": 21.52
+  },
+  {
+   "w": "saath",
+   "start": 21.54,
+   "end": 21.88
+  },
+  {
+   "w": "hazaar",
+   "start": 21.9,
+   "end": 22.26
+  },
+  {
+   "w": "crore",
+   "start": 22.28,
+   "end": 22.48
+  },
+  {
+   "w": "ka",
+   "start": 22.5,
+   "end": 22.56
+  },
+  {
+   "w": "kharch.",
+   "start": 22.58,
+   "end": 23.28
+  },
+  {
+   "w": "Chunav",
+   "start": 23.3,
+   "end": 23.8
+  },
+  {
+   "w": "agle",
+   "start": 23.82,
+   "end": 24.04
+  },
+  {
+   "w": "saal",
+   "start": 24.06,
+   "end": 24.2
+  },
+  {
+   "w": "hai.",
+   "start": 24.22,
+   "end": 24.72
+  },
+  {
+   "w": "Ye",
+   "start": 24.74,
+   "end": 24.88
+  },
+  {
+   "w": "madad",
+   "start": 24.9,
+   "end": 25.18
+  },
+  {
+   "w": "hai",
+   "start": 25.2,
+   "end": 25.32
+  },
+  {
+   "w": "ya",
+   "start": 25.34,
+   "end": 25.38
+  },
+  {
+   "w": "chunavi",
+   "start": 25.4,
+   "end": 25.74
+  },
+  {
+   "w": "tohfa?",
+   "start": 25.76,
+   "end": 26.324
+  },
+  {
+   "w": "Comment",
+   "start": 26.344,
+   "end": 26.58
+  },
+  {
+   "w": "karo.",
+   "start": 26.6,
+   "end": 26.878
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "who": 3.5,
+  "how": 6.98,
+  "catch": 11.74,
+  "loan": 16.44,
+  "total": 19.34,
+  "cta": 23.3
+ },
+ "numbers": [],
+ "heard": [
+  "यूपी",
+  "की",
+  "महिलाओ",
+  "को",
+  "20",
+  ",000",
+  "रूपे",
+  "क्या",
+  "सब",
+  "को",
+  "मूफ्त",
+  "मिलेंगे?",
+  "शर्थ",
+  "यूपी",
+  "की",
+  "वोटर",
+  "हो",
+  "और",
+  "उमर",
+  "18",
+  "से",
+  "60",
+  "साल",
+  "फॉम",
+  "15",
+  "देसंबर",
+  "से",
+  "CAC",
+  "या",
+  "ग्राम",
+  "सर्चीवाले",
+  "पर",
+  "आधार",
+  "और",
+  "वोटर",
+  "आडी",
+  "के",
+  "साथ",
+  "पर",
+  "ये",
+  "पैसा",
+  "बिजनस",
+  "की",
+  "लिए",
+  "है।",
+  "10",
+  ",000",
+  "लोन",
+  "रेजिस्ट्रेशन",
+  "बर",
+  "देखाँगा",
+  "रहा",
+  "अजार",
+  "लोन",
+  "मंदूर",
+  "होने",
+  "पर",
+  "लोन",
+  "दस",
+  "लाग",
+  "तक",
+  "बिना",
+  "भ्याज",
+  "बिना",
+  "ग्यारिन्टी",
+  "तार्गेट",
+  "तीन",
+  "करोड",
+  "महिला",
+  "हैं",
+  "यानी",
+  "लगभक",
+  "साथ",
+  "हाथ",
+  "करोड",
+  "का",
+  "खर्च",
+  "चुलाव",
+  "अगले",
+  "साल",
+  "है?",
+  "यह",
+  "मदद",
+  "है",
+  "यह",
+  "चुनावी",
+  "तोफा?",
+  "कमेंट",
+  "करो!"
+ ]
+}
