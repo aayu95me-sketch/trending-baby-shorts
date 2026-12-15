@@ -32,3 +32,7 @@ stock footage with foreign money; giving the whole answer in second 1; big "get 
 - What happened: the voice said "Real emotion, never a newsreader. End cleanly after the last word." before the CTA line. The number check passed because every number was still heard.
 - Caught by: Gemini council round 1-2 (audio), confirmed in timeline.json `heard` (English words between "nahi?" and "24 December", 4.6 s gap in `words`).
 - Fix: re-voice with those two sentences removed from style.txt. Check: after every voice, scan `heard` for English style words (emotion, newsreader, cleanly, pace, words per second) before council.
+
+## 15 Dec 2026: "glitch" sound at the very end of every reel (Ayush)
+- Cause: the loop-tail scene ("at": "end") fired a whoosh 8 frames before it, right after the CTA, and the clip ended mid-whoosh; music also ended at 0.08 volume instead of fading out.
+- Fix: TrendShort.tsx skips the whoosh on the loop-tail scene and fades the music to 0 at the last frame.

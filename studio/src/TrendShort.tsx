@@ -268,9 +268,10 @@ const TrendShort: React.FC<Props> = ({ dir, tl, spec }) => {
       <div style={{ position: "absolute", top: 70, right: 50, fontFamily: DISPLAY, letterSpacing: 2, fontSize: 28, color: "#fffc", background: "#0008", borderRadius: 8, padding: "2px 12px" }}>AI VOICE</div>
       {note && !(tl.saveAt !== undefined && t >= tl.saveAt) && <div style={{ position: "absolute", top: 1560, left: 60, right: 60, textAlign: "center", fontFamily: DISPLAY, fontSize: 34, letterSpacing: 1, color: "#fffd", textShadow: "0 2px 6px #000" }}>{note}</div>}
       <Audio src={staticFile(`${dir}/voice.wav`)} />
-      <Audio src={staticFile("music/tension1.mp3")} volume={(fr) => interpolate(fr, [0, 4, Math.max(5, tl.total * FPS - 10), end * FPS], [0.15, 0.15, 0.15, 0.08], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
+      <Audio src={staticFile("music/tension1.mp3")} volume={(fr) => interpolate(fr, [0, 4, Math.max(5, tl.total * FPS - 10), end * FPS], [0.15, 0.15, 0.15, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
       <Sequence from={0} durationInFrames={30}><Audio src={staticFile("sfx/impact.wav")} volume={0.3} /></Sequence>
-      {starts.map((x, i) => i === 0 ? null : (
+      {/* no whoosh on the loop-tail scene (it sounded like a glitch at the very end, Ayush 15 Dec); music fades to 0 */}
+      {starts.map((x, i) => i === 0 || (i === starts.length - 1 && x >= tl.total - 0.05) ? null : (
         <Sequence key={i} from={Math.max(0, Math.round(x * FPS) - 8)} durationInFrames={24}>
           <Audio src={staticFile("sfx/whoosh.wav")} volume={0.18} />
         </Sequence>))}
