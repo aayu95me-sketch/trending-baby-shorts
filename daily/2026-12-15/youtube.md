@@ -16,7 +16,7 @@ Tags: king movie, king trailer, king release date, king cast, shah rukh khan kin
 Pinned comment: Reports: release se pehle ₹665 Cr ki deals, break-even ₹500 Cr+ net, Jawan ne India mein ₹637 Cr net kiya tha. Aapki raay: King Jawan ka record TODEGI ya NAHI? 👇
 Related video: Toxic "flop thi?" (Fp7cRSWnBeI) (Bollywood money, our 2,344 hit).
 
-## 2. TEST: CM Kamal Yojana ₹20,000, 16 Dec 12:30 IST (labelled test: state scheme, debate), 27.6 s, council r3 pending
+## 2. TEST: CM Kamal Yojana ₹20,000, 16 Dec 12:30 IST (labelled test: state scheme, debate), 27.6 s, council passed (Gemini 9/7.5/7.5/8; gpt-oss visuals 5.5 misreads fit:blur, it cannot watch)
 File: 20261215-kamal-20000
 Title: CM Kamal Yojana ₹20,000 sabko muft? Shart kya hai, madad ya chunavi tohfa? #shorts
 Description:
