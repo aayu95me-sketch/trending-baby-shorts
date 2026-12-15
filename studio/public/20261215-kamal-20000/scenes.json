@@ -3,13 +3,77 @@
  "note": "SOURCE: TRIBUNE, FREE PRESS JOURNAL, ANI · 14 DEC",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "₹20,000 SABKO MUFT?", "color": "red", "tag": "UP · CM KAMAL YOJANA · FORM 15 DEC SE", "img": "20261215-kamal-20000/real/news-0.jpg", "credit": "PHOTO: TRIBUNE", "fit": "blur"},
-  {"at": "who", "big": "UP VOTER · 18-60 SAAL", "color": "gold", "tag": "UMAR 1 JAN 2027 KE HISAAB SE", "img": "20261215-kamal-20000/real/news-2.jpg", "credit": "PHOTO: ASIANET NEWSABLE", "fit": "blur"},
-  {"at": "how", "big": "CSC · GRAM SACHIVALAYA", "color": "gold", "tag": "AADHAAR + VOTER ID (FORM-6 RASEED BHI CHALEGI)", "img": "20261215-kamal-20000/real/news-0.jpg", "credit": "PHOTO: TRIBUNE", "fit": "blur"},
-  {"at": "catch", "big": "₹10,000 + ₹10,000", "color": "red", "tag": "LOAN REGISTRATION PAR · LOAN MANZOOR HONE PAR", "img": "20261215-kamal-20000/real/news-1.jpg", "credit": "PHOTO: FREE PRESS JOURNAL", "fit": "blur"},
-  {"at": "loan", "big": "LOAN ₹10 LAKH TAK", "color": "gold", "tag": "BINA BYAAJ · BINA GUARANTEE", "img": "20261215-kamal-20000/real/news-2.jpg", "credit": "PHOTO: ASIANET NEWSABLE", "fit": "blur"},
-  {"at": "total", "big": "3 CRORE × ₹20,000 = ₹60,000 CR", "color": "red", "tag": "TARGET 3 CRORE+ MAHILAAYEIN", "img": "20261215-kamal-20000/real/news-0.jpg", "credit": "PHOTO: TRIBUNE", "fit": "blur"},
-  {"at": "cta", "big": "MADAD YA CHUNAVI TOHFA?", "color": "gold", "tag": "UP CHUNAV 2027 · COMMENT KARO", "img": "20261215-kamal-20000/real/news-1.jpg", "credit": "PHOTO: FREE PRESS JOURNAL", "fit": "blur"},
-  {"at": "end", "big": "₹20,000 SABKO MUFT?", "color": "red", "tag": "UP · CM KAMAL YOJANA · FORM 15 DEC SE", "img": "20261215-kamal-20000/real/news-0.jpg", "credit": "PHOTO: TRIBUNE", "fit": "blur"}
+  {
+   "at": 0,
+   "big": "₹20,000 SABKO MUFT?",
+   "color": "red",
+   "tag": "SIRF UP VOTERS KE LIYE · CM KAMAL YOJANA",
+   "img": "20261215-kamal-20000/real/news-0.jpg",
+   "credit": "PHOTO: TRIBUNE",
+   "fit": "blur"
+  },
+  {
+   "at": "who",
+   "big": "UP VOTER · 18-60 SAAL",
+   "color": "gold",
+   "tag": "UMAR 1 JAN 2027 KE HISAAB SE",
+   "img": "20261215-kamal-20000/real/news-2.jpg",
+   "credit": "PHOTO: ASIANET NEWSABLE",
+   "fit": "blur"
+  },
+  {
+   "at": "how",
+   "big": "CSC · GRAM SACHIVALAYA",
+   "color": "gold",
+   "tag": "AADHAAR + VOTER ID YA FORM-6 RASEED",
+   "img": "20261215-kamal-20000/real/news-0.jpg",
+   "credit": "PHOTO: TRIBUNE",
+   "fit": "blur"
+  },
+  {
+   "at": "catch",
+   "big": "₹10,000 + ₹10,000",
+   "color": "red",
+   "tag": "LOAN SE JUDA · REGISTRATION PAR + MANZOORI PAR",
+   "img": "20261215-kamal-20000/real/news-1.jpg",
+   "credit": "PHOTO: FREE PRESS JOURNAL",
+   "fit": "blur"
+  },
+  {
+   "at": "loan",
+   "big": "LOAN ₹10 LAKH TAK",
+   "color": "gold",
+   "tag": "BINA BYAAJ · BINA GUARANTEE",
+   "img": "20261215-kamal-20000/real/news-2.jpg",
+   "credit": "PHOTO: ASIANET NEWSABLE",
+   "fit": "blur"
+  },
+  {
+   "at": "total",
+   "big": "3 CRORE × ₹20,000 = ₹60,000 CR",
+   "color": "red",
+   "tag": "TARGET 3 CRORE+ MAHILAAYEIN",
+   "img": "20261215-kamal-20000/real/news-0.jpg",
+   "credit": "PHOTO: TRIBUNE",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "MADAD YA CHUNAVI TOHFA?",
+   "color": "gold",
+   "tag": "UP CHUNAV 2027 · COMMENT KARO",
+   "img": "20261215-kamal-20000/real/news-1.jpg",
+   "credit": "PHOTO: FREE PRESS JOURNAL",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "₹20,000 SABKO MUFT?",
+   "color": "red",
+   "tag": "SIRF UP VOTERS KE LIYE · CM KAMAL YOJANA",
+   "img": "20261215-kamal-20000/real/news-0.jpg",
+   "credit": "PHOTO: TRIBUNE",
+   "fit": "blur"
+  }
  ]
 }
