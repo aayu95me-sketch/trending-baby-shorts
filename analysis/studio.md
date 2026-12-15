@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 14 Dec 2026 09:05 IST from the YouTube Analytics API (2026-11-10 to 2026-12-14). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 15 Dec 2026 09:10 IST from the YouTube Analytics API (2026-11-10 to 2026-12-15). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -31,11 +31,11 @@ Updated 14 Dec 2026 09:05 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1205 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 54, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12576 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10850, SHORTS 1651, YT_CHANNEL 33 |
+| Mexico pterodactyl real or AI | 12606 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10877, SHORTS 1654, YT_CHANNEL 33 |
 | Dhoni retires CSK mentor | 115 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 3 |
 | Vande Bharat 36000 fine | 1256 | 64% | 21.0 | 1 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 82, YT_CHANNEL 6 |
-| GTA 6 India price | 12988 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10146, SHORTS 2773, YT_CHANNEL 32 |
-| Phone loans warning | 189 | 46% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 38, YT_CHANNEL 3 |
+| GTA 6 India price | 13014 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10169, SHORTS 2776, YT_CHANNEL 32 |
+| Phone loans warning | 191 | 45% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 40, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
 | India A 332 vs Nepal 26 | 640 | 73% | 27.0 | 1 | 0 | 16 | 0 | SHORTS 614, YT_SEARCH 25, YT_CHANNEL 1 |
@@ -57,15 +57,17 @@ Updated 14 Dec 2026 09:05 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Punjab 326 record | 81 | 61% | 17.0 | 0 | 0 | 1 | 0 | SHORTS 69, YT_SEARCH 10, YT_CHANNEL 2 |
 | Bitcoin crash AI ne tod diya | 18 | 79% | 23.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, YT_CHANNEL 1 |
 | Vrinda Dinesh 5 sixes kaun hai | 1750 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 446, YT_OTHER_PAGE 6 |
-| Rs 1000 ki gaddi Rs 1500 note shortage | 1012 | 51% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 37, YT_CHANNEL 2 |
-| WhatsApp SIM rule 1 Jan band | 1098 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1067, YT_SEARCH 20, EXT_URL 8 |
-| Harmanpreet Test 100 teeno format | 407 | 67% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 393, YT_SEARCH 5, SUBSCRIBER 3 |
-| Khan Sir accident hadsa ya saazish | 1644 | 77% | 23.0 | 1 | 0 | 38 | 3 | SHORTS 1516, YT_SEARCH 111, SUBSCRIBER 3 |
-| Gauri Khan Torii FDA sahi ya zyaadti | 1264 | 65% | 18.0 | 0 | 0 | 11 | 0 | SHORTS 1239, YT_SEARCH 19, YT_OTHER_PAGE 5 |
-| Kasab biryani sach ya jhooth | 1 | 22% | 6.0 | 0 | 0 | 0 | 0 | YT_CHANNEL 1 |
-| Punch monkey maut kaise hui | 1 | 87% | 22.0 | 0 | 0 | 0 | 0 | YT_CHANNEL 1 |
-| Royal Stag No.1 whisky Scotch hai bhi | - | - | - | - | - | - | - | - |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 1013 | 51% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 38, YT_CHANNEL 2 |
+| WhatsApp SIM rule 1 Jan band | 1104 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1073, YT_SEARCH 20, EXT_URL 8 |
+| Harmanpreet Test 100 teeno format | 422 | 66% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 412, YT_SEARCH 6, SUBSCRIBER 3 |
+| Khan Sir accident hadsa ya saazish | 1641 | 77% | 23.0 | 1 | 0 | 39 | 3 | SHORTS 1522, YT_SEARCH 111, YT_CHANNEL 4 |
+| Gauri Khan Torii FDA sahi ya zyaadti | 1466 | 67% | 19.0 | 0 | 0 | 12 | 0 | SHORTS 1412, YT_SEARCH 47, YT_OTHER_PAGE 6 |
+| Kasab biryani sach ya jhooth | 261 | 62% | 19.0 | 0 | 0 | 2 | 0 | SHORTS 248, YT_SEARCH 10, YT_CHANNEL 3 |
+| Punch monkey maut kaise hui | 7267 | 75% | 19.0 | 10 | 1 | 124 | 6 | SHORTS 6982, YT_SEARCH 262, YT_OTHER_PAGE 14 |
+| Royal Stag No.1 whisky Scotch hai bhi | 75 | 54% | 15.0 | 0 | 0 | 2 | 0 | SHORTS 69, YT_SEARCH 6, NO_LINK_OTHER 0 |
 | Kohli-Rohit 2 shatak phir bhi haar | - | - | - | - | - | - | - | - |
+| 840 run 4 run se faisla Sai ya Sooryavanshi | - | - | - | - | - | - | - | - |
+| WhatsApp-Insta down IndiGo flights hacker ka hamla | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -125,13 +127,15 @@ Updated 14 Dec 2026 09:05 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Bitcoin crash AI ne tod diya | - | - | - | - | - | - | - | - | - | - | - |
 | Vrinda Dinesh 5 sixes kaun hai | 113 | 104 | 92 | 67 | 58 | 54 | 46 | 44 | 42 | 37 | 22 |
 | Rs 1000 ki gaddi Rs 1500 note shortage | 109 | 103 | 83 | 69 | 53 | 43 | 34 | 29 | 26 | 23 | 12 |
-| WhatsApp SIM rule 1 Jan band | 112 | 107 | 88 | 72 | 63 | 57 | 45 | 37 | 36 | 33 | 14 |
-| Harmanpreet Test 100 teeno format | 117 | 108 | 92 | 78 | 73 | 63 | 61 | 49 | 46 | 43 | 29 |
-| Khan Sir accident hadsa ya saazish | 125 | 110 | 97 | 88 | 83 | 78 | 71 | 68 | 63 | 57 | 42 |
-| Gauri Khan Torii FDA sahi ya zyaadti | 114 | 108 | 85 | 72 | 64 | 62 | 59 | 55 | 51 | 42 | 24 |
-| Kasab biryani sach ya jhooth | - | - | - | - | - | - | - | - | - | - | - |
-| Punch monkey maut kaise hui | - | - | - | - | - | - | - | - | - | - | - |
-| Royal Stag No.1 whisky Scotch hai bhi | - | - | - | - | - | - | - | - | - | - | - |
+| WhatsApp SIM rule 1 Jan band | 112 | 107 | 88 | 72 | 63 | 57 | 44 | 37 | 36 | 33 | 14 |
+| Harmanpreet Test 100 teeno format | 116 | 108 | 92 | 77 | 72 | 62 | 60 | 49 | 46 | 43 | 29 |
+| Khan Sir accident hadsa ya saazish | 125 | 110 | 97 | 88 | 83 | 77 | 70 | 68 | 63 | 57 | 42 |
+| Gauri Khan Torii FDA sahi ya zyaadti | 115 | 109 | 87 | 74 | 66 | 64 | 61 | 57 | 53 | 43 | 25 |
+| Kasab biryani sach ya jhooth | 118 | 109 | 86 | 69 | 63 | 61 | 54 | 50 | 48 | 41 | 14 |
+| Punch monkey maut kaise hui | 124 | 110 | 102 | 84 | 77 | 73 | 69 | 63 | 59 | 54 | 37 |
+| Royal Stag No.1 whisky Scotch hai bhi | 108 | 108 | 96 | 72 | 56 | 40 | 36 | 36 | 36 | 32 | 12 |
 | Kohli-Rohit 2 shatak phir bhi haar | - | - | - | - | - | - | - | - | - | - | - |
+| 840 run 4 run se faisla Sai ya Sooryavanshi | - | - | - | - | - | - | - | - | - | - | - |
+| WhatsApp-Insta down IndiGo flights hacker ka hamla | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
