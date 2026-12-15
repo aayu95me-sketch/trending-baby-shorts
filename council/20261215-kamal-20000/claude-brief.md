@@ -1,0 +1,7 @@
+# Claude round 0, LABELLED TEST: UP CM Kamal Yojana "₹20,000 sabko muft? Madad ya chunavi tohfa?" (written before any reply)
+Scores: script 8, voice 7.5, visuals 7, whole reel 7.
+Why it can win: "cm kamal yojana" 5K+ in the 15 Dec MH CSV with search-intent breakdown (apply online, cmkamal.up.gov.in), forms opened today. Closest: WhatsApp SIM rule 1,106, Rs 1500 gaddi 1,028, Delimitation 1,639 (a rule/number that hits the viewer). Against: Census 140, Gratuity 203; Ladli Behna (MP scheme) skipped 14 Dec. Ayush chose this as a labelled test of a state money scheme outside its state.
+Facts (Tribune 14 Dec, FPJ, ANI, Goa Chronicle; after your training, so "unverified" only means you can't see sources.txt): portal launched 14 Dec by Yogi Adityanath; Rs 20,000 in two Rs 10,000 parts, Tribune: Rs 10,000 on loan registration and Rs 10,000 if the loan is approved, on top of the loan; interest-free, collateral-free loans up to Rs 10 lakh; UP women 18-60 as of 1 Jan 2027, registered UP voters; forms from 15 Dec at CSC / gram sachivalaya / urban body centres with Aadhaar + voter ID (Form-6 receipt OK); target 3 crore+ women; est. Rs 60,000 Cr (3 Cr x 20,000 checks); UP polls 2027.
+Length 27.6 s, ~75 words.
+Concerns: (1) political: the end is an open either/or, no claim it's a vote bribe; is it fair?; (2) only Yogi photos, no women/form visual except frame 1; (3) MH audience may not care about a UP scheme.
+Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.
