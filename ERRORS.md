@@ -27,3 +27,8 @@ stock footage with foreign money; giving the whole answer in second 1; big "get 
 - Why the council missed it: Gemini watches a 360p copy and scores virality, not safe area; gpt-oss can't watch at all.
 - Fix: SAFE_X 60 px margin + fitSize() shrink for long tags/labels (TrendShort.tsx); pipeline/edgecheck.py runs after every render in make-day.yml and fails the run if brand-gold touches either edge (it flags all 3 old reels, passes the fixed WhatsApp re-render). Council prompt now asks for edge cuts too.
 - When rendering locally, run `python pipeline/edgecheck.py out/<name>.mp4` before sharing.
+
+## 15 Dec 2026: Charon read the style prompt aloud (King, 22-27 s)
+- What happened: the voice said "Real emotion, never a newsreader. End cleanly after the last word." before the CTA line. The number check passed because every number was still heard.
+- Caught by: Gemini council round 1-2 (audio), confirmed in timeline.json `heard` (English words between "nahi?" and "24 December", 4.6 s gap in `words`).
+- Fix: re-voice with those two sentences removed from style.txt. Check: after every voice, scan `heard` for English style words (emotion, newsreader, cleanly, pace, words per second) before council.
