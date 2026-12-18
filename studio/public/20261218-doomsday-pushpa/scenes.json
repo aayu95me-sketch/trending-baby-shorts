@@ -1,0 +1,14 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: SACNILK EARLY ESTIMATE VIA INDIA.COM, ETV BHARAT (NET, INDIA)",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "PUSHPA 2 KA RECORD TOOTA?", "color": "red", "tag": "AVENGERS: DOOMSDAY · DAY 1 INDIA", "img": "20261218-doomsday-pushpa/real/split-0.jpg", "credit": "PHOTOS: CINEJOSH · OUTLOOK", "fit": "blur"},
+  {"at": "sacnilk", "big": "DAY 1: ₹131.5 CR NET", "color": "gold", "tag": "ENGLISH ₹75 CR · HINDI ₹43 CR (SACNILK)", "img": "20261218-doomsday-pushpa/real/dd-news-1.jpg", "credit": "PHOTO: FILMIBEAT", "fit": "blur"},
+  {"at": "no", "big": "NAHI! PUSHPA 2: ₹164 CR", "color": "red", "tag": "INDIA KA SABSE BADA OPENING DAY ABHI BHI", "img": "20261218-doomsday-pushpa/real/news-0.jpg", "credit": "PHOTO: OUTLOOK INDIA", "fit": "blur"},
+  {"at": "twist", "big": "BAAHUBALI 2 (₹121 CR) PEECHE", "color": "gold", "tag": "DHURANDHAR 2 (₹102.5 CR) BHI · AB NO. 2", "img": "20261218-doomsday-pushpa/real/news-1.jpg", "credit": "PHOTO: INDIA TV", "fit": "blur"},
+  {"at": "hollywood", "big": "HOLLYWOOD RECORD 2X", "color": "gold", "tag": "PEHLE: SPIDER-MAN BRAND NEW DAY ₹60.6 CR", "img": "20261218-doomsday-pushpa/real/dd-news-2.jpg", "credit": "PHOTO: MOVIFIED", "fit": "blur"},
+  {"at": "cta", "big": "KING TIKEGI YA NAHI?", "color": "gold", "tag": "24 DEC RELEASE · COMMENT: HAAN YA NAHI", "img": "20261218-doomsday-pushpa/real/split-1.jpg", "credit": "PHOTOS: ETV BHARAT · GULF NEWS", "fit": "blur"},
+  {"at": "end", "big": "PUSHPA 2 KA RECORD TOOTA?", "color": "red", "tag": "AVENGERS: DOOMSDAY · DAY 1 INDIA", "img": "20261218-doomsday-pushpa/real/split-0.jpg", "credit": "PHOTOS: CINEJOSH · OUTLOOK", "fit": "blur"}
+ ]
+}
