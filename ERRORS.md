@@ -36,3 +36,7 @@ stock footage with foreign money; giving the whole answer in second 1; big "get 
 ## 15 Dec 2026: "glitch" sound at the very end of every reel (Ayush)
 - Cause: the loop-tail scene ("at": "end") fired a whoosh 8 frames before it, right after the CTA, and the clip ended mid-whoosh; music also ended at 0.08 volume instead of fading out.
 - Fix: TrendShort.tsx skips the whoosh on the loop-tail scene and fades the music to 0 at the last frame.
+
+## 18 Dec 2026: Charon read the director's notes aloud again (Doomsday take 1, 41 s)
+- Whisper `heard` was only the notes ("Okay, so this is a young Indian from Delhi..."), none of the script, yet the number check passed and the render used forced timings.
+- Fix: shorter style.txt (one sentence, no "words per second"), small tts.txt change to force a new take. Always read `heard` before council.
