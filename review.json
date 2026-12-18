@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified numeric claim without a reliable source: sacnilk estimate of 131 crore on day 1",
+    "Unverified claim presented as fact: Pushpa Two record of 174 crore",
+    "Unverified claim presented as fact: Baahubali Two record of 191 crore",
+    "Unverified claim presented as fact: Hollywood’s old record of 7 crore and its doubling"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "ikatteys (should be ikattees)",
+    "ikkees (should be ikkees)",
+    "sacnilk (non‑standard term)",
+    "cta (unusual abbreviation)"
+   ],
+   "one_line_verdict": "The script contains several unverified numeric claims without sources and a few Hinglish spelling oddities, and it lacks a defined hook option."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

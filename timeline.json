@@ -1,0 +1,512 @@
+{
+ "total": 23.62,
+ "voice": "20261218-doomsday-pushpa/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Doomsday ne pehle hi din Pushpa Two ka record tod diya?",
+   "end": 2.377
+  },
+  {
+   "start": 2.489,
+   "text": "Early estimate: India mein pehle din ek sau ikattees crore net.",
+   "end": 6.209
+  },
+  {
+   "start": 6.586,
+   "text": "Jawab hai nahi. Pushpa Two ka record ek sau chausath crore, abhi bhi safe.",
+   "end": 10.58
+  },
+  {
+   "start": 10.58,
+   "text": "Lekin Baahubali Two ke ek sau ikkees crore ko peeche chhod diya.",
+   "end": 13.562
+  },
+  {
+   "start": 13.679,
+   "text": "Hollywood ka purana record saath crore tha, Doomsday ne dugna kar diya.",
+   "end": 17.586
+  },
+  {
+   "start": 17.796,
+   "text": "Chaubees December ko SRK ki King aa rahi hai. Doomsday ke saamne tikegi? Haan ya nahi, comment karo.",
+   "end": 22.62
+  }
+ ],
+ "words": [
+  {
+   "w": "Doomsday",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "w": "ne",
+   "start": 0.4,
+   "end": 0.725
+  },
+  {
+   "w": "pehle",
+   "start": 0.745,
+   "end": 0.852
+  },
+  {
+   "w": "hi",
+   "start": 0.872,
+   "end": 0.98
+  },
+  {
+   "w": "din",
+   "start": 1.0,
+   "end": 1.16
+  },
+  {
+   "w": "Pushpa",
+   "start": 1.18,
+   "end": 1.37
+  },
+  {
+   "w": "Two",
+   "start": 1.39,
+   "end": 1.58
+  },
+  {
+   "w": "ka",
+   "start": 1.6,
+   "end": 1.79
+  },
+  {
+   "w": "record",
+   "start": 1.81,
+   "end": 2.0
+  },
+  {
+   "w": "tod",
+   "start": 2.02,
+   "end": 2.18
+  },
+  {
+   "w": "diya?",
+   "start": 2.2,
+   "end": 2.469
+  },
+  {
+   "w": "Early",
+   "start": 2.489,
+   "end": 3.02
+  },
+  {
+   "w": "estimate:",
+   "start": 3.04,
+   "end": 3.46
+  },
+  {
+   "w": "India",
+   "start": 3.48,
+   "end": 3.98
+  },
+  {
+   "w": "mein",
+   "start": 4.0,
+   "end": 4.18
+  },
+  {
+   "w": "pehle",
+   "start": 4.2,
+   "end": 4.46
+  },
+  {
+   "w": "din",
+   "start": 4.48,
+   "end": 4.7
+  },
+  {
+   "w": "ek",
+   "start": 4.72,
+   "end": 4.94
+  },
+  {
+   "w": "sau",
+   "start": 4.96,
+   "end": 5.08
+  },
+  {
+   "w": "ikattees",
+   "start": 5.1,
+   "end": 5.7
+  },
+  {
+   "w": "crore",
+   "start": 5.72,
+   "end": 5.96
+  },
+  {
+   "w": "net.",
+   "start": 5.98,
+   "end": 6.566
+  },
+  {
+   "w": "Jawab",
+   "start": 6.586,
+   "end": 7.06
+  },
+  {
+   "w": "hai",
+   "start": 7.08,
+   "end": 7.18
+  },
+  {
+   "w": "nahi.",
+   "start": 7.2,
+   "end": 7.36
+  },
+  {
+   "w": "Pushpa",
+   "start": 7.38,
+   "end": 7.84
+  },
+  {
+   "w": "Two",
+   "start": 7.86,
+   "end": 8.32
+  },
+  {
+   "w": "ka",
+   "start": 8.34,
+   "end": 8.39
+  },
+  {
+   "w": "record",
+   "start": 8.41,
+   "end": 8.46
+  },
+  {
+   "w": "ek",
+   "start": 8.48,
+   "end": 8.76
+  },
+  {
+   "w": "sau",
+   "start": 8.78,
+   "end": 9.16
+  },
+  {
+   "w": "chausath",
+   "start": 9.18,
+   "end": 9.58
+  },
+  {
+   "w": "crore,",
+   "start": 9.6,
+   "end": 9.981
+  },
+  {
+   "w": "abhi",
+   "start": 10.001,
+   "end": 10.2
+  },
+  {
+   "w": "bhi",
+   "start": 10.22,
+   "end": 10.32
+  },
+  {
+   "w": "safe.",
+   "start": 10.34,
+   "end": 10.56
+  },
+  {
+   "w": "Lekin",
+   "start": 10.58,
+   "end": 11.34
+  },
+  {
+   "w": "Baahubali",
+   "start": 11.36,
+   "end": 11.54
+  },
+  {
+   "w": "Two",
+   "start": 11.56,
+   "end": 11.68
+  },
+  {
+   "w": "ke",
+   "start": 11.7,
+   "end": 11.77
+  },
+  {
+   "w": "ek",
+   "start": 11.79,
+   "end": 11.86
+  },
+  {
+   "w": "sau",
+   "start": 11.88,
+   "end": 12.283
+  },
+  {
+   "w": "ikkees",
+   "start": 12.303,
+   "end": 12.6
+  },
+  {
+   "w": "crore",
+   "start": 12.62,
+   "end": 12.84
+  },
+  {
+   "w": "ko",
+   "start": 12.86,
+   "end": 12.94
+  },
+  {
+   "w": "peeche",
+   "start": 12.96,
+   "end": 13.18
+  },
+  {
+   "w": "chhod",
+   "start": 13.2,
+   "end": 13.38
+  },
+  {
+   "w": "diya.",
+   "start": 13.4,
+   "end": 13.659
+  },
+  {
+   "w": "Hollywood",
+   "start": 13.679,
+   "end": 14.34
+  },
+  {
+   "w": "ka",
+   "start": 14.36,
+   "end": 14.52
+  },
+  {
+   "w": "purana",
+   "start": 14.54,
+   "end": 14.96
+  },
+  {
+   "w": "record",
+   "start": 14.98,
+   "end": 15.2
+  },
+  {
+   "w": "saath",
+   "start": 15.22,
+   "end": 15.56
+  },
+  {
+   "w": "crore",
+   "start": 15.58,
+   "end": 15.77
+  },
+  {
+   "w": "tha,",
+   "start": 15.79,
+   "end": 15.98
+  },
+  {
+   "w": "Doomsday",
+   "start": 16.0,
+   "end": 16.58
+  },
+  {
+   "w": "ne",
+   "start": 16.6,
+   "end": 16.88
+  },
+  {
+   "w": "dugna",
+   "start": 16.9,
+   "end": 17.24
+  },
+  {
+   "w": "kar",
+   "start": 17.26,
+   "end": 17.4
+  },
+  {
+   "w": "diya.",
+   "start": 17.42,
+   "end": 17.776
+  },
+  {
+   "w": "Chaubees",
+   "start": 17.796,
+   "end": 18.32
+  },
+  {
+   "w": "December",
+   "start": 18.34,
+   "end": 18.68
+  },
+  {
+   "w": "ko",
+   "start": 18.7,
+   "end": 18.8
+  },
+  {
+   "w": "SRK",
+   "start": 18.82,
+   "end": 19.06
+  },
+  {
+   "w": "ki",
+   "start": 19.08,
+   "end": 19.12
+  },
+  {
+   "w": "King",
+   "start": 19.14,
+   "end": 19.18
+  },
+  {
+   "w": "aa",
+   "start": 19.2,
+   "end": 19.48
+  },
+  {
+   "w": "rahi",
+   "start": 19.5,
+   "end": 19.78
+  },
+  {
+   "w": "hai.",
+   "start": 19.8,
+   "end": 19.92
+  },
+  {
+   "w": "Doomsday",
+   "start": 19.94,
+   "end": 20.56
+  },
+  {
+   "w": "ke",
+   "start": 20.58,
+   "end": 20.7
+  },
+  {
+   "w": "saamne",
+   "start": 20.72,
+   "end": 20.94
+  },
+  {
+   "w": "tikegi?",
+   "start": 20.96,
+   "end": 21.28
+  },
+  {
+   "w": "Haan",
+   "start": 21.3,
+   "end": 21.51
+  },
+  {
+   "w": "ya",
+   "start": 21.53,
+   "end": 21.74
+  },
+  {
+   "w": "nahi,",
+   "start": 21.76,
+   "end": 22.148
+  },
+  {
+   "w": "comment",
+   "start": 22.168,
+   "end": 22.42
+  },
+  {
+   "w": "karo.",
+   "start": 22.44,
+   "end": 22.62
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "sacnilk": 2.489,
+  "no": 6.586,
+  "twist": 10.58,
+  "hollywood": 13.679,
+  "cta": 17.796
+ },
+ "numbers": [],
+ "heard": [
+  "दूम्स",
+  "देने",
+  "पहले",
+  "दिन",
+  "पुष्पाटु",
+  "का",
+  "लेकोट",
+  "तोर",
+  "दिया",
+  "अर्ली",
+  "अस्टिमेट",
+  "अडिया",
+  "में",
+  "पहले",
+  "दिन",
+  "एक",
+  "सो",
+  "एकतीस",
+  "करोर",
+  "नेट",
+  "जवाब",
+  "है",
+  "न",
+  "नहीं",
+  "पुशपाटो",
+  "का",
+  "लिको़",
+  "अग्शो",
+  "चोस़त",
+  "करोड",
+  "अभी",
+  "भी",
+  "सेझ",
+  "लेकिन",
+  "बाहु",
+  "बली",
+  "तू",
+  "के",
+  "अग्शो",
+  "एक्ष",
+  "करोड",
+  "को",
+  "पीछे",
+  "चोर",
+  "दिया",
+  "अलिवूड",
+  "का",
+  "पुराना",
+  "रेएग...",
+  "साथ",
+  "करोड़ा",
+  "दुम्स",
+  "देने",
+  "दोगना",
+  "कर",
+  "दिया",
+  "चोबीस",
+  "दिसमबर",
+  "को",
+  "एसर",
+  "के",
+  "की",
+  "किंगारी",
+  "है",
+  "दुम्स",
+  "दे",
+  "के",
+  "सामने",
+  "टिकिखी",
+  "है",
+  "ना",
+  "कमेंट",
+  "करो"
+ ]
+}
