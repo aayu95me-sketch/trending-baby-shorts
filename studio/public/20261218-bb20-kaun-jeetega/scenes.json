@@ -3,13 +3,77 @@
  "note": "TEST · SOURCE: INDIA.COM, INDIA TV, DECCAN CHRONICLE (17-18 DEC)",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "WINNER KAUN? LIST SACH?", "color": "red", "tag": "BIGG BOSS 20 · FINALE 20 DEC", "img": "20261218-bb20-kaun-jeetega/real/news-0.jpg", "credit": "PHOTO: INDIA.COM", "fit": "blur"},
-  {"at": "top", "big": "TOP 5 PAKKE", "color": "gold", "tag": "QAZI · SCOUTOP · YUNG DSA · GULLU · ARISHFA", "img": "20261218-bb20-kaun-jeetega/real/news-6.jpg", "credit": "PHOTO: FILMIBEAT", "fit": "blur"},
-  {"at": "aamrapali", "big": "AAMRAPALI BAHAR", "color": "red", "tag": "FINALE WEEK · KAM VOTES", "img": "20261218-bb20-kaun-jeetega/real/news-8.jpg", "credit": "PHOTO: DAILY JAGRAN", "fit": "blur"},
-  {"at": "qazi", "big": "PEHLA FINALIST: QAZI", "color": "gold", "tag": "TICKET TO FINALE JEETA", "img": "20261218-bb20-kaun-jeetega/real/news-1.jpg", "credit": "PHOTO: ETV BHARAT", "fit": "blur"},
-  {"at": "list", "big": "VOTING LIST OFFICIAL NAHI", "color": "red", "tag": "VIRAL TREND: SCOUTOP, QAZI AAGE", "img": "20261218-bb20-kaun-jeetega/real/news-4.jpg", "credit": "PHOTO: DECCAN CHRONICLE", "fit": "blur"},
-  {"at": "finale", "big": "SUNDAY RAAT FAISLA", "color": "gold", "tag": "JIOHOTSTAR 9 PM · COLORS 10:30 PM", "img": "20261218-bb20-kaun-jeetega/real/news-7.jpg", "credit": "PHOTO: SIASAT", "fit": "blur"},
-  {"at": "cta", "big": "QAZI YA SCOUTOP?", "color": "gold", "tag": "COMMENT KARO: AAPKA VOTE", "img": "20261218-bb20-kaun-jeetega/real/news-0.jpg", "credit": "PHOTO: INDIA.COM", "fit": "blur"},
-  {"at": "end", "big": "WINNER KAUN? LIST SACH?", "color": "red", "tag": "BIGG BOSS 20 · FINALE 20 DEC", "img": "20261218-bb20-kaun-jeetega/real/news-0.jpg", "credit": "PHOTO: INDIA.COM", "fit": "blur"}
+  {
+   "at": 0,
+   "big": "WINNER KAUN? LIST SACH?",
+   "color": "red",
+   "tag": "BIGG BOSS 20 · FINALE 20 DEC",
+   "img": "20261218-bb20-kaun-jeetega/real/news-0.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "blur"
+  },
+  {
+   "at": "list",
+   "big": "VOTING LIST: UNOFFICIAL",
+   "color": "red",
+   "tag": "VIRAL TREND: SCOUTOP, QAZI AAGE",
+   "img": "20261218-bb20-kaun-jeetega/real/news-4.jpg",
+   "credit": "PHOTO: DECCAN CHRONICLE",
+   "fit": "blur"
+  },
+  {
+   "at": "top",
+   "big": "PAKKA: TOP 5",
+   "color": "gold",
+   "tag": "QAZI · SCOUTOP · YUNG DSA · GULLU · ARISHFA",
+   "img": "20261218-bb20-kaun-jeetega/real/news-6.jpg",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "blur"
+  },
+  {
+   "at": "aamrapali",
+   "big": "AAMRAPALI BAHAR",
+   "color": "red",
+   "tag": "FINALE WEEK · KAM VOTES",
+   "img": "20261218-bb20-kaun-jeetega/real/news-8.jpg",
+   "credit": "PHOTO: DAILY JAGRAN",
+   "fit": "blur"
+  },
+  {
+   "at": "qazi",
+   "big": "PEHLA FINALIST: QAZI",
+   "color": "gold",
+   "tag": "TICKET TO FINALE JEETA",
+   "img": "20261218-bb20-kaun-jeetega/real/news-1.jpg",
+   "credit": "PHOTO: ETV BHARAT",
+   "fit": "blur"
+  },
+  {
+   "at": "finale",
+   "big": "SUNDAY RAAT FAISLA",
+   "color": "gold",
+   "tag": "JIOHOTSTAR 9 PM · COLORS 10:30 PM",
+   "img": "20261218-bb20-kaun-jeetega/real/news-7.jpg",
+   "credit": "PHOTO: SIASAT",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "TROPHY: QAZI YA SCOUTOP?",
+   "color": "gold",
+   "tag": "COMMENT KARO: AAPKA VOTE",
+   "img": "20261218-bb20-kaun-jeetega/real/news-0.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "WINNER KAUN? LIST SACH?",
+   "color": "red",
+   "tag": "BIGG BOSS 20 · FINALE 20 DEC",
+   "img": "20261218-bb20-kaun-jeetega/real/news-0.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "blur"
+  }
  ]
 }
