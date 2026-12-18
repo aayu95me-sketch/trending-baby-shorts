@@ -16,3 +16,17 @@ Photos: Cinejosh, Outlook India, Filmibeat, India TV, Movified, ETV Bharat, Gulf
 Tags: avengers doomsday box office collection, doomsday collection, avengers doomsday day 1 collection india, doomsday vs pushpa 2, doomsday box office india, avengers doomsday review, doomsday collection worldwide, king vs doomsday, robert downey jr doctor doom
 Pinned comment: Sacnilk: Doomsday Day 1 ₹131.5 Cr net, Pushpa 2 ₹164 Cr ka record safe, par Baahubali 2 peeche. 24 Dec ko King: Doomsday ke saamne TIKEGI ya NAHI? 👇
 Related video: King ₹665 Cr vs Jawan (KQisWo_pDwI) (same CTA, our best recent Short, 3,614).
+
+## 2. TEST: Bigg Boss 20 winner kaun? 3 h after Doomsday (labelled test: reality TV, debate)
+File: 20261218-bb20-kaun-jeetega (project files: trending-baby/2026-12-18/bb20-kaun-jeetega.mp4)
+Title: Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts
+Description:
+Bigg Boss 20 ka grand finale Sunday 20 Dec 2026: JioHotstar 9 PM, Colors TV 10:30 PM. Host Salman Khan winner announce karenge.
+Top 5: Qazi Touqeer, ScoutOP (Tanmay Singh), Yung DSA (Harsh Vijay Machare), Gullu (Kushal Tanwar), Arishfa Khan.
+Aamrapali Dubey finale week mein kam votes ki wajah se evict hui (India.com, 18 Dec). Qazi Touqeer Ticket to Finale jeetkar pehle finalist bane (India TV, 11 Dec).
+Social media par ghoom rahi voting lists mein ScoutOP aur Qazi aage hain, lekin ye official aankde nahi hain.
+Photos: India.com, Filmibeat, Daily Jagran, ETV Bharat, Deccan Chronicle, Siasat (news images).
+#biggboss20 #bb20 #shorts
+Tags: bigg boss 20 winner, bigg boss 20 voting, bigg boss 20 voting list today, bigg boss 20 finale, bigg boss 20 top 5, qazi touqeer, scoutop bigg boss, bb20 winner, bigg boss 20 voting results
+Pinned comment: Pakka: top 5 = Qazi, ScoutOP, Yung DSA, Gullu, Arishfa; finale Sunday 20 Dec. Viral voting list official nahi. Aapka vote: QAZI ya SCOUTOP? 👇
+Related video: Khan Sir "hadsa ya saazish?" (DbGcn4YM10Y) (either/or debate with the most comments after Punch).
