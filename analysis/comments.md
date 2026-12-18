@@ -1,18 +1,18 @@
 # Doubt Clear comments and engagement
 
-Updated 18 Dec 2026 09:32 IST from the YouTube Data API. 71 public uploads, 84,821 views, 1,218 likes, 65 comments.
+Updated 18 Dec 2026 11:59 IST from the YouTube Data API. 71 public uploads, 84,833 views, 1,220 likes, 65 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
 | 2026-12-16 12:30 | [CM Kamal Yojana ₹20,000 sabko muft? Shart kya hai, madad ya chunavi tohfa? #shorts](https://youtu.be/VX3p4sFygvw) | 1178 | 1 | 0 | 0.1 |
-| 2026-12-16 09:30 | [King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts](https://youtu.be/KQisWo_pDwI) | 3614 | 34 | 0 | 0.9 |
+| 2026-12-16 09:30 | [King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts](https://youtu.be/KQisWo_pDwI) | 3623 | 36 | 0 | 1.0 |
 | 2026-12-15 21:58 | [Doubt Clear Live Stream](https://youtu.be/gjxvYsVmKLY) | 0 | 0 | 0 | - |
 | 2026-12-15 12:30 | [Ek hi din WhatsApp-Insta down aur IndiGo flights cancel: hacker ka hamla? 😳 #shorts](https://youtu.be/BbeSDNhsS-Q) | 973 | 6 | 0 | 0.6 |
-| 2026-12-15 09:30 | [840 run, sirf 4 run se faisla! Sai ya Sooryavanshi, asli hero kaun? 🏏 #shorts](https://youtu.be/A1P6Qc_ukYg) | 1035 | 27 | 4 | 2.6 |
+| 2026-12-15 09:30 | [840 run, sirf 4 run se faisla! Sai ya Sooryavanshi, asli hero kaun? 🏏 #shorts](https://youtu.be/A1P6Qc_ukYg) | 1036 | 27 | 4 | 2.6 |
 | 2026-12-13 23:00 | [Kohli-Rohit ke 2 shatak, phir bhi HAAR! Sachin ka record toota? 🏏 #shorts](https://youtu.be/GPpMb-JE6Vg) | 2140 | 34 | 9 | 1.6 |
 | 2026-12-13 12:00 | [IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab](https://youtu.be/yqnF54Wb26c) | 142 | 1 | 1 | 0.7 |
 | 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 1460 | 19 | 3 | 1.3 |
-| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 12315 | 220 | 12 | 1.8 |
+| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 12317 | 220 | 12 | 1.8 |
 | 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 446 | 3 | 1 | 0.7 |
 | 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1521 | 12 | 2 | 0.8 |
 | 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1660 | 39 | 7 | 2.3 |

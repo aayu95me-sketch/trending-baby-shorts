@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 18 Dec 2026 09:32 IST from the YouTube Data API (public counts). Median latest views: 435. A hit is about 5x the median (playbook rule; re-test).
+Updated 18 Dec 2026 11:59 IST from the YouTube Data API (public counts). Median latest views: 435. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -63,12 +63,13 @@ Updated 18 Dec 2026 09:32 IST from the YouTube Data API (public counts). Median 
 | 2026-12-11 12:30 | [Khan Sir accident hadsa ya saazish](https://youtube.com/shorts/DbGcn4YM10Y) | - | - | 1607 | 1659 | 1660 | 39 | 7 |  |
 | 2026-12-12 11:00 | [Gauri Khan Torii FDA sahi ya zyaadti](https://youtube.com/shorts/KYaAPc3pQ_M) | - | - | - | 1516 | 1521 | 12 | 2 |  |
 | 2026-12-12 14:00 | [Kasab biryani sach ya jhooth](https://youtube.com/shorts/8tCEubbzeuU) | - | - | - | 430 | 446 | 3 | 1 |  |
-| 2026-12-12 17:00 | [Punch monkey maut kaise hui](https://youtube.com/shorts/w1T_aQfOkAg) | - | 1480 | 9543 | 12101 | 12315 | 220 | 12 | yes |
+| 2026-12-12 17:00 | [Punch monkey maut kaise hui](https://youtube.com/shorts/w1T_aQfOkAg) | - | 1480 | 9543 | 12101 | 12317 | 220 | 12 | yes |
 | 2026-12-13 09:30 | [Royal Stag No.1 whisky Scotch hai bhi](https://youtube.com/shorts/COWPWlvhQOE) | - | - | 778 | 1335 | 1460 | 19 | 3 |  |
 | 2026-12-13 23:00 | [Kohli-Rohit 2 shatak phir bhi haar](https://youtube.com/shorts/GPpMb-JE6Vg) | - | - | - | - | 2140 | 34 | 9 |  |
-| 2026-12-15 09:30 | [840 run 4 run se faisla Sai ya Sooryavanshi](https://youtube.com/shorts/A1P6Qc_ukYg) | - | - | - | 1035 | 1035 | 27 | 4 |  |
+| 2026-12-15 09:30 | [840 run 4 run se faisla Sai ya Sooryavanshi](https://youtube.com/shorts/A1P6Qc_ukYg) | - | - | - | 1035 | 1036 | 27 | 4 |  |
 | 2026-12-15 12:30 | [WhatsApp-Insta down IndiGo flights hacker ka hamla](https://youtube.com/shorts/BbeSDNhsS-Q) | - | - | - | 973 | 973 | 6 | 0 |  |
-| 2026-12-16 09:30 | [King release se pehle 665 crore Jawan record todegi](https://youtube.com/shorts/KQisWo_pDwI) | - | - | - | - | 3614 | 34 | 0 | yes |
+| 2026-12-16 09:30 | [King release se pehle 665 crore Jawan record todegi](https://youtube.com/shorts/KQisWo_pDwI) | - | - | - | - | 3623 | 36 | 0 | yes |
 | 2026-12-16 12:30 | [TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa](https://youtube.com/shorts/VX3p4sFygvw) | - | - | - | - | 1178 | 1 | 0 |  |
+| 2026-12-18 12:30 | [Doomsday ne Pushpa 2 ka record toda Day 1](https://youtube.com/shorts/pcAArmpmRrc) | - | - | - | - | - | - | - |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.
