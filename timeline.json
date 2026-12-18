@@ -1,0 +1,502 @@
+{
+ "total": 24.89,
+ "voice": "20261218-bb20-kaun-jeetega/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Bigg Boss twenty ka winner kaun? Viral voting list sach hai kya?",
+   "end": 3.009
+  },
+  {
+   "start": 3.258,
+   "text": "Seedha jawab: ye list official nahi. Usme ScoutOP aur Qazi aage dikhaye ja rahe hain.",
+   "end": 7.835
+  },
+  {
+   "start": 8.165,
+   "text": "Pakka sirf itna: top paanch mein Qazi Touqeer, ScoutOP, Yung DSA, Gullu aur Arishfa Khan.",
+   "end": 13.256
+  },
+  {
+   "start": 13.66,
+   "text": "Aamrapali finale week mein kam votes ki wajah se bahar.",
+   "end": 15.926
+  },
+  {
+   "start": 16.395,
+   "text": "Qazi ticket to finale jeetke sabse pehle finalist bane.",
+   "end": 18.946
+  },
+  {
+   "start": 19.171,
+   "text": "Faisla Sunday raat, Salman Khan sunayenge.",
+   "end": 21.205
+  },
+  {
+   "start": 21.472,
+   "text": "Trophy kiski: Qazi ya ScoutOP? Comment karo.",
+   "end": 23.89
+  }
+ ],
+ "words": [
+  {
+   "w": "Bigg",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "w": "Boss",
+   "start": 0.28,
+   "end": 0.49
+  },
+  {
+   "w": "twenty",
+   "start": 0.51,
+   "end": 0.72
+  },
+  {
+   "w": "ka",
+   "start": 0.74,
+   "end": 0.94
+  },
+  {
+   "w": "winner",
+   "start": 0.96,
+   "end": 1.16
+  },
+  {
+   "w": "kaun?",
+   "start": 1.18,
+   "end": 1.64
+  },
+  {
+   "w": "Viral",
+   "start": 1.66,
+   "end": 2.04
+  },
+  {
+   "w": "voting",
+   "start": 2.06,
+   "end": 2.38
+  },
+  {
+   "w": "list",
+   "start": 2.4,
+   "end": 2.46
+  },
+  {
+   "w": "sach",
+   "start": 2.48,
+   "end": 2.72
+  },
+  {
+   "w": "hai",
+   "start": 2.74,
+   "end": 2.84
+  },
+  {
+   "w": "kya?",
+   "start": 2.86,
+   "end": 3.238
+  },
+  {
+   "w": "Seedha",
+   "start": 3.258,
+   "end": 3.7
+  },
+  {
+   "w": "jawab:",
+   "start": 3.72,
+   "end": 4.198
+  },
+  {
+   "w": "ye",
+   "start": 4.218,
+   "end": 4.38
+  },
+  {
+   "w": "list",
+   "start": 4.4,
+   "end": 4.7
+  },
+  {
+   "w": "official",
+   "start": 4.72,
+   "end": 5.12
+  },
+  {
+   "w": "nahi.",
+   "start": 5.14,
+   "end": 5.7
+  },
+  {
+   "w": "Usme",
+   "start": 5.72,
+   "end": 5.98
+  },
+  {
+   "w": "ScoutOP",
+   "start": 6.0,
+   "end": 6.54
+  },
+  {
+   "w": "aur",
+   "start": 6.56,
+   "end": 6.66
+  },
+  {
+   "w": "Qazi",
+   "start": 6.68,
+   "end": 6.98
+  },
+  {
+   "w": "aage",
+   "start": 7.0,
+   "end": 7.22
+  },
+  {
+   "w": "dikhaye",
+   "start": 7.24,
+   "end": 7.48
+  },
+  {
+   "w": "ja",
+   "start": 7.5,
+   "end": 7.6
+  },
+  {
+   "w": "rahe",
+   "start": 7.62,
+   "end": 7.72
+  },
+  {
+   "w": "hain.",
+   "start": 7.74,
+   "end": 8.145
+  },
+  {
+   "w": "Pakka",
+   "start": 8.165,
+   "end": 8.42
+  },
+  {
+   "w": "sirf",
+   "start": 8.44,
+   "end": 8.58
+  },
+  {
+   "w": "itna:",
+   "start": 8.6,
+   "end": 9.147
+  },
+  {
+   "w": "top",
+   "start": 9.167,
+   "end": 9.383
+  },
+  {
+   "w": "paanch",
+   "start": 9.403,
+   "end": 9.62
+  },
+  {
+   "w": "mein",
+   "start": 9.64,
+   "end": 9.82
+  },
+  {
+   "w": "Qazi",
+   "start": 9.84,
+   "end": 10.16
+  },
+  {
+   "w": "Touqeer,",
+   "start": 10.18,
+   "end": 10.62
+  },
+  {
+   "w": "ScoutOP,",
+   "start": 10.64,
+   "end": 11.32
+  },
+  {
+   "w": "Yung",
+   "start": 11.34,
+   "end": 11.72
+  },
+  {
+   "w": "DSA,",
+   "start": 11.74,
+   "end": 12.06
+  },
+  {
+   "w": "Gullu",
+   "start": 12.08,
+   "end": 12.4
+  },
+  {
+   "w": "aur",
+   "start": 12.42,
+   "end": 12.6
+  },
+  {
+   "w": "Arishfa",
+   "start": 12.62,
+   "end": 13.12
+  },
+  {
+   "w": "Khan.",
+   "start": 13.14,
+   "end": 13.64
+  },
+  {
+   "w": "Aamrapali",
+   "start": 13.66,
+   "end": 14.12
+  },
+  {
+   "w": "finale",
+   "start": 14.14,
+   "end": 14.5
+  },
+  {
+   "w": "week",
+   "start": 14.52,
+   "end": 14.68
+  },
+  {
+   "w": "mein",
+   "start": 14.7,
+   "end": 14.99
+  },
+  {
+   "w": "kam",
+   "start": 15.01,
+   "end": 15.3
+  },
+  {
+   "w": "votes",
+   "start": 15.32,
+   "end": 15.61
+  },
+  {
+   "w": "ki",
+   "start": 15.63,
+   "end": 15.92
+  },
+  {
+   "w": "wajah",
+   "start": 15.94,
+   "end": 16.23
+  },
+  {
+   "w": "se",
+   "start": 16.25,
+   "end": 16.23
+  },
+  {
+   "w": "bahar.",
+   "start": 16.25,
+   "end": 16.375
+  },
+  {
+   "w": "Qazi",
+   "start": 16.395,
+   "end": 16.52
+  },
+  {
+   "w": "ticket",
+   "start": 16.54,
+   "end": 16.8
+  },
+  {
+   "w": "to",
+   "start": 16.82,
+   "end": 16.94
+  },
+  {
+   "w": "finale",
+   "start": 16.96,
+   "end": 17.3
+  },
+  {
+   "w": "jeetke",
+   "start": 17.32,
+   "end": 17.662
+  },
+  {
+   "w": "sabse",
+   "start": 17.682,
+   "end": 18.023
+  },
+  {
+   "w": "pehle",
+   "start": 18.043,
+   "end": 18.38
+  },
+  {
+   "w": "finalist",
+   "start": 18.4,
+   "end": 18.72
+  },
+  {
+   "w": "bane.",
+   "start": 18.74,
+   "end": 19.151
+  },
+  {
+   "w": "Faisla",
+   "start": 19.171,
+   "end": 19.58
+  },
+  {
+   "w": "Sunday",
+   "start": 19.6,
+   "end": 19.94
+  },
+  {
+   "w": "raat,",
+   "start": 19.96,
+   "end": 20.18
+  },
+  {
+   "w": "Salman",
+   "start": 20.2,
+   "end": 20.64
+  },
+  {
+   "w": "Khan",
+   "start": 20.66,
+   "end": 20.82
+  },
+  {
+   "w": "sunayenge.",
+   "start": 20.84,
+   "end": 21.452
+  },
+  {
+   "w": "Trophy",
+   "start": 21.472,
+   "end": 21.86
+  },
+  {
+   "w": "kiski:",
+   "start": 21.88,
+   "end": 22.268
+  },
+  {
+   "w": "Qazi",
+   "start": 22.288,
+   "end": 22.514
+  },
+  {
+   "w": "ya",
+   "start": 22.534,
+   "end": 22.76
+  },
+  {
+   "w": "ScoutOP?",
+   "start": 22.78,
+   "end": 23.392
+  },
+  {
+   "w": "Comment",
+   "start": 23.412,
+   "end": 23.72
+  },
+  {
+   "w": "karo.",
+   "start": 23.74,
+   "end": 23.89
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "list": 3.258,
+  "top": 8.165,
+  "aamrapali": 13.66,
+  "qazi": 16.395,
+  "finale": 19.171,
+  "cta": 21.472
+ },
+ "numbers": [],
+ "heard": [
+  "बिग",
+  "बोस्",
+  "20",
+  "का",
+  "विन्र",
+  "कोन?",
+  "वाईरल",
+  "वोटिंग",
+  "लिस",
+  "साच",
+  "है",
+  "क्या?",
+  "सीड़ा",
+  "जबाब",
+  "ये",
+  "लिस्ट",
+  "अफिष्यल",
+  "नहीं,",
+  "उस",
+  "में",
+  "स्काूट",
+  "अपी",
+  "और",
+  "काजी",
+  "अगे",
+  "दिखाए",
+  "जारे",
+  "हैं",
+  "पकगा",
+  "सिर",
+  "फित्ना,",
+  "तोब",
+  "खाज",
+  "में",
+  "काजी",
+  "तोकीर,",
+  "श्काूटोपी,",
+  "यंग्टीए",
+  "से,",
+  "गुल्टू",
+  "और",
+  "आरीषवाखान.",
+  "आम्रपाली",
+  "फिनाले",
+  "वीक",
+  "में",
+  "भीग",
+  "भाज़े",
+  "बाज़े",
+  "बआब",
+  "अच्च़",
+  "बाच्चा",
+  "दो",
+  "कचासी",
+  "तिक्ट",
+  "तो",
+  "फिनाली",
+  "जीद",
+  "को",
+  "जीद",
+  "के",
+  "पहले",
+  "फाले",
+  "फाइनलिस्त",
+  "बने",
+  "वैसला",
+  "सुंडे",
+  "राद",
+  "सल्मान",
+  "खान",
+  "सोनाँंगे",
+  "ब्राफी",
+  "किस्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्किष्क",
+  "काजीया",
+  "स्काउतोपी",
+  "कोमेंट",
+  "करो"
+ ]
+}

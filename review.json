@@ -1,0 +1,34 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Aamrapali's eviction is stated as a definitive fact rather than attributed to reports or episodes ('reports ke mutabik')."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Pacy and engaging reality show explainer, but unconfirmed eviction details should be attributed to avoid factual inaccuracies."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "list official nahi (claim without source)",
+    "ScoutOP aur Qazi aage dikhaye ja rahe hain (unverified claim)",
+    "top paanch mein Qazi Touqeer, ScoutOP, Yung DSA, Gullu aur Arishfa Khan (unverified claim)",
+    "Aamrapali finale week mein kam votes ki wajah se bahar (unverified claim)",
+    "Qazi ticket to finale jeetke sabse pehle finalist bane (unverified claim)",
+    "Salman Khan Sunday raat finale mein sunayenge (unverified claim)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Script has several unverified factual claims without attribution but no number mismatches; no hook options were provided."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
