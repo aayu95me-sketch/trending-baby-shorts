@@ -18,3 +18,8 @@ Stats: analysis/scorecard.md (18 Dec 09:32 IST, median 435) + LESSONS.md. Lane o
 | bigg boss 20 winner | 2K+ | Finale not yet; voting-list searches, no answer to give (celeb median 141) |
 | ibps clerk prelims result | 2K+ | Utility lookup, no doubt |
 | BMC, टाटा, बोनस शेयर, radhakishan damani, नीलामी, श्रुती मराठे, 2026, times of india, zuckerberg, oracle layoffs | 100-2K+ | Vague, tiny, no confirmed news, or global business (Buffett 261) |
+
+## Labelled test (Ayush tapped "Labelled test today" 09:54 IST after asking "How about big boss?")
+| Candidate | Volume | Lane | Closest past Shorts | Why test | Slot |
+|---|---|---|---|---|---|
+| **TEST: Bigg Boss 20 winner kaun? Viral voting list sach hai? Qazi ya ScoutOP?** | bigg boss 20 winner 2K+ (voting list today, voting results today) | LABELLED TEST: reality TV finale week, debate | No reality-TV Short yet. Celeb personal life median 141; debate CTAs get comments (Punch 12, Kohli 9, Khan Sir 7) | Confirmed only: top 5, Aamrapali out, Qazi first finalist, finale Sun 20 Dec; voting lists = unofficial. Tests whether reality TV travels. Follow-up winner Short finale night. | 18 Dec, 3 h from Doomsday |

@@ -24,15 +24,32 @@ try:
     listed = [m["name"].split("/")[-1] for m in requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key}, timeout=60).json().get("models", []) if "tts" in m["name"]]
 except Exception:
     listed = []
-r = None
-for model in [first] + [m for m in sorted(listed, reverse=True) if m != first]:
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=180)
-    print(model, r.status_code)
-    if r.status_code == 200:
+def take():
+    r = None
+    for model in [first] + [m for m in sorted(listed, reverse=True) if m != first]:
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=180)
+        print(model, r.status_code)
+        if r.status_code == 200:
+            return base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        print(r.text[:300])
+    return None
+# Length guard (18 Dec): Charon sometimes reads the director's notes aloud first (15 Dec King, 18 Dec Doomsday x2), which shows up as a take far
+# longer than the words need. A normal take runs ~2.7 words/s; reject takes over 1.3x that + 2 s, retry up to 4 times, keep the shortest.
+words = len(text.split()); limit = words / 2.7 * 1.3 + 2
+best = None
+for attempt in range(4):
+    pcm = take()
+    if pcm is None:
         break
-    print(r.text[:300])
-if r is None or r.status_code != 200:
+    secs = len(pcm) / 48000
+    print(f"take {attempt + 1}: {secs:.1f} s for {words} words (limit {limit:.1f} s)")
+    if best is None or len(pcm) < len(best):
+        best = pcm
+    if secs <= limit:
+        break
+    print("::warning::take too long (notes read aloud or slow); trying again")
+if best is None:
     sys.exit(1)
-pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+pcm = best
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-", f"{d}/voice_raw.wav"], input=pcm, check=True)
 print("ok", len(pcm) / 48000, "s")

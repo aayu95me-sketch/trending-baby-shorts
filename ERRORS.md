@@ -39,4 +39,4 @@ stock footage with foreign money; giving the whole answer in second 1; big "get 
 
 ## 18 Dec 2026: Charon read the director's notes aloud again (Doomsday take 1, 41 s)
 - Whisper `heard` was only the notes ("Okay, so this is a young Indian from Delhi..."), none of the script, yet the number check passed and the render used forced timings.
-- Fix: shorter style.txt (one sentence, no "words per second"), small tts.txt change to force a new take. Always read `heard` before council.
+- Take 2 did it again (46 s, notes then script). Fix: pipeline/tts.py length guard: reject a take over words/2.7*1.3+2 s, retry up to 4x, keep shortest.
