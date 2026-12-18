@@ -2,7 +2,7 @@
 Rule: max 3 a day, 3 h apart. Only 1 pick today (evidence in picks.md).
 Every description ends with the channel footer from the upload defaults (AI voice disclosure). "Altered content" answer: No (AI narration only; news images credited).
 
-## 1. Doomsday vs Pushpa 2 record, 18 Dec 18:00 IST (or sooner if OK'd) (lane d, debate)
+## 1. Doomsday vs Pushpa 2 record, 18 Dec 12:30 IST (lane d, debate), 23.4 s, council passed (Gemini 8.8/7.5/8.2/8.5 AGREE; gpt-oss AGREE)
 File: 20261218-doomsday-pushpa (project files: trending-baby/2026-12-18/doomsday-pushpa.mp4)
 Title: Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts
 Description:
@@ -17,7 +17,7 @@ Tags: avengers doomsday box office collection, doomsday collection, avengers doo
 Pinned comment: Sacnilk: Doomsday Day 1 ₹131.5 Cr net, Pushpa 2 ₹164 Cr ka record safe, par Baahubali 2 peeche. 24 Dec ko King: Doomsday ke saamne TIKEGI ya NAHI? 👇
 Related video: King ₹665 Cr vs Jawan (KQisWo_pDwI) (same CTA, our best recent Short, 3,614).
 
-## 2. TEST: Bigg Boss 20 winner kaun? 3 h after Doomsday (labelled test: reality TV, debate)
+## 2. TEST: Bigg Boss 20 winner kaun?, 18 Dec 15:30 IST (labelled test: reality TV, debate), 24.7 s, council passed (Gemini 8.8/7.0/8.3 AGREE; gpt-oss AGREE except hook trim)
 File: 20261218-bb20-kaun-jeetega (project files: trending-baby/2026-12-18/bb20-kaun-jeetega.mp4)
 Title: Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts
 Description:
