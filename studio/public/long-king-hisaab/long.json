@@ -78,39 +78,29 @@
   {
    "at": "bar",
    "chart": {
-    "type": "board",
-    "title": "India net chahiye (₹ Cr)",
+    "type": "compare",
+    "title": "India net (₹ Cr): break-even 500-555",
     "rows": [
      [
-      "Break-even (min)",
-      500,
-      "gold"
-     ],
-     [
-      "Break-even (max)",
+      "Break-even",
       555,
       "gold"
      ],
      [
       "Pathaan",
-      543,
+      543.09,
       "white"
      ],
      [
-      "Jawan",
-      640,
-      "white"
-     ]
-    ],
-    "markers": [
-     [
       "Jawan record",
-      640,
+      640.25,
       "red"
      ]
-    ]
+    ],
+    "max": 700
    },
    "say": [
+    "Yaani",
     "Pathaan",
     "640"
    ],
@@ -539,17 +529,17 @@
   {
    "at": "srk",
    "chart": {
-    "type": "board",
+    "type": "compare",
     "title": "SRK films, India net (₹ Cr, Sacnilk)",
     "rows": [
      [
-      "Jawan (2023)",
-      640.25,
+      "Pathaan (2023)",
+      543.09,
       "gold"
      ],
      [
-      "Pathaan (2023)",
-      543.09,
+      "Jawan (2023)",
+      640.25,
       "gold"
      ],
      [
@@ -558,13 +548,7 @@
       "red"
      ]
     ],
-    "markers": [
-     [
-      "Break-even 500",
-      500,
-      "white"
-     ]
-    ]
+    "max": 700
    },
    "say": [
     "Pathaan",
