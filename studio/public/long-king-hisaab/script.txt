@@ -28,7 +28,7 @@ Aur@wiki ek aur baat. Kuch reports budget [450|chaar sau pachaas] crore bhi bata
 Chapter@c3 teen. Asli dabav. Distributor ka hisaab.
 Pen@pen Marudhar ne India ke liye [250|do sau pachaas] crore pehle de diye. Ab ye paisa unhe theatre se wapas chahiye.
 Lekin@share ticket ka poora paisa distributor ko nahi milta. Pehle GST katta hai, jo bachta hai use net kehte hain. Phir net ka bada hissa theatre rakhta hai.
-Hindi@pct filmon mein distributor ko aam taur par net ka lagbhag [45|paintaalis] se [50|pachaas] percent milta hai. Pehle hafte zyada, baad mein kam.
+Hindi@pct filmon mein distributor ko aam taur par net ka lagbhag [45|paintaalis] percent se [50|pachaas] percent milta hai. Pehle hafte zyada, baad mein kam.
 Ab@calc hamara hisaab. Agar share [50|pachaas] percent mile, to [250|do sau pachaas] wapas laane ke liye India mein [500|paanch sau] crore net chahiye.
 Agar@calc2 share [45|paintaalis] percent mile, to lagbhag [555|paanch sau pachpan] crore net.
 To@line break-even ki line hai [500|paanch sau] se [555|paanch sau pachpan] crore net. Ab is line ko Shah Rukh ki pichhli filmon se milao.
