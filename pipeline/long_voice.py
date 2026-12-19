@@ -31,9 +31,9 @@ def split(path):
 def tts(text, note, out):
     key = os.environ["GEMINI_API_KEY"]
     # 19 Dec: with the long "DIRECTOR'S NOTES" block, gemini-3.8-flash-tts read the notes aloud or babbled in 6 of 7 King chapters.
-    # A one-line style prefix (the form Google's TTS docs use) instead; per-chapter notes are only used when LONG_NOTES=1.
+    # Per-chapter notes are only used when LONG_NOTES=1.
     prompt = (f"### DIRECTOR'S NOTES\n{ACCENT} {note}\n\n### TRANSCRIPT (speak only this, do not read the notes)\n{text}" if os.environ.get("LONG_NOTES") == "1"
-              else f"Read aloud in a natural Delhi Hinglish accent, warm, clear and lively, like a YouTube explainer:\n{text}")
+              else text)  # even a one-line prefix got read aloud in 3 of 6 chapters (19 Dec): send the transcript alone
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"],
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": os.environ.get("TTS_VOICE") or "Charon"}}}}}
     try:
