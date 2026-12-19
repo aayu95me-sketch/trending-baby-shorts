@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: IANS, NEWS NATION, SPORTSADDA · 19 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "PEHLA HAARE, SERIES JEETE!",
+   "color": "gold",
+   "tag": "IND vs SL · 3RD ODI · AHMEDABAD",
+   "img": "20261219-ind-sl-decider/real/news-0.jpg",
+   "credit": "PHOTO: MYKHEL",
+   "fit": "blur"
+  },
+  {
+   "at": "target",
+   "big": "312 KA TARGET · SIRF 1 WICKET",
+   "color": "green",
+   "tag": "SL 311/5 · INDIA 9 WICKET SE JEETA · 16 BALL BAAKI",
+   "img": "20261219-ind-sl-decider/real/wk-1.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "gill",
+   "big": "GILL 172* (157)",
+   "color": "gold",
+   "tag": "CAPTAIN · 22 CHAUKE, 3 CHHAKKE",
+   "img": "20261219-ind-sl-decider/real/news-0.jpg",
+   "credit": "PHOTO: MYKHEL",
+   "fit": "blur"
+  },
+  {
+   "at": "kohli",
+   "big": "KOHLI 107* (111)",
+   "color": "gold",
+   "tag": "57VA ODI SHATAK · 273 KI NAABAD SAAJHEDAARI",
+   "img": "20261219-ind-sl-decider/real/news-2.jpg",
+   "credit": "PHOTO: DAILY JAGRAN",
+   "fit": "blur"
+  },
+  {
+   "at": "record",
+   "big": "SRI LANKA KE KHILAAF 12",
+   "color": "green",
+   "tag": "EK TEAM KE KHILAAF SABSE ZYADA ODI SHATAK",
+   "img": "20261219-ind-sl-decider/real/news-3.jpg",
+   "credit": "PHOTO: ZOOM NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "sachin",
+   "big": "SACHIN 100 · KOHLI 88",
+   "color": "red",
+   "tag": "INTERNATIONAL SHATAK · AB 12 DOOR",
+   "img": "20261219-ind-sl-decider/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "GILL YA KOHLI?",
+   "color": "gold",
+   "tag": "SERIES KA ASLI HERO KAUN? COMMENT KARO",
+   "img": "20261219-ind-sl-decider/real/news-3.jpg",
+   "credit": "PHOTO: ZOOM NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "PEHLA HAARE, SERIES JEETE!",
+   "color": "gold",
+   "tag": "IND vs SL · 3RD ODI · AHMEDABAD",
+   "img": "20261219-ind-sl-decider/real/news-0.jpg",
+   "credit": "PHOTO: MYKHEL",
+   "fit": "blur"
+  }
+ ]
+}
