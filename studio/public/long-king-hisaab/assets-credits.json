@@ -1,0 +1,50 @@
+{
+ "ft/calc.mp4": {
+  "src": "https://assets.mixkit.co/videos/47416/47416-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/cinema.mp4": {
+  "src": "https://assets.mixkit.co/videos/49326/49326-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/popcorn.mp4": {
+  "src": "https://assets.mixkit.co/videos/18318/18318-1080.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ft/ticket.mp4": {
+  "src": "https://assets.mixkit.co/videos/48903/48903-720.mp4",
+  "lic": "Mixkit free licence (no attribution required)"
+ },
+ "ai/crown.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a golden royal crown resting on a stack of Indian rupee note bundles on a dark velvet table, dramatic warm spotlight, cinematic, no text, no logos"
+ },
+ "ai/theatre.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a packed Indian cinema hall seen from behind the last row, audience silhouettes facing a bright glowing screen, warm light, cinematic, no readable text, no logos"
+ },
+ "ai/empty.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a mostly empty Indian multiplex cinema hall with red seats, a few people scattered, screen glowing, moody light, cinematic, no text, no logos"
+ },
+ "ai/queue.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a long evening queue of Indian moviegoers outside a single screen cinema hall with lights and posters blurred, festive December lights, cinematic, no readable text, no logos"
+ },
+ "ai/scale.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "an antique brass balance scale with a film reel on one pan and a stack of Indian rupee notes on the other, dark background, warm light, cinematic, no text"
+ },
+ "ai/booking.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a hand holding a smartphone showing a cinema seat map with many seats filled in orange, blurred dark cinema lobby behind, cinematic, no readable text, no logos"
+ },
+ "ai/xmas.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "a festive Indian city street at night in December with fairy lights, a lit Christmas star lantern and a cinema marquee glow in the distance, cinematic, no readable text, no logos"
+ },
+ "ai/clash.jpg": {
+  "src": "AI image (Pollinations, Flux)",
+  "prompt": "two spotlights crossing on an empty cinema stage with a red curtain, dramatic smoke, cinematic, no text, no logos"
+ }
+}
