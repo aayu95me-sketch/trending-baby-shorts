@@ -1,0 +1,39 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Stated Kohli scored his 57th ODI century and is 12 away from Sachin's 100 hundreds, which are factually incorrect career statistics presented as facts without verification."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "'sattaawanvaan' sounds overly formal for Delhi Hinglish; young speakers naturally say '57th'."
+   ],
+   "one_line_verdict": "Engaging sports short structure, but relies on factually inaccurate stats regarding Kohli's century count."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Target line claims India lost only one wicket without any source",
+    "Gill line claims Gill scored 170 as captain without any source",
+    "Kohli line claims Kohli scored 107 in an ODI without any source",
+    "Record line claims a 12‑run record against Sri Lanka without any source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "series India ki",
+    "naabad",
+    "sattaawanvaan",
+    "baarahvaan"
+   ],
+   "one_line_verdict": "Script contains several unverified numeric claims and a few awkward Hinglish expressions; no hook options were provided."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
