@@ -30,7 +30,10 @@ def split(path):
 
 def tts(text, note, out):
     key = os.environ["GEMINI_API_KEY"]
-    prompt = f"### DIRECTOR'S NOTES\n{ACCENT} {note}\n\n### TRANSCRIPT (speak only this, do not read the notes)\n{text}"
+    # 19 Dec: with the long "DIRECTOR'S NOTES" block, gemini-3.8-flash-tts read the notes aloud or babbled in 6 of 7 King chapters.
+    # A one-line style prefix (the form Google's TTS docs use) instead; per-chapter notes are only used when LONG_NOTES=1.
+    prompt = (f"### DIRECTOR'S NOTES\n{ACCENT} {note}\n\n### TRANSCRIPT (speak only this, do not read the notes)\n{text}" if os.environ.get("LONG_NOTES") == "1"
+              else f"Read aloud in a natural Delhi Hinglish accent, warm, clear and lively, like a YouTube explainer:\n{text}")
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"],
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": os.environ.get("TTS_VOICE") or "Charon"}}}}}
     try:
@@ -40,10 +43,10 @@ def tts(text, note, out):
     first = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
     # Length guard (19 Dec, same as tts.py): gemini-3.8-flash-tts sometimes reads the director's notes aloud, which shows up as a take far
     # longer than the words need. Reject takes over 1.3x of ~2.7 words/s + 2 s; retry once on the same model, then the next TTS model. Keep the shortest.
-    limit = len(text.split()) / 2.7 * 1.3 + 2
+    limit = len(text.split()) / 2.7 * 1.15 + 2
     best = None
     for attempt in range(3):
-        for model in [first] + [m for m in sorted(listed, reverse=True) if m != first]:
+        for model in [first] + [m for m in sorted(listed, reverse=True) if m != first and "lite" not in m]:  # lite voice sounds different (28 Nov)
             for _ in range(2):
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=300)
                 print(" ", model, r.status_code, flush=True)
@@ -67,13 +70,15 @@ def tts(text, note, out):
 
 
 sc, tt = split(D / "script.txt"), split(D / "tts.txt")
+# make.txt line "revoice: 2 5" forces new takes for those chapters (1 = hook)
+REVOICE = {int(x) for l in (D / "make.txt").read_text(encoding="utf-8").splitlines() if l.startswith("revoice:") for x in l[8:].split()} if (D / "make.txt").exists() else set()
 assert len(sc) == len(tt), f"script.txt has {len(sc)} chapters, tts.txt {len(tt)}"
 offset, words, cues, lines, numbers, parts, flagged = 0.0, [], {}, [], [], [], []
 for i, (s, t) in enumerate(zip(sc, tt), 1):
     cd = D / f"ch{i}"; cd.mkdir(exist_ok=True)
     (cd / "script.txt").write_text("\n".join(s["lines"]) + "\n", encoding="utf-8")
     text = "\n".join(t["lines"])
-    same = (cd / "tts.txt").exists() and (cd / "tts.txt").read_text(encoding="utf-8") == text + "\n" and (cd / "voice_raw.wav").exists()
+    same = i not in REVOICE and (cd / "tts.txt").exists() and (cd / "tts.txt").read_text(encoding="utf-8") == text + "\n" and (cd / "voice_raw.wav").exists()
     (cd / "tts.txt").write_text(text + "\n", encoding="utf-8")
     print(f"chapter {i}: {len(text.split())} words, {'reusing voice' if same else 'voicing'}", flush=True)
     if not same:

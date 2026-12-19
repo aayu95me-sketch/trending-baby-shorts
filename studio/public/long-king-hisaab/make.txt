@@ -1,1 +1,2 @@
-first render, 19 Dec (Charon)
+second render, 19 Dec: re-voice ch2-7 (notes read aloud / babble), short style prefix
+revoice: 2 3 4 5 6 7
