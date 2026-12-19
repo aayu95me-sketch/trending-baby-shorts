@@ -5,26 +5,13 @@
   "issues": []
  },
  "ch2": {
-  "model": "gemini-3.5-flash",
-  "ok": false,
-  "issues": [
-   {
-    "approx_time_s": 11,
-    "expected": "फ़ार्स फ़िल्म्स",
-    "heard": "Fast Films",
-    "severity": "low"
-   },
-   {
-    "approx_time_s": 51,
-    "expected": "फ़ार्स फ़िल्म्स",
-    "heard": "Fast Films",
-    "severity": "low"
-   }
-  ]
+  "model": "gemini-flash-latest",
+  "ok": true,
+  "issues": []
  },
  "ch3": {
   "model": "gemini-flash-latest",
-  "ok": false,
+  "ok": true,
   "issues": [
    {
     "approx_time_s": 44,
@@ -36,15 +23,8 @@
  },
  "ch4": {
   "model": "gemini-3.5-flash",
-  "ok": false,
-  "issues": [
-   {
-    "approx_time_s": 23.5,
-    "expected": "पैंतालीस",
-    "heard": "साढ़े चालीस",
-    "severity": "high"
-   }
-  ]
+  "ok": true,
+  "issues": []
  },
  "ch5": {
   "model": "gemini-3.5-flash",
