@@ -38,15 +38,30 @@ def tts(text, note, out):
     except Exception:  # noqa: BLE001
         listed = []
     first = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
+    # Length guard (19 Dec, same as tts.py): gemini-3.8-flash-tts sometimes reads the director's notes aloud, which shows up as a take far
+    # longer than the words need. Reject takes over 1.3x of ~2.7 words/s + 2 s; retry once on the same model, then the next TTS model. Keep the shortest.
+    limit = len(text.split()) / 2.7 * 1.3 + 2
+    best = None
     for attempt in range(3):
         for model in [first] + [m for m in sorted(listed, reverse=True) if m != first]:
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=300)
-            print(" ", model, r.status_code, flush=True)
-            if r.status_code == 200:
+            for _ in range(2):
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=300)
+                print(" ", model, r.status_code, flush=True)
+                if r.status_code != 200:
+                    print(" ", r.text[:200], flush=True)
+                    break
                 pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-", str(out)], input=pcm, check=True)
-                return len(pcm) / 48000
-            print(" ", r.text[:200], flush=True)
+                print(f"  take {len(pcm) / 48000:.1f} s (limit {limit:.1f} s)", flush=True)
+                if best is None or len(pcm) < len(best):
+                    best = pcm
+                if len(pcm) / 48000 <= limit:
+                    break
+                print("::warning::take too long (notes read aloud or slow)", flush=True)
+            if best is not None and len(best) / 48000 <= limit:
+                break
+        if best is not None:
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-", str(out)], input=best, check=True)
+            return len(best) / 48000
         time.sleep(40 * (attempt + 1))  # free tier: requests per minute
     sys.exit("tts failed")
 

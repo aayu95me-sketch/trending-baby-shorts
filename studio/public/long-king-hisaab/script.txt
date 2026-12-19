@@ -1,0 +1,69 @@
+## hook
+King@open. Chaubees December, Christmas Eve. Shah Rukh Khan, Deepika, Suhana. Aur release se pehle hi film ne bech diye [665|chhe sau painsath] crore ke deals.
+To@ans kya King hit pakki hai? Seedha jawab pehle. Nahi. Producer safe hai, lekin film tab hit kahlayegi jab India mein lagbhag [500|paanch sau] se [555|paanch sau pachpan] crore net aaye.
+Yaani@bar Pathaan jitni kamai. Aur Jawan ka record todne ke liye [640|chhe sau chaalis] crore se upar.
+Lekin@twist ruko. Release se paanch din pehle, advance booking abhi Pathaan ki final advance ka sirf ek-paanchva hissa hai. Ye kam hai ya normal, wo hum chapter chaar mein khud ginenge.
+Aaj@plan hum paisa kahan se aaya, kharcha kitna, distributor ka dabav, advance booking, Christmas ka muqabla, aur hamara anumaan, sab ginenge.
+Ek@note baat pehle saaf. Ye saare deal ke number trade reports ke hain. Producers ne inhe confirm nahi kiya. Hum wahi bolenge jo report hua hai, aur apna hisaab alag se dikhayenge.
+## ch1
+Chapter@c1 ek. [665|Chhe sau painsath] crore aaye kahan se?
+Sabse@dom bada hissa India ke theatre rights. Pen Marudhar ne [250|do sau pachaas] crore advance diye.
+Phir@ovs videsh ke theatre rights. Phars Films ne [175|ek sau pachhattar] crore ki minimum guarantee di.
+Yaani@theat sirf theatre se [425|chaar sau pacchees] crore. Ye paisa ticket bikne se pehle aaya hai.
+Teesra@ott Netflix. [150|Ek sau pachaas] crore. Lekin ek shart ke saath. Final rakam box office se judi hai. Film chali to zyada, nahi chali to kam.
+Phir@music gaane. [65|Painsath] crore. Music Anirudh ka hai, saath mein Sachin-Jigar.
+Aur@sat aakhir mein TV satellite rights, [25|pacchees] crore.
+Sab@sum jodo. [250|Do sau pachaas], [175|ek sau pachhattar], [150|ek sau pachaas], [65|painsath], [25|pacchees]. Kul [665|chhe sau painsath] crore.
+Ab@why dhyaan dena. In paanch mein se do deal, yaani [425|chaar sau pacchees] crore, kisi aur ki jeb se gaye hain. Pen Marudhar aur Phars Films ki. Ye paisa unhe ticket bechkar wapas kamana hai. Asli kahani yahi hai, aur wo hum chapter teen mein kholenge.
+## ch2
+Chapter@c2 do. Kharcha kitna, aur producer ko kitna bacha?
+Report@budget ke hisaab se film banane ka kharcha [400|chaar sau] crore. Isme Shah Rukh ki fees shaamil nahi hai.
+Prachar@pa aur release ka kharcha lagbhag [40|chaalis] crore.
+Shah@fee Rukh ki fees ka koi number report nahi hua. Business Today ke jod se wo lagbhag [100|sau] crore baithti hai. To kul kharcha lagbhag [540|paanch sau chaalis] crore.
+Ab@cush hamara hisaab. Deals [665|chhe sau painsath], kharcha [540|paanch sau chaalis]. Farak lagbhag [125|ek sau pacchees] crore.
+Yaani@safe Red Chillies aur Marflix, jo film ke producer hain, release se pehle hi faayde mein dikh rahe hain. Kaagaz par.
+Lekin@ott2 ek shart yaad rakho. Netflix ke [150|ek sau pachaas] crore box office se jude hain. Agar film boori tarah gir gayi, to ye rakam ghat sakti hai, aur cushion patla ho jaayega.
+Aur@wiki ek aur baat. Kuch reports budget [450|chaar sau pachaas] crore bhi bata rahi hain. Number thoda upar-neeche ho sakta hai. Par tasveer wahi rehti hai. Producer ka risk kam hai. Risk kisi aur ka hai.
+## ch3
+Chapter@c3 teen. Asli dabav. Distributor ka hisaab.
+Pen@pen Marudhar ne India ke liye [250|do sau pachaas] crore pehle de diye. Ab ye paisa unhe theatre se wapas chahiye.
+Lekin@share ticket ka poora paisa distributor ko nahi milta. Pehle GST katta hai, jo bachta hai use net kehte hain. Phir net ka bada hissa theatre rakhta hai.
+Hindi@pct filmon mein distributor ko aam taur par net ka lagbhag [45|paintaalis] se [50|pachaas] percent milta hai. Pehle hafte zyada, baad mein kam.
+Ab@calc hamara hisaab. Agar share [50|pachaas] percent mile, to [250|do sau pachaas] wapas laane ke liye India mein [500|paanch sau] crore net chahiye.
+Agar@calc2 share [45|paintaalis] percent mile, to lagbhag [555|paanch sau pachpan] crore net.
+To@line break-even ki line hai [500|paanch sau] se [555|paanch sau pachpan] crore net. Ab is line ko Shah Rukh ki pichhli filmon se milao.
+Pathaan@srk [543|paanch sau taintaalis] crore. Jawan [640|chhe sau chaalis] crore. Dunki sirf [227|do sau sattaais] crore. Ye Sacnilk ke India net number hain, saari bhashaon ke saath.
+Matlab@mean King ko kam se kam Pathaan jitna chalna hai, sirf distributor ka paisa wapas laane ke liye. Dunki jaisi chali to bada ghaata.
+Ab@ovs2 videsh. Phars Films ne [175|ek sau pachhattar] crore diye. Videsh mein distributor ko aam taur par gross ka lagbhag [40|chaalis] percent milta hai. Is hisaab se videsh mein lagbhag [440|chaar sau chaalis] crore gross chahiye.
+Aur@trade trade ka apna andaaza bhi hai. Hindustan Times ki report ke hisaab se theatre partners ko break-even ke liye duniya bhar mein lagbhag [800|aath sau] crore chahiye. Hamara hisaab isse zyada nikalta hai, kyunki hum share ko thoda kam maan rahe hain. Asli number in dono ke beech kahin hoga.
+## ch4
+Chapter@c4 chaar. Advance booking kya keh rahi hai?
+Unnees@adv December tak, pehle din ki advance booking. Sacnilk ke hisaab se block seats hata kar [6.04|chhe crore, chaar lakh] ka gross. Block seats milakar [8.32|aath crore, battees lakh].
+Block@blk seats matlab wo seat jo theatre ya distributor ne rok rakhi hain, abhi biki nahi. Isliye hum bina block wala number hi maanenge. Pathaan aur Jawan ke number bhi isi tarah gine gaye the.
+Bollywood@tix Hungama ke hisaab se lagbhag [179000|ek lakh, unaasi hazaar] ticket bik chuke hain, aur [5822|paanch hazaar, aath sau baais] shows khul chuke hain.
+Sabse@city aage Bengaluru, phir Mumbai, phir Kolkata. Teeno lagbhag sattar lakh ke aas-paas. Aur ek hi update mein [2.6|do crore, saath lakh] ka uchaal.
+Ab@cmp tulna. Pathaan ki pehle din ki final advance thi [32|battees] crore, das lakh se zyada ticket. Jawan ki [40.75|chaalis crore, pachhattar lakh], lagbhag solah lakh ticket.
+Matlab@fifth King abhi Pathaan ka lagbhag ek-paanchva hissa hai. Jawan ka saatva hissa.
+Lekin@fair ye barabar ki tulna nahi hai. Pathaan aur Jawan ke ye number release ki subah ke the. King ke paas abhi paanch din baaki hain. Aur aakhri do din mein hi sabse zyada ticket bikte hain.
+Hamara@need hisaab. Pathaan ki advance tak pahunchne ke liye King ko agle paanch din mein lagbhag paanch guna badhna hoga. Yaani rozana kareeb [40|chaalis] percent ki badhat.
+Videsh@usa mein tasveer behtar hai. Sacnilk ke hisaab se pehle weekend ki advance ek million dollar paar kar chuki hai. Sabse aage America, phir UK, Canada aur Middle East.
+To@verdict advance booking abhi na dhamaka hai, na flop. Asli faisla Tuesday aur Wednesday ki booking karegi.
+## ch5
+Chapter@c5 paanch. Christmas ka muqabla.
+King@rivals akeli nahi aa rahi. Ek hafta pehle, satrah December ko Avengers Doomsday aayi. Atthaarah ko Dune Part Three. Aur King ke agle din, pacchees ko Jumanji.
+Doomsday@doom ne pehle din India mein [126.5|ek sau chhabbees crore, pachaas lakh] net kamaye. Sacnilk ka final number. Hollywood ka India mein sabse bada opening, aur is saal ka sabse bada opening bhi.
+Matlab@screens IMAX jaise premium screen par pehle se Doomsday chal rahi hai. Aur Sacnilk ke hisaab se premium format mein King ki advance abhi kul ka ek percent se bhi kam hai. Yaani mehenge ticket ka faayda abhi King ko nahi mil raha.
+Aur@dunki Christmas ka Shah Rukh se ek purana rishta hai. Dunki, ikkees December, do hazaar teyees. Salaar se takkar. Pehle din [29.2|untees crore, bees lakh], aur poori film [227|do sau sattaais] crore.
+Lekin@diff farak bhi dekho. Dunki ek emotional drama thi. King ek action film hai, Pathaan banane waale director Siddharth Anand ki. Aur action Shah Rukh ka sabse kamaau lane raha hai.
+Aur@hol chhutti ka faayda. Chaubees ko Thursday. Pacchees ko Christmas ki chhutti. Phir Saturday, Sunday. Yaani pehle chaar din lambe weekend jaise.
+## ch6
+Chapter@c6 chhe. Hamara anumaan.
+Teen@sc scenario dekho. Hum India net lete hain, aur distributor ka share pachaas percent maante hain.
+Pehla@s1 scenario, Dunki jaisa. [227|Do sau sattaais] crore. Pen Marudhar ko milenge lagbhag [113|ek sau terah] crore. Ghaata lagbhag [137|ek sau saintees] crore.
+Doosra@s2 scenario, Pathaan jaisa. [543|Paanch sau taintaalis] crore. Share lagbhag [272|do sau bahattar] crore. Yaani paisa wapas, thoda sa faayda.
+Teesra@s3 scenario, Jawan jaisa. [640|Chhe sau chaalis] crore. Share [320|teen sau bees] crore. Faayda lagbhag [70|sattar] crore. Aur Jawan ka record bhi toota.
+Hamara@guess anumaan. Advance booking, Doomsday ka muqabla, aur chaar din ki chhutti, teeno ko milakar, King abhi doosre scenario ki taraf dikh rahi hai. Pathaan ke aas-paas. Jawan ka record mushkil hai, namumkin nahi.
+Yaad@recap rakho. Producer pehle hi safe hai. Dabav distributor par hai. Aur faisla pehle chaar din karenge.
+Ab@ask aapki baari. Comment mein likho, A, King Jawan ka record todegi, ya B, nahi todegi. Saath mein apna number likho, India net kitna.
+Release@pin ke baad hum pehle weekend ka asli number pin karenge, aur jiska anumaan sabse paas hoga, uska naam bhi.
+Aisi@sub hi poori hisaab waali video ke liye Doubt Clear ko subscribe karo. Milte hain agle hisaab mein.

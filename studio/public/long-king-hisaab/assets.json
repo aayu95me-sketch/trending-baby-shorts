@@ -1,0 +1,14 @@
+{
+ "mixkit": {"calc": ["calculator", "accounting"], "cinema": ["cinema", "movie-theater"], "popcorn": ["popcorn"], "ticket": ["ticket"]},
+ "ai": {
+  "crown": "a golden royal crown resting on a stack of Indian rupee note bundles on a dark velvet table, dramatic warm spotlight, cinematic, no text, no logos",
+  "theatre": "a packed Indian cinema hall seen from behind the last row, audience silhouettes facing a bright glowing screen, warm light, cinematic, no readable text, no logos",
+  "empty": "a mostly empty Indian multiplex cinema hall with red seats, a few people scattered, screen glowing, moody light, cinematic, no text, no logos",
+  "queue": "a long evening queue of Indian moviegoers outside a single screen cinema hall with lights and posters blurred, festive December lights, cinematic, no readable text, no logos",
+  "scale": "an antique brass balance scale with a film reel on one pan and a stack of Indian rupee notes on the other, dark background, warm light, cinematic, no text",
+  "vault": "an open steel safe stacked with bundles of Indian rupee notes, warm dramatic light, cinematic, no readable text",
+  "booking": "a hand holding a smartphone showing a cinema seat map with many seats filled in orange, blurred dark cinema lobby behind, cinematic, no readable text, no logos",
+  "xmas": "a festive Indian city street at night in December with fairy lights, a lit Christmas star lantern and a cinema marquee glow in the distance, cinematic, no readable text, no logos",
+  "clash": "two spotlights crossing on an empty cinema stage with a red curtain, dramatic smoke, cinematic, no text, no logos"
+ }
+}
