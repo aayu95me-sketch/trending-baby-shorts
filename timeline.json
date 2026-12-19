@@ -1,0 +1,538 @@
+{
+ "total": 23.954,
+ "voice": "20261220-sayali-satghare/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Sayali Satghare kaun hai? Lakhon log search kar rahe hain!",
+   "end": 2.999
+  },
+  {
+   "start": 3.313,
+   "text": "Pehli hi ball pe South Africa ki captain zero pe out.",
+   "end": 6.266
+  },
+  {
+   "start": 6.458,
+   "text": "Phir teen aur: kul chaar wicket, das over mein.",
+   "end": 9.549
+  },
+  {
+   "start": 9.88,
+   "text": "Isi daure ke Test mein bhi Sayali ne chaar wicket liye the.",
+   "end": 12.582
+  },
+  {
+   "start": 12.752,
+   "text": "Mumbai ki chhabbis saal ki all-rounder, school ke dino se Mumbai ke liye khel rahi hai.",
+   "end": 16.659
+  },
+  {
+   "start": 17.08,
+   "text": "India ne bada score banaya aur series apne naam kar li.",
+   "end": 19.728
+  },
+  {
+   "start": 19.98,
+   "text": "Kya Sayali ko har match khilana chahiye? Haan ya na, comment karo.",
+   "end": 22.45
+  }
+ ],
+ "words": [
+  {
+   "w": "Sayali",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "w": "Satghare",
+   "start": 0.48,
+   "end": 0.87
+  },
+  {
+   "w": "kaun",
+   "start": 0.89,
+   "end": 1.28
+  },
+  {
+   "w": "hai?",
+   "start": 1.3,
+   "end": 1.69
+  },
+  {
+   "w": "Lakhon",
+   "start": 1.71,
+   "end": 2.18
+  },
+  {
+   "w": "log",
+   "start": 2.2,
+   "end": 2.38
+  },
+  {
+   "w": "search",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "w": "kar",
+   "start": 2.66,
+   "end": 2.82
+  },
+  {
+   "w": "rahe",
+   "start": 2.84,
+   "end": 3.056
+  },
+  {
+   "w": "hain!",
+   "start": 3.076,
+   "end": 3.293
+  },
+  {
+   "w": "Pehli",
+   "start": 3.313,
+   "end": 3.66
+  },
+  {
+   "w": "hi",
+   "start": 3.68,
+   "end": 3.84
+  },
+  {
+   "w": "ball",
+   "start": 3.86,
+   "end": 4.06
+  },
+  {
+   "w": "pe",
+   "start": 4.08,
+   "end": 4.26
+  },
+  {
+   "w": "South",
+   "start": 4.28,
+   "end": 4.58
+  },
+  {
+   "w": "Africa",
+   "start": 4.6,
+   "end": 4.9
+  },
+  {
+   "w": "ki",
+   "start": 4.92,
+   "end": 5.08
+  },
+  {
+   "w": "captain",
+   "start": 5.1,
+   "end": 5.46
+  },
+  {
+   "w": "zero",
+   "start": 5.48,
+   "end": 5.88
+  },
+  {
+   "w": "pe",
+   "start": 5.9,
+   "end": 6.02
+  },
+  {
+   "w": "out.",
+   "start": 6.04,
+   "end": 6.438
+  },
+  {
+   "w": "Phir",
+   "start": 6.458,
+   "end": 6.839
+  },
+  {
+   "w": "teen",
+   "start": 6.859,
+   "end": 7.1
+  },
+  {
+   "w": "aur:",
+   "start": 7.12,
+   "end": 7.36
+  },
+  {
+   "w": "kul",
+   "start": 7.38,
+   "end": 7.87
+  },
+  {
+   "w": "chaar",
+   "start": 7.89,
+   "end": 8.38
+  },
+  {
+   "w": "wicket,",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "w": "das",
+   "start": 8.74,
+   "end": 9.06
+  },
+  {
+   "w": "over",
+   "start": 9.08,
+   "end": 9.4
+  },
+  {
+   "w": "mein.",
+   "start": 9.42,
+   "end": 9.86
+  },
+  {
+   "w": "Isi",
+   "start": 9.88,
+   "end": 10.16
+  },
+  {
+   "w": "daure",
+   "start": 10.18,
+   "end": 10.44
+  },
+  {
+   "w": "ke",
+   "start": 10.46,
+   "end": 10.58
+  },
+  {
+   "w": "Test",
+   "start": 10.6,
+   "end": 10.8
+  },
+  {
+   "w": "mein",
+   "start": 10.82,
+   "end": 10.9
+  },
+  {
+   "w": "bhi",
+   "start": 10.92,
+   "end": 11.02
+  },
+  {
+   "w": "Sayali",
+   "start": 11.04,
+   "end": 11.38
+  },
+  {
+   "w": "ne",
+   "start": 11.4,
+   "end": 11.59
+  },
+  {
+   "w": "chaar",
+   "start": 11.61,
+   "end": 11.8
+  },
+  {
+   "w": "wicket",
+   "start": 11.82,
+   "end": 12.18
+  },
+  {
+   "w": "liye",
+   "start": 12.2,
+   "end": 12.38
+  },
+  {
+   "w": "the.",
+   "start": 12.4,
+   "end": 12.732
+  },
+  {
+   "w": "Mumbai",
+   "start": 12.752,
+   "end": 13.32
+  },
+  {
+   "w": "ki",
+   "start": 13.34,
+   "end": 13.59
+  },
+  {
+   "w": "chhabbis",
+   "start": 13.61,
+   "end": 13.86
+  },
+  {
+   "w": "saal",
+   "start": 13.88,
+   "end": 14.18
+  },
+  {
+   "w": "ki",
+   "start": 14.2,
+   "end": 14.32
+  },
+  {
+   "w": "all-rounder,",
+   "start": 14.34,
+   "end": 14.75
+  },
+  {
+   "w": "school",
+   "start": 14.77,
+   "end": 15.18
+  },
+  {
+   "w": "ke",
+   "start": 15.2,
+   "end": 15.34
+  },
+  {
+   "w": "dino",
+   "start": 15.36,
+   "end": 15.5
+  },
+  {
+   "w": "se",
+   "start": 15.52,
+   "end": 15.64
+  },
+  {
+   "w": "Mumbai",
+   "start": 15.66,
+   "end": 15.94
+  },
+  {
+   "w": "ke",
+   "start": 15.96,
+   "end": 16.04
+  },
+  {
+   "w": "liye",
+   "start": 16.06,
+   "end": 16.16
+  },
+  {
+   "w": "khel",
+   "start": 16.18,
+   "end": 16.38
+  },
+  {
+   "w": "rahi",
+   "start": 16.4,
+   "end": 16.56
+  },
+  {
+   "w": "hai.",
+   "start": 16.58,
+   "end": 17.06
+  },
+  {
+   "w": "India",
+   "start": 17.08,
+   "end": 17.25
+  },
+  {
+   "w": "ne",
+   "start": 17.27,
+   "end": 17.44
+  },
+  {
+   "w": "bada",
+   "start": 17.46,
+   "end": 17.8
+  },
+  {
+   "w": "score",
+   "start": 17.82,
+   "end": 18.08
+  },
+  {
+   "w": "banaya",
+   "start": 18.1,
+   "end": 18.44
+  },
+  {
+   "w": "aur",
+   "start": 18.46,
+   "end": 18.58
+  },
+  {
+   "w": "series",
+   "start": 18.6,
+   "end": 19.0
+  },
+  {
+   "w": "apne",
+   "start": 19.02,
+   "end": 19.22
+  },
+  {
+   "w": "naam",
+   "start": 19.24,
+   "end": 19.42
+  },
+  {
+   "w": "kar",
+   "start": 19.44,
+   "end": 19.56
+  },
+  {
+   "w": "li.",
+   "start": 19.58,
+   "end": 19.96
+  },
+  {
+   "w": "Kya",
+   "start": 19.98,
+   "end": 20.12
+  },
+  {
+   "w": "Sayali",
+   "start": 20.14,
+   "end": 20.44
+  },
+  {
+   "w": "ko",
+   "start": 20.46,
+   "end": 20.6
+  },
+  {
+   "w": "har",
+   "start": 20.62,
+   "end": 20.78
+  },
+  {
+   "w": "match",
+   "start": 20.8,
+   "end": 20.98
+  },
+  {
+   "w": "khilana",
+   "start": 21.0,
+   "end": 21.32
+  },
+  {
+   "w": "chahiye?",
+   "start": 21.34,
+   "end": 21.52
+  },
+  {
+   "w": "Haan",
+   "start": 21.54,
+   "end": 21.803
+  },
+  {
+   "w": "ya",
+   "start": 21.823,
+   "end": 22.1
+  },
+  {
+   "w": "na,",
+   "start": 22.12,
+   "end": 22.523
+  },
+  {
+   "w": "comment",
+   "start": 22.543,
+   "end": 22.8
+  },
+  {
+   "w": "karo.",
+   "start": 22.82,
+   "end": 22.954
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "first": 3.313,
+  "four": 6.458,
+  "test": 9.88,
+  "who": 12.752,
+  "result": 17.08,
+  "cta": 19.98
+ },
+ "numbers": [],
+ "heard": [
+  "साईली",
+  "साथ",
+  "गरे",
+  "कोने?",
+  "लाको",
+  "लोग",
+  "सरज",
+  "कर",
+  "रहें",
+  "पहली",
+  "ही",
+  "बाल",
+  "पे",
+  "सुव्द",
+  "आप्रेका",
+  "की",
+  "काप्टन",
+  "जीरो",
+  "पे",
+  "आउट",
+  "फिर",
+  "तीनार",
+  "कोल्ट",
+  "4",
+  "विकिट",
+  "10",
+  "अवर",
+  "में",
+  "इसी",
+  "दोरे",
+  "के",
+  "टेष्ट",
+  "मे",
+  "भी",
+  "साईली",
+  "ने",
+  "4",
+  "विकिट",
+  "लिए",
+  "थे",
+  "मुमभाई",
+  "की",
+  "26",
+  "साल",
+  "की",
+  "अल्ट्राउंटर",
+  "स्कूट",
+  "के",
+  "दिनो",
+  "से",
+  "मुमबाई",
+  "के",
+  "लिए",
+  "खेल",
+  "रही",
+  "है.",
+  "इंटियाने",
+  "बड़ा",
+  "सकूर",
+  "बनाया",
+  "और",
+  "सीरीज",
+  "अपने",
+  "नाम",
+  "कर",
+  "लिए",
+  "कै",
+  "साली",
+  "को",
+  "हर",
+  "मैज",
+  "खिलाना",
+  "चाही",
+  "है.",
+  "हाई",
+  "आना,",
+  "कोमेंट",
+  "करो"
+ ]
+}

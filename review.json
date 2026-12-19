@@ -1,0 +1,39 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    {
+     "original": "daure",
+     "suggestion": "tour",
+     "reason": "Young Delhi speakers naturally use 'tour' instead of 'daure' when talking about cricket."
+    }
+   ],
+   "one_line_verdict": "The script is engaging and well-paced, though replacing formal words like 'daure' with 'tour' will make it sound more natural."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Pehli@first hi ball pe South Africa ki captain zero pe out – factual claim about a specific dismissal without source",
+    "Phir@four teen aur: kul chaar wicket, das over mein – statistical claim without source",
+    "Isi@test daure ke Test mein bhi Sayali ne chaar wicket liye the – factual claim without source",
+    "Mumbai@who ki chhabbis saal ki all-rounder, school ke dino se Mumbai ke liye khel rahi hai – biographical claim without source",
+    "India@result ne bada score banaya aur series apne naam kar li – claim about series win without source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "first hi ball (mix of English ‘first’ with Hindi ‘hi’)",
+    "four teen aur (mix of English numbers with Hindi ‘teen’)",
+    "Satghare (possible typo/unusual name spelling)"
+   ],
+   "one_line_verdict": "Script contains several unverified factual claims and a few unnatural Hinglish mixes, with no hook options to score."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
