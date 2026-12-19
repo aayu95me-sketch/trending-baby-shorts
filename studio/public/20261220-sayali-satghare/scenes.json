@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: ESPNCRICINFO, OUTLOOK · 19 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "SAYALI SATGHARE KAUN?",
+   "color": "gold",
+   "tag": "IND-W vs SA-W · 2ND ODI · CAPE TOWN",
+   "img": "20261220-sayali-satghare/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK",
+   "fit": "blur"
+  },
+  {
+   "at": "first",
+   "big": "PEHLI BALL, CAPTAIN 0",
+   "color": "red",
+   "tag": "WOLVAARDT ST GHOSH B SATGHARE",
+   "img": "20261220-sayali-satghare/real/news-1.jpg",
+   "credit": "PHOTO: NEWS24",
+   "fit": "blur"
+  },
+  {
+   "at": "four",
+   "big": "10-1-43-4",
+   "color": "green",
+   "tag": "BRITS · BOSCH · JAFTA BHI OUT",
+   "img": "20261220-sayali-satghare/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK",
+   "fit": "blur"
+  },
+  {
+   "at": "test",
+   "big": "TEST MEIN BHI 4/52",
+   "color": "gold",
+   "tag": "GQEBERHA TEST · 10 DEC",
+   "img": "20261220-sayali-satghare/real/news-2.jpg",
+   "credit": "PHOTO: DAILY JAGRAN",
+   "fit": "blur"
+  },
+  {
+   "at": "who",
+   "big": "MUMBAI · 26 SAAL",
+   "color": "gold",
+   "tag": "ALL-ROUNDER · MUMBAI KE LIYE 2015 SE · WPL: RCB",
+   "img": "20261220-sayali-satghare/real/news-1.jpg",
+   "credit": "PHOTO: NEWS24",
+   "fit": "blur"
+  },
+  {
+   "at": "result",
+   "big": "INDIA 366/5 · SERIES JEETI",
+   "color": "green",
+   "tag": "HARMANPREET 98 · RICHA 79* · SHAFALI 75",
+   "img": "20261220-sayali-satghare/real/news-3.jpg",
+   "credit": "PHOTO: THE TRIBUNE",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "HAR MATCH KHILAO?",
+   "color": "gold",
+   "tag": "HAAN YA NA, COMMENT KARO",
+   "img": "20261220-sayali-satghare/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "SAYALI SATGHARE KAUN?",
+   "color": "gold",
+   "tag": "IND-W vs SA-W · 2ND ODI · CAPE TOWN",
+   "img": "20261220-sayali-satghare/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK",
+   "fit": "blur"
+  }
+ ]
+}
