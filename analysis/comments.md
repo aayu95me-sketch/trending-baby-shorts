@@ -1,13 +1,13 @@
 # Doubt Clear comments and engagement
 
-Updated 19 Dec 2026 15:29 IST from the YouTube Data API. 73 public uploads, 91,176 views, 1,295 likes, 68 comments.
+Updated 19 Dec 2026 15:40 IST from the YouTube Data API. 73 public uploads, 91,179 views, 1,295 likes, 71 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-18 15:30 | [Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts](https://youtu.be/77AYDCrBL-Y) | 3760 | 41 | 2 | 1.1 |
-| 2026-12-18 12:30 | [Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts](https://youtu.be/pcAArmpmRrc) | 2221 | 25 | 1 | 1.1 |
+| 2026-12-18 15:30 | [Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts](https://youtu.be/77AYDCrBL-Y) | 3764 | 41 | 4 | 1.1 |
+| 2026-12-18 12:30 | [Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts](https://youtu.be/pcAArmpmRrc) | 2227 | 25 | 2 | 1.1 |
 | 2026-12-16 12:30 | [CM Kamal Yojana ₹20,000 sabko muft? Shart kya hai, madad ya chunavi tohfa? #shorts](https://youtu.be/VX3p4sFygvw) | 1188 | 1 | 0 | 0.1 |
-| 2026-12-16 09:30 | [King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts](https://youtu.be/KQisWo_pDwI) | 3871 | 43 | 0 | 1.1 |
+| 2026-12-16 09:30 | [King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts](https://youtu.be/KQisWo_pDwI) | 3865 | 43 | 0 | 1.1 |
 | 2026-12-15 21:58 | [Doubt Clear Live Stream](https://youtu.be/gjxvYsVmKLY) | 0 | 0 | 0 | - |
 | 2026-12-15 12:30 | [Ek hi din WhatsApp-Insta down aur IndiGo flights cancel: hacker ka hamla? 😳 #shorts](https://youtu.be/BbeSDNhsS-Q) | 973 | 6 | 0 | 0.6 |
 | 2026-12-15 09:30 | [840 run, sirf 4 run se faisla! Sai ya Sooryavanshi, asli hero kaun? 🏏 #shorts](https://youtu.be/A1P6Qc_ukYg) | 1039 | 27 | 4 | 2.6 |
@@ -49,7 +49,7 @@ Updated 19 Dec 2026 15:29 IST from the YouTube Data API. 73 public uploads, 91,1
 | 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13123 | 188 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1257 | 17 | 1 | 1.4 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 115 | 1 | 0 | 0.9 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12692 | 132 | 4 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12691 | 132 | 4 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1206 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |
@@ -81,11 +81,14 @@ Updated 19 Dec 2026 15:29 IST from the YouTube Data API. 73 public uploads, 91,1
 ## Comment threads
 
 ### Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts (2026-12-18 15:30, https://youtu.be/77AYDCrBL-Y)
-- [2026-12-18 15:53] **@Adixcooked** (0 likes, 0 replies, id UgxD9NWKUVdA55BPaAp4AaABAg): Scout op❤❤❤❤
-- [2026-12-18 15:48] **@SANDEEPVAISHNAV9817** (0 likes, 0 replies, id UgwhVCSGJNzwRKWkRp94AaABAg): Ｓ Ｃ Ｏ Ｕ Ｔ Ｏ Ｐ 🇮🇳
+- [2026-12-18 15:53] **@Adixcooked** (0 likes, 1 replies, id UgxD9NWKUVdA55BPaAp4AaABAg): Scout op❤❤❤❤
+  - [2026-12-19 15:30] **CHANNEL**: ScoutOP ka ek aur vote ❤ Abhi tak comments mein ScoutOP hi aage hai.
+- [2026-12-18 15:48] **@SANDEEPVAISHNAV9817** (0 likes, 1 replies, id UgwhVCSGJNzwRKWkRp94AaABAg): Ｓ Ｃ Ｏ Ｕ Ｔ Ｏ Ｐ 🇮🇳
+  - [2026-12-19 15:30] **CHANNEL**: ScoutOP fans full josh mein 🔥 Bas yaad rahe, viral voting list official nahi hai.
 
 ### Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts (2026-12-18 12:30, https://youtu.be/pcAArmpmRrc)
-- [2026-12-18 19:08] **@user07482** (0 likes, 0 replies, id Ugz9kExBwz6-0nsgY4J4AaABAg): Yes
+- [2026-12-18 19:08] **@user07482** (0 likes, 1 replies, id Ugz9kExBwz6-0nsgY4J4AaABAg): Yes
+  - [2026-12-19 15:31] **CHANNEL**: Hollywood ka record toh pakka toota (Day 1 ~₹131.5 Cr, early estimate), par Pushpa 2 ka ₹164 Cr record abhi safe hai 😄 Ab King 24 Dec ko tikegi ya nahi? 👇
 
 ### 840 run, sirf 4 run se faisla! Sai ya Sooryavanshi, asli hero kaun? 🏏 #shorts (2026-12-15 09:30, https://youtu.be/A1P6Qc_ukYg)
 - [2026-12-15 17:56] **@GeetabenVasava-v2e** (0 likes, 1 replies, id UgyzXsrckwwHciA3IZZ4AaABAg): Vaibhav

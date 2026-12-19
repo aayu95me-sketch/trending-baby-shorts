@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 19 Dec 2026 15:29 IST from the YouTube Data API (public counts). Median latest views: 446. A hit is about 5x the median (playbook rule; re-test).
+Updated 19 Dec 2026 15:40 IST from the YouTube Data API (public counts). Median latest views: 446. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Updated 19 Dec 2026 15:29 IST from the YouTube Data API (public counts). Median 
 | 2026-11-17 12:00 | [Census self-form](https://youtube.com/shorts/8K1Mh8ipl30) | - | - | - | - | 140 | 0 | 0 |  |
 | 2026-11-17 19:00 | [Robert Pattinson as James Bond](https://youtube.com/shorts/l0VR46JunoA) | - | - | - | - | 103 | 0 | 0 |  |
 | 2026-11-18 08:00 | [India vs Pakistan SAFF final](https://youtube.com/shorts/4-ig0iKmD_M) | - | - | - | - | 1206 | 28 | 0 |  |
-| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12693 | 132 | 4 | yes |
+| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12691 | 132 | 4 | yes |
 | 2026-11-18 19:00 | [Dhoni retires CSK mentor](https://youtube.com/shorts/2a2L7hBvLVU) | - | - | - | - | 115 | 1 | 0 |  |
 | 2026-11-19 12:00 | [Vande Bharat 36000 fine](https://youtube.com/shorts/54XFyTdPbrI) | - | - | - | - | 1257 | 17 | 1 |  |
 | 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 13123 | 188 | 3 | yes |
@@ -70,7 +70,7 @@ Updated 19 Dec 2026 15:29 IST from the YouTube Data API (public counts). Median 
 | 2026-12-15 12:30 | [WhatsApp-Insta down IndiGo flights hacker ka hamla](https://youtube.com/shorts/BbeSDNhsS-Q) | - | - | - | 973 | 973 | 6 | 0 |  |
 | 2026-12-16 09:30 | [King release se pehle 665 crore Jawan record todegi](https://youtube.com/shorts/KQisWo_pDwI) | - | - | - | 3877 | 3877 | 43 | 0 | yes |
 | 2026-12-16 12:30 | [TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa](https://youtube.com/shorts/VX3p4sFygvw) | - | - | - | 1188 | 1188 | 1 | 0 |  |
-| 2026-12-18 12:30 | [Doomsday ne Pushpa 2 ka record toda Day 1](https://youtube.com/shorts/pcAArmpmRrc) | 372 | - | 2221 | - | 2221 | 25 | 1 |  |
-| 2026-12-18 15:30 | [TEST Bigg Boss 20 winner kaun viral voting list sach](https://youtube.com/shorts/77AYDCrBL-Y) | - | - | 3760 | - | 3760 | 41 | 2 | yes |
+| 2026-12-18 12:30 | [Doomsday ne Pushpa 2 ka record toda Day 1](https://youtube.com/shorts/pcAArmpmRrc) | 372 | - | 2221 | - | 2227 | 25 | 2 |  |
+| 2026-12-18 15:30 | [TEST Bigg Boss 20 winner kaun viral voting list sach](https://youtube.com/shorts/77AYDCrBL-Y) | - | - | 3760 | - | 3764 | 41 | 4 | yes |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.
