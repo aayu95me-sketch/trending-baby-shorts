@@ -1,0 +1,972 @@
+{
+ "total": 59.428,
+ "voice": "long-king-hisaab/ch1/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "King. Chaubees December, Christmas Eve. Shah Rukh Khan, Deepika, Suhana. Aur release se pehle hi film ne bech diye 665 crore ke deals.",
+   "end": 10.445
+  },
+  {
+   "start": 11.019,
+   "text": "To kya King hit pakki hai? Seedha jawab pehle. Nahi. Producer safe hai, lekin film tab hit kahlayegi jab India mein lagbhag 500 se 555 crore net aaye.",
+   "end": 22.724
+  },
+  {
+   "start": 23.141,
+   "text": "Yaani Pathaan jitni kamai. Aur Jawan ka record todne ke liye 640 crore se upar.",
+   "end": 28.656
+  },
+  {
+   "start": 29.17,
+   "text": "Lekin ruko. Release se paanch din pehle, advance booking abhi Pathaan ki final advance ka sirf ek-paanchva hissa hai. Ye kam hai ya normal, wo hum chapter chaar mein khud ginenge.",
+   "end": 39.593
+  },
+  {
+   "start": 40.102,
+   "text": "Aaj hum paisa kahan se aaya, kharcha kitna, distributor ka dabav, advance booking, Christmas ka muqabla, aur hamara anumaan, sab ginenge.",
+   "end": 48.552
+  },
+  {
+   "start": 49.122,
+   "text": "Ek baat pehle saaf. Ye saare deal ke number trade reports ke hain. Producers ne inhe confirm nahi kiya. Hum wahi bolenge jo report hua hai, aur apna hisaab alag se dikhayenge.",
+   "end": 58.428
+  }
+ ],
+ "words": [
+  {
+   "w": "King.",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "w": "Chaubees",
+   "start": 1.042,
+   "end": 1.48
+  },
+  {
+   "w": "December,",
+   "start": 1.5,
+   "end": 2.3
+  },
+  {
+   "w": "Christmas",
+   "start": 2.425,
+   "end": 2.679
+  },
+  {
+   "w": "Eve.",
+   "start": 2.699,
+   "end": 2.952
+  },
+  {
+   "w": "Shah",
+   "start": 2.972,
+   "end": 3.226
+  },
+  {
+   "w": "Rukh",
+   "start": 3.246,
+   "end": 3.5
+  },
+  {
+   "w": "Khan,",
+   "start": 3.52,
+   "end": 4.32
+  },
+  {
+   "w": "Deepika,",
+   "start": 4.44,
+   "end": 5.02
+  },
+  {
+   "w": "Suhana.",
+   "start": 5.04,
+   "end": 5.76
+  },
+  {
+   "w": "Aur",
+   "start": 5.78,
+   "end": 6.12
+  },
+  {
+   "w": "release",
+   "start": 6.14,
+   "end": 6.405
+  },
+  {
+   "w": "se",
+   "start": 6.425,
+   "end": 6.69
+  },
+  {
+   "w": "pehle",
+   "start": 6.71,
+   "end": 6.98
+  },
+  {
+   "w": "hi",
+   "start": 7.0,
+   "end": 7.14
+  },
+  {
+   "w": "film",
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "w": "ne",
+   "start": 7.34,
+   "end": 7.5
+  },
+  {
+   "w": "bech",
+   "start": 7.52,
+   "end": 7.78
+  },
+  {
+   "w": "diye",
+   "start": 7.8,
+   "end": 8.15
+  },
+  {
+   "w": "665",
+   "start": 8.17,
+   "end": 8.97
+  },
+  {
+   "w": "crore",
+   "start": 9.28,
+   "end": 9.92
+  },
+  {
+   "w": "ke",
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "w": "deals.",
+   "start": 10.08,
+   "end": 10.88
+  },
+  {
+   "w": "To",
+   "start": 11.019,
+   "end": 11.08
+  },
+  {
+   "w": "kya",
+   "start": 11.1,
+   "end": 11.421
+  },
+  {
+   "w": "King",
+   "start": 11.441,
+   "end": 11.74
+  },
+  {
+   "w": "hit",
+   "start": 11.76,
+   "end": 12.155
+  },
+  {
+   "w": "pakki",
+   "start": 12.175,
+   "end": 12.48
+  },
+  {
+   "w": "hai?",
+   "start": 12.5,
+   "end": 13.163
+  },
+  {
+   "w": "Seedha",
+   "start": 13.183,
+   "end": 13.56
+  },
+  {
+   "w": "jawab",
+   "start": 13.58,
+   "end": 13.88
+  },
+  {
+   "w": "pehle.",
+   "start": 13.9,
+   "end": 14.7
+  },
+  {
+   "w": "Nahi.",
+   "start": 14.78,
+   "end": 15.54
+  },
+  {
+   "w": "Producer",
+   "start": 15.56,
+   "end": 16.04
+  },
+  {
+   "w": "safe",
+   "start": 16.06,
+   "end": 16.34
+  },
+  {
+   "w": "hai,",
+   "start": 16.36,
+   "end": 16.8
+  },
+  {
+   "w": "lekin",
+   "start": 16.82,
+   "end": 17.12
+  },
+  {
+   "w": "film",
+   "start": 17.14,
+   "end": 17.38
+  },
+  {
+   "w": "tab",
+   "start": 17.4,
+   "end": 17.72
+  },
+  {
+   "w": "hit",
+   "start": 17.74,
+   "end": 17.94
+  },
+  {
+   "w": "kahlayegi",
+   "start": 17.96,
+   "end": 18.76
+  },
+  {
+   "w": "jab",
+   "start": 18.8,
+   "end": 18.94
+  },
+  {
+   "w": "India",
+   "start": 18.96,
+   "end": 19.32
+  },
+  {
+   "w": "mein",
+   "start": 19.34,
+   "end": 19.48
+  },
+  {
+   "w": "lagbhag",
+   "start": 19.5,
+   "end": 19.717
+  },
+  {
+   "w": "500",
+   "start": 19.737,
+   "end": 20.38
+  },
+  {
+   "w": "se",
+   "start": 20.4,
+   "end": 20.5
+  },
+  {
+   "w": "555",
+   "start": 20.52,
+   "end": 21.32
+  },
+  {
+   "w": "crore",
+   "start": 21.819,
+   "end": 22.12
+  },
+  {
+   "w": "net",
+   "start": 22.14,
+   "end": 22.621
+  },
+  {
+   "w": "aaye.",
+   "start": 22.641,
+   "end": 23.121
+  },
+  {
+   "w": "Yaani",
+   "start": 23.141,
+   "end": 23.529
+  },
+  {
+   "w": "Pathaan",
+   "start": 23.549,
+   "end": 23.9
+  },
+  {
+   "w": "jitni",
+   "start": 23.92,
+   "end": 24.18
+  },
+  {
+   "w": "kamai.",
+   "start": 24.2,
+   "end": 24.71
+  },
+  {
+   "w": "Aur",
+   "start": 24.73,
+   "end": 25.04
+  },
+  {
+   "w": "Jawan",
+   "start": 25.06,
+   "end": 25.44
+  },
+  {
+   "w": "ka",
+   "start": 25.46,
+   "end": 25.56
+  },
+  {
+   "w": "record",
+   "start": 25.58,
+   "end": 25.84
+  },
+  {
+   "w": "todne",
+   "start": 25.86,
+   "end": 26.14
+  },
+  {
+   "w": "ke",
+   "start": 26.16,
+   "end": 26.3
+  },
+  {
+   "w": "liye",
+   "start": 26.32,
+   "end": 26.513
+  },
+  {
+   "w": "640",
+   "start": 26.533,
+   "end": 27.333
+  },
+  {
+   "w": "crore",
+   "start": 27.74,
+   "end": 28.0
+  },
+  {
+   "w": "se",
+   "start": 28.02,
+   "end": 28.283
+  },
+  {
+   "w": "upar.",
+   "start": 28.303,
+   "end": 29.103
+  },
+  {
+   "w": "Lekin",
+   "start": 29.17,
+   "end": 29.5
+  },
+  {
+   "w": "ruko.",
+   "start": 29.52,
+   "end": 30.2
+  },
+  {
+   "w": "Release",
+   "start": 30.22,
+   "end": 30.64
+  },
+  {
+   "w": "se",
+   "start": 30.66,
+   "end": 30.901
+  },
+  {
+   "w": "paanch",
+   "start": 30.921,
+   "end": 31.16
+  },
+  {
+   "w": "din",
+   "start": 31.18,
+   "end": 31.3
+  },
+  {
+   "w": "pehle,",
+   "start": 31.32,
+   "end": 31.88
+  },
+  {
+   "w": "advance",
+   "start": 31.9,
+   "end": 32.36
+  },
+  {
+   "w": "booking",
+   "start": 32.38,
+   "end": 32.66
+  },
+  {
+   "w": "abhi",
+   "start": 32.68,
+   "end": 32.93
+  },
+  {
+   "w": "Pathaan",
+   "start": 32.95,
+   "end": 33.28
+  },
+  {
+   "w": "ki",
+   "start": 33.3,
+   "end": 33.54
+  },
+  {
+   "w": "final",
+   "start": 33.56,
+   "end": 33.92
+  },
+  {
+   "w": "advance",
+   "start": 33.94,
+   "end": 34.26
+  },
+  {
+   "w": "ka",
+   "start": 34.28,
+   "end": 34.4
+  },
+  {
+   "w": "sirf",
+   "start": 34.42,
+   "end": 35.06
+  },
+  {
+   "w": "ek-paanchva",
+   "start": 35.08,
+   "end": 35.44
+  },
+  {
+   "w": "hissa",
+   "start": 35.46,
+   "end": 35.72
+  },
+  {
+   "w": "hai.",
+   "start": 35.74,
+   "end": 36.305
+  },
+  {
+   "w": "Ye",
+   "start": 36.325,
+   "end": 36.641
+  },
+  {
+   "w": "kam",
+   "start": 36.661,
+   "end": 36.84
+  },
+  {
+   "w": "hai",
+   "start": 36.86,
+   "end": 37.04
+  },
+  {
+   "w": "ya",
+   "start": 37.06,
+   "end": 37.22
+  },
+  {
+   "w": "normal,",
+   "start": 37.24,
+   "end": 37.66
+  },
+  {
+   "w": "wo",
+   "start": 37.68,
+   "end": 38.12
+  },
+  {
+   "w": "hum",
+   "start": 38.14,
+   "end": 38.28
+  },
+  {
+   "w": "chapter",
+   "start": 38.3,
+   "end": 38.6
+  },
+  {
+   "w": "chaar",
+   "start": 38.62,
+   "end": 38.84
+  },
+  {
+   "w": "mein",
+   "start": 38.86,
+   "end": 39.02
+  },
+  {
+   "w": "khud",
+   "start": 39.04,
+   "end": 39.22
+  },
+  {
+   "w": "ginenge.",
+   "start": 39.24,
+   "end": 40.04
+  },
+  {
+   "w": "Aaj",
+   "start": 40.102,
+   "end": 40.3
+  },
+  {
+   "w": "hum",
+   "start": 40.32,
+   "end": 40.565
+  },
+  {
+   "w": "paisa",
+   "start": 40.585,
+   "end": 40.84
+  },
+  {
+   "w": "kahan",
+   "start": 40.86,
+   "end": 41.1
+  },
+  {
+   "w": "se",
+   "start": 41.12,
+   "end": 41.24
+  },
+  {
+   "w": "aaya,",
+   "start": 41.26,
+   "end": 41.54
+  },
+  {
+   "w": "kharcha",
+   "start": 41.56,
+   "end": 42.18
+  },
+  {
+   "w": "kitna,",
+   "start": 42.2,
+   "end": 42.88
+  },
+  {
+   "w": "distributor",
+   "start": 42.9,
+   "end": 43.44
+  },
+  {
+   "w": "ka",
+   "start": 43.46,
+   "end": 43.58
+  },
+  {
+   "w": "dabav,",
+   "start": 43.6,
+   "end": 44.255
+  },
+  {
+   "w": "advance",
+   "start": 44.275,
+   "end": 44.7
+  },
+  {
+   "w": "booking,",
+   "start": 44.72,
+   "end": 45.332
+  },
+  {
+   "w": "Christmas",
+   "start": 45.352,
+   "end": 45.7
+  },
+  {
+   "w": "ka",
+   "start": 45.72,
+   "end": 45.82
+  },
+  {
+   "w": "muqabla,",
+   "start": 45.84,
+   "end": 46.56
+  },
+  {
+   "w": "aur",
+   "start": 46.58,
+   "end": 46.7
+  },
+  {
+   "w": "hamara",
+   "start": 46.72,
+   "end": 47.198
+  },
+  {
+   "w": "anumaan,",
+   "start": 47.218,
+   "end": 47.893
+  },
+  {
+   "w": "sab",
+   "start": 47.913,
+   "end": 48.2
+  },
+  {
+   "w": "ginenge.",
+   "start": 48.22,
+   "end": 49.02
+  },
+  {
+   "w": "Ek",
+   "start": 49.122,
+   "end": 49.28
+  },
+  {
+   "w": "baat",
+   "start": 49.3,
+   "end": 49.46
+  },
+  {
+   "w": "pehle",
+   "start": 49.48,
+   "end": 49.72
+  },
+  {
+   "w": "saaf.",
+   "start": 49.74,
+   "end": 50.32
+  },
+  {
+   "w": "Ye",
+   "start": 50.34,
+   "end": 50.54
+  },
+  {
+   "w": "saare",
+   "start": 50.56,
+   "end": 50.92
+  },
+  {
+   "w": "deal",
+   "start": 50.94,
+   "end": 51.16
+  },
+  {
+   "w": "ke",
+   "start": 51.18,
+   "end": 51.28
+  },
+  {
+   "w": "number",
+   "start": 51.3,
+   "end": 51.72
+  },
+  {
+   "w": "trade",
+   "start": 51.74,
+   "end": 51.88
+  },
+  {
+   "w": "reports",
+   "start": 51.9,
+   "end": 52.26
+  },
+  {
+   "w": "ke",
+   "start": 52.28,
+   "end": 52.38
+  },
+  {
+   "w": "hain.",
+   "start": 52.4,
+   "end": 52.817
+  },
+  {
+   "w": "Producers",
+   "start": 52.837,
+   "end": 53.42
+  },
+  {
+   "w": "ne",
+   "start": 53.44,
+   "end": 53.54
+  },
+  {
+   "w": "inhe",
+   "start": 53.56,
+   "end": 53.7
+  },
+  {
+   "w": "confirm",
+   "start": 53.72,
+   "end": 54.0
+  },
+  {
+   "w": "nahi",
+   "start": 54.02,
+   "end": 54.2
+  },
+  {
+   "w": "kiya.",
+   "start": 54.22,
+   "end": 54.84
+  },
+  {
+   "w": "Hum",
+   "start": 54.86,
+   "end": 55.02
+  },
+  {
+   "w": "wahi",
+   "start": 55.04,
+   "end": 55.3
+  },
+  {
+   "w": "bolenge",
+   "start": 55.32,
+   "end": 55.64
+  },
+  {
+   "w": "jo",
+   "start": 55.66,
+   "end": 55.76
+  },
+  {
+   "w": "report",
+   "start": 55.78,
+   "end": 56.16
+  },
+  {
+   "w": "hua",
+   "start": 56.18,
+   "end": 56.74
+  },
+  {
+   "w": "hai,",
+   "start": 56.76,
+   "end": 57.32
+  },
+  {
+   "w": "aur",
+   "start": 57.34,
+   "end": 57.44
+  },
+  {
+   "w": "apna",
+   "start": 57.46,
+   "end": 57.598
+  },
+  {
+   "w": "hisaab",
+   "start": 57.618,
+   "end": 57.756
+  },
+  {
+   "w": "alag",
+   "start": 57.776,
+   "end": 57.98
+  },
+  {
+   "w": "se",
+   "start": 58.0,
+   "end": 58.12
+  },
+  {
+   "w": "dikhayenge.",
+   "start": 58.14,
+   "end": 58.428
+  }
+ ],
+ "cues": {
+  "open": 1.042,
+  "ans": 11.019,
+  "bar": 23.141,
+  "twist": 29.17,
+  "plan": 40.102,
+  "note": 49.122
+ },
+ "numbers": [
+  {
+   "show": "665",
+   "spoken": "chhe sau painsath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "500",
+   "spoken": "paanch sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "555",
+   "spoken": "paanch sau pachpan",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "640",
+   "spoken": "chhe sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "गिंग,",
+  "जोबीज",
+  "दिसमवर,",
+  "क्रिस्मसीव,",
+  "शारोखान,",
+  "देपिकास,",
+  "सुहाना,",
+  "और",
+  "रिलीसे",
+  "पहले",
+  "ही",
+  "फिल्मने",
+  "बेज",
+  "दिया।",
+  "665",
+  "करोड",
+  "के",
+  "दील्स",
+  "तो",
+  "क्या",
+  "किंग",
+  "हिट",
+  "पक्की",
+  "है?",
+  "सीदा",
+  "जवाप",
+  "पहले.",
+  "नहीं",
+  "नहीं,",
+  "प्रुदुँसर",
+  "सेफ",
+  "है,",
+  "लिकिन",
+  "फिल्म",
+  "तब",
+  "हिट",
+  "कहलाएगी,",
+  "जब",
+  "आदिया",
+  "में",
+  "लगबभक",
+  "पाथसो",
+  "से",
+  "पाथसो",
+  "पच्पन",
+  "कहलाएगी.",
+  "नेटाई",
+  "यानी",
+  "पठान",
+  "जितनी",
+  "कमाई",
+  "और",
+  "जवान",
+  "का",
+  "लिकोड",
+  "तोडने",
+  "के",
+  "लिए",
+  "चैसो",
+  "चालीस",
+  "करोड",
+  "से",
+  "उपर",
+  "लेकिन",
+  "रूको.",
+  "रिलीस",
+  "से",
+  "पाज",
+  "तन",
+  "पहले,",
+  "अद्वान्स",
+  "बुकिंग",
+  "अभी",
+  "पतान",
+  "की",
+  "फाइनल",
+  "अद्वान्स",
+  "का",
+  "सिर्फ",
+  "एक",
+  "पाच्वा",
+  "हिससा",
+  "है.",
+  "ये",
+  "कम",
+  "है",
+  "या",
+  "नोरमल",
+  "वो",
+  "हम",
+  "चाइप्टर",
+  "चार",
+  "में",
+  "खुद",
+  "गिनेंगे.",
+  "आज",
+  "हम",
+  "पैसा",
+  "कहां",
+  "से",
+  "आया",
+  "करचा",
+  "कितना",
+  "दिस्ट्टिबुटर",
+  "का",
+  "दबाव,",
+  "अद्वान्स",
+  "बुकिं,",
+  "क्रिस्मस",
+  "का",
+  "मुकाबला,",
+  "और",
+  "हमारा",
+  "अनुमान",
+  "सब",
+  "गिनेंगे।",
+  "एक",
+  "बात",
+  "पहले",
+  "साफ",
+  "यह",
+  "सारी",
+  "दील",
+  "के",
+  "नमबर,",
+  "ट्रेट",
+  "रिपोट्स",
+  "के",
+  "हैं,",
+  "प्रुदुसर्स",
+  "ने",
+  "ने",
+  "कन",
+  "फिर्म",
+  "नहीं",
+  "किया,",
+  "हम",
+  "वही",
+  "बोलेंगे",
+  "जो",
+  "रिपोट",
+  "हूँएं।",
+  "अपना",
+  "ही",
+  "साप",
+  "अलक",
+  "से",
+  "दिखाएं"
+ ]
+}

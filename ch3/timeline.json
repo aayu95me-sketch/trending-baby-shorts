@@ -1,0 +1,1044 @@
+{
+ "total": 53.373,
+ "voice": "long-king-hisaab/ch3/voice.wav",
+ "lines": [
+  {
+   "start": 0.346,
+   "text": "Chapter do. Kharcha kitna, aur producer ko kitna bacha?",
+   "end": 3.074
+  },
+  {
+   "start": 3.457,
+   "text": "Report ke hisaab se film banane ka kharcha 400 crore. Isme Shah Rukh ki fees shaamil nahi hai.",
+   "end": 7.819
+  },
+  {
+   "start": 7.829,
+   "text": "Prachar aur release ka kharcha lagbhag 40 crore.",
+   "end": 8.697
+  },
+  {
+   "start": 8.697,
+   "text": "Shah Rukh ki fees ka koi number report nahi hua. Business Today ke jod se wo lagbhag 100 crore baithti hai. To kul kharcha lagbhag 540 crore.",
+   "end": 18.239
+  },
+  {
+   "start": 18.797,
+   "text": "Ab hamara hisaab. Deals 665 , kharcha 540 . Farak lagbhag 125 crore.",
+   "end": 25.654
+  },
+  {
+   "start": 26.16,
+   "text": "Yaani Red Chillies aur Marflix, jo film ke producer hain, release se pehle hi faayde mein dikh rahe hain. Kaagaz par.",
+   "end": 33.285
+  },
+  {
+   "start": 33.84,
+   "text": "Lekin ek shart yaad rakho. Netflix ke 150 crore box office se jude hain. Agar film boori tarah gir gayi, to ye rakam ghat sakti hai, aur cushion patla ho jaayega.",
+   "end": 41.908
+  },
+  {
+   "start": 41.908,
+   "text": "Aur ek aur baat. Kuch reports budget 450 crore bhi bata rahi hain. Number thoda upar-neeche ho sakta hai. Par tasveer wahi rehti hai. Producer ka risk kam hai. Risk kisi aur ka hai.",
+   "end": 52.373
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.346,
+   "end": 0.671
+  },
+  {
+   "w": "do.",
+   "start": 0.691,
+   "end": 1.017
+  },
+  {
+   "w": "Kharcha",
+   "start": 1.037,
+   "end": 1.363
+  },
+  {
+   "w": "kitna,",
+   "start": 1.383,
+   "end": 1.709
+  },
+  {
+   "w": "aur",
+   "start": 1.729,
+   "end": 2.054
+  },
+  {
+   "w": "producer",
+   "start": 2.074,
+   "end": 2.4
+  },
+  {
+   "w": "ko",
+   "start": 2.42,
+   "end": 2.746
+  },
+  {
+   "w": "kitna",
+   "start": 2.766,
+   "end": 3.092
+  },
+  {
+   "w": "bacha?",
+   "start": 3.112,
+   "end": 3.437
+  },
+  {
+   "w": "Report",
+   "start": 3.457,
+   "end": 3.783
+  },
+  {
+   "w": "ke",
+   "start": 3.803,
+   "end": 4.129
+  },
+  {
+   "w": "hisaab",
+   "start": 4.149,
+   "end": 4.475
+  },
+  {
+   "w": "se",
+   "start": 4.495,
+   "end": 4.82
+  },
+  {
+   "w": "film",
+   "start": 4.84,
+   "end": 5.166
+  },
+  {
+   "w": "banane",
+   "start": 5.186,
+   "end": 5.512
+  },
+  {
+   "w": "ka",
+   "start": 5.532,
+   "end": 5.858
+  },
+  {
+   "w": "kharcha",
+   "start": 5.878,
+   "end": 6.203
+  },
+  {
+   "w": "400",
+   "start": 6.223,
+   "end": 6.615
+  },
+  {
+   "w": "crore.",
+   "start": 6.635,
+   "end": 6.68
+  },
+  {
+   "w": "Isme",
+   "start": 6.7,
+   "end": 6.74
+  },
+  {
+   "w": "Shah",
+   "start": 6.76,
+   "end": 6.8
+  },
+  {
+   "w": "Rukh",
+   "start": 6.82,
+   "end": 6.98
+  },
+  {
+   "w": "ki",
+   "start": 7.0,
+   "end": 7.16
+  },
+  {
+   "w": "fees",
+   "start": 7.18,
+   "end": 7.32
+  },
+  {
+   "w": "shaamil",
+   "start": 7.34,
+   "end": 7.56
+  },
+  {
+   "w": "nahi",
+   "start": 7.58,
+   "end": 7.7
+  },
+  {
+   "w": "hai.",
+   "start": 7.72,
+   "end": 7.809
+  },
+  {
+   "w": "Prachar",
+   "start": 7.829,
+   "end": 7.917
+  },
+  {
+   "w": "aur",
+   "start": 7.937,
+   "end": 8.026
+  },
+  {
+   "w": "release",
+   "start": 8.046,
+   "end": 8.134
+  },
+  {
+   "w": "ka",
+   "start": 8.154,
+   "end": 8.243
+  },
+  {
+   "w": "kharcha",
+   "start": 8.263,
+   "end": 8.351
+  },
+  {
+   "w": "lagbhag",
+   "start": 8.371,
+   "end": 8.46
+  },
+  {
+   "w": "40",
+   "start": 8.48,
+   "end": 8.569
+  },
+  {
+   "w": "crore.",
+   "start": 8.589,
+   "end": 8.677
+  },
+  {
+   "w": "Shah",
+   "start": 8.697,
+   "end": 8.786
+  },
+  {
+   "w": "Rukh",
+   "start": 8.806,
+   "end": 8.894
+  },
+  {
+   "w": "ki",
+   "start": 8.914,
+   "end": 9.003
+  },
+  {
+   "w": "fees",
+   "start": 9.023,
+   "end": 9.111
+  },
+  {
+   "w": "ka",
+   "start": 9.131,
+   "end": 9.22
+  },
+  {
+   "w": "koi",
+   "start": 9.24,
+   "end": 9.621
+  },
+  {
+   "w": "number",
+   "start": 9.641,
+   "end": 10.023
+  },
+  {
+   "w": "report",
+   "start": 10.043,
+   "end": 10.424
+  },
+  {
+   "w": "nahi",
+   "start": 10.444,
+   "end": 10.825
+  },
+  {
+   "w": "hua.",
+   "start": 10.845,
+   "end": 11.226
+  },
+  {
+   "w": "Business",
+   "start": 11.246,
+   "end": 11.628
+  },
+  {
+   "w": "Today",
+   "start": 11.648,
+   "end": 12.029
+  },
+  {
+   "w": "ke",
+   "start": 12.049,
+   "end": 12.43
+  },
+  {
+   "w": "jod",
+   "start": 12.45,
+   "end": 12.831
+  },
+  {
+   "w": "se",
+   "start": 12.851,
+   "end": 13.233
+  },
+  {
+   "w": "wo",
+   "start": 13.253,
+   "end": 13.634
+  },
+  {
+   "w": "lagbhag",
+   "start": 13.654,
+   "end": 14.035
+  },
+  {
+   "w": "100",
+   "start": 14.055,
+   "end": 14.436
+  },
+  {
+   "w": "crore",
+   "start": 14.456,
+   "end": 14.837
+  },
+  {
+   "w": "baithti",
+   "start": 14.857,
+   "end": 15.239
+  },
+  {
+   "w": "hai.",
+   "start": 15.259,
+   "end": 15.64
+  },
+  {
+   "w": "To",
+   "start": 15.66,
+   "end": 16.36
+  },
+  {
+   "w": "kul",
+   "start": 16.38,
+   "end": 16.62
+  },
+  {
+   "w": "kharcha",
+   "start": 16.64,
+   "end": 16.88
+  },
+  {
+   "w": "lagbhag",
+   "start": 16.9,
+   "end": 17.424
+  },
+  {
+   "w": "540",
+   "start": 17.444,
+   "end": 17.98
+  },
+  {
+   "w": "crore.",
+   "start": 18.0,
+   "end": 18.777
+  },
+  {
+   "w": "Ab",
+   "start": 18.797,
+   "end": 19.26
+  },
+  {
+   "w": "hamara",
+   "start": 19.28,
+   "end": 19.638
+  },
+  {
+   "w": "hisaab.",
+   "start": 19.658,
+   "end": 20.016
+  },
+  {
+   "w": "Deals",
+   "start": 20.036,
+   "end": 20.514
+  },
+  {
+   "w": "665",
+   "start": 20.534,
+   "end": 21.334
+  },
+  {
+   "w": ",",
+   "start": 21.63,
+   "end": 21.94
+  },
+  {
+   "w": "kharcha",
+   "start": 21.96,
+   "end": 22.727
+  },
+  {
+   "w": "540",
+   "start": 22.747,
+   "end": 23.31
+  },
+  {
+   "w": ".",
+   "start": 23.33,
+   "end": 23.66
+  },
+  {
+   "w": "Farak",
+   "start": 23.68,
+   "end": 24.04
+  },
+  {
+   "w": "lagbhag",
+   "start": 24.06,
+   "end": 24.86
+  },
+  {
+   "w": "125",
+   "start": 24.914,
+   "end": 25.38
+  },
+  {
+   "w": "crore.",
+   "start": 25.4,
+   "end": 26.14
+  },
+  {
+   "w": "Yaani",
+   "start": 26.16,
+   "end": 26.38
+  },
+  {
+   "w": "Red",
+   "start": 26.4,
+   "end": 26.62
+  },
+  {
+   "w": "Chillies",
+   "start": 26.64,
+   "end": 27.02
+  },
+  {
+   "w": "aur",
+   "start": 27.04,
+   "end": 27.38
+  },
+  {
+   "w": "Marflix,",
+   "start": 27.4,
+   "end": 28.12
+  },
+  {
+   "w": "jo",
+   "start": 28.14,
+   "end": 28.2
+  },
+  {
+   "w": "film",
+   "start": 28.22,
+   "end": 28.4
+  },
+  {
+   "w": "ke",
+   "start": 28.42,
+   "end": 28.5
+  },
+  {
+   "w": "producer",
+   "start": 28.52,
+   "end": 28.84
+  },
+  {
+   "w": "hain,",
+   "start": 28.86,
+   "end": 29.424
+  },
+  {
+   "w": "release",
+   "start": 29.444,
+   "end": 30.009
+  },
+  {
+   "w": "se",
+   "start": 30.029,
+   "end": 30.593
+  },
+  {
+   "w": "pehle",
+   "start": 30.613,
+   "end": 31.177
+  },
+  {
+   "w": "hi",
+   "start": 31.197,
+   "end": 31.761
+  },
+  {
+   "w": "faayde",
+   "start": 31.781,
+   "end": 32.346
+  },
+  {
+   "w": "mein",
+   "start": 32.366,
+   "end": 32.93
+  },
+  {
+   "w": "dikh",
+   "start": 32.95,
+   "end": 33.514
+  },
+  {
+   "w": "rahe",
+   "start": 33.534,
+   "end": 33.591
+  },
+  {
+   "w": "hain.",
+   "start": 33.611,
+   "end": 33.667
+  },
+  {
+   "w": "Kaagaz",
+   "start": 33.687,
+   "end": 33.744
+  },
+  {
+   "w": "par.",
+   "start": 33.764,
+   "end": 33.82
+  },
+  {
+   "w": "Lekin",
+   "start": 33.84,
+   "end": 33.907
+  },
+  {
+   "w": "ek",
+   "start": 33.927,
+   "end": 33.993
+  },
+  {
+   "w": "shart",
+   "start": 34.013,
+   "end": 34.08
+  },
+  {
+   "w": "yaad",
+   "start": 34.1,
+   "end": 34.167
+  },
+  {
+   "w": "rakho.",
+   "start": 34.187,
+   "end": 34.253
+  },
+  {
+   "w": "Netflix",
+   "start": 34.273,
+   "end": 34.34
+  },
+  {
+   "w": "ke",
+   "start": 34.36,
+   "end": 34.48
+  },
+  {
+   "w": "150",
+   "start": 34.5,
+   "end": 35.28
+  },
+  {
+   "w": "crore",
+   "start": 35.3,
+   "end": 35.54
+  },
+  {
+   "w": "box",
+   "start": 35.56,
+   "end": 35.86
+  },
+  {
+   "w": "office",
+   "start": 35.88,
+   "end": 36.111
+  },
+  {
+   "w": "se",
+   "start": 36.131,
+   "end": 36.362
+  },
+  {
+   "w": "jude",
+   "start": 36.382,
+   "end": 36.613
+  },
+  {
+   "w": "hain.",
+   "start": 36.633,
+   "end": 36.863
+  },
+  {
+   "w": "Agar",
+   "start": 36.883,
+   "end": 37.08
+  },
+  {
+   "w": "film",
+   "start": 37.1,
+   "end": 37.28
+  },
+  {
+   "w": "boori",
+   "start": 37.3,
+   "end": 37.66
+  },
+  {
+   "w": "tarah",
+   "start": 37.68,
+   "end": 37.92
+  },
+  {
+   "w": "gir",
+   "start": 37.94,
+   "end": 38.06
+  },
+  {
+   "w": "gayi,",
+   "start": 38.08,
+   "end": 38.672
+  },
+  {
+   "w": "to",
+   "start": 38.692,
+   "end": 38.76
+  },
+  {
+   "w": "ye",
+   "start": 38.78,
+   "end": 38.82
+  },
+  {
+   "w": "rakam",
+   "start": 38.84,
+   "end": 39.08
+  },
+  {
+   "w": "ghat",
+   "start": 39.1,
+   "end": 39.26
+  },
+  {
+   "w": "sakti",
+   "start": 39.28,
+   "end": 39.58
+  },
+  {
+   "w": "hai,",
+   "start": 39.6,
+   "end": 39.92
+  },
+  {
+   "w": "aur",
+   "start": 39.94,
+   "end": 40.06
+  },
+  {
+   "w": "cushion",
+   "start": 40.08,
+   "end": 40.36
+  },
+  {
+   "w": "patla",
+   "start": 40.38,
+   "end": 40.84
+  },
+  {
+   "w": "ho",
+   "start": 40.86,
+   "end": 40.96
+  },
+  {
+   "w": "jaayega.",
+   "start": 40.98,
+   "end": 41.78
+  },
+  {
+   "w": "Aur",
+   "start": 41.908,
+   "end": 42.06
+  },
+  {
+   "w": "ek",
+   "start": 42.08,
+   "end": 42.18
+  },
+  {
+   "w": "aur",
+   "start": 42.2,
+   "end": 42.28
+  },
+  {
+   "w": "baat.",
+   "start": 42.3,
+   "end": 42.64
+  },
+  {
+   "w": "Kuch",
+   "start": 42.66,
+   "end": 43.0
+  },
+  {
+   "w": "reports",
+   "start": 43.02,
+   "end": 43.36
+  },
+  {
+   "w": "budget",
+   "start": 43.38,
+   "end": 44.16
+  },
+  {
+   "w": "450",
+   "start": 44.18,
+   "end": 44.6
+  },
+  {
+   "w": "crore",
+   "start": 44.62,
+   "end": 44.86
+  },
+  {
+   "w": "bhi",
+   "start": 44.88,
+   "end": 44.92
+  },
+  {
+   "w": "bata",
+   "start": 44.94,
+   "end": 45.07
+  },
+  {
+   "w": "rahi",
+   "start": 45.09,
+   "end": 45.22
+  },
+  {
+   "w": "hain.",
+   "start": 45.24,
+   "end": 45.865
+  },
+  {
+   "w": "Number",
+   "start": 45.885,
+   "end": 46.14
+  },
+  {
+   "w": "thoda",
+   "start": 46.16,
+   "end": 46.42
+  },
+  {
+   "w": "upar-neeche",
+   "start": 46.44,
+   "end": 46.92
+  },
+  {
+   "w": "ho",
+   "start": 46.94,
+   "end": 47.1
+  },
+  {
+   "w": "sakta",
+   "start": 47.12,
+   "end": 47.44
+  },
+  {
+   "w": "hai.",
+   "start": 47.46,
+   "end": 48.006
+  },
+  {
+   "w": "Par",
+   "start": 48.026,
+   "end": 48.12
+  },
+  {
+   "w": "tasveer",
+   "start": 48.14,
+   "end": 48.52
+  },
+  {
+   "w": "wahi",
+   "start": 48.54,
+   "end": 48.76
+  },
+  {
+   "w": "rehti",
+   "start": 48.78,
+   "end": 49.08
+  },
+  {
+   "w": "hai.",
+   "start": 49.1,
+   "end": 49.74
+  },
+  {
+   "w": "Producer",
+   "start": 49.76,
+   "end": 50.1
+  },
+  {
+   "w": "ka",
+   "start": 50.12,
+   "end": 50.24
+  },
+  {
+   "w": "risk",
+   "start": 50.26,
+   "end": 50.38
+  },
+  {
+   "w": "kam",
+   "start": 50.4,
+   "end": 50.64
+  },
+  {
+   "w": "hai.",
+   "start": 50.66,
+   "end": 51.264
+  },
+  {
+   "w": "Risk",
+   "start": 51.284,
+   "end": 51.5
+  },
+  {
+   "w": "kisi",
+   "start": 51.52,
+   "end": 51.78
+  },
+  {
+   "w": "aur",
+   "start": 51.8,
+   "end": 51.96
+  },
+  {
+   "w": "ka",
+   "start": 51.98,
+   "end": 52.08
+  },
+  {
+   "w": "hai.",
+   "start": 52.1,
+   "end": 52.373
+  }
+ ],
+ "cues": {
+  "c2": 0.346,
+  "budget": 3.457,
+  "pa": 7.829,
+  "fee": 8.697,
+  "cush": 18.797,
+  "safe": 26.16,
+  "ott2": 33.84,
+  "wiki": 41.908
+ },
+ "numbers": [
+  {
+   "show": "400",
+   "spoken": "chaar sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "40",
+   "spoken": "chaalis",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "100",
+   "spoken": "sau",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "540",
+   "spoken": "paanch sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "665",
+   "spoken": "chhe sau painsath",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "540",
+   "spoken": "paanch sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "125",
+   "spoken": "ek sau pacchees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "150",
+   "spoken": "ek sau pachaas",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "450",
+   "spoken": "chaar sau pachaas",
+   "heard": 0.67,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "इस",
+  "में",
+  "शारुकी",
+  "फीज",
+  "शामिल",
+  "नहीं",
+  "है",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ौ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "ॐ",
+  "तो",
+  "कुल",
+  "खर्चा",
+  "लक्बख",
+  "पाँसु",
+  "चालिस",
+  "करोड",
+  "अब",
+  "हमाराई",
+  "साप",
+  "दील्स",
+  "चेसो",
+  "पैंसेट",
+  "खर्चा",
+  "पान्सो",
+  "चालीस,",
+  "फर्क",
+  "लक्बख,",
+  "एक",
+  "सो",
+  "पच्छस",
+  "करोड,",
+  "यानी",
+  "रेद",
+  "चिलीस",
+  "और",
+  "मार्फ्लिक्स,",
+  "जो",
+  "फिल्म",
+  "के",
+  "प्रटॉसर",
+  "हैं।",
+  "अब",
+  "न्द्फलिक्स",
+  "के",
+  "एक",
+  "सुप",
+  "पचास",
+  "करोड",
+  "बौक्स",
+  "अफ़ाशु।",
+  "अगर",
+  "फिल्म",
+  "बुरी",
+  "तारा",
+  "गिर",
+  "गी,",
+  "तो",
+  "यह",
+  "रकम",
+  "गध",
+  "सकती",
+  "है,",
+  "और",
+  "कुशन",
+  "पतला",
+  "हो",
+  "जाएगा.",
+  "और",
+  "एक",
+  "और",
+  "भात,",
+  "कुशन",
+  "पतला",
+  "बजज्ट",
+  "साडे",
+  "चार",
+  "सो",
+  "करोडो",
+  "भी",
+  "बतारे",
+  "हैं",
+  "नमर",
+  "थोड़ा",
+  "अपर",
+  "निचे",
+  "हो",
+  "सकता",
+  "हैं,",
+  "पर",
+  "तस्वीर",
+  "वही",
+  "रहती",
+  "हैं.",
+  "प्रदुसर",
+  "के",
+  "रिस",
+  "कम",
+  "है,",
+  "रिस",
+  "किसी",
+  "और",
+  "का",
+  "है"
+ ]
+}

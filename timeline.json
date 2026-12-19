@@ -1,0 +1,7461 @@
+{
+ "total": 491.73,
+ "cues": {
+  "open": 1.042,
+  "ans": 11.019,
+  "bar": 23.141,
+  "twist": 29.17,
+  "plan": 40.102,
+  "note": 49.122,
+  "c1": 59.368,
+  "dom": 62.116,
+  "ovs": 67.997,
+  "theat": 72.688,
+  "ott": 78.261,
+  "music": 87.368,
+  "sat": 92.268,
+  "sum": 95.398,
+  "why": 102.922,
+  "c2": 117.958,
+  "budget": 121.069,
+  "pa": 125.441,
+  "fee": 126.309,
+  "cush": 136.409,
+  "safe": 143.772,
+  "ott2": 151.452,
+  "wiki": 159.52,
+  "c3": 170.685,
+  "pen": 174.305,
+  "share": 180.745,
+  "pct": 190.085,
+  "calc": 198.305,
+  "calc2": 205.685,
+  "line": 210.022,
+  "srk": 217.005,
+  "mean": 227.135,
+  "ovs2": 234.414,
+  "trade": 246.438,
+  "c4": 261.735,
+  "adv": 265.035,
+  "blk": 275.798,
+  "tix": 286.775,
+  "city": 294.335,
+  "cmp": 302.875,
+  "fifth": 313.435,
+  "fair": 318.355,
+  "need": 328.335,
+  "usa": 336.966,
+  "verdict": 346.781,
+  "c5": 352.689,
+  "rivals": 355.772,
+  "doom": 365.829,
+  "screens": 377.109,
+  "dunki": 389.409,
+  "diff": 400.609,
+  "hol": 410.619,
+  "c6": 419.248,
+  "sc": 421.718,
+  "s1": 427.138,
+  "s2": 435.968,
+  "s3": 443.428,
+  "guess": 452.608,
+  "recap": 464.608,
+  "ask": 470.648,
+  "pin": 478.913,
+  "sub": 485.048
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "King. Chaubees December, Christmas Eve. Shah Rukh Khan, Deepika, Suhana. Aur release se pehle hi film ne bech diye 665 crore ke deals.",
+   "end": 10.445
+  },
+  {
+   "start": 11.019,
+   "text": "To kya King hit pakki hai? Seedha jawab pehle. Nahi. Producer safe hai, lekin film tab hit kahlayegi jab India mein lagbhag 500 se 555 crore net aaye.",
+   "end": 22.724
+  },
+  {
+   "start": 23.141,
+   "text": "Yaani Pathaan jitni kamai. Aur Jawan ka record todne ke liye 640 crore se upar.",
+   "end": 28.656
+  },
+  {
+   "start": 29.17,
+   "text": "Lekin ruko. Release se paanch din pehle, advance booking abhi Pathaan ki final advance ka sirf ek-paanchva hissa hai. Ye kam hai ya normal, wo hum chapter chaar mein khud ginenge.",
+   "end": 39.593
+  },
+  {
+   "start": 40.102,
+   "text": "Aaj hum paisa kahan se aaya, kharcha kitna, distributor ka dabav, advance booking, Christmas ka muqabla, aur hamara anumaan, sab ginenge.",
+   "end": 48.552
+  },
+  {
+   "start": 49.122,
+   "text": "Ek baat pehle saaf. Ye saare deal ke number trade reports ke hain. Producers ne inhe confirm nahi kiya. Hum wahi bolenge jo report hua hai, aur apna hisaab alag se dikhayenge.",
+   "end": 58.428
+  },
+  {
+   "start": 59.368,
+   "text": "Chapter ek. 665 crore aaye kahan se?",
+   "end": 61.731
+  },
+  {
+   "start": 62.116,
+   "text": "Sabse bada hissa India ke theatre rights. Pen Marudhar ne 250 crore advance diye.",
+   "end": 67.434
+  },
+  {
+   "start": 67.997,
+   "text": "Phir videsh ke theatre rights. Phars Films ne 175 crore ki minimum guarantee di.",
+   "end": 72.347
+  },
+  {
+   "start": 72.688,
+   "text": "Yaani sirf theatre se 425 crore. Ye paisa ticket bikne se pehle aaya hai.",
+   "end": 77.775
+  },
+  {
+   "start": 78.261,
+   "text": "Teesra Netflix. 150 crore. Lekin ek shart ke saath. Final rakam box office se judi hai. Film chali to zyada, nahi chali to kam.",
+   "end": 86.931
+  },
+  {
+   "start": 87.368,
+   "text": "Phir gaane. 65 crore. Music Anirudh ka hai, saath mein Sachin-Jigar.",
+   "end": 91.995
+  },
+  {
+   "start": 92.268,
+   "text": "Aur aakhir mein TV satellite rights, 25 crore.",
+   "end": 95.206
+  },
+  {
+   "start": 95.398,
+   "text": "Sab jodo. 250 , 175 , 150 , 65 , 25 . Kul 665 crore.",
+   "end": 102.5
+  },
+  {
+   "start": 102.922,
+   "text": "Ab dhyaan dena. In paanch mein se do deal, yaani 425 crore, kisi aur ki jeb se gaye hain. Pen Marudhar aur Phars Films ki. Ye paisa unhe ticket bechkar wapas kamana hai. Asli kahani yahi hai, aur wo hum chapter teen mein kholenge.",
+   "end": 116.912
+  },
+  {
+   "start": 117.958,
+   "text": "Chapter do. Kharcha kitna, aur producer ko kitna bacha?",
+   "end": 120.686
+  },
+  {
+   "start": 121.069,
+   "text": "Report ke hisaab se film banane ka kharcha 400 crore. Isme Shah Rukh ki fees shaamil nahi hai.",
+   "end": 125.431
+  },
+  {
+   "start": 125.441,
+   "text": "Prachar aur release ka kharcha lagbhag 40 crore.",
+   "end": 126.309
+  },
+  {
+   "start": 126.309,
+   "text": "Shah Rukh ki fees ka koi number report nahi hua. Business Today ke jod se wo lagbhag 100 crore baithti hai. To kul kharcha lagbhag 540 crore.",
+   "end": 135.851
+  },
+  {
+   "start": 136.409,
+   "text": "Ab hamara hisaab. Deals 665 , kharcha 540 . Farak lagbhag 125 crore.",
+   "end": 143.266
+  },
+  {
+   "start": 143.772,
+   "text": "Yaani Red Chillies aur Marflix, jo film ke producer hain, release se pehle hi faayde mein dikh rahe hain. Kaagaz par.",
+   "end": 150.897
+  },
+  {
+   "start": 151.452,
+   "text": "Lekin ek shart yaad rakho. Netflix ke 150 crore box office se jude hain. Agar film boori tarah gir gayi, to ye rakam ghat sakti hai, aur cushion patla ho jaayega.",
+   "end": 159.52
+  },
+  {
+   "start": 159.52,
+   "text": "Aur ek aur baat. Kuch reports budget 450 crore bhi bata rahi hain. Number thoda upar-neeche ho sakta hai. Par tasveer wahi rehti hai. Producer ka risk kam hai. Risk kisi aur ka hai.",
+   "end": 169.985
+  },
+  {
+   "start": 170.685,
+   "text": "Chapter teen. Asli dabav. Distributor ka hisaab.",
+   "end": 174.19
+  },
+  {
+   "start": 174.305,
+   "text": "Pen Marudhar ne India ke liye 250 crore pehle de diye. Ab ye paisa unhe theatre se wapas chahiye.",
+   "end": 180.315
+  },
+  {
+   "start": 180.745,
+   "text": "Lekin ticket ka poora paisa distributor ko nahi milta. Pehle GST katta hai, jo bachta hai use net kehte hain. Phir net ka bada hissa theatre rakhta hai.",
+   "end": 190.085
+  },
+  {
+   "start": 190.085,
+   "text": "Hindi filmon mein distributor ko aam taur par net ka lagbhag 45 percent se 50 percent milta hai. Pehle hafte zyada, baad mein kam.",
+   "end": 197.807
+  },
+  {
+   "start": 198.305,
+   "text": "Ab hamara hisaab. Agar share 50 percent mile, to 250 wapas laane ke liye India mein 500 crore net chahiye.",
+   "end": 205.338
+  },
+  {
+   "start": 205.685,
+   "text": "Agar share 45 percent mile, to lagbhag 555 crore net.",
+   "end": 209.618
+  },
+  {
+   "start": 210.022,
+   "text": "To break-even ki line hai 500 se 555 crore net. Ab is line ko Shah Rukh ki pichhli filmon se milao.",
+   "end": 216.624
+  },
+  {
+   "start": 217.005,
+   "text": "Pathaan 543 crore. Jawan 640 crore. Dunki sirf 227 crore. Ye Sacnilk ke India net number hain, saari bhashaon ke saath.",
+   "end": 226.748
+  },
+  {
+   "start": 227.135,
+   "text": "Matlab King ko kam se kam Pathaan jitna chalna hai, sirf distributor ka paisa wapas laane ke liye. Dunki jaisi chali to bada ghaata.",
+   "end": 234.404
+  },
+  {
+   "start": 234.414,
+   "text": "Ab videsh. Phars Films ne 175 crore diye. Videsh mein distributor ko aam taur par gross ka lagbhag 40 percent milta hai. Is hisaab se videsh mein lagbhag 440 crore gross chahiye.",
+   "end": 245.984
+  },
+  {
+   "start": 246.438,
+   "text": "Aur trade ka apna andaaza bhi hai. Hindustan Times ki report ke hisaab se theatre partners ko break-even ke liye duniya bhar mein lagbhag 800 crore chahiye. Hamara hisaab isse zyada nikalta hai, kyunki hum share ko thoda kam maan rahe hain. Asli number in dono ke beech kahin hoga.",
+   "end": 261.035
+  },
+  {
+   "start": 261.735,
+   "text": "Chapter chaar. Advance booking kya keh rahi hai?",
+   "end": 264.48
+  },
+  {
+   "start": 265.035,
+   "text": "Unnees December tak, pehle din ki advance booking. Sacnilk ke hisaab se block seats hata kar 6.04 ka gross. Block seats milakar 8.32 .",
+   "end": 275.468
+  },
+  {
+   "start": 275.798,
+   "text": "Block seats matlab wo seat jo theatre ya distributor ne rok rakhi hain, abhi biki nahi. Isliye hum bina block wala number hi maanenge. Pathaan aur Jawan ke number bhi isi tarah gine gaye the.",
+   "end": 286.409
+  },
+  {
+   "start": 286.775,
+   "text": "Bollywood Hungama ke hisaab se lagbhag 179000 ticket bik chuke hain, aur 5822 shows khul chuke hain.",
+   "end": 293.93
+  },
+  {
+   "start": 294.335,
+   "text": "Sabse aage Bengaluru, phir Mumbai, phir Kolkata. Teeno lagbhag sattar lakh ke aas-paas. Aur ek hi update mein 2.6 ka uchaal.",
+   "end": 302.614
+  },
+  {
+   "start": 302.875,
+   "text": "Ab tulna. Pathaan ki pehle din ki final advance thi 32 crore, das lakh se zyada ticket. Jawan ki 40.75 , lagbhag solah lakh ticket.",
+   "end": 313.012
+  },
+  {
+   "start": 313.435,
+   "text": "Matlab King abhi Pathaan ka lagbhag ek-paanchva hissa hai. Jawan ka saatva hissa.",
+   "end": 317.869
+  },
+  {
+   "start": 318.355,
+   "text": "Lekin ye barabar ki tulna nahi hai. Pathaan aur Jawan ke ye number release ki subah ke the. King ke paas abhi paanch din baaki hain. Aur aakhri do din mein hi sabse zyada ticket bikte hain.",
+   "end": 327.826
+  },
+  {
+   "start": 328.335,
+   "text": "Hamara hisaab. Pathaan ki advance tak pahunchne ke liye King ko agle paanch din mein lagbhag paanch guna badhna hoga. Yaani rozana kareeb 40 percent ki badhat.",
+   "end": 336.712
+  },
+  {
+   "start": 336.966,
+   "text": "Videsh mein tasveer behtar hai. Sacnilk ke hisaab se pehle weekend ki advance ek million dollar paar kar chuki hai. Sabse aage America, phir UK, Canada aur Middle East.",
+   "end": 346.602
+  },
+  {
+   "start": 346.781,
+   "text": "To advance booking abhi na dhamaka hai, na flop. Asli faisla Tuesday aur Wednesday ki booking karegi.",
+   "end": 351.989
+  },
+  {
+   "start": 352.689,
+   "text": "Chapter paanch. Christmas ka muqabla.",
+   "end": 355.603
+  },
+  {
+   "start": 355.772,
+   "text": "King akeli nahi aa rahi. Ek hafta pehle, satrah December ko Avengers Doomsday aayi. Atthaarah ko Dune Part Three. Aur King ke agle din, pacchees ko Jumanji.",
+   "end": 365.27
+  },
+  {
+   "start": 365.829,
+   "text": "Doomsday ne pehle din India mein 126.5 net kamaye. Sacnilk ka final number. Hollywood ka India mein sabse bada opening, aur is saal ka sabse bada opening bhi.",
+   "end": 377.109
+  },
+  {
+   "start": 377.109,
+   "text": "Matlab IMAX jaise premium screen par pehle se Doomsday chal rahi hai. Aur Sacnilk ke hisaab se premium format mein King ki advance abhi kul ka ek percent se bhi kam hai. Yaani mehenge ticket ka faayda abhi King ko nahi mil raha.",
+   "end": 389.102
+  },
+  {
+   "start": 389.409,
+   "text": "Aur Christmas ka Shah Rukh se ek purana rishta hai. Dunki, ikkees December, do hazaar teyees. Salaar se takkar. Pehle din 29.2 , aur poori film 227 crore.",
+   "end": 400.159
+  },
+  {
+   "start": 400.609,
+   "text": "Lekin farak bhi dekho. Dunki ek emotional drama thi. King ek action film hai, Pathaan banane waale director Siddharth Anand ki. Aur action Shah Rukh ka sabse kamaau lane raha hai.",
+   "end": 410.563
+  },
+  {
+   "start": 410.619,
+   "text": "Aur chhutti ka faayda. Chaubees ko Thursday. Pacchees ko Christmas ki chhutti. Phir Saturday, Sunday. Yaani pehle chaar din lambe weekend jaise.",
+   "end": 418.548
+  },
+  {
+   "start": 419.248,
+   "text": "Chapter chhe. Hamara anumaan.",
+   "end": 421.132
+  },
+  {
+   "start": 421.718,
+   "text": "Teen scenario dekho. Hum India net lete hain, aur distributor ka share pachaas percent maante hain.",
+   "end": 426.841
+  },
+  {
+   "start": 427.138,
+   "text": "Pehla scenario, Dunki jaisa. 227 crore. Pen Marudhar ko milenge lagbhag 113 crore. Ghaata lagbhag 137 crore.",
+   "end": 435.574
+  },
+  {
+   "start": 435.968,
+   "text": "Doosra scenario, Pathaan jaisa. 543 crore. Share lagbhag 272 crore. Yaani paisa wapas, thoda sa faayda.",
+   "end": 443.428
+  },
+  {
+   "start": 443.428,
+   "text": "Teesra scenario, Jawan jaisa. 640 crore. Share 320 crore. Faayda lagbhag 70 crore. Aur Jawan ka record bhi toota.",
+   "end": 452.188
+  },
+  {
+   "start": 452.608,
+   "text": "Hamara anumaan. Advance booking, Doomsday ka muqabla, aur chaar din ki chhutti, teeno ko milakar, King abhi doosre scenario ki taraf dikh rahi hai. Pathaan ke aas-paas. Jawan ka record mushkil hai, namumkin nahi.",
+   "end": 464.204
+  },
+  {
+   "start": 464.608,
+   "text": "Yaad rakho. Producer pehle hi safe hai. Dabav distributor par hai. Aur faisla pehle chaar din karenge.",
+   "end": 470.263
+  },
+  {
+   "start": 470.648,
+   "text": "Ab aapki baari. Comment mein likho, A, King Jawan ka record todegi, ya B, nahi todegi. Saath mein apna number likho, India net kitna.",
+   "end": 478.716
+  },
+  {
+   "start": 478.913,
+   "text": "Release ke baad hum pehle weekend ka asli number pin karenge, aur jiska anumaan sabse paas hoga, uska naam bhi.",
+   "end": 484.571
+  },
+  {
+   "start": 485.048,
+   "text": "Aisi hi poori hisaab waali video ke liye Doubt Clear ko subscribe karo. Milte hain agle hisaab mein.",
+   "end": 489.53
+  }
+ ],
+ "words": [
+  {
+   "w": "King.",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "w": "Chaubees",
+   "start": 1.042,
+   "end": 1.48
+  },
+  {
+   "w": "December,",
+   "start": 1.5,
+   "end": 2.3
+  },
+  {
+   "w": "Christmas",
+   "start": 2.425,
+   "end": 2.679
+  },
+  {
+   "w": "Eve.",
+   "start": 2.699,
+   "end": 2.952
+  },
+  {
+   "w": "Shah",
+   "start": 2.972,
+   "end": 3.226
+  },
+  {
+   "w": "Rukh",
+   "start": 3.246,
+   "end": 3.5
+  },
+  {
+   "w": "Khan,",
+   "start": 3.52,
+   "end": 4.32
+  },
+  {
+   "w": "Deepika,",
+   "start": 4.44,
+   "end": 5.02
+  },
+  {
+   "w": "Suhana.",
+   "start": 5.04,
+   "end": 5.76
+  },
+  {
+   "w": "Aur",
+   "start": 5.78,
+   "end": 6.12
+  },
+  {
+   "w": "release",
+   "start": 6.14,
+   "end": 6.405
+  },
+  {
+   "w": "se",
+   "start": 6.425,
+   "end": 6.69
+  },
+  {
+   "w": "pehle",
+   "start": 6.71,
+   "end": 6.98
+  },
+  {
+   "w": "hi",
+   "start": 7.0,
+   "end": 7.14
+  },
+  {
+   "w": "film",
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "w": "ne",
+   "start": 7.34,
+   "end": 7.5
+  },
+  {
+   "w": "bech",
+   "start": 7.52,
+   "end": 7.78
+  },
+  {
+   "w": "diye",
+   "start": 7.8,
+   "end": 8.15
+  },
+  {
+   "w": "665",
+   "start": 8.17,
+   "end": 8.97
+  },
+  {
+   "w": "crore",
+   "start": 9.28,
+   "end": 9.92
+  },
+  {
+   "w": "ke",
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "w": "deals.",
+   "start": 10.08,
+   "end": 10.88
+  },
+  {
+   "w": "To",
+   "start": 11.019,
+   "end": 11.08
+  },
+  {
+   "w": "kya",
+   "start": 11.1,
+   "end": 11.421
+  },
+  {
+   "w": "King",
+   "start": 11.441,
+   "end": 11.74
+  },
+  {
+   "w": "hit",
+   "start": 11.76,
+   "end": 12.155
+  },
+  {
+   "w": "pakki",
+   "start": 12.175,
+   "end": 12.48
+  },
+  {
+   "w": "hai?",
+   "start": 12.5,
+   "end": 13.163
+  },
+  {
+   "w": "Seedha",
+   "start": 13.183,
+   "end": 13.56
+  },
+  {
+   "w": "jawab",
+   "start": 13.58,
+   "end": 13.88
+  },
+  {
+   "w": "pehle.",
+   "start": 13.9,
+   "end": 14.7
+  },
+  {
+   "w": "Nahi.",
+   "start": 14.78,
+   "end": 15.54
+  },
+  {
+   "w": "Producer",
+   "start": 15.56,
+   "end": 16.04
+  },
+  {
+   "w": "safe",
+   "start": 16.06,
+   "end": 16.34
+  },
+  {
+   "w": "hai,",
+   "start": 16.36,
+   "end": 16.8
+  },
+  {
+   "w": "lekin",
+   "start": 16.82,
+   "end": 17.12
+  },
+  {
+   "w": "film",
+   "start": 17.14,
+   "end": 17.38
+  },
+  {
+   "w": "tab",
+   "start": 17.4,
+   "end": 17.72
+  },
+  {
+   "w": "hit",
+   "start": 17.74,
+   "end": 17.94
+  },
+  {
+   "w": "kahlayegi",
+   "start": 17.96,
+   "end": 18.76
+  },
+  {
+   "w": "jab",
+   "start": 18.8,
+   "end": 18.94
+  },
+  {
+   "w": "India",
+   "start": 18.96,
+   "end": 19.32
+  },
+  {
+   "w": "mein",
+   "start": 19.34,
+   "end": 19.48
+  },
+  {
+   "w": "lagbhag",
+   "start": 19.5,
+   "end": 19.717
+  },
+  {
+   "w": "500",
+   "start": 19.737,
+   "end": 20.38
+  },
+  {
+   "w": "se",
+   "start": 20.4,
+   "end": 20.5
+  },
+  {
+   "w": "555",
+   "start": 20.52,
+   "end": 21.32
+  },
+  {
+   "w": "crore",
+   "start": 21.819,
+   "end": 22.12
+  },
+  {
+   "w": "net",
+   "start": 22.14,
+   "end": 22.621
+  },
+  {
+   "w": "aaye.",
+   "start": 22.641,
+   "end": 23.121
+  },
+  {
+   "w": "Yaani",
+   "start": 23.141,
+   "end": 23.529
+  },
+  {
+   "w": "Pathaan",
+   "start": 23.549,
+   "end": 23.9
+  },
+  {
+   "w": "jitni",
+   "start": 23.92,
+   "end": 24.18
+  },
+  {
+   "w": "kamai.",
+   "start": 24.2,
+   "end": 24.71
+  },
+  {
+   "w": "Aur",
+   "start": 24.73,
+   "end": 25.04
+  },
+  {
+   "w": "Jawan",
+   "start": 25.06,
+   "end": 25.44
+  },
+  {
+   "w": "ka",
+   "start": 25.46,
+   "end": 25.56
+  },
+  {
+   "w": "record",
+   "start": 25.58,
+   "end": 25.84
+  },
+  {
+   "w": "todne",
+   "start": 25.86,
+   "end": 26.14
+  },
+  {
+   "w": "ke",
+   "start": 26.16,
+   "end": 26.3
+  },
+  {
+   "w": "liye",
+   "start": 26.32,
+   "end": 26.513
+  },
+  {
+   "w": "640",
+   "start": 26.533,
+   "end": 27.333
+  },
+  {
+   "w": "crore",
+   "start": 27.74,
+   "end": 28.0
+  },
+  {
+   "w": "se",
+   "start": 28.02,
+   "end": 28.283
+  },
+  {
+   "w": "upar.",
+   "start": 28.303,
+   "end": 29.103
+  },
+  {
+   "w": "Lekin",
+   "start": 29.17,
+   "end": 29.5
+  },
+  {
+   "w": "ruko.",
+   "start": 29.52,
+   "end": 30.2
+  },
+  {
+   "w": "Release",
+   "start": 30.22,
+   "end": 30.64
+  },
+  {
+   "w": "se",
+   "start": 30.66,
+   "end": 30.901
+  },
+  {
+   "w": "paanch",
+   "start": 30.921,
+   "end": 31.16
+  },
+  {
+   "w": "din",
+   "start": 31.18,
+   "end": 31.3
+  },
+  {
+   "w": "pehle,",
+   "start": 31.32,
+   "end": 31.88
+  },
+  {
+   "w": "advance",
+   "start": 31.9,
+   "end": 32.36
+  },
+  {
+   "w": "booking",
+   "start": 32.38,
+   "end": 32.66
+  },
+  {
+   "w": "abhi",
+   "start": 32.68,
+   "end": 32.93
+  },
+  {
+   "w": "Pathaan",
+   "start": 32.95,
+   "end": 33.28
+  },
+  {
+   "w": "ki",
+   "start": 33.3,
+   "end": 33.54
+  },
+  {
+   "w": "final",
+   "start": 33.56,
+   "end": 33.92
+  },
+  {
+   "w": "advance",
+   "start": 33.94,
+   "end": 34.26
+  },
+  {
+   "w": "ka",
+   "start": 34.28,
+   "end": 34.4
+  },
+  {
+   "w": "sirf",
+   "start": 34.42,
+   "end": 35.06
+  },
+  {
+   "w": "ek-paanchva",
+   "start": 35.08,
+   "end": 35.44
+  },
+  {
+   "w": "hissa",
+   "start": 35.46,
+   "end": 35.72
+  },
+  {
+   "w": "hai.",
+   "start": 35.74,
+   "end": 36.305
+  },
+  {
+   "w": "Ye",
+   "start": 36.325,
+   "end": 36.641
+  },
+  {
+   "w": "kam",
+   "start": 36.661,
+   "end": 36.84
+  },
+  {
+   "w": "hai",
+   "start": 36.86,
+   "end": 37.04
+  },
+  {
+   "w": "ya",
+   "start": 37.06,
+   "end": 37.22
+  },
+  {
+   "w": "normal,",
+   "start": 37.24,
+   "end": 37.66
+  },
+  {
+   "w": "wo",
+   "start": 37.68,
+   "end": 38.12
+  },
+  {
+   "w": "hum",
+   "start": 38.14,
+   "end": 38.28
+  },
+  {
+   "w": "chapter",
+   "start": 38.3,
+   "end": 38.6
+  },
+  {
+   "w": "chaar",
+   "start": 38.62,
+   "end": 38.84
+  },
+  {
+   "w": "mein",
+   "start": 38.86,
+   "end": 39.02
+  },
+  {
+   "w": "khud",
+   "start": 39.04,
+   "end": 39.22
+  },
+  {
+   "w": "ginenge.",
+   "start": 39.24,
+   "end": 40.04
+  },
+  {
+   "w": "Aaj",
+   "start": 40.102,
+   "end": 40.3
+  },
+  {
+   "w": "hum",
+   "start": 40.32,
+   "end": 40.565
+  },
+  {
+   "w": "paisa",
+   "start": 40.585,
+   "end": 40.84
+  },
+  {
+   "w": "kahan",
+   "start": 40.86,
+   "end": 41.1
+  },
+  {
+   "w": "se",
+   "start": 41.12,
+   "end": 41.24
+  },
+  {
+   "w": "aaya,",
+   "start": 41.26,
+   "end": 41.54
+  },
+  {
+   "w": "kharcha",
+   "start": 41.56,
+   "end": 42.18
+  },
+  {
+   "w": "kitna,",
+   "start": 42.2,
+   "end": 42.88
+  },
+  {
+   "w": "distributor",
+   "start": 42.9,
+   "end": 43.44
+  },
+  {
+   "w": "ka",
+   "start": 43.46,
+   "end": 43.58
+  },
+  {
+   "w": "dabav,",
+   "start": 43.6,
+   "end": 44.255
+  },
+  {
+   "w": "advance",
+   "start": 44.275,
+   "end": 44.7
+  },
+  {
+   "w": "booking,",
+   "start": 44.72,
+   "end": 45.332
+  },
+  {
+   "w": "Christmas",
+   "start": 45.352,
+   "end": 45.7
+  },
+  {
+   "w": "ka",
+   "start": 45.72,
+   "end": 45.82
+  },
+  {
+   "w": "muqabla,",
+   "start": 45.84,
+   "end": 46.56
+  },
+  {
+   "w": "aur",
+   "start": 46.58,
+   "end": 46.7
+  },
+  {
+   "w": "hamara",
+   "start": 46.72,
+   "end": 47.198
+  },
+  {
+   "w": "anumaan,",
+   "start": 47.218,
+   "end": 47.893
+  },
+  {
+   "w": "sab",
+   "start": 47.913,
+   "end": 48.2
+  },
+  {
+   "w": "ginenge.",
+   "start": 48.22,
+   "end": 49.02
+  },
+  {
+   "w": "Ek",
+   "start": 49.122,
+   "end": 49.28
+  },
+  {
+   "w": "baat",
+   "start": 49.3,
+   "end": 49.46
+  },
+  {
+   "w": "pehle",
+   "start": 49.48,
+   "end": 49.72
+  },
+  {
+   "w": "saaf.",
+   "start": 49.74,
+   "end": 50.32
+  },
+  {
+   "w": "Ye",
+   "start": 50.34,
+   "end": 50.54
+  },
+  {
+   "w": "saare",
+   "start": 50.56,
+   "end": 50.92
+  },
+  {
+   "w": "deal",
+   "start": 50.94,
+   "end": 51.16
+  },
+  {
+   "w": "ke",
+   "start": 51.18,
+   "end": 51.28
+  },
+  {
+   "w": "number",
+   "start": 51.3,
+   "end": 51.72
+  },
+  {
+   "w": "trade",
+   "start": 51.74,
+   "end": 51.88
+  },
+  {
+   "w": "reports",
+   "start": 51.9,
+   "end": 52.26
+  },
+  {
+   "w": "ke",
+   "start": 52.28,
+   "end": 52.38
+  },
+  {
+   "w": "hain.",
+   "start": 52.4,
+   "end": 52.817
+  },
+  {
+   "w": "Producers",
+   "start": 52.837,
+   "end": 53.42
+  },
+  {
+   "w": "ne",
+   "start": 53.44,
+   "end": 53.54
+  },
+  {
+   "w": "inhe",
+   "start": 53.56,
+   "end": 53.7
+  },
+  {
+   "w": "confirm",
+   "start": 53.72,
+   "end": 54.0
+  },
+  {
+   "w": "nahi",
+   "start": 54.02,
+   "end": 54.2
+  },
+  {
+   "w": "kiya.",
+   "start": 54.22,
+   "end": 54.84
+  },
+  {
+   "w": "Hum",
+   "start": 54.86,
+   "end": 55.02
+  },
+  {
+   "w": "wahi",
+   "start": 55.04,
+   "end": 55.3
+  },
+  {
+   "w": "bolenge",
+   "start": 55.32,
+   "end": 55.64
+  },
+  {
+   "w": "jo",
+   "start": 55.66,
+   "end": 55.76
+  },
+  {
+   "w": "report",
+   "start": 55.78,
+   "end": 56.16
+  },
+  {
+   "w": "hua",
+   "start": 56.18,
+   "end": 56.74
+  },
+  {
+   "w": "hai,",
+   "start": 56.76,
+   "end": 57.32
+  },
+  {
+   "w": "aur",
+   "start": 57.34,
+   "end": 57.44
+  },
+  {
+   "w": "apna",
+   "start": 57.46,
+   "end": 57.598
+  },
+  {
+   "w": "hisaab",
+   "start": 57.618,
+   "end": 57.756
+  },
+  {
+   "w": "alag",
+   "start": 57.776,
+   "end": 57.98
+  },
+  {
+   "w": "se",
+   "start": 58.0,
+   "end": 58.12
+  },
+  {
+   "w": "dikhayenge.",
+   "start": 58.14,
+   "end": 58.428
+  },
+  {
+   "w": "Chapter",
+   "start": 59.368,
+   "end": 59.588
+  },
+  {
+   "w": "ek.",
+   "start": 59.608,
+   "end": 59.828
+  },
+  {
+   "w": "665",
+   "start": 59.848,
+   "end": 60.548
+  },
+  {
+   "w": "crore",
+   "start": 60.568,
+   "end": 61.088
+  },
+  {
+   "w": "aaye",
+   "start": 61.108,
+   "end": 61.348
+  },
+  {
+   "w": "kahan",
+   "start": 61.368,
+   "end": 61.568
+  },
+  {
+   "w": "se?",
+   "start": 61.588,
+   "end": 62.096
+  },
+  {
+   "w": "Sabse",
+   "start": 62.116,
+   "end": 62.708
+  },
+  {
+   "w": "bada",
+   "start": 62.728,
+   "end": 62.888
+  },
+  {
+   "w": "hissa",
+   "start": 62.908,
+   "end": 63.434
+  },
+  {
+   "w": "India",
+   "start": 63.454,
+   "end": 63.748
+  },
+  {
+   "w": "ke",
+   "start": 63.768,
+   "end": 63.868
+  },
+  {
+   "w": "theatre",
+   "start": 63.888,
+   "end": 64.118
+  },
+  {
+   "w": "rights.",
+   "start": 64.138,
+   "end": 64.368
+  },
+  {
+   "w": "Pen",
+   "start": 64.388,
+   "end": 65.008
+  },
+  {
+   "w": "Marudhar",
+   "start": 65.028,
+   "end": 65.368
+  },
+  {
+   "w": "ne",
+   "start": 65.388,
+   "end": 65.508
+  },
+  {
+   "w": "250",
+   "start": 65.528,
+   "end": 65.928
+  },
+  {
+   "w": "crore",
+   "start": 65.948,
+   "end": 66.748
+  },
+  {
+   "w": "advance",
+   "start": 66.775,
+   "end": 67.188
+  },
+  {
+   "w": "diye.",
+   "start": 67.208,
+   "end": 67.977
+  },
+  {
+   "w": "Phir",
+   "start": 67.997,
+   "end": 68.088
+  },
+  {
+   "w": "videsh",
+   "start": 68.108,
+   "end": 68.388
+  },
+  {
+   "w": "ke",
+   "start": 68.408,
+   "end": 68.528
+  },
+  {
+   "w": "theatre",
+   "start": 68.548,
+   "end": 68.901
+  },
+  {
+   "w": "rights.",
+   "start": 68.921,
+   "end": 69.275
+  },
+  {
+   "w": "Phars",
+   "start": 69.295,
+   "end": 69.668
+  },
+  {
+   "w": "Films",
+   "start": 69.688,
+   "end": 69.948
+  },
+  {
+   "w": "ne",
+   "start": 69.968,
+   "end": 70.128
+  },
+  {
+   "w": "175",
+   "start": 70.148,
+   "end": 70.728
+  },
+  {
+   "w": "crore",
+   "start": 70.748,
+   "end": 70.988
+  },
+  {
+   "w": "ki",
+   "start": 71.008,
+   "end": 71.148
+  },
+  {
+   "w": "minimum",
+   "start": 71.168,
+   "end": 71.588
+  },
+  {
+   "w": "guarantee",
+   "start": 71.608,
+   "end": 72.128
+  },
+  {
+   "w": "di.",
+   "start": 72.148,
+   "end": 72.668
+  },
+  {
+   "w": "Yaani",
+   "start": 72.688,
+   "end": 72.848
+  },
+  {
+   "w": "sirf",
+   "start": 72.868,
+   "end": 73.088
+  },
+  {
+   "w": "theatre",
+   "start": 73.108,
+   "end": 73.448
+  },
+  {
+   "w": "se",
+   "start": 73.468,
+   "end": 73.881
+  },
+  {
+   "w": "425",
+   "start": 73.901,
+   "end": 74.648
+  },
+  {
+   "w": "crore.",
+   "start": 74.668,
+   "end": 75.417
+  },
+  {
+   "w": "Ye",
+   "start": 75.437,
+   "end": 75.658
+  },
+  {
+   "w": "paisa",
+   "start": 75.678,
+   "end": 76.108
+  },
+  {
+   "w": "ticket",
+   "start": 76.128,
+   "end": 76.368
+  },
+  {
+   "w": "bikne",
+   "start": 76.388,
+   "end": 76.688
+  },
+  {
+   "w": "se",
+   "start": 76.708,
+   "end": 77.082
+  },
+  {
+   "w": "pehle",
+   "start": 77.102,
+   "end": 77.388
+  },
+  {
+   "w": "aaya",
+   "start": 77.408,
+   "end": 77.628
+  },
+  {
+   "w": "hai.",
+   "start": 77.648,
+   "end": 78.241
+  },
+  {
+   "w": "Teesra",
+   "start": 78.261,
+   "end": 78.863
+  },
+  {
+   "w": "Netflix.",
+   "start": 78.883,
+   "end": 79.683
+  },
+  {
+   "w": "150",
+   "start": 79.797,
+   "end": 80.508
+  },
+  {
+   "w": "crore.",
+   "start": 80.528,
+   "end": 81.068
+  },
+  {
+   "w": "Lekin",
+   "start": 81.088,
+   "end": 81.448
+  },
+  {
+   "w": "ek",
+   "start": 81.468,
+   "end": 81.548
+  },
+  {
+   "w": "shart",
+   "start": 81.568,
+   "end": 81.768
+  },
+  {
+   "w": "ke",
+   "start": 81.788,
+   "end": 81.928
+  },
+  {
+   "w": "saath.",
+   "start": 81.948,
+   "end": 82.462
+  },
+  {
+   "w": "Final",
+   "start": 82.482,
+   "end": 82.868
+  },
+  {
+   "w": "rakam",
+   "start": 82.888,
+   "end": 83.084
+  },
+  {
+   "w": "box",
+   "start": 83.104,
+   "end": 83.301
+  },
+  {
+   "w": "office",
+   "start": 83.321,
+   "end": 83.788
+  },
+  {
+   "w": "se",
+   "start": 83.808,
+   "end": 83.888
+  },
+  {
+   "w": "judi",
+   "start": 83.908,
+   "end": 84.128
+  },
+  {
+   "w": "hai.",
+   "start": 84.148,
+   "end": 84.612
+  },
+  {
+   "w": "Film",
+   "start": 84.632,
+   "end": 84.848
+  },
+  {
+   "w": "chali",
+   "start": 84.868,
+   "end": 85.108
+  },
+  {
+   "w": "to",
+   "start": 85.128,
+   "end": 85.308
+  },
+  {
+   "w": "zyada,",
+   "start": 85.328,
+   "end": 85.888
+  },
+  {
+   "w": "nahi",
+   "start": 85.908,
+   "end": 86.208
+  },
+  {
+   "w": "chali",
+   "start": 86.228,
+   "end": 86.448
+  },
+  {
+   "w": "to",
+   "start": 86.468,
+   "end": 86.748
+  },
+  {
+   "w": "kam.",
+   "start": 86.768,
+   "end": 87.348
+  },
+  {
+   "w": "Phir",
+   "start": 87.368,
+   "end": 87.856
+  },
+  {
+   "w": "gaane.",
+   "start": 87.876,
+   "end": 88.476
+  },
+  {
+   "w": "65",
+   "start": 88.496,
+   "end": 88.748
+  },
+  {
+   "w": "crore.",
+   "start": 88.768,
+   "end": 89.325
+  },
+  {
+   "w": "Music",
+   "start": 89.345,
+   "end": 89.866
+  },
+  {
+   "w": "Anirudh",
+   "start": 89.886,
+   "end": 90.147
+  },
+  {
+   "w": "ka",
+   "start": 90.167,
+   "end": 90.428
+  },
+  {
+   "w": "hai,",
+   "start": 90.448,
+   "end": 90.817
+  },
+  {
+   "w": "saath",
+   "start": 90.837,
+   "end": 91.088
+  },
+  {
+   "w": "mein",
+   "start": 91.108,
+   "end": 91.428
+  },
+  {
+   "w": "Sachin-Jigar.",
+   "start": 91.448,
+   "end": 92.248
+  },
+  {
+   "w": "Aur",
+   "start": 92.268,
+   "end": 92.528
+  },
+  {
+   "w": "aakhir",
+   "start": 92.548,
+   "end": 92.788
+  },
+  {
+   "w": "mein",
+   "start": 92.808,
+   "end": 93.237
+  },
+  {
+   "w": "TV",
+   "start": 93.257,
+   "end": 93.508
+  },
+  {
+   "w": "satellite",
+   "start": 93.528,
+   "end": 93.868
+  },
+  {
+   "w": "rights,",
+   "start": 93.888,
+   "end": 94.603
+  },
+  {
+   "w": "25",
+   "start": 94.623,
+   "end": 94.908
+  },
+  {
+   "w": "crore.",
+   "start": 94.928,
+   "end": 95.378
+  },
+  {
+   "w": "Sab",
+   "start": 95.398,
+   "end": 95.848
+  },
+  {
+   "w": "jodo.",
+   "start": 95.868,
+   "end": 96.071
+  },
+  {
+   "w": "250",
+   "start": 96.091,
+   "end": 96.741
+  },
+  {
+   "w": ",",
+   "start": 96.761,
+   "end": 96.965
+  },
+  {
+   "w": "175",
+   "start": 96.985,
+   "end": 97.785
+  },
+  {
+   "w": ",",
+   "start": 97.981,
+   "end": 98.215
+  },
+  {
+   "w": "150",
+   "start": 98.235,
+   "end": 98.975
+  },
+  {
+   "w": ",",
+   "start": 98.995,
+   "end": 99.228
+  },
+  {
+   "w": "65",
+   "start": 99.248,
+   "end": 99.579
+  },
+  {
+   "w": ",",
+   "start": 99.599,
+   "end": 99.929
+  },
+  {
+   "w": "25",
+   "start": 99.949,
+   "end": 100.361
+  },
+  {
+   "w": ".",
+   "start": 100.381,
+   "end": 100.793
+  },
+  {
+   "w": "Kul",
+   "start": 100.813,
+   "end": 101.058
+  },
+  {
+   "w": "665",
+   "start": 101.078,
+   "end": 101.878
+  },
+  {
+   "w": "crore.",
+   "start": 102.265,
+   "end": 102.902
+  },
+  {
+   "w": "Ab",
+   "start": 102.922,
+   "end": 103.168
+  },
+  {
+   "w": "dhyaan",
+   "start": 103.188,
+   "end": 103.468
+  },
+  {
+   "w": "dena.",
+   "start": 103.488,
+   "end": 103.871
+  },
+  {
+   "w": "In",
+   "start": 103.891,
+   "end": 104.308
+  },
+  {
+   "w": "paanch",
+   "start": 104.328,
+   "end": 104.508
+  },
+  {
+   "w": "mein",
+   "start": 104.528,
+   "end": 104.668
+  },
+  {
+   "w": "se",
+   "start": 104.688,
+   "end": 104.748
+  },
+  {
+   "w": "do",
+   "start": 104.768,
+   "end": 104.908
+  },
+  {
+   "w": "deal,",
+   "start": 104.928,
+   "end": 105.348
+  },
+  {
+   "w": "yaani",
+   "start": 105.368,
+   "end": 105.558
+  },
+  {
+   "w": "425",
+   "start": 105.578,
+   "end": 106.188
+  },
+  {
+   "w": "crore,",
+   "start": 106.208,
+   "end": 106.721
+  },
+  {
+   "w": "kisi",
+   "start": 106.741,
+   "end": 106.764
+  },
+  {
+   "w": "aur",
+   "start": 106.784,
+   "end": 106.808
+  },
+  {
+   "w": "ki",
+   "start": 106.828,
+   "end": 106.888
+  },
+  {
+   "w": "jeb",
+   "start": 106.908,
+   "end": 107.708
+  },
+  {
+   "w": "se",
+   "start": 107.928,
+   "end": 107.998
+  },
+  {
+   "w": "gaye",
+   "start": 108.018,
+   "end": 108.088
+  },
+  {
+   "w": "hain.",
+   "start": 108.108,
+   "end": 108.78
+  },
+  {
+   "w": "Pen",
+   "start": 108.8,
+   "end": 109.145
+  },
+  {
+   "w": "Marudhar",
+   "start": 109.165,
+   "end": 109.509
+  },
+  {
+   "w": "aur",
+   "start": 109.529,
+   "end": 109.688
+  },
+  {
+   "w": "Phars",
+   "start": 109.708,
+   "end": 110.028
+  },
+  {
+   "w": "Films",
+   "start": 110.048,
+   "end": 110.328
+  },
+  {
+   "w": "ki.",
+   "start": 110.348,
+   "end": 110.618
+  },
+  {
+   "w": "Ye",
+   "start": 110.638,
+   "end": 111.048
+  },
+  {
+   "w": "paisa",
+   "start": 111.068,
+   "end": 111.388
+  },
+  {
+   "w": "unhe",
+   "start": 111.408,
+   "end": 111.648
+  },
+  {
+   "w": "ticket",
+   "start": 111.668,
+   "end": 111.988
+  },
+  {
+   "w": "bechkar",
+   "start": 112.008,
+   "end": 112.328
+  },
+  {
+   "w": "wapas",
+   "start": 112.348,
+   "end": 112.648
+  },
+  {
+   "w": "kamana",
+   "start": 112.668,
+   "end": 113.008
+  },
+  {
+   "w": "hai.",
+   "start": 113.028,
+   "end": 113.573
+  },
+  {
+   "w": "Asli",
+   "start": 113.593,
+   "end": 113.888
+  },
+  {
+   "w": "kahani",
+   "start": 113.908,
+   "end": 114.248
+  },
+  {
+   "w": "yahi",
+   "start": 114.268,
+   "end": 114.508
+  },
+  {
+   "w": "hai,",
+   "start": 114.528,
+   "end": 115.21
+  },
+  {
+   "w": "aur",
+   "start": 115.23,
+   "end": 115.308
+  },
+  {
+   "w": "wo",
+   "start": 115.328,
+   "end": 115.428
+  },
+  {
+   "w": "hum",
+   "start": 115.448,
+   "end": 115.548
+  },
+  {
+   "w": "chapter",
+   "start": 115.568,
+   "end": 115.908
+  },
+  {
+   "w": "teen",
+   "start": 115.928,
+   "end": 116.248
+  },
+  {
+   "w": "mein",
+   "start": 116.268,
+   "end": 116.328
+  },
+  {
+   "w": "kholenge.",
+   "start": 116.348,
+   "end": 116.912
+  },
+  {
+   "w": "Chapter",
+   "start": 117.958,
+   "end": 118.283
+  },
+  {
+   "w": "do.",
+   "start": 118.303,
+   "end": 118.629
+  },
+  {
+   "w": "Kharcha",
+   "start": 118.649,
+   "end": 118.975
+  },
+  {
+   "w": "kitna,",
+   "start": 118.995,
+   "end": 119.321
+  },
+  {
+   "w": "aur",
+   "start": 119.341,
+   "end": 119.666
+  },
+  {
+   "w": "producer",
+   "start": 119.686,
+   "end": 120.012
+  },
+  {
+   "w": "ko",
+   "start": 120.032,
+   "end": 120.358
+  },
+  {
+   "w": "kitna",
+   "start": 120.378,
+   "end": 120.704
+  },
+  {
+   "w": "bacha?",
+   "start": 120.724,
+   "end": 121.049
+  },
+  {
+   "w": "Report",
+   "start": 121.069,
+   "end": 121.395
+  },
+  {
+   "w": "ke",
+   "start": 121.415,
+   "end": 121.741
+  },
+  {
+   "w": "hisaab",
+   "start": 121.761,
+   "end": 122.087
+  },
+  {
+   "w": "se",
+   "start": 122.107,
+   "end": 122.432
+  },
+  {
+   "w": "film",
+   "start": 122.452,
+   "end": 122.778
+  },
+  {
+   "w": "banane",
+   "start": 122.798,
+   "end": 123.124
+  },
+  {
+   "w": "ka",
+   "start": 123.144,
+   "end": 123.47
+  },
+  {
+   "w": "kharcha",
+   "start": 123.49,
+   "end": 123.815
+  },
+  {
+   "w": "400",
+   "start": 123.835,
+   "end": 124.227
+  },
+  {
+   "w": "crore.",
+   "start": 124.247,
+   "end": 124.292
+  },
+  {
+   "w": "Isme",
+   "start": 124.312,
+   "end": 124.352
+  },
+  {
+   "w": "Shah",
+   "start": 124.372,
+   "end": 124.412
+  },
+  {
+   "w": "Rukh",
+   "start": 124.432,
+   "end": 124.592
+  },
+  {
+   "w": "ki",
+   "start": 124.612,
+   "end": 124.772
+  },
+  {
+   "w": "fees",
+   "start": 124.792,
+   "end": 124.932
+  },
+  {
+   "w": "shaamil",
+   "start": 124.952,
+   "end": 125.172
+  },
+  {
+   "w": "nahi",
+   "start": 125.192,
+   "end": 125.312
+  },
+  {
+   "w": "hai.",
+   "start": 125.332,
+   "end": 125.421
+  },
+  {
+   "w": "Prachar",
+   "start": 125.441,
+   "end": 125.529
+  },
+  {
+   "w": "aur",
+   "start": 125.549,
+   "end": 125.638
+  },
+  {
+   "w": "release",
+   "start": 125.658,
+   "end": 125.746
+  },
+  {
+   "w": "ka",
+   "start": 125.766,
+   "end": 125.855
+  },
+  {
+   "w": "kharcha",
+   "start": 125.875,
+   "end": 125.963
+  },
+  {
+   "w": "lagbhag",
+   "start": 125.983,
+   "end": 126.072
+  },
+  {
+   "w": "40",
+   "start": 126.092,
+   "end": 126.181
+  },
+  {
+   "w": "crore.",
+   "start": 126.201,
+   "end": 126.289
+  },
+  {
+   "w": "Shah",
+   "start": 126.309,
+   "end": 126.398
+  },
+  {
+   "w": "Rukh",
+   "start": 126.418,
+   "end": 126.506
+  },
+  {
+   "w": "ki",
+   "start": 126.526,
+   "end": 126.615
+  },
+  {
+   "w": "fees",
+   "start": 126.635,
+   "end": 126.723
+  },
+  {
+   "w": "ka",
+   "start": 126.743,
+   "end": 126.832
+  },
+  {
+   "w": "koi",
+   "start": 126.852,
+   "end": 127.233
+  },
+  {
+   "w": "number",
+   "start": 127.253,
+   "end": 127.635
+  },
+  {
+   "w": "report",
+   "start": 127.655,
+   "end": 128.036
+  },
+  {
+   "w": "nahi",
+   "start": 128.056,
+   "end": 128.437
+  },
+  {
+   "w": "hua.",
+   "start": 128.457,
+   "end": 128.838
+  },
+  {
+   "w": "Business",
+   "start": 128.858,
+   "end": 129.24
+  },
+  {
+   "w": "Today",
+   "start": 129.26,
+   "end": 129.641
+  },
+  {
+   "w": "ke",
+   "start": 129.661,
+   "end": 130.042
+  },
+  {
+   "w": "jod",
+   "start": 130.062,
+   "end": 130.443
+  },
+  {
+   "w": "se",
+   "start": 130.463,
+   "end": 130.845
+  },
+  {
+   "w": "wo",
+   "start": 130.865,
+   "end": 131.246
+  },
+  {
+   "w": "lagbhag",
+   "start": 131.266,
+   "end": 131.647
+  },
+  {
+   "w": "100",
+   "start": 131.667,
+   "end": 132.048
+  },
+  {
+   "w": "crore",
+   "start": 132.068,
+   "end": 132.449
+  },
+  {
+   "w": "baithti",
+   "start": 132.469,
+   "end": 132.851
+  },
+  {
+   "w": "hai.",
+   "start": 132.871,
+   "end": 133.252
+  },
+  {
+   "w": "To",
+   "start": 133.272,
+   "end": 133.972
+  },
+  {
+   "w": "kul",
+   "start": 133.992,
+   "end": 134.232
+  },
+  {
+   "w": "kharcha",
+   "start": 134.252,
+   "end": 134.492
+  },
+  {
+   "w": "lagbhag",
+   "start": 134.512,
+   "end": 135.036
+  },
+  {
+   "w": "540",
+   "start": 135.056,
+   "end": 135.592
+  },
+  {
+   "w": "crore.",
+   "start": 135.612,
+   "end": 136.389
+  },
+  {
+   "w": "Ab",
+   "start": 136.409,
+   "end": 136.872
+  },
+  {
+   "w": "hamara",
+   "start": 136.892,
+   "end": 137.25
+  },
+  {
+   "w": "hisaab.",
+   "start": 137.27,
+   "end": 137.628
+  },
+  {
+   "w": "Deals",
+   "start": 137.648,
+   "end": 138.126
+  },
+  {
+   "w": "665",
+   "start": 138.146,
+   "end": 138.946
+  },
+  {
+   "w": ",",
+   "start": 139.242,
+   "end": 139.552
+  },
+  {
+   "w": "kharcha",
+   "start": 139.572,
+   "end": 140.339
+  },
+  {
+   "w": "540",
+   "start": 140.359,
+   "end": 140.922
+  },
+  {
+   "w": ".",
+   "start": 140.942,
+   "end": 141.272
+  },
+  {
+   "w": "Farak",
+   "start": 141.292,
+   "end": 141.652
+  },
+  {
+   "w": "lagbhag",
+   "start": 141.672,
+   "end": 142.472
+  },
+  {
+   "w": "125",
+   "start": 142.526,
+   "end": 142.992
+  },
+  {
+   "w": "crore.",
+   "start": 143.012,
+   "end": 143.752
+  },
+  {
+   "w": "Yaani",
+   "start": 143.772,
+   "end": 143.992
+  },
+  {
+   "w": "Red",
+   "start": 144.012,
+   "end": 144.232
+  },
+  {
+   "w": "Chillies",
+   "start": 144.252,
+   "end": 144.632
+  },
+  {
+   "w": "aur",
+   "start": 144.652,
+   "end": 144.992
+  },
+  {
+   "w": "Marflix,",
+   "start": 145.012,
+   "end": 145.732
+  },
+  {
+   "w": "jo",
+   "start": 145.752,
+   "end": 145.812
+  },
+  {
+   "w": "film",
+   "start": 145.832,
+   "end": 146.012
+  },
+  {
+   "w": "ke",
+   "start": 146.032,
+   "end": 146.112
+  },
+  {
+   "w": "producer",
+   "start": 146.132,
+   "end": 146.452
+  },
+  {
+   "w": "hain,",
+   "start": 146.472,
+   "end": 147.036
+  },
+  {
+   "w": "release",
+   "start": 147.056,
+   "end": 147.621
+  },
+  {
+   "w": "se",
+   "start": 147.641,
+   "end": 148.205
+  },
+  {
+   "w": "pehle",
+   "start": 148.225,
+   "end": 148.789
+  },
+  {
+   "w": "hi",
+   "start": 148.809,
+   "end": 149.373
+  },
+  {
+   "w": "faayde",
+   "start": 149.393,
+   "end": 149.958
+  },
+  {
+   "w": "mein",
+   "start": 149.978,
+   "end": 150.542
+  },
+  {
+   "w": "dikh",
+   "start": 150.562,
+   "end": 151.126
+  },
+  {
+   "w": "rahe",
+   "start": 151.146,
+   "end": 151.203
+  },
+  {
+   "w": "hain.",
+   "start": 151.223,
+   "end": 151.279
+  },
+  {
+   "w": "Kaagaz",
+   "start": 151.299,
+   "end": 151.356
+  },
+  {
+   "w": "par.",
+   "start": 151.376,
+   "end": 151.432
+  },
+  {
+   "w": "Lekin",
+   "start": 151.452,
+   "end": 151.519
+  },
+  {
+   "w": "ek",
+   "start": 151.539,
+   "end": 151.605
+  },
+  {
+   "w": "shart",
+   "start": 151.625,
+   "end": 151.692
+  },
+  {
+   "w": "yaad",
+   "start": 151.712,
+   "end": 151.779
+  },
+  {
+   "w": "rakho.",
+   "start": 151.799,
+   "end": 151.865
+  },
+  {
+   "w": "Netflix",
+   "start": 151.885,
+   "end": 151.952
+  },
+  {
+   "w": "ke",
+   "start": 151.972,
+   "end": 152.092
+  },
+  {
+   "w": "150",
+   "start": 152.112,
+   "end": 152.892
+  },
+  {
+   "w": "crore",
+   "start": 152.912,
+   "end": 153.152
+  },
+  {
+   "w": "box",
+   "start": 153.172,
+   "end": 153.472
+  },
+  {
+   "w": "office",
+   "start": 153.492,
+   "end": 153.723
+  },
+  {
+   "w": "se",
+   "start": 153.743,
+   "end": 153.974
+  },
+  {
+   "w": "jude",
+   "start": 153.994,
+   "end": 154.225
+  },
+  {
+   "w": "hain.",
+   "start": 154.245,
+   "end": 154.475
+  },
+  {
+   "w": "Agar",
+   "start": 154.495,
+   "end": 154.692
+  },
+  {
+   "w": "film",
+   "start": 154.712,
+   "end": 154.892
+  },
+  {
+   "w": "boori",
+   "start": 154.912,
+   "end": 155.272
+  },
+  {
+   "w": "tarah",
+   "start": 155.292,
+   "end": 155.532
+  },
+  {
+   "w": "gir",
+   "start": 155.552,
+   "end": 155.672
+  },
+  {
+   "w": "gayi,",
+   "start": 155.692,
+   "end": 156.284
+  },
+  {
+   "w": "to",
+   "start": 156.304,
+   "end": 156.372
+  },
+  {
+   "w": "ye",
+   "start": 156.392,
+   "end": 156.432
+  },
+  {
+   "w": "rakam",
+   "start": 156.452,
+   "end": 156.692
+  },
+  {
+   "w": "ghat",
+   "start": 156.712,
+   "end": 156.872
+  },
+  {
+   "w": "sakti",
+   "start": 156.892,
+   "end": 157.192
+  },
+  {
+   "w": "hai,",
+   "start": 157.212,
+   "end": 157.532
+  },
+  {
+   "w": "aur",
+   "start": 157.552,
+   "end": 157.672
+  },
+  {
+   "w": "cushion",
+   "start": 157.692,
+   "end": 157.972
+  },
+  {
+   "w": "patla",
+   "start": 157.992,
+   "end": 158.452
+  },
+  {
+   "w": "ho",
+   "start": 158.472,
+   "end": 158.572
+  },
+  {
+   "w": "jaayega.",
+   "start": 158.592,
+   "end": 159.392
+  },
+  {
+   "w": "Aur",
+   "start": 159.52,
+   "end": 159.672
+  },
+  {
+   "w": "ek",
+   "start": 159.692,
+   "end": 159.792
+  },
+  {
+   "w": "aur",
+   "start": 159.812,
+   "end": 159.892
+  },
+  {
+   "w": "baat.",
+   "start": 159.912,
+   "end": 160.252
+  },
+  {
+   "w": "Kuch",
+   "start": 160.272,
+   "end": 160.612
+  },
+  {
+   "w": "reports",
+   "start": 160.632,
+   "end": 160.972
+  },
+  {
+   "w": "budget",
+   "start": 160.992,
+   "end": 161.772
+  },
+  {
+   "w": "450",
+   "start": 161.792,
+   "end": 162.212
+  },
+  {
+   "w": "crore",
+   "start": 162.232,
+   "end": 162.472
+  },
+  {
+   "w": "bhi",
+   "start": 162.492,
+   "end": 162.532
+  },
+  {
+   "w": "bata",
+   "start": 162.552,
+   "end": 162.682
+  },
+  {
+   "w": "rahi",
+   "start": 162.702,
+   "end": 162.832
+  },
+  {
+   "w": "hain.",
+   "start": 162.852,
+   "end": 163.477
+  },
+  {
+   "w": "Number",
+   "start": 163.497,
+   "end": 163.752
+  },
+  {
+   "w": "thoda",
+   "start": 163.772,
+   "end": 164.032
+  },
+  {
+   "w": "upar-neeche",
+   "start": 164.052,
+   "end": 164.532
+  },
+  {
+   "w": "ho",
+   "start": 164.552,
+   "end": 164.712
+  },
+  {
+   "w": "sakta",
+   "start": 164.732,
+   "end": 165.052
+  },
+  {
+   "w": "hai.",
+   "start": 165.072,
+   "end": 165.618
+  },
+  {
+   "w": "Par",
+   "start": 165.638,
+   "end": 165.732
+  },
+  {
+   "w": "tasveer",
+   "start": 165.752,
+   "end": 166.132
+  },
+  {
+   "w": "wahi",
+   "start": 166.152,
+   "end": 166.372
+  },
+  {
+   "w": "rehti",
+   "start": 166.392,
+   "end": 166.692
+  },
+  {
+   "w": "hai.",
+   "start": 166.712,
+   "end": 167.352
+  },
+  {
+   "w": "Producer",
+   "start": 167.372,
+   "end": 167.712
+  },
+  {
+   "w": "ka",
+   "start": 167.732,
+   "end": 167.852
+  },
+  {
+   "w": "risk",
+   "start": 167.872,
+   "end": 167.992
+  },
+  {
+   "w": "kam",
+   "start": 168.012,
+   "end": 168.252
+  },
+  {
+   "w": "hai.",
+   "start": 168.272,
+   "end": 168.876
+  },
+  {
+   "w": "Risk",
+   "start": 168.896,
+   "end": 169.112
+  },
+  {
+   "w": "kisi",
+   "start": 169.132,
+   "end": 169.392
+  },
+  {
+   "w": "aur",
+   "start": 169.412,
+   "end": 169.572
+  },
+  {
+   "w": "ka",
+   "start": 169.592,
+   "end": 169.692
+  },
+  {
+   "w": "hai.",
+   "start": 169.712,
+   "end": 169.985
+  },
+  {
+   "w": "Chapter",
+   "start": 170.685,
+   "end": 171.267
+  },
+  {
+   "w": "teen.",
+   "start": 171.287,
+   "end": 171.869
+  },
+  {
+   "w": "Asli",
+   "start": 171.889,
+   "end": 172.265
+  },
+  {
+   "w": "dabav.",
+   "start": 172.285,
+   "end": 173.001
+  },
+  {
+   "w": "Distributor",
+   "start": 173.021,
+   "end": 173.645
+  },
+  {
+   "w": "ka",
+   "start": 173.665,
+   "end": 173.785
+  },
+  {
+   "w": "hisaab.",
+   "start": 173.805,
+   "end": 174.285
+  },
+  {
+   "w": "Pen",
+   "start": 174.305,
+   "end": 174.785
+  },
+  {
+   "w": "Marudhar",
+   "start": 174.805,
+   "end": 175.185
+  },
+  {
+   "w": "ne",
+   "start": 175.205,
+   "end": 175.585
+  },
+  {
+   "w": "India",
+   "start": 175.605,
+   "end": 175.965
+  },
+  {
+   "w": "ke",
+   "start": 175.985,
+   "end": 176.125
+  },
+  {
+   "w": "liye",
+   "start": 176.145,
+   "end": 176.225
+  },
+  {
+   "w": "250",
+   "start": 176.245,
+   "end": 176.765
+  },
+  {
+   "w": "crore",
+   "start": 176.785,
+   "end": 177.025
+  },
+  {
+   "w": "pehle",
+   "start": 177.045,
+   "end": 177.195
+  },
+  {
+   "w": "de",
+   "start": 177.215,
+   "end": 177.365
+  },
+  {
+   "w": "diye.",
+   "start": 177.385,
+   "end": 178.143
+  },
+  {
+   "w": "Ab",
+   "start": 178.163,
+   "end": 178.324
+  },
+  {
+   "w": "ye",
+   "start": 178.344,
+   "end": 178.505
+  },
+  {
+   "w": "paisa",
+   "start": 178.525,
+   "end": 178.825
+  },
+  {
+   "w": "unhe",
+   "start": 178.845,
+   "end": 179.045
+  },
+  {
+   "w": "theatre",
+   "start": 179.065,
+   "end": 179.485
+  },
+  {
+   "w": "se",
+   "start": 179.505,
+   "end": 179.625
+  },
+  {
+   "w": "wapas",
+   "start": 179.645,
+   "end": 179.925
+  },
+  {
+   "w": "chahiye.",
+   "start": 179.945,
+   "end": 180.725
+  },
+  {
+   "w": "Lekin",
+   "start": 180.745,
+   "end": 181.225
+  },
+  {
+   "w": "ticket",
+   "start": 181.245,
+   "end": 181.525
+  },
+  {
+   "w": "ka",
+   "start": 181.545,
+   "end": 181.792
+  },
+  {
+   "w": "poora",
+   "start": 181.812,
+   "end": 182.045
+  },
+  {
+   "w": "paisa",
+   "start": 182.065,
+   "end": 182.365
+  },
+  {
+   "w": "distributor",
+   "start": 182.385,
+   "end": 182.925
+  },
+  {
+   "w": "ko",
+   "start": 182.945,
+   "end": 183.065
+  },
+  {
+   "w": "nahi",
+   "start": 183.085,
+   "end": 183.475
+  },
+  {
+   "w": "milta.",
+   "start": 183.495,
+   "end": 183.885
+  },
+  {
+   "w": "Pehle",
+   "start": 183.905,
+   "end": 184.225
+  },
+  {
+   "w": "GST",
+   "start": 184.245,
+   "end": 184.625
+  },
+  {
+   "w": "katta",
+   "start": 184.645,
+   "end": 185.065
+  },
+  {
+   "w": "hai,",
+   "start": 185.085,
+   "end": 185.485
+  },
+  {
+   "w": "jo",
+   "start": 185.505,
+   "end": 185.605
+  },
+  {
+   "w": "bachta",
+   "start": 185.625,
+   "end": 185.945
+  },
+  {
+   "w": "hai",
+   "start": 185.965,
+   "end": 186.045
+  },
+  {
+   "w": "use",
+   "start": 186.065,
+   "end": 186.285
+  },
+  {
+   "w": "net",
+   "start": 186.305,
+   "end": 186.545
+  },
+  {
+   "w": "kehte",
+   "start": 186.565,
+   "end": 186.865
+  },
+  {
+   "w": "hain.",
+   "start": 186.885,
+   "end": 187.365
+  },
+  {
+   "w": "Phir",
+   "start": 187.385,
+   "end": 187.625
+  },
+  {
+   "w": "net",
+   "start": 187.645,
+   "end": 187.925
+  },
+  {
+   "w": "ka",
+   "start": 187.945,
+   "end": 188.085
+  },
+  {
+   "w": "bada",
+   "start": 188.105,
+   "end": 188.325
+  },
+  {
+   "w": "hissa",
+   "start": 188.345,
+   "end": 188.565
+  },
+  {
+   "w": "theatre",
+   "start": 188.585,
+   "end": 189.005
+  },
+  {
+   "w": "rakhta",
+   "start": 189.025,
+   "end": 189.305
+  },
+  {
+   "w": "hai.",
+   "start": 189.325,
+   "end": 190.065
+  },
+  {
+   "w": "Hindi",
+   "start": 190.085,
+   "end": 190.365
+  },
+  {
+   "w": "filmon",
+   "start": 190.385,
+   "end": 190.685
+  },
+  {
+   "w": "mein",
+   "start": 190.705,
+   "end": 190.865
+  },
+  {
+   "w": "distributor",
+   "start": 190.885,
+   "end": 191.405
+  },
+  {
+   "w": "ko",
+   "start": 191.425,
+   "end": 191.648
+  },
+  {
+   "w": "aam",
+   "start": 191.668,
+   "end": 191.865
+  },
+  {
+   "w": "taur",
+   "start": 191.885,
+   "end": 192.105
+  },
+  {
+   "w": "par",
+   "start": 192.125,
+   "end": 192.285
+  },
+  {
+   "w": "net",
+   "start": 192.305,
+   "end": 192.545
+  },
+  {
+   "w": "ka",
+   "start": 192.565,
+   "end": 192.93
+  },
+  {
+   "w": "lagbhag",
+   "start": 192.95,
+   "end": 193.315
+  },
+  {
+   "w": "45",
+   "start": 193.335,
+   "end": 193.7
+  },
+  {
+   "w": "percent",
+   "start": 193.72,
+   "end": 194.085
+  },
+  {
+   "w": "se",
+   "start": 194.105,
+   "end": 194.385
+  },
+  {
+   "w": "50",
+   "start": 194.405,
+   "end": 194.685
+  },
+  {
+   "w": "percent",
+   "start": 194.705,
+   "end": 194.985
+  },
+  {
+   "w": "milta",
+   "start": 195.005,
+   "end": 195.405
+  },
+  {
+   "w": "hai.",
+   "start": 195.425,
+   "end": 195.815
+  },
+  {
+   "w": "Pehle",
+   "start": 195.835,
+   "end": 196.265
+  },
+  {
+   "w": "hafte",
+   "start": 196.285,
+   "end": 196.565
+  },
+  {
+   "w": "zyada,",
+   "start": 196.585,
+   "end": 197.188
+  },
+  {
+   "w": "baad",
+   "start": 197.208,
+   "end": 197.425
+  },
+  {
+   "w": "mein",
+   "start": 197.445,
+   "end": 197.625
+  },
+  {
+   "w": "kam.",
+   "start": 197.645,
+   "end": 198.285
+  },
+  {
+   "w": "Ab",
+   "start": 198.305,
+   "end": 198.565
+  },
+  {
+   "w": "hamara",
+   "start": 198.585,
+   "end": 199.085
+  },
+  {
+   "w": "hisaab.",
+   "start": 199.105,
+   "end": 199.603
+  },
+  {
+   "w": "Agar",
+   "start": 199.623,
+   "end": 200.005
+  },
+  {
+   "w": "share",
+   "start": 200.025,
+   "end": 200.305
+  },
+  {
+   "w": "50",
+   "start": 200.325,
+   "end": 200.745
+  },
+  {
+   "w": "percent",
+   "start": 200.765,
+   "end": 201.045
+  },
+  {
+   "w": "mile,",
+   "start": 201.065,
+   "end": 201.513
+  },
+  {
+   "w": "to",
+   "start": 201.533,
+   "end": 201.639
+  },
+  {
+   "w": "250",
+   "start": 201.659,
+   "end": 202.459
+  },
+  {
+   "w": "wapas",
+   "start": 202.525,
+   "end": 202.785
+  },
+  {
+   "w": "laane",
+   "start": 202.805,
+   "end": 202.935
+  },
+  {
+   "w": "ke",
+   "start": 202.955,
+   "end": 203.085
+  },
+  {
+   "w": "liye",
+   "start": 203.105,
+   "end": 203.425
+  },
+  {
+   "w": "India",
+   "start": 203.445,
+   "end": 203.765
+  },
+  {
+   "w": "mein",
+   "start": 203.785,
+   "end": 203.894
+  },
+  {
+   "w": "500",
+   "start": 203.914,
+   "end": 204.445
+  },
+  {
+   "w": "crore",
+   "start": 204.465,
+   "end": 204.665
+  },
+  {
+   "w": "net",
+   "start": 204.685,
+   "end": 204.965
+  },
+  {
+   "w": "chahiye.",
+   "start": 204.985,
+   "end": 205.665
+  },
+  {
+   "w": "Agar",
+   "start": 205.685,
+   "end": 206.045
+  },
+  {
+   "w": "share",
+   "start": 206.065,
+   "end": 206.305
+  },
+  {
+   "w": "45",
+   "start": 206.325,
+   "end": 206.685
+  },
+  {
+   "w": "percent",
+   "start": 206.705,
+   "end": 207.065
+  },
+  {
+   "w": "mile,",
+   "start": 207.085,
+   "end": 207.685
+  },
+  {
+   "w": "to",
+   "start": 207.705,
+   "end": 207.785
+  },
+  {
+   "w": "lagbhag",
+   "start": 207.805,
+   "end": 208.036
+  },
+  {
+   "w": "555",
+   "start": 208.056,
+   "end": 208.856
+  },
+  {
+   "w": "crore",
+   "start": 209.117,
+   "end": 209.549
+  },
+  {
+   "w": "net.",
+   "start": 209.569,
+   "end": 210.002
+  },
+  {
+   "w": "To",
+   "start": 210.022,
+   "end": 210.325
+  },
+  {
+   "w": "break-even",
+   "start": 210.345,
+   "end": 210.905
+  },
+  {
+   "w": "ki",
+   "start": 210.925,
+   "end": 211.045
+  },
+  {
+   "w": "line",
+   "start": 211.065,
+   "end": 211.345
+  },
+  {
+   "w": "hai",
+   "start": 211.365,
+   "end": 211.566
+  },
+  {
+   "w": "500",
+   "start": 211.586,
+   "end": 212.185
+  },
+  {
+   "w": "se",
+   "start": 212.205,
+   "end": 212.265
+  },
+  {
+   "w": "555",
+   "start": 212.285,
+   "end": 213.085
+  },
+  {
+   "w": "crore",
+   "start": 213.217,
+   "end": 213.629
+  },
+  {
+   "w": "net.",
+   "start": 213.649,
+   "end": 214.062
+  },
+  {
+   "w": "Ab",
+   "start": 214.082,
+   "end": 214.445
+  },
+  {
+   "w": "is",
+   "start": 214.465,
+   "end": 214.665
+  },
+  {
+   "w": "line",
+   "start": 214.685,
+   "end": 214.945
+  },
+  {
+   "w": "ko",
+   "start": 214.965,
+   "end": 215.085
+  },
+  {
+   "w": "Shah",
+   "start": 215.105,
+   "end": 215.275
+  },
+  {
+   "w": "Rukh",
+   "start": 215.295,
+   "end": 215.465
+  },
+  {
+   "w": "ki",
+   "start": 215.485,
+   "end": 215.605
+  },
+  {
+   "w": "pichhli",
+   "start": 215.625,
+   "end": 215.945
+  },
+  {
+   "w": "filmon",
+   "start": 215.965,
+   "end": 216.205
+  },
+  {
+   "w": "se",
+   "start": 216.225,
+   "end": 216.365
+  },
+  {
+   "w": "milao.",
+   "start": 216.385,
+   "end": 216.985
+  },
+  {
+   "w": "Pathaan",
+   "start": 217.005,
+   "end": 217.805
+  },
+  {
+   "w": "543",
+   "start": 217.866,
+   "end": 218.666
+  },
+  {
+   "w": "crore.",
+   "start": 218.705,
+   "end": 219.385
+  },
+  {
+   "w": "Jawan",
+   "start": 219.405,
+   "end": 219.66
+  },
+  {
+   "w": "640",
+   "start": 219.68,
+   "end": 220.48
+  },
+  {
+   "w": "crore.",
+   "start": 220.665,
+   "end": 221.155
+  },
+  {
+   "w": "Dunki",
+   "start": 221.175,
+   "end": 221.665
+  },
+  {
+   "w": "sirf",
+   "start": 221.685,
+   "end": 222.485
+  },
+  {
+   "w": "227",
+   "start": 222.665,
+   "end": 223.465
+  },
+  {
+   "w": "crore.",
+   "start": 223.865,
+   "end": 223.945
+  },
+  {
+   "w": "Ye",
+   "start": 223.965,
+   "end": 224.045
+  },
+  {
+   "w": "Sacnilk",
+   "start": 224.065,
+   "end": 224.345
+  },
+  {
+   "w": "ke",
+   "start": 224.365,
+   "end": 224.485
+  },
+  {
+   "w": "India",
+   "start": 224.505,
+   "end": 224.825
+  },
+  {
+   "w": "net",
+   "start": 224.845,
+   "end": 225.045
+  },
+  {
+   "w": "number",
+   "start": 225.065,
+   "end": 225.345
+  },
+  {
+   "w": "hain,",
+   "start": 225.365,
+   "end": 225.665
+  },
+  {
+   "w": "saari",
+   "start": 225.685,
+   "end": 225.945
+  },
+  {
+   "w": "bhashaon",
+   "start": 225.965,
+   "end": 226.325
+  },
+  {
+   "w": "ke",
+   "start": 226.345,
+   "end": 226.505
+  },
+  {
+   "w": "saath.",
+   "start": 226.525,
+   "end": 227.115
+  },
+  {
+   "w": "Matlab",
+   "start": 227.135,
+   "end": 227.665
+  },
+  {
+   "w": "King",
+   "start": 227.685,
+   "end": 227.865
+  },
+  {
+   "w": "ko",
+   "start": 227.885,
+   "end": 228.065
+  },
+  {
+   "w": "kam",
+   "start": 228.085,
+   "end": 228.285
+  },
+  {
+   "w": "se",
+   "start": 228.305,
+   "end": 228.465
+  },
+  {
+   "w": "kam",
+   "start": 228.485,
+   "end": 228.625
+  },
+  {
+   "w": "Pathaan",
+   "start": 228.645,
+   "end": 229.045
+  },
+  {
+   "w": "jitna",
+   "start": 229.065,
+   "end": 229.365
+  },
+  {
+   "w": "chalna",
+   "start": 229.385,
+   "end": 229.705
+  },
+  {
+   "w": "hai,",
+   "start": 229.725,
+   "end": 230.085
+  },
+  {
+   "w": "sirf",
+   "start": 230.105,
+   "end": 230.265
+  },
+  {
+   "w": "distributor",
+   "start": 230.285,
+   "end": 230.845
+  },
+  {
+   "w": "ka",
+   "start": 230.865,
+   "end": 230.965
+  },
+  {
+   "w": "paisa",
+   "start": 230.985,
+   "end": 231.245
+  },
+  {
+   "w": "wapas",
+   "start": 231.265,
+   "end": 231.515
+  },
+  {
+   "w": "laane",
+   "start": 231.535,
+   "end": 231.785
+  },
+  {
+   "w": "ke",
+   "start": 231.805,
+   "end": 232.115
+  },
+  {
+   "w": "liye.",
+   "start": 232.135,
+   "end": 232.445
+  },
+  {
+   "w": "Dunki",
+   "start": 232.465,
+   "end": 232.985
+  },
+  {
+   "w": "jaisi",
+   "start": 233.005,
+   "end": 233.245
+  },
+  {
+   "w": "chali",
+   "start": 233.265,
+   "end": 233.732
+  },
+  {
+   "w": "to",
+   "start": 233.752,
+   "end": 233.805
+  },
+  {
+   "w": "bada",
+   "start": 233.825,
+   "end": 234.065
+  },
+  {
+   "w": "ghaata.",
+   "start": 234.085,
+   "end": 234.394
+  },
+  {
+   "w": "Ab",
+   "start": 234.414,
+   "end": 234.723
+  },
+  {
+   "w": "videsh.",
+   "start": 234.743,
+   "end": 235.052
+  },
+  {
+   "w": "Phars",
+   "start": 235.072,
+   "end": 235.381
+  },
+  {
+   "w": "Films",
+   "start": 235.401,
+   "end": 235.71
+  },
+  {
+   "w": "ne",
+   "start": 235.73,
+   "end": 236.04
+  },
+  {
+   "w": "175",
+   "start": 236.06,
+   "end": 236.86
+  },
+  {
+   "w": "crore",
+   "start": 237.047,
+   "end": 237.356
+  },
+  {
+   "w": "diye.",
+   "start": 237.376,
+   "end": 237.685
+  },
+  {
+   "w": "Videsh",
+   "start": 237.705,
+   "end": 238.42
+  },
+  {
+   "w": "mein",
+   "start": 238.44,
+   "end": 238.725
+  },
+  {
+   "w": "distributor",
+   "start": 238.745,
+   "end": 239.545
+  },
+  {
+   "w": "ko",
+   "start": 239.665,
+   "end": 239.825
+  },
+  {
+   "w": "aam",
+   "start": 239.845,
+   "end": 240.085
+  },
+  {
+   "w": "taur",
+   "start": 240.105,
+   "end": 240.285
+  },
+  {
+   "w": "par",
+   "start": 240.305,
+   "end": 240.485
+  },
+  {
+   "w": "gross",
+   "start": 240.505,
+   "end": 240.785
+  },
+  {
+   "w": "ka",
+   "start": 240.805,
+   "end": 240.945
+  },
+  {
+   "w": "lagbhag",
+   "start": 240.965,
+   "end": 241.185
+  },
+  {
+   "w": "40",
+   "start": 241.205,
+   "end": 241.515
+  },
+  {
+   "w": "percent",
+   "start": 241.535,
+   "end": 241.845
+  },
+  {
+   "w": "milta",
+   "start": 241.865,
+   "end": 242.285
+  },
+  {
+   "w": "hai.",
+   "start": 242.305,
+   "end": 242.907
+  },
+  {
+   "w": "Is",
+   "start": 242.927,
+   "end": 243.125
+  },
+  {
+   "w": "hisaab",
+   "start": 243.145,
+   "end": 243.345
+  },
+  {
+   "w": "se",
+   "start": 243.365,
+   "end": 243.485
+  },
+  {
+   "w": "videsh",
+   "start": 243.505,
+   "end": 243.805
+  },
+  {
+   "w": "mein",
+   "start": 243.825,
+   "end": 243.965
+  },
+  {
+   "w": "lagbhag",
+   "start": 243.985,
+   "end": 244.215
+  },
+  {
+   "w": "440",
+   "start": 244.235,
+   "end": 244.965
+  },
+  {
+   "w": "crore",
+   "start": 244.985,
+   "end": 245.365
+  },
+  {
+   "w": "gross",
+   "start": 245.385,
+   "end": 245.645
+  },
+  {
+   "w": "chahiye.",
+   "start": 245.665,
+   "end": 246.418
+  },
+  {
+   "w": "Aur",
+   "start": 246.438,
+   "end": 246.842
+  },
+  {
+   "w": "trade",
+   "start": 246.862,
+   "end": 247.085
+  },
+  {
+   "w": "ka",
+   "start": 247.105,
+   "end": 247.225
+  },
+  {
+   "w": "apna",
+   "start": 247.245,
+   "end": 247.485
+  },
+  {
+   "w": "andaaza",
+   "start": 247.505,
+   "end": 247.845
+  },
+  {
+   "w": "bhi",
+   "start": 247.865,
+   "end": 248.025
+  },
+  {
+   "w": "hai.",
+   "start": 248.045,
+   "end": 248.525
+  },
+  {
+   "w": "Hindustan",
+   "start": 248.545,
+   "end": 249.125
+  },
+  {
+   "w": "Times",
+   "start": 249.145,
+   "end": 249.425
+  },
+  {
+   "w": "ki",
+   "start": 249.445,
+   "end": 249.545
+  },
+  {
+   "w": "report",
+   "start": 249.565,
+   "end": 249.845
+  },
+  {
+   "w": "ke",
+   "start": 249.865,
+   "end": 249.965
+  },
+  {
+   "w": "hisaab",
+   "start": 249.985,
+   "end": 250.285
+  },
+  {
+   "w": "se",
+   "start": 250.305,
+   "end": 250.702
+  },
+  {
+   "w": "theatre",
+   "start": 250.722,
+   "end": 251.065
+  },
+  {
+   "w": "partners",
+   "start": 251.085,
+   "end": 251.525
+  },
+  {
+   "w": "ko",
+   "start": 251.545,
+   "end": 251.665
+  },
+  {
+   "w": "break-even",
+   "start": 251.685,
+   "end": 252.125
+  },
+  {
+   "w": "ke",
+   "start": 252.145,
+   "end": 252.285
+  },
+  {
+   "w": "liye",
+   "start": 252.305,
+   "end": 252.445
+  },
+  {
+   "w": "duniya",
+   "start": 252.465,
+   "end": 252.655
+  },
+  {
+   "w": "bhar",
+   "start": 252.675,
+   "end": 252.865
+  },
+  {
+   "w": "mein",
+   "start": 252.885,
+   "end": 253.065
+  },
+  {
+   "w": "lagbhag",
+   "start": 253.085,
+   "end": 253.225
+  },
+  {
+   "w": "800",
+   "start": 253.245,
+   "end": 253.825
+  },
+  {
+   "w": "crore",
+   "start": 253.845,
+   "end": 254.105
+  },
+  {
+   "w": "chahiye.",
+   "start": 254.125,
+   "end": 254.8
+  },
+  {
+   "w": "Hamara",
+   "start": 254.82,
+   "end": 255.325
+  },
+  {
+   "w": "hisaab",
+   "start": 255.345,
+   "end": 255.645
+  },
+  {
+   "w": "isse",
+   "start": 255.665,
+   "end": 255.825
+  },
+  {
+   "w": "zyada",
+   "start": 255.845,
+   "end": 256.185
+  },
+  {
+   "w": "nikalta",
+   "start": 256.205,
+   "end": 256.525
+  },
+  {
+   "w": "hai,",
+   "start": 256.545,
+   "end": 256.785
+  },
+  {
+   "w": "kyunki",
+   "start": 256.805,
+   "end": 257.045
+  },
+  {
+   "w": "hum",
+   "start": 257.065,
+   "end": 257.205
+  },
+  {
+   "w": "share",
+   "start": 257.225,
+   "end": 257.485
+  },
+  {
+   "w": "ko",
+   "start": 257.505,
+   "end": 257.625
+  },
+  {
+   "w": "thoda",
+   "start": 257.645,
+   "end": 257.865
+  },
+  {
+   "w": "kam",
+   "start": 257.885,
+   "end": 258.125
+  },
+  {
+   "w": "maan",
+   "start": 258.145,
+   "end": 258.305
+  },
+  {
+   "w": "rahe",
+   "start": 258.325,
+   "end": 258.505
+  },
+  {
+   "w": "hain.",
+   "start": 258.525,
+   "end": 259.065
+  },
+  {
+   "w": "Asli",
+   "start": 259.085,
+   "end": 259.485
+  },
+  {
+   "w": "number",
+   "start": 259.505,
+   "end": 259.785
+  },
+  {
+   "w": "in",
+   "start": 259.805,
+   "end": 259.925
+  },
+  {
+   "w": "dono",
+   "start": 259.945,
+   "end": 260.145
+  },
+  {
+   "w": "ke",
+   "start": 260.165,
+   "end": 260.285
+  },
+  {
+   "w": "beech",
+   "start": 260.305,
+   "end": 260.505
+  },
+  {
+   "w": "kahin",
+   "start": 260.525,
+   "end": 260.765
+  },
+  {
+   "w": "hoga.",
+   "start": 260.785,
+   "end": 261.035
+  },
+  {
+   "w": "Chapter",
+   "start": 261.735,
+   "end": 262.115
+  },
+  {
+   "w": "chaar.",
+   "start": 262.135,
+   "end": 262.815
+  },
+  {
+   "w": "Advance",
+   "start": 262.835,
+   "end": 263.355
+  },
+  {
+   "w": "booking",
+   "start": 263.375,
+   "end": 263.615
+  },
+  {
+   "w": "kya",
+   "start": 263.635,
+   "end": 263.955
+  },
+  {
+   "w": "keh",
+   "start": 263.975,
+   "end": 264.055
+  },
+  {
+   "w": "rahi",
+   "start": 264.075,
+   "end": 264.335
+  },
+  {
+   "w": "hai?",
+   "start": 264.355,
+   "end": 265.015
+  },
+  {
+   "w": "Unnees",
+   "start": 265.035,
+   "end": 265.475
+  },
+  {
+   "w": "December",
+   "start": 265.495,
+   "end": 265.955
+  },
+  {
+   "w": "tak,",
+   "start": 265.975,
+   "end": 266.256
+  },
+  {
+   "w": "pehle",
+   "start": 266.276,
+   "end": 266.595
+  },
+  {
+   "w": "din",
+   "start": 266.615,
+   "end": 266.755
+  },
+  {
+   "w": "ki",
+   "start": 266.775,
+   "end": 266.895
+  },
+  {
+   "w": "advance",
+   "start": 266.915,
+   "end": 267.315
+  },
+  {
+   "w": "booking.",
+   "start": 267.335,
+   "end": 267.895
+  },
+  {
+   "w": "Sacnilk",
+   "start": 267.915,
+   "end": 268.475
+  },
+  {
+   "w": "ke",
+   "start": 268.495,
+   "end": 268.655
+  },
+  {
+   "w": "hisaab",
+   "start": 268.675,
+   "end": 269.015
+  },
+  {
+   "w": "se",
+   "start": 269.035,
+   "end": 269.195
+  },
+  {
+   "w": "block",
+   "start": 269.215,
+   "end": 269.555
+  },
+  {
+   "w": "seats",
+   "start": 269.575,
+   "end": 269.705
+  },
+  {
+   "w": "hata",
+   "start": 269.725,
+   "end": 269.855
+  },
+  {
+   "w": "kar",
+   "start": 269.875,
+   "end": 270.395
+  },
+  {
+   "w": "6.04",
+   "start": 270.415,
+   "end": 271.215
+  },
+  {
+   "w": "ka",
+   "start": 271.908,
+   "end": 271.995
+  },
+  {
+   "w": "gross.",
+   "start": 272.015,
+   "end": 272.68
+  },
+  {
+   "w": "Block",
+   "start": 272.7,
+   "end": 272.995
+  },
+  {
+   "w": "seats",
+   "start": 273.015,
+   "end": 273.295
+  },
+  {
+   "w": "milakar",
+   "start": 273.315,
+   "end": 273.835
+  },
+  {
+   "w": "8.32",
+   "start": 273.855,
+   "end": 274.655
+  },
+  {
+   "w": ".",
+   "start": 275.486,
+   "end": 275.778
+  },
+  {
+   "w": "Block",
+   "start": 275.798,
+   "end": 276.315
+  },
+  {
+   "w": "seats",
+   "start": 276.335,
+   "end": 276.635
+  },
+  {
+   "w": "matlab",
+   "start": 276.655,
+   "end": 276.955
+  },
+  {
+   "w": "wo",
+   "start": 276.975,
+   "end": 277.135
+  },
+  {
+   "w": "seat",
+   "start": 277.155,
+   "end": 277.435
+  },
+  {
+   "w": "jo",
+   "start": 277.455,
+   "end": 277.715
+  },
+  {
+   "w": "theatre",
+   "start": 277.735,
+   "end": 278.195
+  },
+  {
+   "w": "ya",
+   "start": 278.215,
+   "end": 278.355
+  },
+  {
+   "w": "distributor",
+   "start": 278.375,
+   "end": 279.015
+  },
+  {
+   "w": "ne",
+   "start": 279.035,
+   "end": 279.135
+  },
+  {
+   "w": "rok",
+   "start": 279.155,
+   "end": 279.395
+  },
+  {
+   "w": "rakhi",
+   "start": 279.415,
+   "end": 279.675
+  },
+  {
+   "w": "hain,",
+   "start": 279.695,
+   "end": 280.015
+  },
+  {
+   "w": "abhi",
+   "start": 280.035,
+   "end": 280.215
+  },
+  {
+   "w": "biki",
+   "start": 280.235,
+   "end": 280.515
+  },
+  {
+   "w": "nahi.",
+   "start": 280.535,
+   "end": 281.155
+  },
+  {
+   "w": "Isliye",
+   "start": 281.175,
+   "end": 281.475
+  },
+  {
+   "w": "hum",
+   "start": 281.495,
+   "end": 281.695
+  },
+  {
+   "w": "bina",
+   "start": 281.715,
+   "end": 281.845
+  },
+  {
+   "w": "block",
+   "start": 281.865,
+   "end": 281.995
+  },
+  {
+   "w": "wala",
+   "start": 282.015,
+   "end": 282.495
+  },
+  {
+   "w": "number",
+   "start": 282.515,
+   "end": 282.775
+  },
+  {
+   "w": "hi",
+   "start": 282.795,
+   "end": 282.915
+  },
+  {
+   "w": "maanenge.",
+   "start": 282.935,
+   "end": 283.735
+  },
+  {
+   "w": "Pathaan",
+   "start": 283.765,
+   "end": 284.135
+  },
+  {
+   "w": "aur",
+   "start": 284.155,
+   "end": 284.235
+  },
+  {
+   "w": "Jawan",
+   "start": 284.255,
+   "end": 284.555
+  },
+  {
+   "w": "ke",
+   "start": 284.575,
+   "end": 284.715
+  },
+  {
+   "w": "number",
+   "start": 284.735,
+   "end": 284.975
+  },
+  {
+   "w": "bhi",
+   "start": 284.995,
+   "end": 285.155
+  },
+  {
+   "w": "isi",
+   "start": 285.175,
+   "end": 285.395
+  },
+  {
+   "w": "tarah",
+   "start": 285.415,
+   "end": 285.615
+  },
+  {
+   "w": "gine",
+   "start": 285.635,
+   "end": 285.815
+  },
+  {
+   "w": "gaye",
+   "start": 285.835,
+   "end": 285.995
+  },
+  {
+   "w": "the.",
+   "start": 286.015,
+   "end": 286.755
+  },
+  {
+   "w": "Bollywood",
+   "start": 286.775,
+   "end": 287.255
+  },
+  {
+   "w": "Hungama",
+   "start": 287.275,
+   "end": 287.675
+  },
+  {
+   "w": "ke",
+   "start": 287.695,
+   "end": 287.815
+  },
+  {
+   "w": "hisaab",
+   "start": 287.835,
+   "end": 288.135
+  },
+  {
+   "w": "se",
+   "start": 288.155,
+   "end": 288.295
+  },
+  {
+   "w": "lagbhag",
+   "start": 288.315,
+   "end": 288.84
+  },
+  {
+   "w": "179000",
+   "start": 288.86,
+   "end": 289.66
+  },
+  {
+   "w": "ticket",
+   "start": 290.195,
+   "end": 290.495
+  },
+  {
+   "w": "bik",
+   "start": 290.515,
+   "end": 290.675
+  },
+  {
+   "w": "chuke",
+   "start": 290.695,
+   "end": 290.915
+  },
+  {
+   "w": "hain,",
+   "start": 290.935,
+   "end": 291.315
+  },
+  {
+   "w": "aur",
+   "start": 291.335,
+   "end": 291.703
+  },
+  {
+   "w": "5822",
+   "start": 291.723,
+   "end": 292.523
+  },
+  {
+   "w": "shows",
+   "start": 292.995,
+   "end": 293.295
+  },
+  {
+   "w": "khul",
+   "start": 293.315,
+   "end": 293.555
+  },
+  {
+   "w": "chuke",
+   "start": 293.575,
+   "end": 293.755
+  },
+  {
+   "w": "hain.",
+   "start": 293.775,
+   "end": 294.315
+  },
+  {
+   "w": "Sabse",
+   "start": 294.335,
+   "end": 294.815
+  },
+  {
+   "w": "aage",
+   "start": 294.835,
+   "end": 295.035
+  },
+  {
+   "w": "Bengaluru,",
+   "start": 295.055,
+   "end": 295.762
+  },
+  {
+   "w": "phir",
+   "start": 295.782,
+   "end": 295.895
+  },
+  {
+   "w": "Mumbai,",
+   "start": 295.915,
+   "end": 296.529
+  },
+  {
+   "w": "phir",
+   "start": 296.549,
+   "end": 296.875
+  },
+  {
+   "w": "Kolkata.",
+   "start": 296.895,
+   "end": 297.655
+  },
+  {
+   "w": "Teeno",
+   "start": 297.675,
+   "end": 297.895
+  },
+  {
+   "w": "lagbhag",
+   "start": 297.915,
+   "end": 298.235
+  },
+  {
+   "w": "sattar",
+   "start": 298.255,
+   "end": 298.655
+  },
+  {
+   "w": "lakh",
+   "start": 298.675,
+   "end": 298.875
+  },
+  {
+   "w": "ke",
+   "start": 298.895,
+   "end": 299.015
+  },
+  {
+   "w": "aas-paas.",
+   "start": 299.035,
+   "end": 299.655
+  },
+  {
+   "w": "Aur",
+   "start": 299.675,
+   "end": 300.055
+  },
+  {
+   "w": "ek",
+   "start": 300.075,
+   "end": 300.375
+  },
+  {
+   "w": "hi",
+   "start": 300.395,
+   "end": 300.455
+  },
+  {
+   "w": "update",
+   "start": 300.475,
+   "end": 300.815
+  },
+  {
+   "w": "mein",
+   "start": 300.835,
+   "end": 301.075
+  },
+  {
+   "w": "2.6",
+   "start": 301.095,
+   "end": 301.895
+  },
+  {
+   "w": "ka",
+   "start": 302.223,
+   "end": 302.295
+  },
+  {
+   "w": "uchaal.",
+   "start": 302.315,
+   "end": 302.855
+  },
+  {
+   "w": "Ab",
+   "start": 302.875,
+   "end": 303.415
+  },
+  {
+   "w": "tulna.",
+   "start": 303.435,
+   "end": 304.235
+  },
+  {
+   "w": "Pathaan",
+   "start": 304.326,
+   "end": 304.675
+  },
+  {
+   "w": "ki",
+   "start": 304.695,
+   "end": 304.93
+  },
+  {
+   "w": "pehle",
+   "start": 304.95,
+   "end": 305.215
+  },
+  {
+   "w": "din",
+   "start": 305.235,
+   "end": 305.375
+  },
+  {
+   "w": "ki",
+   "start": 305.395,
+   "end": 305.555
+  },
+  {
+   "w": "final",
+   "start": 305.575,
+   "end": 305.895
+  },
+  {
+   "w": "advance",
+   "start": 305.915,
+   "end": 306.295
+  },
+  {
+   "w": "thi",
+   "start": 306.315,
+   "end": 306.455
+  },
+  {
+   "w": "32",
+   "start": 306.475,
+   "end": 306.955
+  },
+  {
+   "w": "crore,",
+   "start": 306.975,
+   "end": 307.487
+  },
+  {
+   "w": "das",
+   "start": 307.507,
+   "end": 307.755
+  },
+  {
+   "w": "lakh",
+   "start": 307.775,
+   "end": 308.015
+  },
+  {
+   "w": "se",
+   "start": 308.035,
+   "end": 308.175
+  },
+  {
+   "w": "zyada",
+   "start": 308.195,
+   "end": 308.475
+  },
+  {
+   "w": "ticket.",
+   "start": 308.495,
+   "end": 309.072
+  },
+  {
+   "w": "Jawan",
+   "start": 309.092,
+   "end": 309.495
+  },
+  {
+   "w": "ki",
+   "start": 309.515,
+   "end": 309.97
+  },
+  {
+   "w": "40.75",
+   "start": 309.99,
+   "end": 310.79
+  },
+  {
+   "w": ",",
+   "start": 311.575,
+   "end": 311.796
+  },
+  {
+   "w": "lagbhag",
+   "start": 311.816,
+   "end": 312.022
+  },
+  {
+   "w": "solah",
+   "start": 312.042,
+   "end": 312.249
+  },
+  {
+   "w": "lakh",
+   "start": 312.269,
+   "end": 312.475
+  },
+  {
+   "w": "ticket.",
+   "start": 312.495,
+   "end": 313.295
+  },
+  {
+   "w": "Matlab",
+   "start": 313.435,
+   "end": 313.968
+  },
+  {
+   "w": "King",
+   "start": 313.988,
+   "end": 314.235
+  },
+  {
+   "w": "abhi",
+   "start": 314.255,
+   "end": 314.435
+  },
+  {
+   "w": "Pathaan",
+   "start": 314.455,
+   "end": 314.835
+  },
+  {
+   "w": "ka",
+   "start": 314.855,
+   "end": 314.975
+  },
+  {
+   "w": "lagbhag",
+   "start": 314.995,
+   "end": 315.635
+  },
+  {
+   "w": "ek-paanchva",
+   "start": 315.655,
+   "end": 315.955
+  },
+  {
+   "w": "hissa",
+   "start": 315.975,
+   "end": 316.295
+  },
+  {
+   "w": "hai.",
+   "start": 316.315,
+   "end": 316.675
+  },
+  {
+   "w": "Jawan",
+   "start": 316.695,
+   "end": 317.055
+  },
+  {
+   "w": "ka",
+   "start": 317.075,
+   "end": 317.215
+  },
+  {
+   "w": "saatva",
+   "start": 317.235,
+   "end": 317.575
+  },
+  {
+   "w": "hissa.",
+   "start": 317.595,
+   "end": 318.335
+  },
+  {
+   "w": "Lekin",
+   "start": 318.355,
+   "end": 319.155
+  },
+  {
+   "w": "ye",
+   "start": 319.317,
+   "end": 320.117
+  },
+  {
+   "w": "barabar",
+   "start": 320.279,
+   "end": 320.365
+  },
+  {
+   "w": "ki",
+   "start": 320.385,
+   "end": 320.471
+  },
+  {
+   "w": "tulna",
+   "start": 320.491,
+   "end": 320.577
+  },
+  {
+   "w": "nahi",
+   "start": 320.597,
+   "end": 320.683
+  },
+  {
+   "w": "hai.",
+   "start": 320.703,
+   "end": 320.789
+  },
+  {
+   "w": "Pathaan",
+   "start": 320.809,
+   "end": 320.895
+  },
+  {
+   "w": "aur",
+   "start": 320.915,
+   "end": 321.015
+  },
+  {
+   "w": "Jawan",
+   "start": 321.035,
+   "end": 321.335
+  },
+  {
+   "w": "ke",
+   "start": 321.355,
+   "end": 321.515
+  },
+  {
+   "w": "ye",
+   "start": 321.535,
+   "end": 321.615
+  },
+  {
+   "w": "number",
+   "start": 321.635,
+   "end": 321.915
+  },
+  {
+   "w": "release",
+   "start": 321.935,
+   "end": 322.255
+  },
+  {
+   "w": "ki",
+   "start": 322.275,
+   "end": 322.415
+  },
+  {
+   "w": "subah",
+   "start": 322.435,
+   "end": 322.635
+  },
+  {
+   "w": "ke",
+   "start": 322.655,
+   "end": 322.855
+  },
+  {
+   "w": "the.",
+   "start": 322.875,
+   "end": 323.324
+  },
+  {
+   "w": "King",
+   "start": 323.344,
+   "end": 323.49
+  },
+  {
+   "w": "ke",
+   "start": 323.51,
+   "end": 323.655
+  },
+  {
+   "w": "paas",
+   "start": 323.675,
+   "end": 323.895
+  },
+  {
+   "w": "abhi",
+   "start": 323.915,
+   "end": 324.188
+  },
+  {
+   "w": "paanch",
+   "start": 324.208,
+   "end": 324.302
+  },
+  {
+   "w": "din",
+   "start": 324.322,
+   "end": 324.415
+  },
+  {
+   "w": "baaki",
+   "start": 324.435,
+   "end": 324.875
+  },
+  {
+   "w": "hain.",
+   "start": 324.895,
+   "end": 325.235
+  },
+  {
+   "w": "Aur",
+   "start": 325.255,
+   "end": 325.595
+  },
+  {
+   "w": "aakhri",
+   "start": 325.615,
+   "end": 325.955
+  },
+  {
+   "w": "do",
+   "start": 325.975,
+   "end": 326.155
+  },
+  {
+   "w": "din",
+   "start": 326.175,
+   "end": 326.245
+  },
+  {
+   "w": "mein",
+   "start": 326.265,
+   "end": 326.335
+  },
+  {
+   "w": "hi",
+   "start": 326.355,
+   "end": 326.575
+  },
+  {
+   "w": "sabse",
+   "start": 326.595,
+   "end": 326.895
+  },
+  {
+   "w": "zyada",
+   "start": 326.915,
+   "end": 327.195
+  },
+  {
+   "w": "ticket",
+   "start": 327.215,
+   "end": 327.415
+  },
+  {
+   "w": "bikte",
+   "start": 327.435,
+   "end": 327.695
+  },
+  {
+   "w": "hain.",
+   "start": 327.715,
+   "end": 328.315
+  },
+  {
+   "w": "Hamara",
+   "start": 328.335,
+   "end": 328.855
+  },
+  {
+   "w": "hisaab.",
+   "start": 328.875,
+   "end": 329.455
+  },
+  {
+   "w": "Pathaan",
+   "start": 329.475,
+   "end": 329.915
+  },
+  {
+   "w": "ki",
+   "start": 329.935,
+   "end": 330.075
+  },
+  {
+   "w": "advance",
+   "start": 330.095,
+   "end": 330.455
+  },
+  {
+   "w": "tak",
+   "start": 330.475,
+   "end": 330.67
+  },
+  {
+   "w": "pahunchne",
+   "start": 330.69,
+   "end": 331.035
+  },
+  {
+   "w": "ke",
+   "start": 331.055,
+   "end": 331.228
+  },
+  {
+   "w": "liye",
+   "start": 331.248,
+   "end": 331.421
+  },
+  {
+   "w": "King",
+   "start": 331.441,
+   "end": 331.675
+  },
+  {
+   "w": "ko",
+   "start": 331.695,
+   "end": 331.775
+  },
+  {
+   "w": "agle",
+   "start": 331.795,
+   "end": 332.132
+  },
+  {
+   "w": "paanch",
+   "start": 332.152,
+   "end": 332.375
+  },
+  {
+   "w": "din",
+   "start": 332.395,
+   "end": 332.575
+  },
+  {
+   "w": "mein",
+   "start": 332.595,
+   "end": 332.695
+  },
+  {
+   "w": "lagbhag",
+   "start": 332.715,
+   "end": 333.148
+  },
+  {
+   "w": "paanch",
+   "start": 333.168,
+   "end": 333.355
+  },
+  {
+   "w": "guna",
+   "start": 333.375,
+   "end": 333.595
+  },
+  {
+   "w": "badhna",
+   "start": 333.615,
+   "end": 333.875
+  },
+  {
+   "w": "hoga.",
+   "start": 333.895,
+   "end": 334.248
+  },
+  {
+   "w": "Yaani",
+   "start": 334.268,
+   "end": 334.755
+  },
+  {
+   "w": "rozana",
+   "start": 334.775,
+   "end": 335.255
+  },
+  {
+   "w": "kareeb",
+   "start": 335.275,
+   "end": 335.562
+  },
+  {
+   "w": "40",
+   "start": 335.582,
+   "end": 335.868
+  },
+  {
+   "w": "percent",
+   "start": 335.888,
+   "end": 336.175
+  },
+  {
+   "w": "ki",
+   "start": 336.195,
+   "end": 336.415
+  },
+  {
+   "w": "badhat.",
+   "start": 336.435,
+   "end": 336.946
+  },
+  {
+   "w": "Videsh",
+   "start": 336.966,
+   "end": 337.635
+  },
+  {
+   "w": "mein",
+   "start": 337.655,
+   "end": 337.795
+  },
+  {
+   "w": "tasveer",
+   "start": 337.815,
+   "end": 338.155
+  },
+  {
+   "w": "behtar",
+   "start": 338.175,
+   "end": 338.475
+  },
+  {
+   "w": "hai.",
+   "start": 338.495,
+   "end": 338.851
+  },
+  {
+   "w": "Sacnilk",
+   "start": 338.871,
+   "end": 339.515
+  },
+  {
+   "w": "ke",
+   "start": 339.535,
+   "end": 339.675
+  },
+  {
+   "w": "hisaab",
+   "start": 339.695,
+   "end": 340.015
+  },
+  {
+   "w": "se",
+   "start": 340.035,
+   "end": 340.262
+  },
+  {
+   "w": "pehle",
+   "start": 340.282,
+   "end": 340.555
+  },
+  {
+   "w": "weekend",
+   "start": 340.575,
+   "end": 340.915
+  },
+  {
+   "w": "ki",
+   "start": 340.935,
+   "end": 341.015
+  },
+  {
+   "w": "advance",
+   "start": 341.035,
+   "end": 341.523
+  },
+  {
+   "w": "ek",
+   "start": 341.543,
+   "end": 341.715
+  },
+  {
+   "w": "million",
+   "start": 341.735,
+   "end": 342.015
+  },
+  {
+   "w": "dollar",
+   "start": 342.035,
+   "end": 342.295
+  },
+  {
+   "w": "paar",
+   "start": 342.315,
+   "end": 342.515
+  },
+  {
+   "w": "kar",
+   "start": 342.535,
+   "end": 342.635
+  },
+  {
+   "w": "chuki",
+   "start": 342.655,
+   "end": 342.915
+  },
+  {
+   "w": "hai.",
+   "start": 342.935,
+   "end": 343.415
+  },
+  {
+   "w": "Sabse",
+   "start": 343.435,
+   "end": 343.795
+  },
+  {
+   "w": "aage",
+   "start": 343.815,
+   "end": 343.975
+  },
+  {
+   "w": "America,",
+   "start": 343.995,
+   "end": 344.692
+  },
+  {
+   "w": "phir",
+   "start": 344.712,
+   "end": 344.835
+  },
+  {
+   "w": "UK,",
+   "start": 344.855,
+   "end": 345.475
+  },
+  {
+   "w": "Canada",
+   "start": 345.495,
+   "end": 345.977
+  },
+  {
+   "w": "aur",
+   "start": 345.997,
+   "end": 346.115
+  },
+  {
+   "w": "Middle",
+   "start": 346.135,
+   "end": 346.438
+  },
+  {
+   "w": "East.",
+   "start": 346.458,
+   "end": 346.761
+  },
+  {
+   "w": "To",
+   "start": 346.781,
+   "end": 347.215
+  },
+  {
+   "w": "advance",
+   "start": 347.235,
+   "end": 347.695
+  },
+  {
+   "w": "booking",
+   "start": 347.715,
+   "end": 348.055
+  },
+  {
+   "w": "abhi",
+   "start": 348.075,
+   "end": 348.225
+  },
+  {
+   "w": "na",
+   "start": 348.245,
+   "end": 348.395
+  },
+  {
+   "w": "dhamaka",
+   "start": 348.415,
+   "end": 348.855
+  },
+  {
+   "w": "hai,",
+   "start": 348.875,
+   "end": 349.015
+  },
+  {
+   "w": "na",
+   "start": 349.035,
+   "end": 349.135
+  },
+  {
+   "w": "flop.",
+   "start": 349.155,
+   "end": 349.73
+  },
+  {
+   "w": "Asli",
+   "start": 349.75,
+   "end": 350.035
+  },
+  {
+   "w": "faisla",
+   "start": 350.055,
+   "end": 350.499
+  },
+  {
+   "w": "Tuesday",
+   "start": 350.519,
+   "end": 350.815
+  },
+  {
+   "w": "aur",
+   "start": 350.835,
+   "end": 350.935
+  },
+  {
+   "w": "Wednesday",
+   "start": 350.955,
+   "end": 351.275
+  },
+  {
+   "w": "ki",
+   "start": 351.295,
+   "end": 351.375
+  },
+  {
+   "w": "booking",
+   "start": 351.395,
+   "end": 351.695
+  },
+  {
+   "w": "karegi.",
+   "start": 351.715,
+   "end": 351.989
+  },
+  {
+   "w": "Chapter",
+   "start": 352.689,
+   "end": 353.21
+  },
+  {
+   "w": "paanch.",
+   "start": 353.23,
+   "end": 353.998
+  },
+  {
+   "w": "Christmas",
+   "start": 354.018,
+   "end": 354.409
+  },
+  {
+   "w": "ka",
+   "start": 354.429,
+   "end": 354.589
+  },
+  {
+   "w": "muqabla.",
+   "start": 354.609,
+   "end": 355.409
+  },
+  {
+   "w": "King",
+   "start": 355.772,
+   "end": 355.989
+  },
+  {
+   "w": "akeli",
+   "start": 356.009,
+   "end": 356.469
+  },
+  {
+   "w": "nahi",
+   "start": 356.489,
+   "end": 356.589
+  },
+  {
+   "w": "aa",
+   "start": 356.609,
+   "end": 356.709
+  },
+  {
+   "w": "rahi.",
+   "start": 356.729,
+   "end": 357.335
+  },
+  {
+   "w": "Ek",
+   "start": 357.355,
+   "end": 357.549
+  },
+  {
+   "w": "hafta",
+   "start": 357.569,
+   "end": 357.849
+  },
+  {
+   "w": "pehle,",
+   "start": 357.869,
+   "end": 358.389
+  },
+  {
+   "w": "satrah",
+   "start": 358.409,
+   "end": 358.709
+  },
+  {
+   "w": "December",
+   "start": 358.729,
+   "end": 359.129
+  },
+  {
+   "w": "ko",
+   "start": 359.149,
+   "end": 359.426
+  },
+  {
+   "w": "Avengers",
+   "start": 359.446,
+   "end": 359.949
+  },
+  {
+   "w": "Doomsday",
+   "start": 359.969,
+   "end": 360.396
+  },
+  {
+   "w": "aayi.",
+   "start": 360.416,
+   "end": 360.842
+  },
+  {
+   "w": "Atthaarah",
+   "start": 360.862,
+   "end": 361.289
+  },
+  {
+   "w": "ko",
+   "start": 361.309,
+   "end": 361.649
+  },
+  {
+   "w": "Dune",
+   "start": 361.669,
+   "end": 361.929
+  },
+  {
+   "w": "Part",
+   "start": 361.949,
+   "end": 362.149
+  },
+  {
+   "w": "Three.",
+   "start": 362.169,
+   "end": 362.369
+  },
+  {
+   "w": "Aur",
+   "start": 362.389,
+   "end": 362.95
+  },
+  {
+   "w": "King",
+   "start": 362.97,
+   "end": 363.119
+  },
+  {
+   "w": "ke",
+   "start": 363.139,
+   "end": 363.289
+  },
+  {
+   "w": "agle",
+   "start": 363.309,
+   "end": 363.709
+  },
+  {
+   "w": "din,",
+   "start": 363.729,
+   "end": 364.029
+  },
+  {
+   "w": "pacchees",
+   "start": 364.049,
+   "end": 364.349
+  },
+  {
+   "w": "ko",
+   "start": 364.369,
+   "end": 364.669
+  },
+  {
+   "w": "Jumanji.",
+   "start": 364.689,
+   "end": 365.489
+  },
+  {
+   "w": "Doomsday",
+   "start": 365.829,
+   "end": 366.369
+  },
+  {
+   "w": "ne",
+   "start": 366.389,
+   "end": 366.593
+  },
+  {
+   "w": "pehle",
+   "start": 366.613,
+   "end": 366.889
+  },
+  {
+   "w": "din",
+   "start": 366.909,
+   "end": 367.069
+  },
+  {
+   "w": "India",
+   "start": 367.089,
+   "end": 367.369
+  },
+  {
+   "w": "mein",
+   "start": 367.389,
+   "end": 367.749
+  },
+  {
+   "w": "126.5",
+   "start": 367.769,
+   "end": 368.569
+  },
+  {
+   "w": "net",
+   "start": 369.769,
+   "end": 369.969
+  },
+  {
+   "w": "kamaye.",
+   "start": 369.989,
+   "end": 370.457
+  },
+  {
+   "w": "Sacnilk",
+   "start": 370.477,
+   "end": 370.929
+  },
+  {
+   "w": "ka",
+   "start": 370.949,
+   "end": 371.109
+  },
+  {
+   "w": "final",
+   "start": 371.129,
+   "end": 371.509
+  },
+  {
+   "w": "number.",
+   "start": 371.529,
+   "end": 372.189
+  },
+  {
+   "w": "Hollywood",
+   "start": 372.209,
+   "end": 372.709
+  },
+  {
+   "w": "ka",
+   "start": 372.729,
+   "end": 372.909
+  },
+  {
+   "w": "India",
+   "start": 372.929,
+   "end": 373.269
+  },
+  {
+   "w": "mein",
+   "start": 373.289,
+   "end": 373.509
+  },
+  {
+   "w": "sabse",
+   "start": 373.529,
+   "end": 373.889
+  },
+  {
+   "w": "bada",
+   "start": 373.909,
+   "end": 374.109
+  },
+  {
+   "w": "opening,",
+   "start": 374.129,
+   "end": 374.469
+  },
+  {
+   "w": "aur",
+   "start": 374.489,
+   "end": 374.864
+  },
+  {
+   "w": "is",
+   "start": 374.884,
+   "end": 374.989
+  },
+  {
+   "w": "saal",
+   "start": 375.009,
+   "end": 375.229
+  },
+  {
+   "w": "ka",
+   "start": 375.249,
+   "end": 375.389
+  },
+  {
+   "w": "sabse",
+   "start": 375.409,
+   "end": 375.809
+  },
+  {
+   "w": "bada",
+   "start": 375.829,
+   "end": 375.989
+  },
+  {
+   "w": "opening",
+   "start": 376.009,
+   "end": 376.349
+  },
+  {
+   "w": "bhi.",
+   "start": 376.369,
+   "end": 377.089
+  },
+  {
+   "w": "Matlab",
+   "start": 377.109,
+   "end": 377.489
+  },
+  {
+   "w": "IMAX",
+   "start": 377.509,
+   "end": 377.889
+  },
+  {
+   "w": "jaise",
+   "start": 377.909,
+   "end": 378.277
+  },
+  {
+   "w": "premium",
+   "start": 378.297,
+   "end": 378.569
+  },
+  {
+   "w": "screen",
+   "start": 378.589,
+   "end": 378.889
+  },
+  {
+   "w": "par",
+   "start": 378.909,
+   "end": 379.154
+  },
+  {
+   "w": "pehle",
+   "start": 379.174,
+   "end": 379.409
+  },
+  {
+   "w": "se",
+   "start": 379.429,
+   "end": 379.569
+  },
+  {
+   "w": "Doomsday",
+   "start": 379.589,
+   "end": 379.929
+  },
+  {
+   "w": "chal",
+   "start": 379.949,
+   "end": 380.089
+  },
+  {
+   "w": "rahi",
+   "start": 380.109,
+   "end": 380.289
+  },
+  {
+   "w": "hai.",
+   "start": 380.309,
+   "end": 380.528
+  },
+  {
+   "w": "Aur",
+   "start": 380.548,
+   "end": 380.869
+  },
+  {
+   "w": "Sacnilk",
+   "start": 380.889,
+   "end": 381.309
+  },
+  {
+   "w": "ke",
+   "start": 381.329,
+   "end": 381.469
+  },
+  {
+   "w": "hisaab",
+   "start": 381.489,
+   "end": 381.849
+  },
+  {
+   "w": "se",
+   "start": 381.869,
+   "end": 382.043
+  },
+  {
+   "w": "premium",
+   "start": 382.063,
+   "end": 382.389
+  },
+  {
+   "w": "format",
+   "start": 382.409,
+   "end": 382.789
+  },
+  {
+   "w": "mein",
+   "start": 382.809,
+   "end": 383.088
+  },
+  {
+   "w": "King",
+   "start": 383.108,
+   "end": 383.249
+  },
+  {
+   "w": "ki",
+   "start": 383.269,
+   "end": 383.409
+  },
+  {
+   "w": "advance",
+   "start": 383.429,
+   "end": 383.869
+  },
+  {
+   "w": "abhi",
+   "start": 383.889,
+   "end": 384.294
+  },
+  {
+   "w": "kul",
+   "start": 384.314,
+   "end": 384.543
+  },
+  {
+   "w": "ka",
+   "start": 384.563,
+   "end": 384.791
+  },
+  {
+   "w": "ek",
+   "start": 384.811,
+   "end": 385.04
+  },
+  {
+   "w": "percent",
+   "start": 385.06,
+   "end": 385.289
+  },
+  {
+   "w": "se",
+   "start": 385.309,
+   "end": 385.509
+  },
+  {
+   "w": "bhi",
+   "start": 385.529,
+   "end": 385.609
+  },
+  {
+   "w": "kam",
+   "start": 385.629,
+   "end": 385.789
+  },
+  {
+   "w": "hai.",
+   "start": 385.809,
+   "end": 386.289
+  },
+  {
+   "w": "Yaani",
+   "start": 386.309,
+   "end": 386.589
+  },
+  {
+   "w": "mehenge",
+   "start": 386.609,
+   "end": 387.009
+  },
+  {
+   "w": "ticket",
+   "start": 387.029,
+   "end": 387.229
+  },
+  {
+   "w": "ka",
+   "start": 387.249,
+   "end": 387.389
+  },
+  {
+   "w": "faayda",
+   "start": 387.409,
+   "end": 387.811
+  },
+  {
+   "w": "abhi",
+   "start": 387.831,
+   "end": 388.029
+  },
+  {
+   "w": "King",
+   "start": 388.049,
+   "end": 388.219
+  },
+  {
+   "w": "ko",
+   "start": 388.239,
+   "end": 388.409
+  },
+  {
+   "w": "nahi",
+   "start": 388.429,
+   "end": 388.589
+  },
+  {
+   "w": "mil",
+   "start": 388.609,
+   "end": 388.769
+  },
+  {
+   "w": "raha.",
+   "start": 388.789,
+   "end": 389.389
+  },
+  {
+   "w": "Aur",
+   "start": 389.409,
+   "end": 389.915
+  },
+  {
+   "w": "Christmas",
+   "start": 389.935,
+   "end": 390.289
+  },
+  {
+   "w": "ka",
+   "start": 390.309,
+   "end": 390.369
+  },
+  {
+   "w": "Shah",
+   "start": 390.389,
+   "end": 390.449
+  },
+  {
+   "w": "Rukh",
+   "start": 390.469,
+   "end": 390.829
+  },
+  {
+   "w": "se",
+   "start": 390.849,
+   "end": 391.117
+  },
+  {
+   "w": "ek",
+   "start": 391.137,
+   "end": 391.117
+  },
+  {
+   "w": "purana",
+   "start": 391.137,
+   "end": 391.449
+  },
+  {
+   "w": "rishta",
+   "start": 391.469,
+   "end": 391.769
+  },
+  {
+   "w": "hai.",
+   "start": 391.789,
+   "end": 392.269
+  },
+  {
+   "w": "Dunki,",
+   "start": 392.289,
+   "end": 392.759
+  },
+  {
+   "w": "ikkees",
+   "start": 392.779,
+   "end": 393.249
+  },
+  {
+   "w": "December,",
+   "start": 393.269,
+   "end": 393.601
+  },
+  {
+   "w": "do",
+   "start": 393.621,
+   "end": 393.954
+  },
+  {
+   "w": "hazaar",
+   "start": 393.974,
+   "end": 394.307
+  },
+  {
+   "w": "teyees.",
+   "start": 394.327,
+   "end": 394.659
+  },
+  {
+   "w": "Salaar",
+   "start": 394.679,
+   "end": 395.109
+  },
+  {
+   "w": "se",
+   "start": 395.129,
+   "end": 395.289
+  },
+  {
+   "w": "takkar.",
+   "start": 395.309,
+   "end": 396.028
+  },
+  {
+   "w": "Pehle",
+   "start": 396.048,
+   "end": 396.309
+  },
+  {
+   "w": "din",
+   "start": 396.329,
+   "end": 396.693
+  },
+  {
+   "w": "29.2",
+   "start": 396.713,
+   "end": 397.513
+  },
+  {
+   "w": ",",
+   "start": 397.828,
+   "end": 398.228
+  },
+  {
+   "w": "aur",
+   "start": 398.248,
+   "end": 398.449
+  },
+  {
+   "w": "poori",
+   "start": 398.469,
+   "end": 398.689
+  },
+  {
+   "w": "film",
+   "start": 398.709,
+   "end": 399.044
+  },
+  {
+   "w": "227",
+   "start": 399.064,
+   "end": 399.864
+  },
+  {
+   "w": "crore.",
+   "start": 399.929,
+   "end": 400.589
+  },
+  {
+   "w": "Lekin",
+   "start": 400.609,
+   "end": 400.969
+  },
+  {
+   "w": "farak",
+   "start": 400.989,
+   "end": 401.249
+  },
+  {
+   "w": "bhi",
+   "start": 401.269,
+   "end": 401.369
+  },
+  {
+   "w": "dekho.",
+   "start": 401.389,
+   "end": 401.909
+  },
+  {
+   "w": "Dunki",
+   "start": 401.929,
+   "end": 402.449
+  },
+  {
+   "w": "ek",
+   "start": 402.469,
+   "end": 402.819
+  },
+  {
+   "w": "emotional",
+   "start": 402.839,
+   "end": 403.189
+  },
+  {
+   "w": "drama",
+   "start": 403.209,
+   "end": 403.469
+  },
+  {
+   "w": "thi.",
+   "start": 403.489,
+   "end": 403.949
+  },
+  {
+   "w": "King",
+   "start": 403.969,
+   "end": 404.229
+  },
+  {
+   "w": "ek",
+   "start": 404.249,
+   "end": 404.43
+  },
+  {
+   "w": "action",
+   "start": 404.45,
+   "end": 404.769
+  },
+  {
+   "w": "film",
+   "start": 404.789,
+   "end": 405.009
+  },
+  {
+   "w": "hai,",
+   "start": 405.029,
+   "end": 405.353
+  },
+  {
+   "w": "Pathaan",
+   "start": 405.373,
+   "end": 405.689
+  },
+  {
+   "w": "banane",
+   "start": 405.709,
+   "end": 405.989
+  },
+  {
+   "w": "waale",
+   "start": 406.009,
+   "end": 406.229
+  },
+  {
+   "w": "director",
+   "start": 406.249,
+   "end": 406.549
+  },
+  {
+   "w": "Siddharth",
+   "start": 406.569,
+   "end": 407.029
+  },
+  {
+   "w": "Anand",
+   "start": 407.049,
+   "end": 407.389
+  },
+  {
+   "w": "ki.",
+   "start": 407.409,
+   "end": 407.729
+  },
+  {
+   "w": "Aur",
+   "start": 407.749,
+   "end": 408.135
+  },
+  {
+   "w": "action",
+   "start": 408.155,
+   "end": 408.7
+  },
+  {
+   "w": "Shah",
+   "start": 408.72,
+   "end": 408.963
+  },
+  {
+   "w": "Rukh",
+   "start": 408.983,
+   "end": 409.226
+  },
+  {
+   "w": "ka",
+   "start": 409.246,
+   "end": 409.489
+  },
+  {
+   "w": "sabse",
+   "start": 409.509,
+   "end": 409.72
+  },
+  {
+   "w": "kamaau",
+   "start": 409.74,
+   "end": 409.894
+  },
+  {
+   "w": "lane",
+   "start": 409.914,
+   "end": 410.069
+  },
+  {
+   "w": "raha",
+   "start": 410.089,
+   "end": 410.169
+  },
+  {
+   "w": "hai.",
+   "start": 410.189,
+   "end": 410.599
+  },
+  {
+   "w": "Aur",
+   "start": 410.619,
+   "end": 411.029
+  },
+  {
+   "w": "chhutti",
+   "start": 411.049,
+   "end": 411.359
+  },
+  {
+   "w": "ka",
+   "start": 411.379,
+   "end": 411.689
+  },
+  {
+   "w": "faayda.",
+   "start": 411.709,
+   "end": 412.019
+  },
+  {
+   "w": "Chaubees",
+   "start": 412.039,
+   "end": 412.349
+  },
+  {
+   "w": "ko",
+   "start": 412.369,
+   "end": 412.679
+  },
+  {
+   "w": "Thursday.",
+   "start": 412.699,
+   "end": 413.009
+  },
+  {
+   "w": "Pacchees",
+   "start": 413.029,
+   "end": 413.408
+  },
+  {
+   "w": "ko",
+   "start": 413.428,
+   "end": 413.807
+  },
+  {
+   "w": "Christmas",
+   "start": 413.827,
+   "end": 414.206
+  },
+  {
+   "w": "ki",
+   "start": 414.226,
+   "end": 414.605
+  },
+  {
+   "w": "chhutti.",
+   "start": 414.625,
+   "end": 414.918
+  },
+  {
+   "w": "Phir",
+   "start": 414.938,
+   "end": 415.23
+  },
+  {
+   "w": "Saturday,",
+   "start": 415.25,
+   "end": 415.543
+  },
+  {
+   "w": "Sunday.",
+   "start": 415.563,
+   "end": 415.856
+  },
+  {
+   "w": "Yaani",
+   "start": 415.876,
+   "end": 416.169
+  },
+  {
+   "w": "pehle",
+   "start": 416.189,
+   "end": 416.829
+  },
+  {
+   "w": "chaar",
+   "start": 416.849,
+   "end": 417.189
+  },
+  {
+   "w": "din",
+   "start": 417.209,
+   "end": 417.574
+  },
+  {
+   "w": "lambe",
+   "start": 417.594,
+   "end": 417.969
+  },
+  {
+   "w": "weekend",
+   "start": 417.989,
+   "end": 418.248
+  },
+  {
+   "w": "jaise.",
+   "start": 418.268,
+   "end": 418.548
+  },
+  {
+   "w": "Chapter",
+   "start": 419.248,
+   "end": 419.583
+  },
+  {
+   "w": "chhe.",
+   "start": 419.603,
+   "end": 419.938
+  },
+  {
+   "w": "Hamara",
+   "start": 419.958,
+   "end": 420.293
+  },
+  {
+   "w": "anumaan.",
+   "start": 420.313,
+   "end": 421.113
+  },
+  {
+   "w": "Teen",
+   "start": 421.718,
+   "end": 421.908
+  },
+  {
+   "w": "scenario",
+   "start": 421.928,
+   "end": 422.328
+  },
+  {
+   "w": "dekho.",
+   "start": 422.348,
+   "end": 423.008
+  },
+  {
+   "w": "Hum",
+   "start": 423.028,
+   "end": 423.208
+  },
+  {
+   "w": "India",
+   "start": 423.228,
+   "end": 423.668
+  },
+  {
+   "w": "net",
+   "start": 423.688,
+   "end": 423.888
+  },
+  {
+   "w": "lete",
+   "start": 423.908,
+   "end": 424.148
+  },
+  {
+   "w": "hain,",
+   "start": 424.168,
+   "end": 424.551
+  },
+  {
+   "w": "aur",
+   "start": 424.571,
+   "end": 424.688
+  },
+  {
+   "w": "distributor",
+   "start": 424.708,
+   "end": 425.248
+  },
+  {
+   "w": "ka",
+   "start": 425.268,
+   "end": 425.428
+  },
+  {
+   "w": "share",
+   "start": 425.448,
+   "end": 425.747
+  },
+  {
+   "w": "pachaas",
+   "start": 425.767,
+   "end": 426.048
+  },
+  {
+   "w": "percent",
+   "start": 426.068,
+   "end": 426.348
+  },
+  {
+   "w": "maante",
+   "start": 426.368,
+   "end": 426.688
+  },
+  {
+   "w": "hain.",
+   "start": 426.708,
+   "end": 427.118
+  },
+  {
+   "w": "Pehla",
+   "start": 427.138,
+   "end": 427.548
+  },
+  {
+   "w": "scenario,",
+   "start": 427.568,
+   "end": 428.138
+  },
+  {
+   "w": "Dunki",
+   "start": 428.158,
+   "end": 428.548
+  },
+  {
+   "w": "jaisa.",
+   "start": 428.568,
+   "end": 428.858
+  },
+  {
+   "w": "227",
+   "start": 428.878,
+   "end": 429.678
+  },
+  {
+   "w": "crore.",
+   "start": 430.128,
+   "end": 430.826
+  },
+  {
+   "w": "Pen",
+   "start": 430.846,
+   "end": 430.968
+  },
+  {
+   "w": "Marudhar",
+   "start": 430.988,
+   "end": 431.368
+  },
+  {
+   "w": "ko",
+   "start": 431.388,
+   "end": 431.508
+  },
+  {
+   "w": "milenge",
+   "start": 431.528,
+   "end": 431.848
+  },
+  {
+   "w": "lagbhag",
+   "start": 431.868,
+   "end": 432.092
+  },
+  {
+   "w": "113",
+   "start": 432.112,
+   "end": 432.912
+  },
+  {
+   "w": "crore.",
+   "start": 433.008,
+   "end": 433.573
+  },
+  {
+   "w": "Ghaata",
+   "start": 433.593,
+   "end": 434.008
+  },
+  {
+   "w": "lagbhag",
+   "start": 434.028,
+   "end": 434.388
+  },
+  {
+   "w": "137",
+   "start": 434.408,
+   "end": 435.208
+  },
+  {
+   "w": "crore.",
+   "start": 435.288,
+   "end": 435.948
+  },
+  {
+   "w": "Doosra",
+   "start": 435.968,
+   "end": 436.408
+  },
+  {
+   "w": "scenario,",
+   "start": 436.428,
+   "end": 437.054
+  },
+  {
+   "w": "Pathaan",
+   "start": 437.074,
+   "end": 437.388
+  },
+  {
+   "w": "jaisa.",
+   "start": 437.408,
+   "end": 438.096
+  },
+  {
+   "w": "543",
+   "start": 438.116,
+   "end": 438.916
+  },
+  {
+   "w": "crore.",
+   "start": 439.048,
+   "end": 439.588
+  },
+  {
+   "w": "Share",
+   "start": 439.608,
+   "end": 439.908
+  },
+  {
+   "w": "lagbhag",
+   "start": 439.928,
+   "end": 440.098
+  },
+  {
+   "w": "272",
+   "start": 440.118,
+   "end": 440.704
+  },
+  {
+   "w": "crore.",
+   "start": 440.724,
+   "end": 440.78
+  },
+  {
+   "w": "Yaani",
+   "start": 440.8,
+   "end": 440.856
+  },
+  {
+   "w": "paisa",
+   "start": 440.876,
+   "end": 440.932
+  },
+  {
+   "w": "wapas,",
+   "start": 440.952,
+   "end": 441.008
+  },
+  {
+   "w": "thoda",
+   "start": 441.028,
+   "end": 441.808
+  },
+  {
+   "w": "sa",
+   "start": 441.828,
+   "end": 442.608
+  },
+  {
+   "w": "faayda.",
+   "start": 442.628,
+   "end": 443.408
+  },
+  {
+   "w": "Teesra",
+   "start": 443.428,
+   "end": 444.228
+  },
+  {
+   "w": "scenario,",
+   "start": 444.328,
+   "end": 444.905
+  },
+  {
+   "w": "Jawan",
+   "start": 444.925,
+   "end": 445.348
+  },
+  {
+   "w": "jaisa.",
+   "start": 445.368,
+   "end": 445.564
+  },
+  {
+   "w": "640",
+   "start": 445.584,
+   "end": 446.384
+  },
+  {
+   "w": "crore.",
+   "start": 446.868,
+   "end": 447.148
+  },
+  {
+   "w": "Share",
+   "start": 447.168,
+   "end": 447.965
+  },
+  {
+   "w": "320",
+   "start": 447.985,
+   "end": 448.408
+  },
+  {
+   "w": "crore.",
+   "start": 448.428,
+   "end": 449.028
+  },
+  {
+   "w": "Faayda",
+   "start": 449.048,
+   "end": 449.488
+  },
+  {
+   "w": "lagbhag",
+   "start": 449.508,
+   "end": 449.819
+  },
+  {
+   "w": "70",
+   "start": 449.839,
+   "end": 450.149
+  },
+  {
+   "w": "crore.",
+   "start": 450.169,
+   "end": 450.668
+  },
+  {
+   "w": "Aur",
+   "start": 450.688,
+   "end": 450.908
+  },
+  {
+   "w": "Jawan",
+   "start": 450.928,
+   "end": 451.268
+  },
+  {
+   "w": "ka",
+   "start": 451.288,
+   "end": 451.448
+  },
+  {
+   "w": "record",
+   "start": 451.468,
+   "end": 451.768
+  },
+  {
+   "w": "bhi",
+   "start": 451.788,
+   "end": 451.888
+  },
+  {
+   "w": "toota.",
+   "start": 451.908,
+   "end": 452.588
+  },
+  {
+   "w": "Hamara",
+   "start": 452.608,
+   "end": 453.028
+  },
+  {
+   "w": "anumaan.",
+   "start": 453.048,
+   "end": 453.628
+  },
+  {
+   "w": "Advance",
+   "start": 453.648,
+   "end": 454.228
+  },
+  {
+   "w": "booking,",
+   "start": 454.248,
+   "end": 454.714
+  },
+  {
+   "w": "Doomsday",
+   "start": 454.734,
+   "end": 455.228
+  },
+  {
+   "w": "ka",
+   "start": 455.248,
+   "end": 455.368
+  },
+  {
+   "w": "muqabla,",
+   "start": 455.388,
+   "end": 455.956
+  },
+  {
+   "w": "aur",
+   "start": 455.976,
+   "end": 456.108
+  },
+  {
+   "w": "chaar",
+   "start": 456.128,
+   "end": 456.388
+  },
+  {
+   "w": "din",
+   "start": 456.408,
+   "end": 456.528
+  },
+  {
+   "w": "ki",
+   "start": 456.548,
+   "end": 456.668
+  },
+  {
+   "w": "chhutti,",
+   "start": 456.688,
+   "end": 457.411
+  },
+  {
+   "w": "teeno",
+   "start": 457.431,
+   "end": 457.648
+  },
+  {
+   "w": "ko",
+   "start": 457.668,
+   "end": 457.788
+  },
+  {
+   "w": "milakar,",
+   "start": 457.808,
+   "end": 458.488
+  },
+  {
+   "w": "King",
+   "start": 458.508,
+   "end": 458.728
+  },
+  {
+   "w": "abhi",
+   "start": 458.748,
+   "end": 458.888
+  },
+  {
+   "w": "doosre",
+   "start": 458.908,
+   "end": 459.328
+  },
+  {
+   "w": "scenario",
+   "start": 459.348,
+   "end": 459.668
+  },
+  {
+   "w": "ki",
+   "start": 459.688,
+   "end": 459.808
+  },
+  {
+   "w": "taraf",
+   "start": 459.828,
+   "end": 459.968
+  },
+  {
+   "w": "dikh",
+   "start": 459.988,
+   "end": 460.128
+  },
+  {
+   "w": "rahi",
+   "start": 460.148,
+   "end": 460.288
+  },
+  {
+   "w": "hai.",
+   "start": 460.308,
+   "end": 460.629
+  },
+  {
+   "w": "Pathaan",
+   "start": 460.649,
+   "end": 460.948
+  },
+  {
+   "w": "ke",
+   "start": 460.968,
+   "end": 461.088
+  },
+  {
+   "w": "aas-paas.",
+   "start": 461.108,
+   "end": 461.828
+  },
+  {
+   "w": "Jawan",
+   "start": 461.848,
+   "end": 462.038
+  },
+  {
+   "w": "ka",
+   "start": 462.058,
+   "end": 462.248
+  },
+  {
+   "w": "record",
+   "start": 462.268,
+   "end": 462.688
+  },
+  {
+   "w": "mushkil",
+   "start": 462.708,
+   "end": 463.168
+  },
+  {
+   "w": "hai,",
+   "start": 463.188,
+   "end": 463.668
+  },
+  {
+   "w": "namumkin",
+   "start": 463.688,
+   "end": 464.028
+  },
+  {
+   "w": "nahi.",
+   "start": 464.048,
+   "end": 464.588
+  },
+  {
+   "w": "Yaad",
+   "start": 464.608,
+   "end": 464.908
+  },
+  {
+   "w": "rakho.",
+   "start": 464.928,
+   "end": 465.448
+  },
+  {
+   "w": "Producer",
+   "start": 465.468,
+   "end": 466.045
+  },
+  {
+   "w": "pehle",
+   "start": 466.065,
+   "end": 466.328
+  },
+  {
+   "w": "hi",
+   "start": 466.348,
+   "end": 466.468
+  },
+  {
+   "w": "safe",
+   "start": 466.488,
+   "end": 466.688
+  },
+  {
+   "w": "hai.",
+   "start": 466.708,
+   "end": 467.008
+  },
+  {
+   "w": "Dabav",
+   "start": 467.028,
+   "end": 467.428
+  },
+  {
+   "w": "distributor",
+   "start": 467.448,
+   "end": 468.028
+  },
+  {
+   "w": "par",
+   "start": 468.048,
+   "end": 468.188
+  },
+  {
+   "w": "hai.",
+   "start": 468.208,
+   "end": 468.517
+  },
+  {
+   "w": "Aur",
+   "start": 468.537,
+   "end": 468.668
+  },
+  {
+   "w": "faisla",
+   "start": 468.688,
+   "end": 469.184
+  },
+  {
+   "w": "pehle",
+   "start": 469.204,
+   "end": 469.488
+  },
+  {
+   "w": "chaar",
+   "start": 469.508,
+   "end": 469.768
+  },
+  {
+   "w": "din",
+   "start": 469.788,
+   "end": 469.908
+  },
+  {
+   "w": "karenge.",
+   "start": 469.928,
+   "end": 470.628
+  },
+  {
+   "w": "Ab",
+   "start": 470.648,
+   "end": 470.908
+  },
+  {
+   "w": "aapki",
+   "start": 470.928,
+   "end": 471.148
+  },
+  {
+   "w": "baari.",
+   "start": 471.168,
+   "end": 471.514
+  },
+  {
+   "w": "Comment",
+   "start": 471.534,
+   "end": 472.028
+  },
+  {
+   "w": "mein",
+   "start": 472.048,
+   "end": 472.168
+  },
+  {
+   "w": "likho,",
+   "start": 472.188,
+   "end": 472.715
+  },
+  {
+   "w": "A,",
+   "start": 472.735,
+   "end": 473.214
+  },
+  {
+   "w": "King",
+   "start": 473.234,
+   "end": 473.388
+  },
+  {
+   "w": "Jawan",
+   "start": 473.408,
+   "end": 473.748
+  },
+  {
+   "w": "ka",
+   "start": 473.768,
+   "end": 473.968
+  },
+  {
+   "w": "record",
+   "start": 473.988,
+   "end": 474.188
+  },
+  {
+   "w": "todegi,",
+   "start": 474.208,
+   "end": 474.808
+  },
+  {
+   "w": "ya",
+   "start": 474.828,
+   "end": 475.028
+  },
+  {
+   "w": "B,",
+   "start": 475.048,
+   "end": 475.428
+  },
+  {
+   "w": "nahi",
+   "start": 475.448,
+   "end": 475.708
+  },
+  {
+   "w": "todegi.",
+   "start": 475.728,
+   "end": 476.241
+  },
+  {
+   "w": "Saath",
+   "start": 476.261,
+   "end": 476.728
+  },
+  {
+   "w": "mein",
+   "start": 476.748,
+   "end": 476.928
+  },
+  {
+   "w": "apna",
+   "start": 476.948,
+   "end": 477.108
+  },
+  {
+   "w": "number",
+   "start": 477.128,
+   "end": 477.408
+  },
+  {
+   "w": "likho,",
+   "start": 477.428,
+   "end": 477.656
+  },
+  {
+   "w": "India",
+   "start": 477.676,
+   "end": 477.904
+  },
+  {
+   "w": "net",
+   "start": 477.924,
+   "end": 478.388
+  },
+  {
+   "w": "kitna.",
+   "start": 478.408,
+   "end": 478.893
+  },
+  {
+   "w": "Release",
+   "start": 478.913,
+   "end": 479.468
+  },
+  {
+   "w": "ke",
+   "start": 479.488,
+   "end": 479.608
+  },
+  {
+   "w": "baad",
+   "start": 479.628,
+   "end": 479.808
+  },
+  {
+   "w": "hum",
+   "start": 479.828,
+   "end": 479.988
+  },
+  {
+   "w": "pehle",
+   "start": 480.008,
+   "end": 480.308
+  },
+  {
+   "w": "weekend",
+   "start": 480.328,
+   "end": 480.458
+  },
+  {
+   "w": "ka",
+   "start": 480.478,
+   "end": 480.608
+  },
+  {
+   "w": "asli",
+   "start": 480.628,
+   "end": 481.108
+  },
+  {
+   "w": "number",
+   "start": 481.128,
+   "end": 481.475
+  },
+  {
+   "w": "pin",
+   "start": 481.495,
+   "end": 481.588
+  },
+  {
+   "w": "karenge,",
+   "start": 481.608,
+   "end": 482.057
+  },
+  {
+   "w": "aur",
+   "start": 482.077,
+   "end": 482.388
+  },
+  {
+   "w": "jiska",
+   "start": 482.408,
+   "end": 482.728
+  },
+  {
+   "w": "anumaan",
+   "start": 482.748,
+   "end": 483.028
+  },
+  {
+   "w": "sabse",
+   "start": 483.048,
+   "end": 483.428
+  },
+  {
+   "w": "paas",
+   "start": 483.448,
+   "end": 483.628
+  },
+  {
+   "w": "hoga,",
+   "start": 483.648,
+   "end": 483.968
+  },
+  {
+   "w": "uska",
+   "start": 483.988,
+   "end": 484.228
+  },
+  {
+   "w": "naam",
+   "start": 484.248,
+   "end": 484.428
+  },
+  {
+   "w": "bhi.",
+   "start": 484.448,
+   "end": 485.028
+  },
+  {
+   "w": "Aisi",
+   "start": 485.048,
+   "end": 485.328
+  },
+  {
+   "w": "hi",
+   "start": 485.348,
+   "end": 485.545
+  },
+  {
+   "w": "poori",
+   "start": 485.565,
+   "end": 485.768
+  },
+  {
+   "w": "hisaab",
+   "start": 485.788,
+   "end": 486.128
+  },
+  {
+   "w": "waali",
+   "start": 486.148,
+   "end": 486.388
+  },
+  {
+   "w": "video",
+   "start": 486.408,
+   "end": 486.628
+  },
+  {
+   "w": "ke",
+   "start": 486.648,
+   "end": 486.768
+  },
+  {
+   "w": "liye",
+   "start": 486.788,
+   "end": 486.883
+  },
+  {
+   "w": "Doubt",
+   "start": 486.903,
+   "end": 486.999
+  },
+  {
+   "w": "Clear",
+   "start": 487.019,
+   "end": 487.508
+  },
+  {
+   "w": "ko",
+   "start": 487.528,
+   "end": 487.648
+  },
+  {
+   "w": "subscribe",
+   "start": 487.668,
+   "end": 488.068
+  },
+  {
+   "w": "karo.",
+   "start": 488.088,
+   "end": 488.508
+  },
+  {
+   "w": "Milte",
+   "start": 488.528,
+   "end": 488.808
+  },
+  {
+   "w": "hain",
+   "start": 488.828,
+   "end": 488.908
+  },
+  {
+   "w": "agle",
+   "start": 488.928,
+   "end": 489.128
+  },
+  {
+   "w": "hisaab",
+   "start": 489.148,
+   "end": 489.408
+  },
+  {
+   "w": "mein.",
+   "start": 489.428,
+   "end": 489.53
+  }
+ ],
+ "numbers": [
+  {
+   "show": "665",
+   "spoken": "chhe sau painsath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "500",
+   "spoken": "paanch sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "555",
+   "spoken": "paanch sau pachpan",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "640",
+   "spoken": "chhe sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "665",
+   "spoken": "Chhe sau painsath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "250",
+   "spoken": "do sau pachaas",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "175",
+   "spoken": "ek sau pachhattar",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "425",
+   "spoken": "chaar sau pacchees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "150",
+   "spoken": "Ek sau pachaas",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "65",
+   "spoken": "Painsath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "25",
+   "spoken": "pacchees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "250",
+   "spoken": "Do sau pachaas",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "175",
+   "spoken": "ek sau pachhattar",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "150",
+   "spoken": "ek sau pachaas",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "65",
+   "spoken": "painsath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "25",
+   "spoken": "pacchees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "665",
+   "spoken": "chhe sau painsath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "425",
+   "spoken": "chaar sau pacchees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "400",
+   "spoken": "chaar sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "40",
+   "spoken": "chaalis",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "100",
+   "spoken": "sau",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "540",
+   "spoken": "paanch sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "665",
+   "spoken": "chhe sau painsath",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "540",
+   "spoken": "paanch sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "125",
+   "spoken": "ek sau pacchees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "150",
+   "spoken": "ek sau pachaas",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "450",
+   "spoken": "chaar sau pachaas",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "250",
+   "spoken": "do sau pachaas",
+   "heard": 0.33,
+   "digit_diff": null
+  },
+  {
+   "show": "45",
+   "spoken": "paintaalis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "50",
+   "spoken": "pachaas",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "50",
+   "spoken": "pachaas",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "250",
+   "spoken": "do sau pachaas",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "500",
+   "spoken": "paanch sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "45",
+   "spoken": "paintaalis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "555",
+   "spoken": "paanch sau pachpan",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "500",
+   "spoken": "paanch sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "555",
+   "spoken": "paanch sau pachpan",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "543",
+   "spoken": "paanch sau taintaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "640",
+   "spoken": "chhe sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "227",
+   "spoken": "do sau sattaais",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "175",
+   "spoken": "ek sau pachhattar",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "40",
+   "spoken": "chaalis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "440",
+   "spoken": "chaar sau chaalis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "800",
+   "spoken": "aath sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "6.04",
+   "spoken": "chhe crore, chaar lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "8.32",
+   "spoken": "aath crore, battees lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "179000",
+   "spoken": "ek lakh, unaasi hazaar",
+   "heard": 0.75,
+   "digit_diff": null
+  },
+  {
+   "show": "5822",
+   "spoken": "paanch hazaar, aath sau baais",
+   "heard": 0.8,
+   "digit_diff": null
+  },
+  {
+   "show": "2.6",
+   "spoken": "do crore, saath lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "32",
+   "spoken": "battees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "40.75",
+   "spoken": "chaalis crore, pachhattar lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "40",
+   "spoken": "chaalis",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "126.5",
+   "spoken": "ek sau chhabbees crore, pachaas lakh",
+   "heard": 0.83,
+   "digit_diff": null
+  },
+  {
+   "show": "29.2",
+   "spoken": "untees crore, bees lakh",
+   "heard": 0.75,
+   "digit_diff": null
+  },
+  {
+   "show": "227",
+   "spoken": "do sau sattaais",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "227",
+   "spoken": "Do sau sattaais",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "113",
+   "spoken": "ek sau terah",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "137",
+   "spoken": "ek sau saintees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "543",
+   "spoken": "Paanch sau taintaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "272",
+   "spoken": "do sau bahattar",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "640",
+   "spoken": "Chhe sau chaalis",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "320",
+   "spoken": "teen sau bees",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "70",
+   "spoken": "sattar",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ]
+}
