@@ -1,0 +1,64 @@
+{
+ "ch1": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch2": {
+  "model": "gemini-3.5-flash",
+  "ok": false,
+  "issues": [
+   {
+    "approx_time_s": 11,
+    "expected": "फ़ार्स फ़िल्म्स",
+    "heard": "Fast Films",
+    "severity": "low"
+   },
+   {
+    "approx_time_s": 51,
+    "expected": "फ़ार्स फ़िल्म्स",
+    "heard": "Fast Films",
+    "severity": "low"
+   }
+  ]
+ },
+ "ch3": {
+  "model": "gemini-flash-latest",
+  "ok": false,
+  "issues": [
+   {
+    "approx_time_s": 44,
+    "expected": "चार सौ पचास करोड़",
+    "heard": "साढ़े चार सौ करोड़",
+    "severity": "low"
+   }
+  ]
+ },
+ "ch4": {
+  "model": "gemini-3.5-flash",
+  "ok": false,
+  "issues": [
+   {
+    "approx_time_s": 23.5,
+    "expected": "पैंतालीस",
+    "heard": "साढ़े चालीस",
+    "severity": "high"
+   }
+  ]
+ },
+ "ch5": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch6": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ },
+ "ch7": {
+  "model": "gemini-3.5-flash",
+  "ok": true,
+  "issues": []
+ }
+}
