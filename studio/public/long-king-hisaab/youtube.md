@@ -14,7 +14,13 @@ Shah Rukh Khan ki King ne release se pehle hi ₹665 crore ke deals bech diye (t
 Aapka anumaan? A = King Jawan ka record todegi, B = nahi todegi. Comment mein apna India net number bhi likho. Release ke baad asli number pin karenge.
 
 Chapters
-CHAPTERS_HERE
+0:00 Sawaal: ₹665 Cr pehle hi, hit pakki?
+0:59 ₹665 Cr aaye kahan se? (deals)
+1:57 Kharcha kitna, producer ko kitna bacha?
+2:50 Asli dabav: distributor ka break-even hisaab
+4:21 Advance booking: Pathaan, Jawan se tulna
+5:52 Christmas ka muqabla: Doomsday, Dunki
+6:59 Hamara anumaan: 3 scenario
 
 Numbers: deals, budget and advance booking are trade reports, not confirmed by the producers. Break-even, distributor shares (45-50% of India net, ~40% of overseas gross), advance growth and the 3 scenarios are our own calculations and estimates. The prediction is our guess, not news.
 
