@@ -1,0 +1,15 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: PINKVILLA VIA INDIA.COM, HT, SACNILK (REPORTED)",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "RELEASE SE PEHLE ₹665 CR!", "color": "red", "tag": "KING · TRAILER OUT · 24 DEC RELEASE", "img": "20261215-king-665-crore/real/news-0.jpg", "credit": "PHOTO: BOLLYWOOD HUNGAMA", "fit": "blur"},
+  {"at": "india", "big": "INDIA ₹250 CR + OVERSEAS ₹175 CR", "color": "gold", "tag": "PEN MARUDHAR · PHARS FILMS (REPORTS)", "img": "20261215-king-665-crore/real/poster.jpg", "credit": "PHOTO: DYNAMITE NEWS", "fit": "blur"},
+  {"at": "netflix", "big": "NETFLIX ₹150 CR", "color": "gold", "tag": "MUSIC ₹65 CR · SATELLITE ₹25 CR", "img": "20261215-king-665-crore/real/news-3.jpg", "credit": "PHOTO: INDIA.COM", "fit": "blur"},
+  {"at": "cost", "big": "LAGAT ~₹400 CR", "color": "gold", "tag": "SRK KI FEES JODKE ~₹550 CR · PRODUCER SAFE", "img": "20261215-king-665-crore/real/srk-forest.jpg", "credit": "PHOTO: DYNAMITE NEWS", "fit": "blur"},
+  {"at": "twist", "big": "BREAK-EVEN: ₹500 CR+ NET", "color": "red", "tag": "NETFLIX KI RAKAM BHI BOX OFFICE SE JUDI", "img": "20261215-king-665-crore/real/news-4.jpg", "credit": "PHOTO: INDIA WEEKLY", "fit": "blur"},
+  {"at": "jawan", "big": "JAWAN: ₹637 CR NET", "color": "gold", "tag": "INDIA, SABHI BHASHAYEIN (SACNILK)", "img": "20261215-king-665-crore/real/news-3.jpg", "credit": "PHOTO: INDIA.COM", "fit": "blur"},
+  {"at": "cta", "big": "RECORD TODEGI YA NAHI?", "color": "gold", "tag": "COMMENT KARO: HAAN YA NAHI", "img": "20261215-king-665-crore/real/news-0.jpg", "credit": "PHOTO: BOLLYWOOD HUNGAMA", "fit": "blur"},
+  {"at": "end", "big": "RELEASE SE PEHLE ₹665 CR!", "color": "red", "tag": "KING · TRAILER OUT · 24 DEC RELEASE", "img": "20261215-king-665-crore/real/news-0.jpg", "credit": "PHOTO: BOLLYWOOD HUNGAMA", "fit": "blur"}
+ ]
+}

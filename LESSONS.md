@@ -85,3 +85,19 @@ and AQI/Vande-Bharat size. Gaming/auto/phone launches are no longer auto-skip wh
 - Phone/car price stays paused (Hycross 146, vivo X500 32).
 New order from 3 Dec: (a) viral real/AI, (b) #1 trend + number doubt, (c) India cricket record/result, (d) Bollywood money,
 (e) mass-item India price (phones/cars paused), (f) civic. Tests running 3 Dec: Buffett $160B (b), Punjab 326 record check (c). Re-check 9 Dec.
+
+## 9 Dec lane re-check (Data API 19:11 IST; 6 Shorts since 3 Dec; Studio analytics stale since 28 Nov, sign-in expired)
+- **India rule/number doubt that touches the viewer keeps working:** WhatsApp SIM rule 709 at ~10 h (2.8x median already), Rs 1500 note/gaddi 789 at ~34 h. With Delimitation 1,639 this is now the most reliable lane.
+- **India cricket works only with an Indian player's feat:** Vrinda Dinesh "5 sixes kaun hai" 1,739 (hit); Punjab 326 domestic record check 81 (flop).
+- **Global money/markets fail:** Buffett $160B 261, Bitcoin crash 17. Non-India sport stays avoided (Beardman 84).
+New order from 10 Dec: (a) viral real/AI (no new data), (b) India #1 trend with a rule/number doubt that hits the viewer,
+(c) Indian player feat or record (incl. women's cricket "kaun hai"), (d) Bollywood money, (e) mass-item India price (gold only; phones/cars paused),
+(f) civic. Drop global finance and non-India sport even when #1. Re-check 16 Dec.
+
+## 11 Dec engagement read (60 uploads, 59,260 views; analysis/comments.md)
+- Viewer comments 8 total (0.13 per 1,000 views). 12 channel pins, 0 answers. Comments only come on contested either/or titles about a person or scare
+  (Khan Sir "hadsa ya saazish?" 2 in 35 min, Delhi AQI 4, Ananya 3); utility Shorts get views, no talk (WhatsApp 1,098 / 0, gaddi 1,003 / 0).
+- Likes: Indian player feats (Harmanpreet 6.9%, Ramayana 3.4%, Tilak 3.1%). Subs: India cricket results only.
+- Shorts do not feed long videos: Delimitation Short (1,639) has Related video = the long AND a pinned link, long still 6. GTA Short 12,970 -> long 26. Grow longs via search titles. Related video mismatches found 11 Dec: GTA 6 -> Pattinson, Khan Sir -> Vande Bharat, WhatsApp -> Delimitation.
+- Rules from 11 Dec (re-check 16 Dec): debate picks get an either/or title; pin only on debate Shorts (facts + same binary), none on utility;
+  reply + heart every viewer comment within ~2 h. Success = 1+ viewer comment per 1,000 views. Plan doc: https://claude.ai/artifact/AvAf3KiCELuSTkzd1KuazU

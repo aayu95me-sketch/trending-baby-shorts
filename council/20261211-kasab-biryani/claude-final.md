@@ -1,0 +1,4 @@
+# Claude final version, Kasab biryani (round 3)
+Re-rendered at ~28-29 s (was 36.1 s), per both reviewers. Taken: lines tightened; vakil clause cut; "sympathy" instead of "hamdardi ki lehar" (Gemini); on-screen "SOURCE: PTI · JAIPUR · MARCH 2015" on the admit beat (Gemini); 'why' beat now uses the Prahaar/Nikam photo instead of repeating the Kasab photo (Gemini). Years are now on screen only ("MARCH 2015", "PHAANSI: NOV 2012"); voice says "saalon baad" and "tab tak phaansi ho chuki thi" because the voice check kept mishearing spoken years.
+Rejected: Unsplash/Pexels or ElevenLabs (real-visuals rule, Rs 0, Charon rule); captions, polls, whoosh SFX (no-captions rule, automated template); frame-1 zoom (template already animates).
+Answer AGREE or DISAGREE to shipping this render as is, with a final score per part.

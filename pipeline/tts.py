@@ -24,15 +24,36 @@ try:
     listed = [m["name"].split("/")[-1] for m in requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key}, timeout=60).json().get("models", []) if "tts" in m["name"]]
 except Exception:
     listed = []
-r = None
-for model in [first] + [m for m in sorted(listed, reverse=True) if m != first]:
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=180)
-    print(model, r.status_code)
-    if r.status_code == 200:
+models = [first] + [m for m in sorted(listed, reverse=True) if m != first]
+# Length guard (18 Dec): gemini-3.8-flash-tts started reading the director's notes aloud before the script (15 Dec King, every take on 18 Dec),
+# which shows up as a take far longer than the words need. A normal take runs ~2.7 words/s; reject takes over 1.3x that + 2 s.
+# A too-long take gets one more try on the same model, then the next TTS model (2.5-flash-preview-tts gave a clean take on 18 Dec). Keep the shortest.
+words = len(text.split()); limit = words / 2.7 * 1.3 + 2
+best = None; tries = 0
+for model in models:
+    for attempt in range(2):
+        if tries >= 8:
+            break
+        tries += 1
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=180)
+        print(model, r.status_code)
+        if r.status_code != 200:
+            print(r.text[:300]); break
+        pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        secs = len(pcm) / 48000
+        print(f"take {tries} ({model}): {secs:.1f} s for {words} words (limit {limit:.1f} s)")
+        if best is None or len(pcm) < len(best):
+            best = pcm
+        if secs <= limit:
+            break
+        print("::warning::take too long (notes read aloud or slow)")
+    if best is not None and len(best) / 48000 <= limit:
         break
-    print(r.text[:300])
-if r is None or r.status_code != 200:
+if best is not None and len(best) / 48000 > limit:
+    print(f"::error::every take was too long (shortest {len(best) / 48000:.1f} s); the voice probably reads the notes aloud")
     sys.exit(1)
-pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+if best is None:
+    sys.exit(1)
+pcm = best
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-", f"{d}/voice_raw.wav"], input=pcm, check=True)
 print("ok", len(pcm) / 48000, "s")

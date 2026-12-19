@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: REUTERS, META, FLIGHTAWARE, 14 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "HACKER KA HAMLA?",
+   "color": "red",
+   "tag": "14 DEC · WHATSAPP-INSTA DOWN + INDIGO FLIGHTS CANCEL",
+   "img": "20261214-outage-hamla/real/split-0.jpg",
+   "credit": "PHOTOS: IBTIMES INDIA, THE NATIONAL",
+   "fit": "blur"
+  },
+  {
+   "at": "indigo",
+   "big": "230+ FLIGHTS CANCEL",
+   "color": "red",
+   "tag": "MICROSOFT AZURE DOWN · DELHI ~90 · MUMBAI 53",
+   "img": "20261214-outage-hamla/real/news-2.jpg",
+   "credit": "PHOTO: NEWSBAND",
+   "fit": "blur"
+  },
+  {
+   "at": "meta",
+   "big": "INSTA · WHATSAPP · FB DOWN",
+   "color": "red",
+   "tag": "PEAK ~10:30 AM IST",
+   "img": "20261214-outage-hamla/real/news-3.jpg",
+   "credit": "PHOTO: THE NATIONAL",
+   "fit": "blur"
+  },
+  {
+   "at": "answer",
+   "big": "HAMLA? NAHI",
+   "color": "green",
+   "tag": "MICROSOFT: \"NOT A CYBERATTACK\" (REUTERS)",
+   "img": "20261214-outage-hamla/real/news-5.jpg",
+   "credit": "PHOTO: INSIGHTTECHTALK",
+   "fit": "blur"
+  },
+  {
+   "at": "metasays",
+   "big": "META: INTERNAL TECHNICAL ISSUE",
+   "color": "green",
+   "tag": "CYBER ATTACK NAHI",
+   "img": "20261214-outage-hamla/real/news-4.jpg",
+   "credit": "PHOTO: THE TECH PORTAL",
+   "fit": "blur"
+  },
+  {
+   "at": "verdict",
+   "big": "2 COMPANY · 2 ALAG GALTI",
+   "color": "gold",
+   "tag": "DONO KA KOI LINK NAHI MILA",
+   "img": "20261214-outage-hamla/real/news-2.jpg",
+   "credit": "PHOTO: NEWSBAND",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "SANYOG YA KUCH AUR?",
+   "color": "gold",
+   "tag": "AAPKI RAAY? COMMENT KARO",
+   "img": "20261214-outage-hamla/real/split-0.jpg",
+   "credit": "PHOTOS: IBTIMES INDIA, THE NATIONAL",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "HACKER KA HAMLA?",
+   "color": "red",
+   "tag": "14 DEC · WHATSAPP-INSTA DOWN + INDIGO FLIGHTS CANCEL",
+   "img": "20261214-outage-hamla/real/split-0.jpg",
+   "credit": "PHOTOS: IBTIMES INDIA, THE NATIONAL",
+   "fit": "blur"
+  }
+ ]
+}

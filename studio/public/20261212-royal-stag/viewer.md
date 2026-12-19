@@ -1,0 +1,8 @@
+Who: Maharashtra viewers searching "रॉयल स्टैग" (2K+, breakdown "व्हिस्की") from 14:50 IST on 12 Dec, after the Reuters story (11 Dec) went round Indian news. The bottle every Indian man has seen at a party.
+Doubt: Kya sach mein ₹570 wali Royal Stag duniya ki sabse zyada bikne wali whisky hai? Isme Scotch hai bhi ya bas naam?
+Answer (confirmed): Reuters (via Deccan Herald 11 Dec, TimesLIVE 12 Dec): ~400 million bottles in 2025, ~60% more than Johnnie Walker, nearly double Jim Beam; McDowell's No.1 ~380 million. 750 ml ~Rs 570 in Gurugram. Indian whiskies are grain spirit + water + Scotch concentrate + caramel; need no ageing, while Scottish/European whiskies must by law be aged in wooden casks. Wikipedia: "a blend of grain spirits and imported Scotch malts", launched 1995, Pernod Ricard. 80+ containers of bulk Scotch stuck at Indian ports by late Nov; customs treats concentrate as raw material, 162.5% tariff + tax; UK says contrary to the trade deal (Scotch bottle tariff halved to 75% from July).
+Not said: exact Scotch percentage in Royal Stag (no source), any health claim, data firm name (Reuters doesn't name it), "fake whisky" (it is legally whisky in India).
+Second-1 feeling: "Royal Stag world number one? Seriously?"
+Ask (either/or): Royal Stag asli whisky hai ya nahi? comment.
+Lane: (b) India #1-ish trend with a number doubt + (e) mass-item India price, debate either/or. Closest: GTA 6 India price 12,981, Gold 11000 sasta 2,133, Delimitation 363 vs 353 1,639, PS5 1,478; debate titles today: Torii 1,345 in ~10 h, Khan Sir 1,635 with 6 comments.
+Risk: alcohol topic may get age-restricted or limited ads; keep it news (no drinking shots, no "buy" language).

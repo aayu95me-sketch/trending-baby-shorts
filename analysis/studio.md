@@ -1,10 +1,10 @@
 # Doubt Clear: Studio numbers
 
-Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026-12-12). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 15 Dec 2026 21:48 IST from the YouTube Analytics API (2026-11-10 to 2026-12-15). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
-| Delhi AQI 1700 ya 500? Sach kya hai | 1332 | 50% | 14.0 | 1 | 0 | 9 | 1 | SHORTS 1185, YT_SEARCH 123, YT_CHANNEL 16 |
+| Delhi AQI 1700 ya 500? Sach kya hai | 1333 | 50% | 14.0 | 1 | 0 | 9 | 1 | SHORTS 1185, YT_SEARCH 124, YT_CHANNEL 16 |
 | Ramayana ne 5 din mein kitna kamaya? | 1554 | 80% | 22.0 | 0 | 0 | 53 | 1 | SHORTS 1469, YT_SEARCH 73, YT_CHANNEL 10 |
 | Nvidia CEO aur jasoos? Alice Huang kaun hai | 715 | 55% | 16.0 | 0 | 0 | 8 | 0 | SHORTS 688, YT_SEARCH 12, YT_CHANNEL 6 |
 | Galaxy S27 launch ho gaya? Price ka sach | 22 | 62% | 18.0 | 0 | 0 | 0 | 0 | YT_SEARCH 19, SUBSCRIBER 1, YT_CHANNEL 1 |
@@ -31,11 +31,11 @@ Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1205 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 54, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12548 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10823, SHORTS 1650, YT_CHANNEL 33 |
+| Mexico pterodactyl real or AI | 12606 | 63% | 18.0 | 6 | 12 | 132 | 1 | YT_SEARCH 10877, SHORTS 1654, YT_CHANNEL 33 |
 | Dhoni retires CSK mentor | 115 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 3 |
-| Vande Bharat 36000 fine | 1254 | 64% | 21.0 | 0 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 81, YT_CHANNEL 6 |
-| GTA 6 India price | 12947 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10109, SHORTS 2770, YT_CHANNEL 32 |
-| Phone loans warning | 189 | 46% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 38, YT_CHANNEL 3 |
+| Vande Bharat 36000 fine | 1256 | 64% | 21.0 | 1 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 82, YT_CHANNEL 6 |
+| GTA 6 India price | 13014 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10169, SHORTS 2776, YT_CHANNEL 32 |
+| Phone loans warning | 191 | 45% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 40, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
 | India A 332 vs Nepal 26 | 640 | 73% | 27.0 | 1 | 0 | 16 | 0 | SHORTS 614, YT_SEARCH 25, YT_CHANNEL 1 |
@@ -44,7 +44,7 @@ Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 | India A vs Pakistan A Tilak 100 | 1262 | 58% | 24.0 | 2 | 0 | 39 | 0 | SHORTS 1228, YT_SEARCH 29, YT_CHANNEL 3 |
 | Gratuity 1 saal ya 5 saal | 203 | 53% | 19.0 | 0 | 0 | 3 | 0 | SHORTS 142, YT_SEARCH 61, NO_LINK_OTHER 0 |
 | Bisleri unsafe | 255 | 41% | 15.0 | 0 | 0 | 3 | 0 | SHORTS 215, YT_SEARCH 37, YT_CHANNEL 3 |
-| WTC final India | 598 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 565, YT_SEARCH 33, NO_LINK_OTHER 0 |
+| WTC final India | 599 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 565, YT_SEARCH 34, NO_LINK_OTHER 0 |
 | Sooryavanshi 204 | 1639 | 72% | 32.0 | 2 | 0 | 34 | 1 | SHORTS 1370, YT_SEARCH 256, YT_CHANNEL 6 |
 | Hycross facelift price | 146 | 76% | 31.0 | 0 | 0 | 1 | 0 | SHORTS 103, YT_SEARCH 40, YT_OTHER_PAGE 2 |
 | vivo X500 price | 33 | 64% | 27.0 | 0 | 2 | 0 | 0 | SHORTS 25, YT_SEARCH 7, EXT_URL 1 |
@@ -56,12 +56,26 @@ Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Buffett 160B kisko | 261 | 80% | 21.0 | 0 | 0 | 3 | 0 | SHORTS 252, YT_SEARCH 8, YT_CHANNEL 1 |
 | Punjab 326 record | 81 | 61% | 17.0 | 0 | 0 | 1 | 0 | SHORTS 69, YT_SEARCH 10, YT_CHANNEL 2 |
 | Bitcoin crash AI ne tod diya | 18 | 79% | 23.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, YT_CHANNEL 1 |
+| Vrinda Dinesh 5 sixes kaun hai | 1750 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 446, YT_OTHER_PAGE 6 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 1013 | 51% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 38, YT_CHANNEL 2 |
+| WhatsApp SIM rule 1 Jan band | 1104 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1073, YT_SEARCH 20, EXT_URL 8 |
+| Harmanpreet Test 100 teeno format | 422 | 66% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 412, YT_SEARCH 6, SUBSCRIBER 3 |
+| Khan Sir accident hadsa ya saazish | 1641 | 77% | 23.0 | 1 | 0 | 39 | 3 | SHORTS 1522, YT_SEARCH 111, YT_CHANNEL 4 |
+| Gauri Khan Torii FDA sahi ya zyaadti | 1466 | 67% | 19.0 | 0 | 0 | 12 | 0 | SHORTS 1400, YT_SEARCH 47, YT_OTHER_PAGE 6 |
+| Kasab biryani sach ya jhooth | 261 | 62% | 19.0 | 0 | 0 | 2 | 0 | SHORTS 248, YT_SEARCH 10, YT_CHANNEL 3 |
+| Punch monkey maut kaise hui | 7267 | 75% | 19.0 | 10 | 1 | 124 | 6 | SHORTS 6982, YT_SEARCH 262, YT_OTHER_PAGE 14 |
+| Royal Stag No.1 whisky Scotch hai bhi | 75 | 54% | 15.0 | 0 | 0 | 2 | 0 | SHORTS 69, YT_SEARCH 6, NO_LINK_OTHER 0 |
+| Kohli-Rohit 2 shatak phir bhi haar | - | - | - | - | - | - | - | - |
+| 840 run 4 run se faisla Sai ya Sooryavanshi | - | - | - | - | - | - | - | - |
+| WhatsApp-Insta down IndiGo flights hacker ka hamla | - | - | - | - | - | - | - | - |
+| King release se pehle 665 crore Jawan record todegi | - | - | - | - | - | - | - | - |
+| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
 | Video | 0% | 10% | 20% | 30% | 40% | 50% | 60% | 70% | 80% | 90% | 100% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Delhi AQI 1700 ya 500? Sach kya hai | 103 | 102 | 80 | 62 | 55 | 47 | 43 | 36 | 31 | 10 | 5 |
+| Delhi AQI 1700 ya 500? Sach kya hai | 103 | 102 | 80 | 62 | 55 | 47 | 43 | 36 | 30 | 10 | 5 |
 | Ramayana ne 5 din mein kitna kamaya? | 118 | 111 | 101 | 93 | 88 | 84 | 82 | 80 | 70 | 34 | 20 |
 | Nvidia CEO aur jasoos? Alice Huang kaun hai | 108 | 105 | 89 | 65 | 55 | 48 | 43 | 39 | 37 | 17 | 8 |
 | Galaxy S27 launch ho gaya? Price ka sach | 120 | 100 | 90 | 80 | 70 | 60 | 40 | 40 | 40 | 30 | 30 |
@@ -113,5 +127,19 @@ Updated 12 Dec 2026 10:36 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Buffett 160B kisko | 124 | 115 | 98 | 93 | 82 | 80 | 76 | 74 | 63 | 60 | 36 |
 | Punjab 326 record | 109 | 106 | 88 | 66 | 59 | 50 | 50 | 50 | 47 | 41 | 31 |
 | Bitcoin crash AI ne tod diya | - | - | - | - | - | - | - | - | - | - | - |
+| Vrinda Dinesh 5 sixes kaun hai | 113 | 104 | 92 | 67 | 58 | 54 | 46 | 44 | 42 | 37 | 22 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 109 | 103 | 83 | 69 | 53 | 43 | 34 | 29 | 26 | 23 | 12 |
+| WhatsApp SIM rule 1 Jan band | 112 | 107 | 88 | 72 | 63 | 57 | 44 | 37 | 36 | 33 | 14 |
+| Harmanpreet Test 100 teeno format | 116 | 108 | 92 | 77 | 72 | 62 | 60 | 49 | 46 | 43 | 29 |
+| Khan Sir accident hadsa ya saazish | 125 | 110 | 97 | 88 | 83 | 77 | 70 | 68 | 63 | 57 | 42 |
+| Gauri Khan Torii FDA sahi ya zyaadti | 115 | 109 | 87 | 74 | 66 | 64 | 61 | 57 | 53 | 43 | 25 |
+| Kasab biryani sach ya jhooth | 118 | 109 | 86 | 69 | 63 | 61 | 54 | 50 | 48 | 41 | 14 |
+| Punch monkey maut kaise hui | 124 | 110 | 102 | 84 | 77 | 73 | 69 | 63 | 59 | 54 | 37 |
+| Royal Stag No.1 whisky Scotch hai bhi | 108 | 108 | 96 | 72 | 56 | 40 | 36 | 36 | 36 | 32 | 12 |
+| Kohli-Rohit 2 shatak phir bhi haar | - | - | - | - | - | - | - | - | - | - | - |
+| 840 run 4 run se faisla Sai ya Sooryavanshi | - | - | - | - | - | - | - | - | - | - | - |
+| WhatsApp-Insta down IndiGo flights hacker ka hamla | - | - | - | - | - | - | - | - | - | - | - |
+| King release se pehle 665 crore Jawan record todegi | - | - | - | - | - | - | - | - | - | - | - |
+| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).

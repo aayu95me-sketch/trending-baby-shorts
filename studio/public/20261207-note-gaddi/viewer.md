@@ -1,0 +1,7 @@
+Who: people in Maharashtra searching "बैंक के नोट" on 7 Dec (IN-MH CSV, 2K+, started 13:10 IST), wedding season, who can't get new Rs 10/20 notes at the bank.
+Doubt: Bank mein das ke note khatam ho gaye? RBI ne chhapna band kar diya? Bazaar mein gaddi itni mehngi kyun?
+Answer (confirmed / attributed): Aaj Tak (7 Dec): new Rs 10 bundle (100 notes, Rs 1,000) sold at Rs 1,500 in Bhangel, Noida and Rs 1,450 in Chawri Bazar, Delhi; Rs 20 bundle Rs 2,350-2,400. Banks tell customers small notes are out; a bank manager (unnamed) said branch supply has been low for ~1.5 years. RBI Annual Report 2025-26 (as cited by Aaj Tak): new Rs 10 notes supplied 460 crore in FY26 vs 180 crore in FY25 (~2.5x); 2,756 crore Rs 10 notes in circulation (Mar 2026). Plastic notes: Governor Malhotra (post-MPC, 4 Dec, Outlook Money) said the target of introducing polymer notes next financial year stays; field trial with 100 crore Rs 10 + 100 crore Rs 20 polymer notes; issue depends on trials (Gujarat Samachar 7 Dec, Oneindia 4 Dec).
+Not said: that middlemen/banks are proven to divert notes (only suspected); that paper notes will be banned (no such announcement); that the premium is illegal; any nationwide claim.
+Second-1 feeling: "Hazaar ki gaddi pandrah sau mein?!"
+Ask: 500 extra doge ya bank mein lad ke loge? comment.
+Lane: (e) mass-item India price (Gold 11000 sasta 2,133) + (f) civic number-vs-number (Vande Bharat 36K fine 1,254). Evidence: daily/2026-12-07/picks.md.

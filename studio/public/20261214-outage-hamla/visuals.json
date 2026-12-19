@@ -1,0 +1,16 @@
+{
+ "news": [
+  {"og": "https://www.ibtimes.co.in/microsoft-outage-hits-indigo-passengers-stranded-mumbai-delhi-pune-bengaluru-airports-flights-909142"},
+  {"og": "https://www.newsband.in/article_detail/microsoft-azure-outage-disrupts-indigo-operations-287-flights-cancelled"},
+  {"og": "https://theopenpress.in/article/indigo-flight-cancellations-mumbai-airport-microsoft-azure-outage"},
+  {"og": "https://www.thenationalnews.com/future/technology/2026/12/14/meta-platforms-whatsapp-and-instagram-hit-by-service-disruption/"},
+  {"og": "https://thetechportal.com/2026/12/14/meta-technical-issue-whatsapp-instagram-facebook-outage/"},
+  {"og": "https://qz.com/meta-facebook-instagram-whatsapp-outage-recovery-121426"},
+  {"og": "https://insighttechtalk.com/tech-news/azure-outage-december-2026/"},
+  {"og": "https://newsonair.gov.in/metas-social-media-platforms-whatsapp-facebook-and-instagram-suffer-major-global-outage"}
+ ],
+ "wk": [
+  {"og": "https://en.wikipedia.org/wiki/IndiGo", "n": 1},
+  {"og": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_International_Airport", "n": 1}
+ ]
+}

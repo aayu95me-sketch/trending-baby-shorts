@@ -1,0 +1,7 @@
+# Claude (leader), round 0. Written before any council reply.
+Reel: "Vrinda Dinesh kaun hai? Ek over, 5 chhakke". CSV 6 Dec 18:46 IST (Maharashtra 1d): "वृंदा दिनेश" 10K+, started 6 Dec 06:50 IST (top India row). Slot: 6 Dec 21:30 IST (or 7 Dec 09:30). 27.4 s voice (Charon).
+Why picked (daily/2026-12-06/picks.md): lane (c) India cricket result; young Indian blitz shape of Sooryavanshi 204 (1,638, hit), Tilak 100 India A (1,262); "kaun hai" shape of Ananya Birla (1,373). Risk: women's A cricket is untested on the channel; last 3 Shorts were 261/81/17.
+Facts: 3rd T20, India A women vs England A women, Pune: Vrinda 83 off 27, 11 sixes, 3 fours (Wisden, RevSportz 6 Dec). Five sixes in a row off Mady Villiers, 4th over, 31 off the over (RevSportz; News24 balls 2-6). Fifty in 17 balls. India A 196/2 in 16.2, won by 8 wickets, 3-0. Fifties in all 3 games (70, 67, 83). WPL 2027 auction (Kochi, 28 Oct): unsold in Round 6, then RCB Rs 10 lakh in Accelerated Round 2; top buy Sophie Molineux Rs 1.10 crore (Wisden live list).
+Not said: any "record" claim, her age, senior call-up.
+My scores: Script 8, Voice 8, Visuals 7.5, Whole 8.
+Questions: 1) Is frame 1 "EK OVER, 5 CHHAKKE" + "VRINDA DINESH KAUN HAI?" the strongest scroll-stop, or should the hook lead with "UNSOLD -> 5 CHHAKKE"? 2) The auction scene's bars sit over the RCB photo's face: OK or move? 3) Gemini, listen: are "ikattees", "sattaais gend mein tiraasi" and "das lakh" clear, any glitch? 4) Any fact risk?

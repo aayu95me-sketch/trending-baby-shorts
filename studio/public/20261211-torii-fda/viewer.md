@@ -1,0 +1,7 @@
+Who: Maharashtra viewers searching "tukaram mundhe" (2K+) and "गौरी ख़ान" (1K+) on 11 Dec; Mumbai food crackdown already in the news (Leopold, Neuma, Scarlett House).
+Doubt: Gauri Khan ka Torii kyun band hua? FDA sahi hai ya celebrity ko nishana?
+Answer (confirmed): Maharashtra FDA suspended Torii's licence with immediate effect (9 Dec per Business Standard). Alleged: pest infestation, uncovered food, raw and ready food stored together, fridges not at required temperature, missing documents (Asianet Newsable). Torii's Bombay HC petition: inspecting officer scored 84% and recommended an improvement notice, law gives 14 days to fix; listed 14 Dec before CJ Tripathi bench (Business Standard via Bar and Bench). Commissioner Tukaram Mundhe: FDA never acts based on identity; even high compliance doesn't stop suspension for a critical lapse (IANS via Punjab Kesari). Neuma (Karan Johar), Scarlett House (Malaika Arora), Leopold Cafe also suspended.
+Not said: 90% score (IANS figure conflicts with 84%), exact inspection date (8 vs 9 Dec), any claim Gauri Khan herself did anything, "fake paneer" YouTuber story (old, unverified).
+Second-1 feeling: "SRK ki wife ka restaurant band? Kyun?"
+Ask (either/or): FDA sahi ya zyaadti? comment.
+Lane: (b) India news with a number doubt + debate either/or. Closest: Khan Sir "hadsa ya saazish?" 1,411 in ~5 h, 2 comments in 35 min; Ananya Birla kaun hai 1,374 (3 comments); Delhi AQI 1,333 (4 comments). Gaddi/WhatsApp (utility) ~1,000 with 0 comments.

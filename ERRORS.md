@@ -20,3 +20,23 @@ Every mistake and its fix, so it never comes back. Newest first.
 ## Carried over from Chunav Diary (never repeat)
 Wrong-accent voice; voice saying a foreign currency word; text on flat colour cards; blurred frame 1; cuts too fast or out of sync;
 stock footage with foreign money; giving the whole answer in second 1; big "get rich"-style hooks.
+
+## 9 Dec 2026: gold tags cut at the left edge (Vrinda, note gaddi, WhatsApp SIM)
+- What Ayush saw: tag boxes and counter labels running off the left side of the frame.
+- Cause: the counter (Melt) beat had no side margin and no width limit; long tags (2 lines, rotated -3 deg) and long labels at 120 px (scaling in from 1.6x) were wider than 1080 px.
+- Why the council missed it: Gemini watches a 360p copy and scores virality, not safe area; gpt-oss can't watch at all.
+- Fix: SAFE_X 60 px margin + fitSize() shrink for long tags/labels (TrendShort.tsx); pipeline/edgecheck.py runs after every render in make-day.yml and fails the run if brand-gold touches either edge (it flags all 3 old reels, passes the fixed WhatsApp re-render). Council prompt now asks for edge cuts too.
+- When rendering locally, run `python pipeline/edgecheck.py out/<name>.mp4` before sharing.
+
+## 15 Dec 2026: Charon read the style prompt aloud (King, 22-27 s)
+- What happened: the voice said "Real emotion, never a newsreader. End cleanly after the last word." before the CTA line. The number check passed because every number was still heard.
+- Caught by: Gemini council round 1-2 (audio), confirmed in timeline.json `heard` (English words between "nahi?" and "24 December", 4.6 s gap in `words`).
+- Fix: re-voice with those two sentences removed from style.txt. Check: after every voice, scan `heard` for English style words (emotion, newsreader, cleanly, pace, words per second) before council.
+
+## 15 Dec 2026: "glitch" sound at the very end of every reel (Ayush)
+- Cause: the loop-tail scene ("at": "end") fired a whoosh 8 frames before it, right after the CTA, and the clip ended mid-whoosh; music also ended at 0.08 volume instead of fading out.
+- Fix: TrendShort.tsx skips the whoosh on the loop-tail scene and fades the music to 0 at the last frame.
+
+## 18 Dec 2026: Charon read the director's notes aloud again (Doomsday take 1, 41 s)
+- Whisper `heard` was only the notes ("Okay, so this is a young Indian from Delhi..."), none of the script, yet the number check passed and the render used forced timings.
+- Take 2 did it again (46 s, notes then script). Fix: pipeline/tts.py length guard: reject a take over words/2.7*1.3+2 s, retry up to 4x, keep shortest.

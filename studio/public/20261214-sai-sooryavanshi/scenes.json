@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: BCCI SCORECARD, 14 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "840 RUN, 4 RUN SE FAISLA!",
+   "color": "red",
+   "tag": "VIJAY HAZARE · TN vs BIHAR · RAJKOT",
+   "img": "20261214-sai-sooryavanshi/real/split-0.jpg",
+   "credit": "PHOTOS: SPORTS NOW, NEWS DIVE",
+   "fit": "blur"
+  },
+  {
+   "at": "sai",
+   "big": "SAI SUDHARSAN 231",
+   "color": "gold",
+   "tag": "153 BALL · 26 CHAUKE · 9 CHHAKKE",
+   "img": "20261214-sai-sooryavanshi/real/news-1.jpg",
+   "credit": "PHOTO: SPORTS NOW",
+   "fit": "blur"
+  },
+  {
+   "at": "jaga",
+   "big": "TAMIL NADU 422/6",
+   "color": "gold",
+   "tag": "JAGADEESAN BHI 114",
+   "img": "20261214-sai-sooryavanshi/real/news-3.jpg",
+   "credit": "PHOTO: THE READER",
+   "fit": "blur"
+  },
+  {
+   "at": "vaibhav",
+   "big": "SOORYAVANSHI 102 (42)",
+   "color": "red",
+   "tag": "15 SAAL · LIST A KA SABSE YUVA CAPTAIN · 13 CHHAKKE",
+   "img": "20261214-sai-sooryavanshi/real/news-0.jpg",
+   "credit": "PHOTO: NATION PRESS",
+   "fit": "blur"
+  },
+  {
+   "at": "piyush",
+   "big": "BIHAR 418/8",
+   "color": "gold",
+   "tag": "PIYUSH SINGH 123* (92)",
+   "img": "20261214-sai-sooryavanshi/real/news-4.jpg",
+   "credit": "PHOTO: NEWS DIVE",
+   "fit": "blur"
+  },
+  {
+   "at": "result",
+   "big": "SIRF 4 RUN SE HAAR",
+   "color": "red",
+   "tag": "TN JEETA · VARUN CHAKARAVARTHY 3 WICKET",
+   "img": "20261214-sai-sooryavanshi/real/news-3.jpg",
+   "credit": "PHOTO: THE READER",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "SAI YA VAIBHAV?",
+   "color": "gold",
+   "tag": "ASLI HERO KAUN? COMMENT KARO",
+   "img": "20261214-sai-sooryavanshi/real/news-1.jpg",
+   "credit": "PHOTO: SPORTS NOW",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "840 RUN, 4 RUN SE FAISLA!",
+   "color": "red",
+   "tag": "VIJAY HAZARE · TN vs BIHAR · RAJKOT",
+   "img": "20261214-sai-sooryavanshi/real/split-0.jpg",
+   "credit": "PHOTOS: SPORTS NOW, NEWS DIVE",
+   "fit": "blur"
+  }
+ ]
+}
