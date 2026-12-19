@@ -1,0 +1,541 @@
+{
+ "total": 26.674,
+ "voice": "20261220-bom-cyber/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Bank of Maharashtra par cyber attack! Customers ka paisa safe hai?",
+   "end": 3.646
+  },
+  {
+   "start": 4.023,
+   "text": "Kal bank ne khud exchange ko bataya: cyber incident hua hai.",
+   "end": 6.923
+  },
+  {
+   "start": 7.25,
+   "text": "Bank kehta hai kaam-kaaj par koi bada asar nahi, jaanch chal rahi hai.",
+   "end": 10.42
+  },
+  {
+   "start": 10.42,
+   "text": "Lekin customer ka data gaya ya nahi, ye bank ne abhi nahi bataya.",
+   "end": 14.34
+  },
+  {
+   "start": 14.34,
+   "text": "Aur ye akela nahi: SBI, AU, Kotak, aur ab Bank of Maharashtra.",
+   "end": 18.9
+  },
+  {
+   "start": 18.9,
+   "text": "Yaad rakho: koi call karke OTP ya PIN maange, to mat dena.",
+   "end": 22.888
+  },
+  {
+   "start": 23.21,
+   "text": "Aapka paisa safe lagta hai? Haan ya na, comment karo.",
+   "end": 25.114
+  }
+ ],
+ "words": [
+  {
+   "w": "Bank",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "of",
+   "start": 0.26,
+   "end": 0.5
+  },
+  {
+   "w": "Maharashtra",
+   "start": 0.52,
+   "end": 0.87
+  },
+  {
+   "w": "par",
+   "start": 0.89,
+   "end": 1.24
+  },
+  {
+   "w": "cyber",
+   "start": 1.26,
+   "end": 1.68
+  },
+  {
+   "w": "attack!",
+   "start": 1.7,
+   "end": 2.364
+  },
+  {
+   "w": "Customers",
+   "start": 2.384,
+   "end": 2.78
+  },
+  {
+   "w": "ka",
+   "start": 2.8,
+   "end": 2.9
+  },
+  {
+   "w": "paisa",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "w": "safe",
+   "start": 3.22,
+   "end": 3.5
+  },
+  {
+   "w": "hai?",
+   "start": 3.52,
+   "end": 4.003
+  },
+  {
+   "w": "Kal",
+   "start": 4.023,
+   "end": 4.16
+  },
+  {
+   "w": "bank",
+   "start": 4.18,
+   "end": 4.5
+  },
+  {
+   "w": "ne",
+   "start": 4.52,
+   "end": 4.735
+  },
+  {
+   "w": "khud",
+   "start": 4.755,
+   "end": 4.92
+  },
+  {
+   "w": "exchange",
+   "start": 4.94,
+   "end": 5.28
+  },
+  {
+   "w": "ko",
+   "start": 5.3,
+   "end": 5.4
+  },
+  {
+   "w": "bataya:",
+   "start": 5.42,
+   "end": 5.9
+  },
+  {
+   "w": "cyber",
+   "start": 5.92,
+   "end": 6.3
+  },
+  {
+   "w": "incident",
+   "start": 6.32,
+   "end": 6.46
+  },
+  {
+   "w": "hua",
+   "start": 6.48,
+   "end": 6.62
+  },
+  {
+   "w": "hai.",
+   "start": 6.64,
+   "end": 7.23
+  },
+  {
+   "w": "Bank",
+   "start": 7.25,
+   "end": 7.7
+  },
+  {
+   "w": "kehta",
+   "start": 7.72,
+   "end": 7.94
+  },
+  {
+   "w": "hai",
+   "start": 7.96,
+   "end": 8.22
+  },
+  {
+   "w": "kaam-kaaj",
+   "start": 8.24,
+   "end": 8.5
+  },
+  {
+   "w": "par",
+   "start": 8.52,
+   "end": 8.64
+  },
+  {
+   "w": "koi",
+   "start": 8.66,
+   "end": 8.76
+  },
+  {
+   "w": "bada",
+   "start": 8.78,
+   "end": 9.12
+  },
+  {
+   "w": "asar",
+   "start": 9.14,
+   "end": 9.32
+  },
+  {
+   "w": "nahi,",
+   "start": 9.34,
+   "end": 9.681
+  },
+  {
+   "w": "jaanch",
+   "start": 9.701,
+   "end": 9.98
+  },
+  {
+   "w": "chal",
+   "start": 10.0,
+   "end": 10.14
+  },
+  {
+   "w": "rahi",
+   "start": 10.16,
+   "end": 10.26
+  },
+  {
+   "w": "hai.",
+   "start": 10.28,
+   "end": 10.4
+  },
+  {
+   "w": "Lekin",
+   "start": 10.42,
+   "end": 11.0
+  },
+  {
+   "w": "customer",
+   "start": 11.02,
+   "end": 11.48
+  },
+  {
+   "w": "ka",
+   "start": 11.5,
+   "end": 11.66
+  },
+  {
+   "w": "data",
+   "start": 11.68,
+   "end": 12.0
+  },
+  {
+   "w": "gaya",
+   "start": 12.02,
+   "end": 12.38
+  },
+  {
+   "w": "ya",
+   "start": 12.4,
+   "end": 12.52
+  },
+  {
+   "w": "nahi,",
+   "start": 12.54,
+   "end": 12.94
+  },
+  {
+   "w": "ye",
+   "start": 12.96,
+   "end": 13.2
+  },
+  {
+   "w": "bank",
+   "start": 13.22,
+   "end": 13.5
+  },
+  {
+   "w": "ne",
+   "start": 13.52,
+   "end": 13.68
+  },
+  {
+   "w": "abhi",
+   "start": 13.7,
+   "end": 13.78
+  },
+  {
+   "w": "nahi",
+   "start": 13.8,
+   "end": 13.98
+  },
+  {
+   "w": "bataya.",
+   "start": 14.0,
+   "end": 14.32
+  },
+  {
+   "w": "Aur",
+   "start": 14.34,
+   "end": 14.84
+  },
+  {
+   "w": "ye",
+   "start": 14.86,
+   "end": 14.98
+  },
+  {
+   "w": "akela",
+   "start": 15.0,
+   "end": 15.38
+  },
+  {
+   "w": "nahi:",
+   "start": 15.4,
+   "end": 15.888
+  },
+  {
+   "w": "SBI,",
+   "start": 15.908,
+   "end": 16.59
+  },
+  {
+   "w": "AU,",
+   "start": 16.61,
+   "end": 17.088
+  },
+  {
+   "w": "Kotak,",
+   "start": 17.108,
+   "end": 17.42
+  },
+  {
+   "w": "aur",
+   "start": 17.44,
+   "end": 17.59
+  },
+  {
+   "w": "ab",
+   "start": 17.61,
+   "end": 17.76
+  },
+  {
+   "w": "Bank",
+   "start": 17.78,
+   "end": 18.18
+  },
+  {
+   "w": "of",
+   "start": 18.2,
+   "end": 18.3
+  },
+  {
+   "w": "Maharashtra.",
+   "start": 18.32,
+   "end": 18.88
+  },
+  {
+   "w": "Yaad",
+   "start": 18.9,
+   "end": 19.52
+  },
+  {
+   "w": "rakho:",
+   "start": 19.54,
+   "end": 20.117
+  },
+  {
+   "w": "koi",
+   "start": 20.137,
+   "end": 20.34
+  },
+  {
+   "w": "call",
+   "start": 20.36,
+   "end": 20.7
+  },
+  {
+   "w": "karke",
+   "start": 20.72,
+   "end": 20.933
+  },
+  {
+   "w": "OTP",
+   "start": 20.953,
+   "end": 21.167
+  },
+  {
+   "w": "ya",
+   "start": 21.187,
+   "end": 21.4
+  },
+  {
+   "w": "PIN",
+   "start": 21.42,
+   "end": 21.46
+  },
+  {
+   "w": "maange,",
+   "start": 21.48,
+   "end": 21.52
+  },
+  {
+   "w": "to",
+   "start": 21.54,
+   "end": 21.58
+  },
+  {
+   "w": "mat",
+   "start": 21.6,
+   "end": 21.64
+  },
+  {
+   "w": "dena.",
+   "start": 21.66,
+   "end": 22.46
+  },
+  {
+   "w": "Aapka",
+   "start": 23.21,
+   "end": 23.56
+  },
+  {
+   "w": "paisa",
+   "start": 23.58,
+   "end": 23.84
+  },
+  {
+   "w": "safe",
+   "start": 23.86,
+   "end": 24.06
+  },
+  {
+   "w": "lagta",
+   "start": 24.08,
+   "end": 24.34
+  },
+  {
+   "w": "hai?",
+   "start": 24.36,
+   "end": 24.49
+  },
+  {
+   "w": "Haan",
+   "start": 24.51,
+   "end": 24.64
+  },
+  {
+   "w": "ya",
+   "start": 24.66,
+   "end": 24.96
+  },
+  {
+   "w": "na,",
+   "start": 24.98,
+   "end": 25.274
+  },
+  {
+   "w": "comment",
+   "start": 25.294,
+   "end": 25.52
+  },
+  {
+   "w": "karo.",
+   "start": 25.54,
+   "end": 25.674
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "filing": 4.023,
+  "bank": 7.25,
+  "gap": 10.42,
+  "list": 14.34,
+  "tip": 18.9,
+  "cta": 23.21
+ },
+ "numbers": [],
+ "heard": [
+  "बैंक",
+  "अप",
+  "महराश्ट्रापर",
+  "साईबर",
+  "अटैक?",
+  "कुस्टमर्स",
+  "का",
+  "पैसा",
+  "सेफ",
+  "है?",
+  "कल",
+  "बैंक",
+  "ने",
+  "कुड",
+  "एकश्चेंच",
+  "को",
+  "बताया,",
+  "साईबर",
+  "अईटिन्ट",
+  "हुए.",
+  "बैंक",
+  "केटाई...",
+  "है",
+  "पर",
+  "कोई",
+  "बड़ा",
+  "असर",
+  "नहीं",
+  "जांच",
+  "चल",
+  "रही",
+  "है",
+  "लिकिन",
+  "कस्टमर",
+  "का",
+  "दीटा",
+  "गया",
+  "या",
+  "नहीं",
+  "ये",
+  "बंक",
+  "नहीं",
+  "अभी",
+  "नहीं",
+  "बताया",
+  "और",
+  "ये",
+  "अखेला",
+  "नहीं",
+  "सबय,",
+  "आयू,",
+  "कोटक",
+  "और",
+  "बंक",
+  "अफ",
+  "माराश्ट्रा",
+  "याद",
+  "रख",
+  "हो,",
+  "कोई",
+  "कोल",
+  "कर",
+  "के",
+  "अटी",
+  "पी",
+  "या",
+  "पिन्मा",
+  "अपका",
+  "पैसा",
+  "सेफ",
+  "लखता",
+  "है,",
+  "हाया",
+  "ना",
+  "कमेंट",
+  "करो।"
+ ]
+}

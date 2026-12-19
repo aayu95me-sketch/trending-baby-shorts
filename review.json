@@ -1,0 +1,27 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Bank of Maharashtra पर cyber attack का दावा बिना स्रोत के",
+    "Bank ने खुद exchange को बताया कि cyber incident हुआ है – अल्बमित जानकारी",
+    "SBI, AU, Kotak भी इसी तरह के साइबर अटैक हुए – पुष्टि नहीं हुई"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "hook of Maharashtra (असामान्य)",
+    "filing bank (असामान्य)",
+    "gap customer (असामान्य)",
+    "list ye akela nahi (असामान्य)"
+   ],
+   "one_line_verdict": "Script में अनसर्टिफाइड अल्बमित दावे और कई असहज Hinglish वाक्य हैं; स्रोत जोड़ें और भाषा को सहज बनाएं।"
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
