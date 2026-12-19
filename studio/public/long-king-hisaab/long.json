@@ -1,0 +1,1064 @@
+{
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sawaal"
+  },
+  {
+   "at": "c1",
+   "title": "Deals"
+  },
+  {
+   "at": "c2",
+   "title": "Kharcha"
+  },
+  {
+   "at": "c3",
+   "title": "Distributor"
+  },
+  {
+   "at": "c4",
+   "title": "Advance"
+  },
+  {
+   "at": "c5",
+   "title": "Muqabla"
+  },
+  {
+   "at": "c6",
+   "title": "Anumaan"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "big": "KING · 24 DEC",
+   "color": "gold",
+   "tag": "SRK · DEEPIKA · SUHANA",
+   "img": "long-king-hisaab/real/king-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "open",
+   "chart": {
+    "type": "numbers",
+    "title": "Release se pehle",
+    "items": [
+     [
+      "Deals",
+      "₹665 Cr",
+      "gold"
+     ],
+     [
+      "Release",
+      "24 Dec",
+      "white"
+     ],
+     [
+      "Din baaki",
+      "5",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "665"
+   ],
+   "img": "long-king-hisaab/real/deal-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "ans",
+   "big": "HIT PAKKI? NAHI",
+   "color": "red",
+   "tag": "SEEDHA JAWAB",
+   "img": "long-king-hisaab/real/king-6.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "bar",
+   "chart": {
+    "type": "board",
+    "title": "India net chahiye (₹ Cr)",
+    "rows": [
+     [
+      "Break-even (min)",
+      500,
+      "gold"
+     ],
+     [
+      "Break-even (max)",
+      555,
+      "gold"
+     ],
+     [
+      "Pathaan",
+      543,
+      "white"
+     ],
+     [
+      "Jawan",
+      640,
+      "white"
+     ]
+    ],
+    "markers": [
+     [
+      "Jawan record",
+      640,
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "Pathaan",
+    "640"
+   ],
+   "img": "long-king-hisaab/real/king-1.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "twist",
+   "big": "ADVANCE = 1/5 PATHAAN",
+   "color": "red",
+   "tag": "CHAPTER 4 MEIN HISAAB",
+   "img": "long-king-hisaab/real/adv-0.jpg",
+   "credit": "PHOTO: VIA BOLLYWOODHUNGAMA.COM"
+  },
+  {
+   "at": "plan",
+   "chart": {
+    "type": "steps",
+    "title": "Aaj ka hisaab",
+    "items": [
+     "Paisa kahan se",
+     "Kharcha kitna",
+     "Distributor ka dabav",
+     "Advance booking",
+     "Christmas muqabla",
+     "Hamara anumaan"
+    ]
+   },
+   "say": [
+    "paisa",
+    "kharcha",
+    "distributor",
+    "advance",
+    "Christmas",
+    "anumaan"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "note",
+   "big": "TRADE REPORTS",
+   "color": "white",
+   "tag": "PRODUCERS NE CONFIRM NAHI KIYA",
+   "img": "long-king-hisaab/real/deal-1.jpg",
+   "credit": "PHOTO: VIA BUSINESSTODAY.IN"
+  },
+  {
+   "at": "c1",
+   "big": "₹665 CR KAHAN SE?",
+   "color": "gold",
+   "tag": "CHAPTER 1",
+   "img": "long-king-hisaab/ai/crown.jpg"
+  },
+  {
+   "at": "dom",
+   "chart": {
+    "type": "stack",
+    "title": "₹665 Cr ke deals",
+    "unit": " Cr",
+    "parts": [
+     [
+      "India theatre (Pen Marudhar)",
+      250,
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "250"
+   ],
+   "img": "long-king-hisaab/real/deal-2.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "ovs",
+   "chart": {
+    "type": "stack",
+    "title": "₹665 Cr ke deals",
+    "unit": " Cr",
+    "parts": [
+     [
+      "India theatre",
+      250,
+      "gold"
+     ],
+     [
+      "Videsh theatre (Phars)",
+      175,
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "175"
+   ],
+   "img": "long-king-hisaab/real/king-5.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "theat",
+   "big": "THEATRE SE ₹425 CR",
+   "color": "gold",
+   "tag": "TICKET BIKNE SE PEHLE",
+   "img": "long-king-hisaab/ai/theatre.jpg"
+  },
+  {
+   "at": "ott",
+   "chart": {
+    "type": "stack",
+    "title": "₹665 Cr ke deals",
+    "unit": " Cr",
+    "parts": [
+     [
+      "Theatre",
+      425,
+      "gold"
+     ],
+     [
+      "Netflix",
+      150,
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "150"
+   ],
+   "img": "long-king-hisaab/real/king-7.jpg",
+   "credit": "PHOTO: VIA T2ONLINE.IN"
+  },
+  {
+   "at": "music",
+   "big": "GAANE ₹65 CR",
+   "color": "gold",
+   "tag": "ANIRUDH · SACHIN-JIGAR",
+   "img": "long-king-hisaab/real/king-3.jpg",
+   "credit": "PHOTO: VIA OPENTHEMAGAZINE.COM"
+  },
+  {
+   "at": "sat",
+   "big": "TV SATELLITE ₹25 CR",
+   "color": "white",
+   "tag": "AAKHRI DEAL",
+   "img": "long-king-hisaab/real/king-2.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "sum",
+   "chart": {
+    "type": "stack",
+    "title": "Kul ₹665 Cr",
+    "unit": " Cr",
+    "parts": [
+     [
+      "India theatre",
+      250,
+      "gold"
+     ],
+     [
+      "Videsh theatre",
+      175,
+      "gold"
+     ],
+     [
+      "Netflix",
+      150,
+      "white"
+     ],
+     [
+      "Music",
+      65,
+      "white"
+     ],
+     [
+      "Satellite",
+      25,
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "250",
+    "175",
+    "150",
+    "65",
+    "25"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "why",
+   "big": "₹425 CR KISI AUR KI JEB SE",
+   "color": "red",
+   "tag": "ASLI KAHANI: CHAPTER 3",
+   "img": "long-king-hisaab/ai/vault.jpg"
+  },
+  {
+   "at": "c2",
+   "big": "KHARCHA KITNA?",
+   "color": "gold",
+   "tag": "CHAPTER 2",
+   "img": "long-king-hisaab/ai/vault.jpg"
+  },
+  {
+   "at": "budget",
+   "chart": {
+    "type": "stack",
+    "title": "Kharcha (₹ Cr)",
+    "unit": " Cr",
+    "parts": [
+     [
+      "Film banana",
+      400,
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "400"
+   ],
+   "img": "long-king-hisaab/real/king-5.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "pa",
+   "chart": {
+    "type": "stack",
+    "title": "Kharcha (₹ Cr)",
+    "unit": " Cr",
+    "parts": [
+     [
+      "Film banana",
+      400,
+      "white"
+     ],
+     [
+      "Prachar + release",
+      40,
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "40"
+   ],
+   "img": "long-king-hisaab/real/king-6.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "fee",
+   "chart": {
+    "type": "stack",
+    "title": "Kul kharcha ~₹540 Cr",
+    "unit": " Cr",
+    "parts": [
+     [
+      "Film banana",
+      400,
+      "white"
+     ],
+     [
+      "Prachar + release",
+      40,
+      "gold"
+     ],
+     [
+      "SRK fees (andaaza)",
+      100,
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "100",
+    "540"
+   ],
+   "img": "long-king-hisaab/real/srk-1.jpg",
+   "credit": "PHOTO: BOLLYWOOD HUNGAMA, CC BY 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "cush",
+   "chart": {
+    "type": "scale",
+    "left": [
+     "Deals",
+     665
+    ],
+    "right": [
+     "Kharcha",
+     540
+    ],
+    "title": "Hamara hisaab: farak ~₹125 Cr",
+    "unit": ""
+   },
+   "say": [
+    "665",
+    "540",
+    "125"
+   ],
+   "img": "long-king-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "safe",
+   "big": "PRODUCER SAFE · KAAGAZ PAR",
+   "color": "gold",
+   "tag": "RED CHILLIES + MARFLIX",
+   "img": "long-king-hisaab/real/deal-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "ott2",
+   "big": "NETFLIX ₹150 CR: SHART KE SAATH",
+   "color": "red",
+   "tag": "BOX OFFICE SE JUDA",
+   "img": "long-king-hisaab/real/king-1.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "wiki",
+   "big": "BUDGET ₹400-450 CR?",
+   "color": "white",
+   "tag": "RISK KISI AUR KA",
+   "img": "long-king-hisaab/real/king-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "c3",
+   "big": "DISTRIBUTOR KA HISAAB",
+   "color": "gold",
+   "tag": "CHAPTER 3",
+   "img": "long-king-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "pen",
+   "big": "PEN MARUDHAR: ₹250 CR PEHLE",
+   "color": "gold",
+   "tag": "AB THEATRE SE WAPAS CHAHIYE",
+   "img": "long-king-hisaab/real/deal-2.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "share",
+   "chart": {
+    "type": "steps",
+    "title": "Ticket ka paisa kahan jaata hai",
+    "items": [
+     "Ticket (gross)",
+     "GST katta",
+     "Net",
+     "Theatre ka hissa",
+     "Distributor ka hissa"
+    ]
+   },
+   "say": [
+    "GST",
+    "net",
+    "theatre"
+   ],
+   "img": "long-king-hisaab/ai/theatre.jpg"
+  },
+  {
+   "at": "pct",
+   "big": "DISTRIBUTOR KO 45-50% NET",
+   "color": "gold",
+   "tag": "AAM TAUR PAR",
+   "img": "long-king-hisaab/ai/empty.jpg"
+  },
+  {
+   "at": "calc",
+   "chart": {
+    "type": "bars",
+    "title": "₹250 Cr wapas laane ko India net (₹ Cr)",
+    "bars": [
+     [
+      "Share 50%",
+      500
+     ],
+     [
+      "Share 45%",
+      555
+     ]
+    ],
+    "hi": [
+     0
+    ],
+    "unit": "Hamara hisaab: 250 ÷ share"
+   },
+   "say": [
+    "500"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "calc2",
+   "chart": {
+    "type": "bars",
+    "title": "₹250 Cr wapas laane ko India net (₹ Cr)",
+    "bars": [
+     [
+      "Share 50%",
+      500
+     ],
+     [
+      "Share 45%",
+      555
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Hamara hisaab: 250 ÷ share"
+   },
+   "say": [
+    "555"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "line",
+   "big": "BREAK-EVEN: ₹500-555 CR NET",
+   "color": "gold",
+   "tag": "AB SRK KI PURANI FILMEIN",
+   "img": "long-king-hisaab/real/king-7.jpg",
+   "credit": "PHOTO: VIA T2ONLINE.IN"
+  },
+  {
+   "at": "srk",
+   "chart": {
+    "type": "board",
+    "title": "SRK films, India net (₹ Cr, Sacnilk)",
+    "rows": [
+     [
+      "Jawan (2023)",
+      640.25,
+      "gold"
+     ],
+     [
+      "Pathaan (2023)",
+      543.09,
+      "gold"
+     ],
+     [
+      "Dunki (2023)",
+      227,
+      "red"
+     ]
+    ],
+    "markers": [
+     [
+      "Break-even 500",
+      500,
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "Pathaan",
+    "Jawan",
+    "Dunki"
+   ],
+   "img": "long-king-hisaab/real/old-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "mean",
+   "big": "KAM SE KAM PATHAAN JITNA",
+   "color": "red",
+   "tag": "DUNKI JAISI = BADA GHAATA",
+   "img": "long-king-hisaab/real/old-1.jpg",
+   "credit": "PHOTO: VIA PINKVILLA.COM"
+  },
+  {
+   "at": "ovs2",
+   "chart": {
+    "type": "scale",
+    "left": [
+     "Phars ne diye",
+     175
+    ],
+    "right": [
+     "Videsh gross chahiye",
+     440
+    ],
+    "title": "Hamara hisaab: 175 ÷ 40%",
+    "unit": ""
+   },
+   "say": [
+    "175",
+    "440"
+   ],
+   "img": "long-king-hisaab/real/adv-1.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "trade",
+   "chart": {
+    "type": "numbers",
+    "title": "Duniya bhar mein break-even",
+    "items": [
+     [
+      "Trade (HT)",
+      "~₹800 Cr",
+      "white"
+     ],
+     [
+      "Hamara hisaab",
+      "zyada",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "800"
+   ],
+   "img": "long-king-hisaab/ai/crown.jpg"
+  },
+  {
+   "at": "c4",
+   "big": "ADVANCE BOOKING",
+   "color": "gold",
+   "tag": "CHAPTER 4",
+   "img": "long-king-hisaab/ai/booking.jpg"
+  },
+  {
+   "at": "adv",
+   "chart": {
+    "type": "numbers",
+    "title": "Day 1 advance (Sacnilk, 19 Dec)",
+    "items": [
+     [
+      "Bina block",
+      "₹6.04 Cr",
+      "gold"
+     ],
+     [
+      "Block milakar",
+      "₹8.32 Cr",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "6.04",
+    "8.32"
+   ],
+   "img": "long-king-hisaab/real/adv-0.jpg",
+   "credit": "PHOTO: VIA BOLLYWOODHUNGAMA.COM"
+  },
+  {
+   "at": "blk",
+   "big": "BLOCK SEAT = ROKI HUI, BIKI NAHI",
+   "color": "white",
+   "tag": "HUM ₹6.04 CR MAANENGE",
+   "img": "long-king-hisaab/ai/booking.jpg"
+  },
+  {
+   "at": "tix",
+   "chart": {
+    "type": "numbers",
+    "title": "Bollywood Hungama, 19 Dec 7 AM",
+    "items": [
+     [
+      "Ticket",
+      "1.79 lakh",
+      "gold"
+     ],
+     [
+      "Shows",
+      "5,822",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "179000",
+    "5822"
+   ],
+   "img": "long-king-hisaab/real/adv-2.jpg",
+   "credit": "PHOTO: VIA PINKVILLA.COM"
+  },
+  {
+   "at": "city",
+   "chart": {
+    "type": "bars",
+    "title": "Top shehar (₹ lakh)",
+    "bars": [
+     [
+      "Bengaluru",
+      70.16
+     ],
+     [
+      "Mumbai",
+      69.16
+     ],
+     [
+      "Kolkata",
+      68.69
+     ]
+    ],
+    "hi": [
+     0
+    ],
+    "unit": "Ek update mein +₹2.6 Cr"
+   },
+   "say": [
+    "Bengaluru",
+    "Mumbai",
+    "Kolkata"
+   ],
+   "img": "long-king-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "cmp",
+   "chart": {
+    "type": "compare",
+    "title": "Day 1 advance (₹ Cr, bina block)",
+    "rows": [
+     [
+      "King (5 din pehle)",
+      6.04,
+      "red"
+     ],
+     [
+      "Pathaan (final)",
+      32.01,
+      "white"
+     ],
+     [
+      "Jawan (final)",
+      40.75,
+      "white"
+     ]
+    ],
+    "max": 45
+   },
+   "say": [
+    "Pathaan",
+    "Jawan"
+   ],
+   "img": "long-king-hisaab/real/old-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "fifth",
+   "big": "PATHAAN KA 1/5 · JAWAN KA 1/7",
+   "color": "red",
+   "tag": "ABHI KE NUMBER",
+   "img": "long-king-hisaab/real/king-2.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "fair",
+   "big": "5 DIN BAAKI",
+   "color": "gold",
+   "tag": "AAKHRI 2 DIN MEIN SABSE ZYADA BOOKING",
+   "img": "long-king-hisaab/ai/booking.jpg"
+  },
+  {
+   "at": "need",
+   "chart": {
+    "type": "bars",
+    "title": "Pathaan (₹32 Cr) tak: rozana ~40%",
+    "bars": [
+     [
+      "19 Dec",
+      6.0
+     ],
+     [
+      "20 Dec",
+      8.4
+     ],
+     [
+      "21 Dec",
+      11.8
+     ],
+     [
+      "22 Dec",
+      16.4
+     ],
+     [
+      "23 Dec",
+      22.9
+     ],
+     [
+      "24 Dec",
+      32.0
+     ]
+    ],
+    "hi": [
+     5
+    ],
+    "unit": "Hamara hisaab, ₹ Cr"
+   },
+   "say": [
+    "paanch",
+    "40"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "usa",
+   "big": "VIDESH: $1 MILLION+",
+   "color": "gold",
+   "tag": "USA · UK · CANADA · MIDDLE EAST",
+   "img": "long-king-hisaab/real/adv-1.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "verdict",
+   "big": "NA DHAMAKA, NA FLOP",
+   "color": "white",
+   "tag": "FAISLA: TUE-WED BOOKING",
+   "img": "long-king-hisaab/real/king-5.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "c5",
+   "big": "CHRISTMAS KA MUQABLA",
+   "color": "gold",
+   "tag": "CHAPTER 5",
+   "img": "long-king-hisaab/ai/xmas.jpg"
+  },
+  {
+   "at": "rivals",
+   "chart": {
+    "type": "steps",
+    "title": "December ka calendar",
+    "items": [
+     "17: Avengers Doomsday",
+     "18: Dune Part Three",
+     "24: KING",
+     "25: Jumanji"
+    ]
+   },
+   "say": [
+    "Doomsday",
+    "Dune",
+    "Jumanji"
+   ],
+   "img": "long-king-hisaab/real/doom-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "doom",
+   "big": "DOOMSDAY DAY 1: ₹126.5 CR",
+   "color": "red",
+   "tag": "SACNILK FINAL · 2026 KA SABSE BADA",
+   "img": "long-king-hisaab/real/doom-1.jpg",
+   "credit": "PHOTO: VIA HOLLYWOODREPORTERINDIA.COM"
+  },
+  {
+   "at": "screens",
+   "big": "PREMIUM SCREEN: KING <1%",
+   "color": "red",
+   "tag": "IMAX PAR DOOMSDAY",
+   "img": "long-king-hisaab/ai/clash.jpg"
+  },
+  {
+   "at": "dunki",
+   "chart": {
+    "type": "numbers",
+    "title": "Dunki, 21 Dec 2023 (vs Salaar)",
+    "items": [
+     [
+      "Day 1",
+      "₹29.2 Cr",
+      "white"
+     ],
+     [
+      "Lifetime",
+      "₹227 Cr",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "29",
+    "227"
+   ],
+   "img": "long-king-hisaab/real/old-2.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "diff",
+   "big": "DRAMA NAHI, ACTION",
+   "color": "gold",
+   "tag": "DIRECTOR: SIDDHARTH ANAND (PATHAAN)",
+   "img": "long-king-hisaab/real/king-3.jpg",
+   "credit": "PHOTO: VIA OPENTHEMAGAZINE.COM"
+  },
+  {
+   "at": "hol",
+   "chart": {
+    "type": "steps",
+    "title": "Pehle 4 din",
+    "items": [
+     "Thu 24: release",
+     "Fri 25: Christmas",
+     "Sat 26",
+     "Sun 27"
+    ]
+   },
+   "say": [
+    "Thursday",
+    "Christmas",
+    "Saturday",
+    "Sunday"
+   ],
+   "img": "long-king-hisaab/ai/xmas.jpg"
+  },
+  {
+   "at": "c6",
+   "big": "HAMARA ANUMAAN",
+   "color": "gold",
+   "tag": "CHAPTER 6",
+   "img": "long-king-hisaab/ai/crown.jpg"
+  },
+  {
+   "at": "sc",
+   "big": "3 SCENARIO",
+   "color": "white",
+   "tag": "INDIA NET · SHARE 50%",
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "s1",
+   "chart": {
+    "type": "numbers",
+    "title": "1. Dunki jaisa: ₹227 Cr",
+    "items": [
+     [
+      "Pen ko",
+      "₹113 Cr",
+      "white"
+     ],
+     [
+      "Ghaata",
+      "-₹137 Cr",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "113",
+    "137"
+   ],
+   "img": "long-king-hisaab/real/old-1.jpg",
+   "credit": "PHOTO: VIA PINKVILLA.COM"
+  },
+  {
+   "at": "s2",
+   "chart": {
+    "type": "numbers",
+    "title": "2. Pathaan jaisa: ₹543 Cr",
+    "items": [
+     [
+      "Pen ko",
+      "₹272 Cr",
+      "white"
+     ],
+     [
+      "Nateeja",
+      "paisa wapas",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "272"
+   ],
+   "img": "long-king-hisaab/real/king-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "s3",
+   "chart": {
+    "type": "numbers",
+    "title": "3. Jawan jaisa: ₹640 Cr",
+    "items": [
+     [
+      "Pen ko",
+      "₹320 Cr",
+      "white"
+     ],
+     [
+      "Faayda",
+      "+₹70 Cr",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "320",
+    "70"
+   ],
+   "img": "long-king-hisaab/real/king-6.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "guess",
+   "big": "ANUMAAN: PATHAAN KE AAS-PAAS",
+   "color": "gold",
+   "tag": "JAWAN RECORD MUSHKIL, NAMUMKIN NAHI",
+   "img": "long-king-hisaab/real/king-1.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "recap",
+   "chart": {
+    "type": "steps",
+    "title": "Yaad rakho",
+    "items": [
+     "Producer safe",
+     "Dabav distributor par",
+     "Faisla pehle 4 din"
+    ]
+   },
+   "say": [
+    "producer",
+    "distributor",
+    "faisla"
+   ],
+   "img": "long-king-hisaab/real/srk-0.jpg",
+   "credit": "PHOTO: BOLLYWOOD HUNGAMA, CC BY 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "ask",
+   "big": "A: RECORD TODEGI · B: NAHI",
+   "color": "gold",
+   "tag": "COMMENT: A/B + INDIA NET NUMBER",
+   "img": "long-king-hisaab/real/king-7.jpg",
+   "credit": "PHOTO: VIA T2ONLINE.IN"
+  },
+  {
+   "at": "pin",
+   "big": "ASLI NUMBER PIN HOGA",
+   "color": "white",
+   "tag": "SABSE PAAS WALE KA NAAM BHI",
+   "img": "long-king-hisaab/real/adv-0.jpg",
+   "credit": "PHOTO: VIA BOLLYWOODHUNGAMA.COM"
+  },
+  {
+   "at": "sub",
+   "big": "SUBSCRIBE: DOUBT CLEAR",
+   "color": "gold",
+   "tag": "AGLA HISAAB JALD",
+   "img": "long-king-hisaab/real/king-5.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  }
+ ]
+}

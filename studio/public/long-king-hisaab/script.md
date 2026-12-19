@@ -94,3 +94,4 @@ Yaad rakho. Producer pehle hi safe hai. Dabav distributor par hai. Aur faisla pe
 Ab aapki baari. Comment mein likho, A, King Jawan ka record todegi, ya B, nahi todegi. Saath mein apna number likho, India net kitna.
 Release ke baad hum pehle weekend ka asli number pin karenge, aur jiska anumaan sabse paas hoga, uska naam bhi.
 Aisi hi poori hisaab waali video ke liye Doubt Clear ko subscribe karo. Milte hain agle hisaab mein.
+Council 19 Dec (Gemini 8.5/7.5/8.5/8, gpt-oss 9/8/9/9, PASS): took the 5-day growth chart (ch4 'need'). Skipped burned subtitles (Ayush's no-captions rule; YouTube auto-captions) and the extra unconfirmed corner tag (said on air twice).
