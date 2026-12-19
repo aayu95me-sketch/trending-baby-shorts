@@ -1,1 +1,2 @@
 20261220-bom-cyber
+# r2: new voice (accent-notes preamble), trimmed
