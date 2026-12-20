@@ -1,7 +1,7 @@
 # YouTube metadata, 20 Dec 23:25 IST Maharashtra CSV (night batch)
 Only 1 pick (evidence in picks-night.md). Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 
-## 1. Bigg Boss 20 winner Yung DSA, proposed 21 Dec 01:00 IST (finale night, while searches peak)
+## 1. Bigg Boss 20 winner Yung DSA, proposed 21 Dec 09:30 IST (or right away) (finale night, while searches peak)
 File: 20261220-bb20-winner (project files: trending-baby/2026-12-20/bb20-winner.mp4)
 Title: Bigg Boss 20 winner Yung DSA! Voting list galat nikli? Qazi ke saath galat hua? 🏆 #shorts
 Description:
