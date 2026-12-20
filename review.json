@@ -1,0 +1,46 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Claim stated as fact that Yung DSA won 'Bigg Boss 20' and received trophy/prize money from Salman Khan (Yung DSA won Playground S3, not Bigg Boss)."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Script has natural Hinglish pacing, but contains completely inaccurate/hallucinated factual claims regarding Bigg Boss 20."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    {
+     "line": "Boss twenty ka winner: Yung DSA! Viral voting list galat nikli.",
+     "issue": "Allegation that the voting list was wrong, presented as fact without source."
+    },
+    {
+     "line": "ScoutOP aur Qazi aage the. Par ScoutOP teesre number pe bahar.",
+     "issue": "Claims about contest rankings without any attribution or source."
+    },
+    {
+     "line": "Final mein Qazi Touqeer ko haraya, jo sabse pehle finalist bane the.",
+     "issue": "Statement of final result presented as fact without verification."
+    },
+    {
+     "line": "Salman Khan ne trophy aur pachaas lakh rupaye diye.",
+     "issue": "Specific prize amount claimed without source."
+    }
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "\"Boss twenty ka winner\" sounds unnatural for a young Delhi speaker"
+   ],
+   "one_line_verdict": "Script contains several unverified factual claims and lacks a clear hook; minor Hinglish phrasing issues."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

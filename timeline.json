@@ -1,0 +1,469 @@
+{
+ "total": 21.016,
+ "voice": "20261220-bb20-winner/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Bigg Boss twenty ka winner: Yung DSA! Viral voting list galat nikli.",
+   "end": 3.98
+  },
+  {
+   "start": 3.98,
+   "text": "Usme ScoutOP aur Qazi aage the. Par ScoutOP teesre number pe bahar.",
+   "end": 7.274
+  },
+  {
+   "start": 7.58,
+   "text": "Final mein Qazi Touqeer ko haraya, jo sabse pehle finalist bane the.",
+   "end": 10.616
+  },
+  {
+   "start": 11.08,
+   "text": "Yung DSA Pune ke Yerwada ke rapper hain, asli naam Harsh Machare.",
+   "end": 14.265
+  },
+  {
+   "start": 14.7,
+   "text": "Salman Khan ne trophy aur pachaas lakh rupaye diye.",
+   "end": 17.22
+  },
+  {
+   "start": 17.22,
+   "text": "Deserved winner ya Qazi ke saath galat hua? Neeche comment karo, abhi.",
+   "end": 20.016
+  }
+ ],
+ "words": [
+  {
+   "w": "Bigg",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "Boss",
+   "start": 0.6,
+   "end": 0.77
+  },
+  {
+   "w": "twenty",
+   "start": 0.79,
+   "end": 0.96
+  },
+  {
+   "w": "ka",
+   "start": 0.98,
+   "end": 1.12
+  },
+  {
+   "w": "winner:",
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "w": "Yung",
+   "start": 1.48,
+   "end": 2.14
+  },
+  {
+   "w": "DSA!",
+   "start": 2.16,
+   "end": 2.28
+  },
+  {
+   "w": "Viral",
+   "start": 2.3,
+   "end": 2.82
+  },
+  {
+   "w": "voting",
+   "start": 2.84,
+   "end": 3.12
+  },
+  {
+   "w": "list",
+   "start": 3.14,
+   "end": 3.32
+  },
+  {
+   "w": "galat",
+   "start": 3.34,
+   "end": 3.64
+  },
+  {
+   "w": "nikli.",
+   "start": 3.66,
+   "end": 3.96
+  },
+  {
+   "w": "Usme",
+   "start": 3.98,
+   "end": 4.36
+  },
+  {
+   "w": "ScoutOP",
+   "start": 4.38,
+   "end": 4.82
+  },
+  {
+   "w": "aur",
+   "start": 4.84,
+   "end": 4.96
+  },
+  {
+   "w": "Qazi",
+   "start": 4.98,
+   "end": 5.3
+  },
+  {
+   "w": "aage",
+   "start": 5.32,
+   "end": 5.52
+  },
+  {
+   "w": "the.",
+   "start": 5.54,
+   "end": 5.62
+  },
+  {
+   "w": "Par",
+   "start": 5.64,
+   "end": 5.74
+  },
+  {
+   "w": "ScoutOP",
+   "start": 5.76,
+   "end": 6.28
+  },
+  {
+   "w": "teesre",
+   "start": 6.3,
+   "end": 6.66
+  },
+  {
+   "w": "number",
+   "start": 6.68,
+   "end": 6.92
+  },
+  {
+   "w": "pe",
+   "start": 6.94,
+   "end": 7.02
+  },
+  {
+   "w": "bahar.",
+   "start": 7.04,
+   "end": 7.56
+  },
+  {
+   "w": "Final",
+   "start": 7.58,
+   "end": 8.02
+  },
+  {
+   "w": "mein",
+   "start": 8.04,
+   "end": 8.18
+  },
+  {
+   "w": "Qazi",
+   "start": 8.2,
+   "end": 8.48
+  },
+  {
+   "w": "Touqeer",
+   "start": 8.5,
+   "end": 8.8
+  },
+  {
+   "w": "ko",
+   "start": 8.82,
+   "end": 8.9
+  },
+  {
+   "w": "haraya,",
+   "start": 8.92,
+   "end": 9.2
+  },
+  {
+   "w": "jo",
+   "start": 9.22,
+   "end": 9.34
+  },
+  {
+   "w": "sabse",
+   "start": 9.36,
+   "end": 9.68
+  },
+  {
+   "w": "pehle",
+   "start": 9.7,
+   "end": 10.14
+  },
+  {
+   "w": "finalist",
+   "start": 10.16,
+   "end": 10.28
+  },
+  {
+   "w": "bane",
+   "start": 10.3,
+   "end": 10.52
+  },
+  {
+   "w": "the.",
+   "start": 10.54,
+   "end": 11.06
+  },
+  {
+   "w": "Yung",
+   "start": 11.08,
+   "end": 11.52
+  },
+  {
+   "w": "DSA",
+   "start": 11.54,
+   "end": 11.68
+  },
+  {
+   "w": "Pune",
+   "start": 11.7,
+   "end": 11.94
+  },
+  {
+   "w": "ke",
+   "start": 11.96,
+   "end": 12.1
+  },
+  {
+   "w": "Yerwada",
+   "start": 12.12,
+   "end": 12.52
+  },
+  {
+   "w": "ke",
+   "start": 12.54,
+   "end": 12.62
+  },
+  {
+   "w": "rapper",
+   "start": 12.64,
+   "end": 12.84
+  },
+  {
+   "w": "hain,",
+   "start": 12.86,
+   "end": 13.16
+  },
+  {
+   "w": "asli",
+   "start": 13.18,
+   "end": 13.46
+  },
+  {
+   "w": "naam",
+   "start": 13.48,
+   "end": 13.62
+  },
+  {
+   "w": "Harsh",
+   "start": 13.64,
+   "end": 13.94
+  },
+  {
+   "w": "Machare.",
+   "start": 13.96,
+   "end": 14.68
+  },
+  {
+   "w": "Salman",
+   "start": 14.7,
+   "end": 15.08
+  },
+  {
+   "w": "Khan",
+   "start": 15.1,
+   "end": 15.22
+  },
+  {
+   "w": "ne",
+   "start": 15.24,
+   "end": 15.34
+  },
+  {
+   "w": "trophy",
+   "start": 15.36,
+   "end": 15.866
+  },
+  {
+   "w": "aur",
+   "start": 15.886,
+   "end": 15.866
+  },
+  {
+   "w": "pachaas",
+   "start": 15.886,
+   "end": 16.54
+  },
+  {
+   "w": "lakh",
+   "start": 16.56,
+   "end": 16.74
+  },
+  {
+   "w": "rupaye",
+   "start": 16.76,
+   "end": 16.96
+  },
+  {
+   "w": "diye.",
+   "start": 16.98,
+   "end": 17.2
+  },
+  {
+   "w": "Deserved",
+   "start": 17.22,
+   "end": 17.74
+  },
+  {
+   "w": "winner",
+   "start": 17.76,
+   "end": 17.98
+  },
+  {
+   "w": "ya",
+   "start": 18.0,
+   "end": 18.1
+  },
+  {
+   "w": "Qazi",
+   "start": 18.12,
+   "end": 18.4
+  },
+  {
+   "w": "ke",
+   "start": 18.42,
+   "end": 18.54
+  },
+  {
+   "w": "saath",
+   "start": 18.56,
+   "end": 18.64
+  },
+  {
+   "w": "galat",
+   "start": 18.66,
+   "end": 18.86
+  },
+  {
+   "w": "hua?",
+   "start": 18.88,
+   "end": 19.04
+  },
+  {
+   "w": "Neeche",
+   "start": 19.06,
+   "end": 19.34
+  },
+  {
+   "w": "comment",
+   "start": 19.36,
+   "end": 19.58
+  },
+  {
+   "w": "karo,",
+   "start": 19.6,
+   "end": 19.78
+  },
+  {
+   "w": "abhi.",
+   "start": 19.8,
+   "end": 20.016
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "list": 3.98,
+  "final": 7.58,
+  "who": 11.08,
+  "prize": 14.7,
+  "cta": 17.22
+ },
+ "numbers": [],
+ "heard": [
+  "बिग",
+  "बौस",
+  "20",
+  "का",
+  "विनर",
+  "यंग",
+  "दिया",
+  "से",
+  "वारल",
+  "वोटिंग",
+  "लिस्ट",
+  "गलत",
+  "निकली",
+  "उसमें",
+  "स्काउट",
+  "अपी",
+  "और",
+  "काजी",
+  "आगे",
+  "थे",
+  "पर",
+  "स्काउट",
+  "अपी",
+  "तीसरे",
+  "नम्बर",
+  "पे",
+  "बाहर",
+  "फाइनल",
+  "बाहर",
+  "में",
+  "काजी",
+  "तौकीर",
+  "को",
+  "हराया",
+  "जो",
+  "सबसे",
+  "पहले",
+  "पाइन",
+  "लिस्ट",
+  "बने",
+  "थे।",
+  "यंग",
+  "दी",
+  "से",
+  "पुने",
+  "की",
+  "येर्वाडा",
+  "के",
+  "रापर",
+  "हैं,",
+  "असली",
+  "नाम",
+  "हर्ष",
+  "माच्रे।",
+  "सल्मान।",
+  "खान",
+  "ने",
+  "ट्रोफी",
+  "और",
+  "पचास",
+  "लाख",
+  "रूपे",
+  "दिये",
+  "दिसर्वद",
+  "विनर",
+  "या",
+  "काजी",
+  "के",
+  "साथ",
+  "घलत",
+  "हुआ",
+  "निचे",
+  "कमेंट",
+  "करो",
+  "अभी"
+ ]
+}
