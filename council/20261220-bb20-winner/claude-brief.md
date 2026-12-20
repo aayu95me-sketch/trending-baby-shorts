@@ -1,0 +1,7 @@
+# Claude round 0, Bigg Boss 20 winner: Yung DSA (written before any reply)
+Scores: script 8, voice 7, visuals 7.5, whole reel 7.5.
+Why it can win: "bb 20 winner" 100K+ = #1 row in the 20 Dec 23:25 IST MH CSV; Yung DSA is a Pune (Yerwada) local. Our 18 Dec BB20 test hit 3,760 at ~24 h (passed); either/or debate CTAs get comments (Kohli, Khan Sir, Punch). Frame 1 = DSA vs Qazi face-off + "WINNER: YUNG DSA!". Twist: the viral lists (ScoutOP + Qazi ahead) were wrong. End "Deserved ya Qazi ke saath galat?".
+Facts (finale 20-21 Dec 2026, after your training; "unverified" flags come from not seeing sources.txt): Zee News live blog 21 Dec 00:11 IST: Yung DSA (Harsh Machare) crowned winner, edging Qazi Touqeer in top 2; Salman Khan gave trophy + Rs 50 lakh; ScoutOP 3rd, Gullu 4th, Arishfa 5th. Variety India 20 Dec 22:00 IST: Yung DSA rapper from Yerwada, one of the youngest contestants. India TV 11 Dec: Qazi first finalist via Ticket to Finale. Viral lists with ScoutOP + Qazi ahead: Deccan Chronicle 17 Dec, Siasat 16 Dec.
+Length 20.8 s, 68 words. Voice concern: Whisper did not hear the last "Comment karo"; RMS shows speech running to the very end of voice.wav (20.0 s), so the last words may be clipped. Please listen to the last 2 s.
+Other concerns: (1) no trophy photo yet, DSA solo shots are crops of the Variety face-off; (2) scene 3 (Qazi runner-up) image is an India TV collage; (3) prize scene text faint.
+Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.
