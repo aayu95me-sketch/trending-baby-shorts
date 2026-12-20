@@ -1,0 +1,3 @@
+# Picks, 20 Dec 23:25 IST MH CSV (night)
+1 pick: Bigg Boss 20 winner (bb 20 winner 100K+, #1 row; bb20, bigg boss top 2 rows too). Evidence: BB20 labelled test 77AYDCrBL-Y 3,760 at ~24 h (passed, follow-up planned for finale night); debate CTAs earn comments (Kohli, Khan Sir, Punch). Made after the winner was named (Zee live 00:11 IST).
+Skipped: Arsenal-Man Utd, Al-Nassr, Celta, Sunderland, Brighton, Odisha-Kerala (football, flop lane); AUS W vs SL W, ILT20 (non-India cricket); Bank of Maharashtra (posted today eZfEKGROckc); Shilpa Shetty, Govinda, Mrunal (finale guests/celeb, no doubt); Jio/JioHotstar (stream searches); Redmi Pad 3 (phones paused); Golmaal 5 date (200+); kick (vague).
