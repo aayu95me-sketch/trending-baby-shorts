@@ -1,2 +1,2 @@
 20261220-bb20-winner
-# r2: re-voice CTA tail, CTA face-off
+# r4: drop stutter clause
