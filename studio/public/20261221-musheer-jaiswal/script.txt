@@ -1,8 +1,6 @@
-Musheer@hook Khan kaun hai? Lakhon log search kar rahe hain!
-Mumbai@early ke do wicket sirf tees run pe gir gaye the.
-Phir@ton Musheer ne tiraanve ball mein naabad shatak maara, das chakke ke saath!
-Ye@first uska List A mein pehla hi shatak hai.
-Saath@jaiswal mein Yashasvi Jaiswal ne bhi lagaataar doosra shatak jadaa.
-Dono@stand ne do sau sattaasi ki naabad saajhedaari ki, Mumbai aath wicket se jeeta.
-Musheer@who Sarfaraz Khan ka chhota bhai hai, sirf ikkees saal ka.
-Jaiswal@cta ya Musheer, asli hero kaun? Comment karo.
+Musheer@hook Khan, sirf ikkees saal ka, aur das chakke! Kaun hai ye?
+Sarfaraz@answer Khan ka chhota bhai. Lekin kahani shuru hui tees run pe do wicket se.
+Phir@ton Musheer ne tiraanve ball mein naabad ek sau untaalis maare, List A mein pehla shatak!
+Doosri@jaiswal taraf Yashasvi Jaiswal ne lagaataar doosra shatak jadaa.
+Dono@stand ne do sau sattaasi ki naabad saajhedaari ki, Mumbai baarah over pehle jeeta.
+Ab@twist sawaal ye nahi ki Jaiswal kaun hai. Sawaal ye hai ki
