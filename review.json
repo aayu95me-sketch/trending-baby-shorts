@@ -1,0 +1,33 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified numeric claim: 'sirf ikkees saal ka, aur das chakke'",
+    "Unverified numeric claim: 'tees run pe do wicket'",
+    "Unverified numeric claim: 'tiraanve ball mein naabad ek sau untaalis maare'",
+    "Unverified numeric claim: 'List A mein pehla shatak'",
+    "Unverified numeric claim: 'doosra shatak jadaa'",
+    "Unverified numeric claim: 'do sau sattaasi ki naabad'",
+    "Unverified numeric claim: 'Mumbai baarah over pehle jeet gaya'"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "ikkees (should be ikkis)",
+    "tiraanve (non‑standard)",
+    "naabad (non‑standard)",
+    "untaalis (non‑standard)",
+    "sattaasi (non‑standard)",
+    "jadaa (non‑standard)"
+   ],
+   "one_line_verdict": "The script contains several unsupported numeric claims, lacks a clear hook, and uses a few unnatural Hinglish terms for a young Delhi audience."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
