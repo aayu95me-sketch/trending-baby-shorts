@@ -17,7 +17,7 @@ Tags: yung dsa, yung dsa real name, yung dsa age, harsh machare, bigg boss 20 wi
 Pinned comment: Yung DSA = Harsh Vijay Machare, 22, Yerwada Pune 🏆. Aapki raay: DESERVED winner ya trophy Qazi ki thi? 👇
 Related video: Bigg Boss 20 winner Yung DSA (6ePXf9RYR2s).
 
-## 2. Musheer Khan + Jaiswal, proposed 22 Dec 12:30 IST
+## 2. Musheer Khan + Jaiswal, proposed tonight 21 Dec 23:30 IST (match-night, like Kohli 1,709 in 2.5 h); fallback 22 Dec 12:30
 File: 20261221-musheer-jaiswal (project files: trending-baby/2026-12-21/musheer-jaiswal.mp4)
 Title: Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts
 Description:
