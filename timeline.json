@@ -1,0 +1,571 @@
+{
+ "total": 31.672,
+ "voice": "20261221-yung-dsa-kaun/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Yung DSA ne jeeta Bigg Boss aur pachaas lakh! Par asli naam kya hai?",
+   "end": 4.927
+  },
+  {
+   "start": 5.306,
+   "text": "Harsh Machare, Pune ke Yerwada se, sirf baais saal. Lekin kuch saal pehle ye BPO mein night shift karta tha.",
+   "end": 12.345
+  },
+  {
+   "start": 12.76,
+   "text": "Yeda Yung gaane ke baad Gully Gang Records ne sign kiya, aur naukri chhoot gayi.",
+   "end": 17.223
+  },
+  {
+   "start": 17.56,
+   "text": "Ghar mein aate hi season ka pehla captain bhi bana.",
+   "end": 20.369
+  },
+  {
+   "start": 20.691,
+   "text": "Finale mein Qazi Touqeer ko haraaya, ScoutOP teesre number pe rahe.",
+   "end": 24.529
+  },
+  {
+   "start": 24.9,
+   "text": "Aur Pune se Bigg Boss jeetne wala ye doosra rapper hai. Pehla tha MC Stan. Aur ab",
+   "end": 30.672
+  }
+ ],
+ "words": [
+  {
+   "w": "Yung",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "w": "DSA",
+   "start": 0.46,
+   "end": 0.9
+  },
+  {
+   "w": "ne",
+   "start": 0.92,
+   "end": 1.06
+  },
+  {
+   "w": "jeeta",
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "w": "Bigg",
+   "start": 1.26,
+   "end": 1.42
+  },
+  {
+   "w": "Boss",
+   "start": 1.44,
+   "end": 2.04
+  },
+  {
+   "w": "aur",
+   "start": 2.06,
+   "end": 2.499
+  },
+  {
+   "w": "pachaas",
+   "start": 2.519,
+   "end": 2.96
+  },
+  {
+   "w": "lakh!",
+   "start": 2.98,
+   "end": 3.32
+  },
+  {
+   "w": "Par",
+   "start": 3.34,
+   "end": 3.9
+  },
+  {
+   "w": "asli",
+   "start": 3.92,
+   "end": 4.36
+  },
+  {
+   "w": "naam",
+   "start": 4.38,
+   "end": 4.6
+  },
+  {
+   "w": "kya",
+   "start": 4.62,
+   "end": 4.8
+  },
+  {
+   "w": "hai?",
+   "start": 4.82,
+   "end": 5.286
+  },
+  {
+   "w": "Harsh",
+   "start": 5.306,
+   "end": 5.6
+  },
+  {
+   "w": "Machare,",
+   "start": 5.62,
+   "end": 6.359
+  },
+  {
+   "w": "Pune",
+   "start": 6.379,
+   "end": 6.78
+  },
+  {
+   "w": "ke",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "Yerwada",
+   "start": 6.98,
+   "end": 7.46
+  },
+  {
+   "w": "se,",
+   "start": 7.48,
+   "end": 7.94
+  },
+  {
+   "w": "sirf",
+   "start": 7.96,
+   "end": 8.2
+  },
+  {
+   "w": "baais",
+   "start": 8.22,
+   "end": 8.44
+  },
+  {
+   "w": "saal.",
+   "start": 8.46,
+   "end": 9.06
+  },
+  {
+   "w": "Lekin",
+   "start": 9.08,
+   "end": 9.46
+  },
+  {
+   "w": "kuch",
+   "start": 9.48,
+   "end": 9.68
+  },
+  {
+   "w": "saal",
+   "start": 9.7,
+   "end": 9.92
+  },
+  {
+   "w": "pehle",
+   "start": 9.94,
+   "end": 10.34
+  },
+  {
+   "w": "ye",
+   "start": 10.36,
+   "end": 10.66
+  },
+  {
+   "w": "BPO",
+   "start": 10.68,
+   "end": 11.1
+  },
+  {
+   "w": "mein",
+   "start": 11.12,
+   "end": 11.3
+  },
+  {
+   "w": "night",
+   "start": 11.32,
+   "end": 11.62
+  },
+  {
+   "w": "shift",
+   "start": 11.64,
+   "end": 11.84
+  },
+  {
+   "w": "karta",
+   "start": 11.86,
+   "end": 12.12
+  },
+  {
+   "w": "tha.",
+   "start": 12.14,
+   "end": 12.74
+  },
+  {
+   "w": "Yeda",
+   "start": 12.76,
+   "end": 13.2
+  },
+  {
+   "w": "Yung",
+   "start": 13.22,
+   "end": 13.54
+  },
+  {
+   "w": "gaane",
+   "start": 13.56,
+   "end": 13.82
+  },
+  {
+   "w": "ke",
+   "start": 13.84,
+   "end": 13.92
+  },
+  {
+   "w": "baad",
+   "start": 13.94,
+   "end": 14.2
+  },
+  {
+   "w": "Gully",
+   "start": 14.22,
+   "end": 14.6
+  },
+  {
+   "w": "Gang",
+   "start": 14.62,
+   "end": 14.96
+  },
+  {
+   "w": "Records",
+   "start": 14.98,
+   "end": 15.32
+  },
+  {
+   "w": "ne",
+   "start": 15.34,
+   "end": 15.46
+  },
+  {
+   "w": "sign",
+   "start": 15.48,
+   "end": 15.74
+  },
+  {
+   "w": "kiya,",
+   "start": 15.76,
+   "end": 16.095
+  },
+  {
+   "w": "aur",
+   "start": 16.115,
+   "end": 16.38
+  },
+  {
+   "w": "naukri",
+   "start": 16.4,
+   "end": 16.78
+  },
+  {
+   "w": "chhoot",
+   "start": 16.8,
+   "end": 17.06
+  },
+  {
+   "w": "gayi.",
+   "start": 17.08,
+   "end": 17.54
+  },
+  {
+   "w": "Ghar",
+   "start": 17.56,
+   "end": 17.92
+  },
+  {
+   "w": "mein",
+   "start": 17.94,
+   "end": 18.12
+  },
+  {
+   "w": "aate",
+   "start": 18.14,
+   "end": 18.42
+  },
+  {
+   "w": "hi",
+   "start": 18.44,
+   "end": 18.56
+  },
+  {
+   "w": "season",
+   "start": 18.58,
+   "end": 18.96
+  },
+  {
+   "w": "ka",
+   "start": 18.98,
+   "end": 19.194
+  },
+  {
+   "w": "pehla",
+   "start": 19.214,
+   "end": 19.52
+  },
+  {
+   "w": "captain",
+   "start": 19.54,
+   "end": 19.94
+  },
+  {
+   "w": "bhi",
+   "start": 19.96,
+   "end": 20.08
+  },
+  {
+   "w": "bana.",
+   "start": 20.1,
+   "end": 20.671
+  },
+  {
+   "w": "Finale",
+   "start": 20.691,
+   "end": 21.14
+  },
+  {
+   "w": "mein",
+   "start": 21.16,
+   "end": 21.44
+  },
+  {
+   "w": "Qazi",
+   "start": 21.46,
+   "end": 21.84
+  },
+  {
+   "w": "Touqeer",
+   "start": 21.86,
+   "end": 22.28
+  },
+  {
+   "w": "ko",
+   "start": 22.3,
+   "end": 22.44
+  },
+  {
+   "w": "haraaya,",
+   "start": 22.46,
+   "end": 22.98
+  },
+  {
+   "w": "ScoutOP",
+   "start": 23.0,
+   "end": 23.6
+  },
+  {
+   "w": "teesre",
+   "start": 23.62,
+   "end": 23.96
+  },
+  {
+   "w": "number",
+   "start": 23.98,
+   "end": 24.2
+  },
+  {
+   "w": "pe",
+   "start": 24.22,
+   "end": 24.34
+  },
+  {
+   "w": "rahe.",
+   "start": 24.36,
+   "end": 24.88
+  },
+  {
+   "w": "Aur",
+   "start": 24.9,
+   "end": 25.191
+  },
+  {
+   "w": "Pune",
+   "start": 25.211,
+   "end": 25.5
+  },
+  {
+   "w": "se",
+   "start": 25.52,
+   "end": 25.63
+  },
+  {
+   "w": "Bigg",
+   "start": 25.65,
+   "end": 25.76
+  },
+  {
+   "w": "Boss",
+   "start": 25.78,
+   "end": 26.18
+  },
+  {
+   "w": "jeetne",
+   "start": 26.2,
+   "end": 26.58
+  },
+  {
+   "w": "wala",
+   "start": 26.6,
+   "end": 26.86
+  },
+  {
+   "w": "ye",
+   "start": 26.88,
+   "end": 27.06
+  },
+  {
+   "w": "doosra",
+   "start": 27.08,
+   "end": 27.56
+  },
+  {
+   "w": "rapper",
+   "start": 27.58,
+   "end": 27.88
+  },
+  {
+   "w": "hai.",
+   "start": 27.9,
+   "end": 28.42
+  },
+  {
+   "w": "Pehla",
+   "start": 28.44,
+   "end": 28.78
+  },
+  {
+   "w": "tha",
+   "start": 28.8,
+   "end": 29.14
+  },
+  {
+   "w": "MC",
+   "start": 29.16,
+   "end": 29.5
+  },
+  {
+   "w": "Stan.",
+   "start": 29.52,
+   "end": 29.86
+  },
+  {
+   "w": "Aur",
+   "start": 29.88,
+   "end": 30.4
+  },
+  {
+   "w": "ab",
+   "start": 30.42,
+   "end": 30.672
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 5.306,
+  "song": 12.76,
+  "captain": 17.56,
+  "final": 20.691,
+  "twist": 24.9
+ },
+ "numbers": [],
+ "heard": [
+  "युंग",
+  "दीएसे",
+  "ने",
+  "जीता",
+  "बिगबोस",
+  "और",
+  "पचाजास",
+  "लाग",
+  "पर",
+  "अस्ली",
+  "नाम",
+  "क्या",
+  "है",
+  "एर्ष",
+  "मचारे",
+  "पूने",
+  "के",
+  "येर्वाडा",
+  "से",
+  "सेर्व",
+  "बाई",
+  "साल.",
+  "लेकिन",
+  "कुछ",
+  "साल",
+  "पहले",
+  "ये",
+  "बीपिो",
+  "में",
+  "नाइट",
+  "शिफ्ट",
+  "करता",
+  "दा.",
+  "येडा",
+  "यंग",
+  "गाने",
+  "के",
+  "बाद",
+  "गली",
+  "ग्यांग",
+  "रेए.",
+  "ने",
+  "साइंग",
+  "किया",
+  "और",
+  "नोकरी",
+  "चुट",
+  "गई.",
+  "गर",
+  "में",
+  "आते",
+  "ही",
+  "सीजन",
+  "का",
+  "पहला",
+  "काप्टन",
+  "बी",
+  "बना,",
+  "पिनाले",
+  "में",
+  "काजी",
+  "तोगाडी",
+  "पादी.",
+  "को",
+  "हराया,",
+  "स्काूटोपी",
+  "तीसरे",
+  "नमवर",
+  "पे",
+  "रहे,",
+  "और",
+  "पूने",
+  "से",
+  "बिगबोस",
+  "जीतने",
+  "वाला",
+  "ये",
+  "दूस्रा",
+  "रापर",
+  "है,",
+  "पहला",
+  "था,",
+  "म्सी",
+  "च्टन",
+  "और",
+  "अब",
+  "ख़ाँ"
+ ]
+}

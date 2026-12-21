@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "DSA ne jeeta Bigg Boss aur pachaas lakh (unverified claim)",
+    "Yung gaane ke baad Gully Gang Records ne sign kiya, aur naukri chhoot gayi (unverified)",
+    "Season ka pehla captain bana (unverified)",
+    "Qazi Touqeer ko haraaya, ScoutOP teesre number pe rahe (unverified)",
+    "Pune se Bigg Boss jeetne wala ye doosra rapper hai, pehla tha MC Stan (unverified)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "sirf baais saal (spelling)",
+    "Machare (slang, may sound forced)",
+    "Yeda (unnatural tag)"
+   ],
+   "one_line_verdict": "Script contains multiple unverified factual claims and a few awkward Hinglish terms, with no hook options to score."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
