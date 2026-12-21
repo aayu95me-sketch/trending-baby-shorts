@@ -10,7 +10,8 @@
    "tag": "BIGG BOSS 20 WINNER · 20 DEC FINALE",
    "img": "20261221-yung-dsa-kaun/real/news-2.jpg",
    "credit": "PHOTO: ARGUS",
-   "fit": "blur"
+   "fit": "cover",
+   "focus": "62% 30%"
   },
   {
    "at": "answer",
@@ -25,7 +26,16 @@
    "at": "rap",
    "big": "12 SAAL SE RAP",
    "color": "green",
-   "tag": "HIP-HOP + MARATHI LYRICS",
+   "tag": "PUNE · BPO NIGHT SHIFT KE SAATH",
+   "img": "20261221-yung-dsa-kaun/real/news-0.jpg",
+   "credit": "PHOTO: DNA",
+   "fit": "blur"
+  },
+  {
+   "at": "marathi",
+   "big": "MARATHI RAP",
+   "color": "gold",
+   "tag": "HIP-HOP + TRAP · MARATHI LYRICS",
    "img": "20261221-yung-dsa-kaun/real/news-0.jpg",
    "credit": "PHOTO: DNA",
    "fit": "blur"
@@ -35,6 +45,15 @@
    "big": "'YEDA YUNG' · GULLY GANG",
    "color": "green",
    "tag": "SEP 2024 · PHIR NAUKRI CHHODI",
+   "img": "20261221-yung-dsa-kaun/real/news-1.jpg",
+   "credit": "PHOTO: SUNDAY GUARDIAN",
+   "fit": "blur"
+  },
+  {
+   "at": "captain",
+   "big": "SEASON KA PEHLA CAPTAIN",
+   "color": "green",
+   "tag": "6 SEP 2026 KO GHAR MEIN ENTRY",
    "img": "20261221-yung-dsa-kaun/real/news-1.jpg",
    "credit": "PHOTO: SUNDAY GUARDIAN",
    "fit": "blur"
@@ -55,7 +74,8 @@
    "tag": "PEHLA: MC STAN (BIGG BOSS 16) · DESERVED YA QAZI? PINNED COMMENT",
    "img": "20261221-yung-dsa-kaun/real/news-2.jpg",
    "credit": "PHOTO: ARGUS",
-   "fit": "blur"
+   "fit": "cover",
+   "focus": "62% 30%"
   },
   {
    "at": "end",
@@ -64,7 +84,8 @@
    "tag": "BIGG BOSS 20 WINNER · 20 DEC FINALE",
    "img": "20261221-yung-dsa-kaun/real/news-2.jpg",
    "credit": "PHOTO: ARGUS",
-   "fit": "blur"
+   "fit": "cover",
+   "focus": "62% 30%"
   }
  ]
 }
