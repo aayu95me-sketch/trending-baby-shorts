@@ -5,9 +5,9 @@
  "scenes": [
   {
    "at": 0,
-   "big": "MUSHEER KHAN · 21 SAAL · 10 CHHAKKE",
+   "big": "MUSHEER KHAN: 10 CHHAKKE",
    "color": "gold",
-   "tag": "VIJAY HAZARE · MUMBAI vs SAURASHTRA · 21 DEC",
+   "tag": "SIRF 21 SAAL · VIJAY HAZARE · MUMBAI vs SAURASHTRA",
    "img": "20261221-musheer-jaiswal/real/mush-0.jpg",
    "credit": "PHOTO: AMAR UJALA",
    "fit": "blur"
@@ -43,9 +43,18 @@
    "at": "stand",
    "big": "287* · 317/2 IN 37.1 OV",
    "color": "gold",
-   "tag": "8 WICKET SE JEET · SAURASHTRA 316 (JADEJA 147)",
+   "tag": "8 WICKET SE JEET · 12.5 OVER BAAKI",
    "img": "20261221-musheer-jaiswal/real/split-0.jpg",
    "credit": "PHOTOS: CRICKETWINNER, AMAR UJALA",
+   "fit": "blur"
+  },
+  {
+   "at": "jadeja",
+   "big": "JADEJA 147 BEKAAR",
+   "color": "red",
+   "tag": "SAURASHTRA 316 · VISHVARAJ 147 (128)",
+   "img": "20261221-musheer-jaiswal/real/mush-0.jpg",
+   "credit": "PHOTO: AMAR UJALA",
    "fit": "blur"
   },
   {
@@ -59,9 +68,9 @@
   },
   {
    "at": "end",
-   "big": "MUSHEER KHAN · 21 SAAL · 10 CHHAKKE",
+   "big": "MUSHEER KHAN: 10 CHHAKKE",
    "color": "gold",
-   "tag": "VIJAY HAZARE · MUMBAI vs SAURASHTRA · 21 DEC",
+   "tag": "SIRF 21 SAAL · VIJAY HAZARE · MUMBAI vs SAURASHTRA",
    "img": "20261221-musheer-jaiswal/real/mush-0.jpg",
    "credit": "PHOTO: AMAR UJALA",
    "fit": "blur"
