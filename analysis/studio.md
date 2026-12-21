@@ -1,10 +1,10 @@
 # Doubt Clear: Studio numbers
 
-Updated 10 Dec 2026 23:37 IST from the YouTube Analytics API (2026-11-10 to 2026-12-10). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 21 Dec 2026 21:28 IST from the YouTube Analytics API (2026-11-10 to 2026-12-21). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
-| Delhi AQI 1700 ya 500? Sach kya hai | 1332 | 50% | 14.0 | 1 | 0 | 9 | 1 | SHORTS 1185, YT_SEARCH 123, YT_CHANNEL 16 |
+| Delhi AQI 1700 ya 500? Sach kya hai | 1333 | 50% | 14.0 | 1 | 0 | 9 | 1 | SHORTS 1185, YT_SEARCH 124, YT_CHANNEL 16 |
 | Ramayana ne 5 din mein kitna kamaya? | 1554 | 80% | 22.0 | 0 | 0 | 53 | 1 | SHORTS 1469, YT_SEARCH 73, YT_CHANNEL 10 |
 | Nvidia CEO aur jasoos? Alice Huang kaun hai | 715 | 55% | 16.0 | 0 | 0 | 8 | 0 | SHORTS 688, YT_SEARCH 12, YT_CHANNEL 6 |
 | Galaxy S27 launch ho gaya? Price ka sach | 22 | 62% | 18.0 | 0 | 0 | 0 | 0 | YT_SEARCH 19, SUBSCRIBER 1, YT_CHANNEL 1 |
@@ -24,7 +24,7 @@ Updated 10 Dec 2026 23:37 IST from the YouTube Analytics API (2026-11-10 to 2026
 
 | Video | 0% | 10% | 20% | 30% | 40% | 50% | 60% | 70% | 80% | 90% | 100% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Delhi AQI 1700 ya 500? Sach kya hai | 103 | 102 | 80 | 62 | 55 | 47 | 43 | 36 | 31 | 10 | 5 |
+| Delhi AQI 1700 ya 500? Sach kya hai | 103 | 102 | 80 | 62 | 55 | 47 | 43 | 36 | 30 | 10 | 5 |
 | Ramayana ne 5 din mein kitna kamaya? | 118 | 111 | 101 | 93 | 88 | 84 | 82 | 80 | 70 | 34 | 20 |
 | Nvidia CEO aur jasoos? Alice Huang kaun hai | 108 | 105 | 89 | 65 | 55 | 48 | 43 | 39 | 37 | 17 | 8 |
 | Galaxy S27 launch ho gaya? Price ka sach | 120 | 100 | 90 | 80 | 70 | 60 | 40 | 40 | 40 | 30 | 30 |
