@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 20 Dec 2026 13:26 IST from the YouTube Data API (public counts). Median latest views: 446. A hit is about 5x the median (playbook rule; re-test).
+Updated 21 Dec 2026 18:03 IST from the YouTube Data API (public counts). Median latest views: 446. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Updated 20 Dec 2026 13:26 IST from the YouTube Data API (public counts). Median 
 | 2026-11-14 12:00 | [India ko U19 final mein haraane wala ab England ka kaal](https://youtube.com/shorts/YcyewhPtrcQ) | - | - | - | - | 84 | 2 | 1 |  |
 | 2026-11-14 19:00 | [89 all out India ka sabse kam score? Record sirf 1 run se bacha](https://youtube.com/shorts/pilgp9OG3t4) | - | 165 | - | - | 256 | 5 | 1 |  |
 | 2026-11-15 12:00 | [Last ball, 3 run, 1 wicket: India ne Pakistan se final kaise jeeta?](https://youtube.com/shorts/weJrF82U5H8) | - | - | - | - | 77 | 3 | 0 |  |
-| 2026-11-15 15:30 | [Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho](https://youtube.com/shorts/Fp7cRSWnBeI) | - | - | - | - | 2346 | 21 | 0 | yes |
+| 2026-11-15 15:30 | [Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho](https://youtube.com/shorts/Fp7cRSWnBeI) | - | - | - | - | 2347 | 21 | 0 | yes |
 | 2026-11-15 19:00 | [Ramayana ne Jawan ko peeche chhod diya? India mein haan, lekin...](https://youtube.com/shorts/yVQv1Q7KSMI) | - | - | - | - | 5 | 0 | 0 |  |
 | 2026-11-16 08:00 | [IND vs NZ series win](https://youtube.com/shorts/Y4nzY_Z9V8c) | - | - | - | - | 1105 | 13 | 0 |  |
 | 2026-11-16 12:00 | [Sharjeel Imam vs USCIRF](https://youtube.com/shorts/Ebi0n3w3qTI) | - | - | - | - | 150 | 0 | 0 |  |
@@ -31,10 +31,10 @@ Updated 20 Dec 2026 13:26 IST from the YouTube Data API (public counts). Median 
 | 2026-11-17 12:00 | [Census self-form](https://youtube.com/shorts/8K1Mh8ipl30) | - | - | - | - | 140 | 0 | 0 |  |
 | 2026-11-17 19:00 | [Robert Pattinson as James Bond](https://youtube.com/shorts/l0VR46JunoA) | - | - | - | - | 103 | 0 | 0 |  |
 | 2026-11-18 08:00 | [India vs Pakistan SAFF final](https://youtube.com/shorts/4-ig0iKmD_M) | - | - | - | - | 1206 | 28 | 0 |  |
-| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12710 | 132 | 4 | yes |
+| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12726 | 132 | 4 | yes |
 | 2026-11-18 19:00 | [Dhoni retires CSK mentor](https://youtube.com/shorts/2a2L7hBvLVU) | - | - | - | - | 115 | 1 | 0 |  |
 | 2026-11-19 12:00 | [Vande Bharat 36000 fine](https://youtube.com/shorts/54XFyTdPbrI) | - | - | - | - | 1257 | 17 | 1 |  |
-| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 13133 | 188 | 3 | yes |
+| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 13159 | 188 | 3 | yes |
 | 2026-11-20 08:00 | [Phone loans warning](https://youtube.com/shorts/kDSXPNq8IUs) | - | - | - | - | 191 | 0 | 1 |  |
 | 2026-11-20 12:00 | [Ananya Birla kaun hai](https://youtube.com/shorts/Z-sDvDlHaTY) | - | - | - | - | 1374 | 12 | 3 |  |
 | 2026-11-20 15:00 | [PS5 + GTA 6](https://youtube.com/shorts/argEAZpmXY8) | - | - | - | - | 1478 | 26 | 1 |  |
@@ -46,7 +46,7 @@ Updated 20 Dec 2026 13:26 IST from the YouTube Data API (public counts). Median 
 | 2026-11-24 13:00 | [Bisleri unsafe](https://youtube.com/shorts/QIkDxfkG8Lk) | - | - | - | 253 | 257 | 3 | 0 |  |
 | 2026-11-24 16:00 | [WTC final India](https://youtube.com/shorts/FreOsmPuZEQ) | - | - | 558 | 594 | 602 | 6 | 0 |  |
 | 2026-11-25 09:30 | [Sooryavanshi 204](https://youtube.com/shorts/zO0hFKy5K94) | - | - | - | 1633 | 1640 | 34 | 2 |  |
-| 2026-11-26 09:30 | [Hycross facelift price](https://youtube.com/shorts/AXZrxK6PCVQ) | - | - | - | 144 | 149 | 1 | 0 |  |
+| 2026-11-26 09:30 | [Hycross facelift price](https://youtube.com/shorts/AXZrxK6PCVQ) | - | - | - | 144 | 153 | 1 | 0 |  |
 | 2026-11-27 09:30 | [vivo X500 price](https://youtube.com/shorts/UCuA2HOgt0k) | - | - | - | 32 | 33 | 0 | 0 |  |
 | 2026-11-27 12:30 | [India A vs Sri Lanka A semi](https://youtube.com/shorts/I3gSDYAohYM) | - | - | - | 429 | 435 | 9 | 0 |  |
 | 2026-11-28 08:00 | [Rohit MI captain 2027](https://youtube.com/shorts/udpIG5BJm3Q) | - | - | - | 176 | 177 | 1 | 0 |  |
@@ -60,20 +60,21 @@ Updated 20 Dec 2026 13:26 IST from the YouTube Data API (public counts). Median 
 | 2026-12-08 09:30 | [Rs 1000 ki gaddi Rs 1500 note shortage](https://youtube.com/shorts/eI0l3Lh8080) | - | - | 597 | 1003 | 1039 | 5 | 0 |  |
 | 2026-12-09 09:30 | [WhatsApp SIM rule 1 Jan band](https://youtube.com/shorts/vZdk_rV7qIA) | - | - | - | 1097 | 1108 | 7 | 0 |  |
 | 2026-12-11 09:30 | [Harmanpreet Test 100 teeno format](https://youtube.com/shorts/cswDqerJvF4) | - | - | 401 | 427 | 428 | 21 | 0 |  |
-| 2026-12-11 12:30 | [Khan Sir accident hadsa ya saazish](https://youtube.com/shorts/DbGcn4YM10Y) | - | - | 1607 | 1659 | 1663 | 39 | 7 |  |
+| 2026-12-11 12:30 | [Khan Sir accident hadsa ya saazish](https://youtube.com/shorts/DbGcn4YM10Y) | - | - | 1607 | 1659 | 1664 | 39 | 7 |  |
 | 2026-12-12 11:00 | [Gauri Khan Torii FDA sahi ya zyaadti](https://youtube.com/shorts/KYaAPc3pQ_M) | - | - | - | 1516 | 1521 | 12 | 2 |  |
 | 2026-12-12 14:00 | [Kasab biryani sach ya jhooth](https://youtube.com/shorts/8tCEubbzeuU) | - | - | - | 430 | 446 | 3 | 1 |  |
-| 2026-12-12 17:00 | [Punch monkey maut kaise hui](https://youtube.com/shorts/w1T_aQfOkAg) | - | 1480 | 9543 | 12101 | 12346 | 221 | 12 | yes |
-| 2026-12-13 09:30 | [Royal Stag No.1 whisky Scotch hai bhi](https://youtube.com/shorts/COWPWlvhQOE) | - | - | 778 | 1335 | 1501 | 19 | 3 |  |
+| 2026-12-12 17:00 | [Punch monkey maut kaise hui](https://youtube.com/shorts/w1T_aQfOkAg) | - | 1480 | 9543 | 12101 | 12367 | 221 | 12 | yes |
+| 2026-12-13 09:30 | [Royal Stag No.1 whisky Scotch hai bhi](https://youtube.com/shorts/COWPWlvhQOE) | - | - | 778 | 1335 | 1519 | 19 | 3 |  |
 | 2026-12-13 23:00 | [Kohli-Rohit 2 shatak phir bhi haar](https://youtube.com/shorts/GPpMb-JE6Vg) | - | - | - | - | 2141 | 34 | 9 |  |
-| 2026-12-15 09:30 | [840 run 4 run se faisla Sai ya Sooryavanshi](https://youtube.com/shorts/A1P6Qc_ukYg) | - | - | - | 1035 | 1040 | 27 | 4 |  |
+| 2026-12-15 09:30 | [840 run 4 run se faisla Sai ya Sooryavanshi](https://youtube.com/shorts/A1P6Qc_ukYg) | - | - | - | 1035 | 1039 | 26 | 4 |  |
 | 2026-12-15 12:30 | [WhatsApp-Insta down IndiGo flights hacker ka hamla](https://youtube.com/shorts/BbeSDNhsS-Q) | - | - | - | 973 | 973 | 6 | 0 |  |
-| 2026-12-16 09:30 | [King release se pehle 665 crore Jawan record todegi](https://youtube.com/shorts/KQisWo_pDwI) | - | - | - | 3877 | 3955 | 45 | 0 | yes |
+| 2026-12-16 09:30 | [King release se pehle 665 crore Jawan record todegi](https://youtube.com/shorts/KQisWo_pDwI) | - | - | - | 3877 | 3963 | 45 | 0 | yes |
 | 2026-12-16 12:30 | [TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa](https://youtube.com/shorts/VX3p4sFygvw) | - | - | - | 1188 | 1190 | 1 | 0 |  |
-| 2026-12-18 12:30 | [Doomsday ne Pushpa 2 ka record toda Day 1](https://youtube.com/shorts/pcAArmpmRrc) | 372 | - | 2221 | - | 2325 | 27 | 2 | yes |
-| 2026-12-18 15:30 | [TEST Bigg Boss 20 winner kaun viral voting list sach](https://youtube.com/shorts/77AYDCrBL-Y) | - | - | 3760 | - | 3913 | 41 | 4 | yes |
-| 2026-12-20 00:30 | [IND vs SL decider Gill 172 ya Kohli 57va](https://youtube.com/shorts/Bp0-rrls1ps) | - | - | - | - | 1509 | 28 | 0 |  |
-| 2026-12-20 14:30 | [Sayali Satghare kaun hai pehli ball pe captain out](https://youtube.com/shorts/LMDkhYYEWNk) | - | - | - | - | - | - | - |  |
-| 2026-12-20 17:30 | [Bank of Maharashtra cyber attack paisa safe](https://youtube.com/shorts/eZfEKGROckc) | - | - | - | - | - | - | - |  |
+| 2026-12-18 12:30 | [Doomsday ne Pushpa 2 ka record toda Day 1](https://youtube.com/shorts/pcAArmpmRrc) | 372 | - | 2221 | 2425 | 2425 | 27 | 2 | yes |
+| 2026-12-18 15:30 | [TEST Bigg Boss 20 winner kaun viral voting list sach](https://youtube.com/shorts/77AYDCrBL-Y) | - | - | 3760 | 4281 | 4281 | 44 | 4 | yes |
+| 2026-12-20 00:30 | [IND vs SL decider Gill 172 ya Kohli 57va](https://youtube.com/shorts/Bp0-rrls1ps) | - | - | - | - | 1826 | 31 | 0 |  |
+| 2026-12-20 14:30 | [Sayali Satghare kaun hai pehli ball pe captain out](https://youtube.com/shorts/LMDkhYYEWNk) | - | - | 1735 | - | 1735 | 21 | 0 |  |
+| 2026-12-20 17:30 | [Bank of Maharashtra cyber attack paisa safe](https://youtube.com/shorts/eZfEKGROckc) | - | - | 240 | - | 240 | 2 | 0 |  |
+| 2026-12-21 19:00 | [Bigg Boss 20 winner Yung DSA voting list galat](https://youtube.com/shorts/6ePXf9RYR2s) | - | - | - | - | - | - | - |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.
