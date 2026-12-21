@@ -83,7 +83,7 @@ in YouTube Studio through Chrome (files under 10 MB, so the Mac makes ~9 MB copi
 
 | Gate | Checks | Pass bar |
 |---|---|---|
-| **1 Script** | Facts checked on an original or official source; the doubt is answered with the truth; hook; viewer-moment card (`viewer.md`); line-to-visual sheet (`visuals.json` / `scenes.json`) | Council average 7+/10, zero fact issues, viewer card 8+ |
+| **1 Script** | Facts checked on an original or official source; the doubt is answered with the truth; hook; drop-off rules in 6c (face/name in frame 1, line 2 = answer + lekin, twist ending, 27-32 s); viewer-moment card (`viewer.md`); line-to-visual sheet (`visuals.json` / `scenes.json`) | Council average 7+/10, zero fact issues, viewer card 8+ |
 | **2 Voice** | Indian accent; every spoken number and name matches the screen; no foreign currency words; no click at the end | Pass/fail (automatic checks in `align.py`) |
 | **3 Visuals** | Contact sheet: each shot shows the real subject of its line, effects calm, faces not covered by text, no captions | Average 7+ |
 | **4 Whole reel** | Gemini watches the reel: first-second stop score; viewer card re-scored ("Would I stop? Would I do the action?") | Stop 8+, viewer card 8+, then Claude signs off and Ayush approves the batch |
@@ -139,7 +139,7 @@ No blog stats like "X% swipe in 3 seconds": no peer-reviewed source.
 
 ## 6. Format and visuals
 
-- **Length:** playbook guess 18-22 s; re-test against our current length. Question first, answer after; the end loops back to frame 1.
+- **Length:** 27-32 s (21 Dec data: median 839 views vs 261 under 27 s and 246 over 32 s). Never over 32 s. Question first, answer after; the end loops back to frame 1.
 - **Layout (current, approved by Ayush 10 Nov):** real photo/clip of the line's subject fills the top; big beat text sits low (top 1020) so the
   photo stays clean; small photo credits; gold story-style progress bar (one segment per beat) near the bottom. No captions.
 - **Frame 1:** real, recognisable subject of the topic in motion plus a 3-5 word hook question for the first 2 s. Never a still title card.
@@ -181,6 +181,29 @@ Free, and they don't touch Ayush's decisions (no captions, real visuals, speed f
 
 **Not adopted here:** caption pills A/B (Ayush: no captions), a phone shoot of props (topics change daily), finance segments and
 posting-by-segment slots, trending audio on YouTube, remixing other Shorts ("reused content" risk).
+
+---
+
+## 6c. Drop-off rules (21 Dec 2026, from 60 retention curves + Studio stayed-to-watch; LESSONS.md "21 Dec drop-off read")
+
+Where we lose viewers: (1) the swipe at second 0 (channel 47% swiped; hits keep 55-62%, flops 26-36%), (2) seconds 3-9 = lines 2-3
+(avg -33 points), (3) the spoken CTA at the end (avg -23 points, kills the loop). Every Short must pass these at gate 1 and gate 4:
+
+1. **Frame 1 + line 1 = a face or name lakhs already know, in the first 2 words, plus a number or a fight.** Real photo of that person/thing,
+   never a building, logo or collage. If the story has no known face/name, reframe around one or skip the topic.
+2. **Line 2 answers AND opens a new number fight:** "Haan, lekin ...", "Nahi, asli number X hai, lekin ...". Never start line 2 with
+   background ("X ne bataya...", "Kal bank ne..."), and never a flat "Haan pakka" that closes the doubt with nothing left open.
+3. **Line 3 lands the surprising number** (the reason to stay).
+4. **No spoken "Comment karo" ending.** The last line is a twist or a loop line that runs into line 1. The comment question moves to
+   the pinned comment and a small on-screen tag in the last beat.
+5. **27-32 s.** Cut to fit.
+6. **Gate 4 bar:** Gemini first-second stop score 8+ AND it must name the face/name it sees in frame 1.
+7. **After 48 h:** read Studio "Stayed to watch". Under 45% = log the frame-1 reason in LESSONS.md; that lane/frame type is on notice.
+
+**Long videos:** the leak is the click (IPL 0.9% CTR on 7,000 impressions, King 2.7%) and the first 30 s (IPL 52% left at 30 s).
+- 3 thumbnail + title options per long, run YouTube's Test & compare; thumbnail = one face + one big number + max 3 words; title = the search phrase.
+- First 30 s = the answer + the one number that surprises. No intro, no "is video mein", no setup before it.
+- Every feeder Short's related video = the long.
 
 ---
 
