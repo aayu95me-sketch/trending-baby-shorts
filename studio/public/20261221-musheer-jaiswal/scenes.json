@@ -1,0 +1,16 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: PTI/THEPRINT, INDIA.COM · 21 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "MUSHEER KHAN KAUN?", "color": "gold", "tag": "VIJAY HAZARE · MUMBAI vs SAURASHTRA · ALUR", "img": "20261221-musheer-jaiswal/real/mush-0.jpg", "credit": "PHOTO: AMAR UJALA", "fit": "blur"},
+  {"at": "early", "big": "30/2 · TARGET 317", "color": "red", "tag": "SAURASHTRA 316 · VISHVARAJ JADEJA 147", "img": "20261221-musheer-jaiswal/real/mush-1.jpg", "credit": "PHOTO: CRICTODAY", "fit": "blur"},
+  {"at": "ton", "big": "139* (93) · 10 CHHAKKE", "color": "green", "tag": "50 IN 43 BALLS · 100 IN 77 BALLS", "img": "20261221-musheer-jaiswal/real/mush-0.jpg", "credit": "PHOTO: AMAR UJALA", "fit": "blur"},
+  {"at": "first", "big": "PEHLA LIST A SHATAK", "color": "gold", "tag": "PICHHLA BEST: 79", "img": "20261221-musheer-jaiswal/real/mush-1.jpg", "credit": "PHOTO: CRICTODAY", "fit": "blur"},
+  {"at": "jaiswal", "big": "JAISWAL 166* (111)", "color": "green", "tag": "LAGAATAR 2 SHATAK · PLAYER OF THE MATCH", "img": "20261221-musheer-jaiswal/real/jais-2.jpg", "credit": "PHOTO: CRICKETWINNER", "fit": "blur"},
+  {"at": "stand", "big": "287* KI SAAJHEDAARI", "color": "gold", "tag": "317/2 IN 37.1 OVERS · 8 WICKET SE JEET", "img": "20261221-musheer-jaiswal/real/split-0.jpg", "credit": "PHOTOS: CRICKETWINNER, AMAR UJALA", "fit": "blur"},
+  {"at": "who", "big": "SARFARAZ KA BHAI · 21 SAAL", "color": "gold", "tag": "U19 WORLD CUP 2024 · 2 SHATAK", "img": "20261221-musheer-jaiswal/real/mush-2.jpg", "credit": "PHOTO: CRICTRACKER", "fit": "blur"},
+  {"at": "cta", "big": "JAISWAL YA MUSHEER?", "color": "gold", "tag": "ASLI HERO KAUN? COMMENT KARO", "img": "20261221-musheer-jaiswal/real/split-0.jpg", "credit": "PHOTOS: CRICKETWINNER, AMAR UJALA", "fit": "blur"},
+  {"at": "end", "big": "MUSHEER KHAN KAUN?", "color": "gold", "tag": "VIJAY HAZARE · MUMBAI vs SAURASHTRA · ALUR", "img": "20261221-musheer-jaiswal/real/mush-0.jpg", "credit": "PHOTO: AMAR UJALA", "fit": "blur"}
+ ]
+}
