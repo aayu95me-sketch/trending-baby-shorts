@@ -7,3 +7,7 @@ Loop: last line "Ab sawaal ye nahi ki Jaiswal kaun hai. Sawaal ye hai ki" -> lin
 Length 30.4 s. Voice: our Whisper (small) transcript shows a possible repeated phrase around line 3 ("...naabad ek sau untaalis maare" twice?) - PLEASE LISTEN and say if the voice repeats or stutters anywhere, and whether "do sau sattaasi" (287) is clear.
 Concerns: (1) orange-jersey photo on line 2 may be Sarfaraz (fits "Sarfaraz ka bhai" line) - fine?; (2) no Jadeja photo for the Jadeja line (Musheer stadium photo); (3) Jaiswal photos are VHT Mumbai kit.
 Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.
+
+## Round 3 render (after r1 fixes)
+- Jadeja line replaced (no Jadeja photo exists in our sources): "Saurashtra ke teen sau solah run bhi chhote pad gaye." on Musheer batting photo; tag keeps "SAURASHTRA 316 (JADEJA 147) · MUMBAI 317/2".
+- New voice take, 30.8 s. Our Whisper hallucinated noise over lines 4-5 (Jaiswal + 287 lines) but audio energy is continuous speech. PLEASE LISTEN: is "lagaataar doosra shatak jadaa" and "do sau sattaasi" clean, no stutter/repeat/garble? Final scores + PASS/FAIL please.

@@ -7,3 +7,8 @@ Loop: last line "...Pehla tha MC Stan. Aur ab" -> line 1 "Yung DSA ne jeeta Bigg
 Length 29.9 s. Voice: our Whisper transcript garbles around "naukri chhoot gayi" and the ending ("ab ab ab ab") - PLEASE LISTEN and say if the voice stutters, repeats or garbles, and whether the ending is clean.
 Concerns: (1) "Aur ab" ending may sound cut rather than a loop; (2) two scenes reuse the same DNA/Sunday Guardian images.
 Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.
+
+## Round 3 render (after r1 fixes)
+- rap scene now Variety India photo of DSA, marathi scene a close-up of DSA (Zee News) = no image repeats across 3 beats. Same voice (Gemini heard it clean). 29.9 s.
+- Not done: stock photos (rule: real photos only), CTA overlay (6c bans spoken CTA; the question is in the last-beat tag + pinned comment), TTS speed-up (would drop under 27 s).
+Final scores + PASS/FAIL please.
