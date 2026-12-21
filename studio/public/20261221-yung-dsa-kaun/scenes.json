@@ -1,0 +1,70 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: DNA, INDIA TV · 21 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "YUNG DSA · ₹50 LAKH · ASLI NAAM?",
+   "color": "gold",
+   "tag": "BIGG BOSS 20 WINNER · 20 DEC FINALE",
+   "img": "20261221-yung-dsa-kaun/real/news-2.jpg",
+   "credit": "PHOTO: ARGUS",
+   "fit": "blur"
+  },
+  {
+   "at": "answer",
+   "big": "HARSH VIJAY MACHARE",
+   "color": "gold",
+   "tag": "22 SAAL · YERWADA, PUNE · LEKIN: BPO NIGHT SHIFT",
+   "img": "20261221-yung-dsa-kaun/real/news-0.jpg",
+   "credit": "PHOTO: DNA",
+   "fit": "blur"
+  },
+  {
+   "at": "rap",
+   "big": "12 SAAL SE RAP",
+   "color": "green",
+   "tag": "HIP-HOP + MARATHI LYRICS",
+   "img": "20261221-yung-dsa-kaun/real/news-0.jpg",
+   "credit": "PHOTO: DNA",
+   "fit": "blur"
+  },
+  {
+   "at": "song",
+   "big": "'YEDA YUNG' · GULLY GANG",
+   "color": "green",
+   "tag": "SEP 2024 · PHIR NAUKRI CHHODI",
+   "img": "20261221-yung-dsa-kaun/real/news-1.jpg",
+   "credit": "PHOTO: SUNDAY GUARDIAN",
+   "fit": "blur"
+  },
+  {
+   "at": "final",
+   "big": "QAZI TOUQEER RUNNER-UP",
+   "color": "red",
+   "tag": "3RD SCOUTOP · 4TH GULLU · 5TH ARISHFA",
+   "img": "20261221-yung-dsa-kaun/real/qazi.jpg",
+   "credit": "PHOTO: VARIETY INDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "twist",
+   "big": "PUNE KA 2ND RAPPER WINNER",
+   "color": "gold",
+   "tag": "PEHLA: MC STAN (BIGG BOSS 16) · DESERVED YA QAZI? PINNED COMMENT",
+   "img": "20261221-yung-dsa-kaun/real/news-2.jpg",
+   "credit": "PHOTO: ARGUS",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "YUNG DSA · ₹50 LAKH · ASLI NAAM?",
+   "color": "gold",
+   "tag": "BIGG BOSS 20 WINNER · 20 DEC FINALE",
+   "img": "20261221-yung-dsa-kaun/real/news-2.jpg",
+   "credit": "PHOTO: ARGUS",
+   "fit": "blur"
+  }
+ ]
+}
