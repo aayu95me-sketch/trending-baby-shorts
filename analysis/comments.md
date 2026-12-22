@@ -1,14 +1,14 @@
 # Doubt Clear comments and engagement
 
-Updated 22 Dec 2026 15:11 IST from the YouTube Data API. 80 public uploads, 97,349 views, 1,375 likes, 72 comments.
+Updated 22 Dec 2026 15:44 IST from the YouTube Data API. 80 public uploads, 97,384 views, 1,376 likes, 72 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 141 | 4 | 0 | 2.8 |
-| 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 115 | 6 | 0 | 5.2 |
+| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 198 | 4 | 0 | 2.0 |
+| 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 92 | 6 | 0 | 6.5 |
 | 2026-12-21 19:00 | [Bigg Boss 20 winner Yung DSA! Voting list galat nikli? Qazi ke saath galat hua? 🏆 #shorts](https://youtu.be/6ePXf9RYR2s) | 7 | 0 | 0 | 0.0 |
 | 2026-12-20 17:30 | [Bank of Maharashtra par cyber attack! Customers ka paisa safe hai? 🏦 #shorts](https://youtu.be/eZfEKGROckc) | 245 | 2 | 0 | 0.8 |
-| 2026-12-20 14:30 | [Sayali Satghare kaun hai? Pehli ball pe captain out, 4 wicket! 🏏 #shorts](https://youtu.be/LMDkhYYEWNk) | 1949 | 24 | 0 | 1.2 |
+| 2026-12-20 14:30 | [Sayali Satghare kaun hai? Pehli ball pe captain out, 4 wicket! 🏏 #shorts](https://youtu.be/LMDkhYYEWNk) | 1950 | 25 | 0 | 1.3 |
 | 2026-12-20 12:00 | [King Box Office: ₹665 Crore Pehle Hi, Phir Bhi Hit Pakki Nahi? Jawan Ka Record Tootega? Poora Hisaab](https://youtu.be/ZCJ0LQNQhzc) | 269 | 6 | 0 | 2.2 |
 | 2026-12-20 00:30 | [Pehla match haare, phir bhi series India ki! Gill 172* ya Kohli ka 57va? 🏏 #shorts](https://youtu.be/Bp0-rrls1ps) | 1836 | 31 | 0 | 1.7 |
 | 2026-12-18 15:30 | [Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts](https://youtu.be/77AYDCrBL-Y) | 4845 | 45 | 5 | 0.9 |
