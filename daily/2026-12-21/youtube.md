@@ -2,7 +2,7 @@
 2 Shorts (evidence in picks.md). Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 Per PLAYBOOK 6c: spoken ending is a loop twist; the comment question lives in the pinned comment + last-beat tag.
 
-## 1. Yung DSA kaun hai, scheduled 22 Dec 15:00 IST (Ayush "schedule them" 09:25 IST)
+## 1. Yung DSA kaun hai, scheduled 22 Dec 15:00 IST, N9CCYL03r7A (Ayush "schedule them" 09:25 IST)
 File: 20261221-yung-dsa-kaun (render-20261221-yung-dsa-kaun branch; project files yung-dsa-kaun-v2.mp4)
 Title: Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts
 Description:
@@ -15,9 +15,9 @@ Photos: Argus, DNA, Sunday Guardian, Variety India (news images).
 #biggboss20 #yungdsa #shorts
 Tags: yung dsa, yung dsa real name, yung dsa age, harsh machare, bigg boss 20 winner, bb20 winner, yeda yung, mc stan, qazi touqeer, bigg boss winner 2026
 Pinned comment: Yung DSA = Harsh Vijay Machare, 22, Yerwada Pune 🏆. Aapki raay: DESERVED winner ya trophy Qazi ki thi? 👇
-Related video: King 665 crore (KQisWo_pDwI). NOT a BB20 Short: the BB20 winner Short got 0% feed, likely seen as a near-repeat.
+Related video set: King long video (box office). Not BB20.
 
-## 2. Musheer Khan + Jaiswal, scheduled 22 Dec 11:00 IST
+## 2. Musheer Khan + Jaiswal, scheduled 22 Dec 11:00 IST, rBb9lx1pJUs
 File: 20261221-musheer-jaiswal (render-20261221-musheer-jaiswal branch; project files musheer-jaiswal-v2.mp4)
 Title: Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts
 Description:
@@ -29,4 +29,4 @@ Photos: Amar Ujala, CricToday, CricketWinner, CricTracker (news images).
 #musheerkhan #yashasvijaiswal #vijayhazaretrophy #shorts
 Tags: musheer khan, yashasvi jaiswal, saurashtra vs mumbai, vijay hazare trophy 2026, musheer khan century, jaiswal 166, sarfaraz khan brother, mumbai cricket, list a century
 Pinned comment: Musheer 139* (93) + Jaiswal 166* (111) = 287* 🔥 Asli hero kaun: JAISWAL ya MUSHEER? 👇
-Related video: Sai ya Sooryavanshi, 840 run (A1P6Qc_ukYg).
+Related video set: IND vs SL decider Bp0-rrls1ps (Sai not found in picker).
