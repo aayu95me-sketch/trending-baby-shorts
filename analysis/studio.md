@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 22 Dec 2026 07:31 IST from the YouTube Analytics API (2026-11-10 to 2026-12-22). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 22 Dec 2026 15:43 IST from the YouTube Analytics API (2026-11-10 to 2026-12-22). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -68,10 +68,10 @@ Updated 22 Dec 2026 07:31 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Kohli-Rohit 2 shatak phir bhi haar | 2141 | 88% | 22.0 | 1 | 0 | 34 | 5 | SHORTS 2054, YT_SEARCH 79, YT_CHANNEL 4 |
 | 840 run 4 run se faisla Sai ya Sooryavanshi | 1039 | 73% | 20.0 | 1 | 0 | 27 | 2 | SHORTS 1027, YT_SEARCH 5, YT_CHANNEL 4 |
 | WhatsApp-Insta down IndiGo flights hacker ka hamla | 973 | 38% | 11.0 | 1 | 0 | 6 | 0 | SHORTS 938, YT_SEARCH 30, YT_CHANNEL 4 |
-| King release se pehle 665 crore Jawan record todegi | 3960 | 78% | 17.0 | 3 | 1 | 45 | 0 | SHORTS 3833, YT_SEARCH 89, SUBSCRIBER 35 |
+| King release se pehle 665 crore Jawan record todegi | 3960 | 78% | 17.0 | 3 | 1 | 45 | 0 | SHORTS 3830, YT_SEARCH 90, SUBSCRIBER 35 |
 | TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | 1190 | 65% | 18.0 | 1 | 0 | 1 | 0 | SHORTS 1168, YT_SEARCH 19, YT_CHANNEL 3 |
-| Doomsday ne Pushpa 2 ka record toda Day 1 | 2348 | 80% | 19.0 | 2 | 0 | 27 | 1 | SHORTS 2218, YT_SEARCH 115, YT_OTHER_PAGE 8 |
-| TEST Bigg Boss 20 winner kaun viral voting list sach | 3942 | 74% | 18.0 | 1 | 0 | 41 | 3 | YT_SEARCH 2065, SHORTS 1868, YT_CHANNEL 4 |
+| Doomsday ne Pushpa 2 ka record toda Day 1 | 2348 | 80% | 19.0 | 2 | 0 | 27 | 1 | SHORTS 2216, YT_SEARCH 114, YT_OTHER_PAGE 10 |
+| TEST Bigg Boss 20 winner kaun viral voting list sach | 3942 | 74% | 18.0 | 1 | 0 | 41 | 3 | YT_SEARCH 2074, SHORTS 1856, YT_CHANNEL 4 |
 | IND vs SL decider Gill 172 ya Kohli 57va | 1631 | 73% | 19.0 | 1 | 0 | 28 | 0 | SHORTS 1608, YT_SEARCH 21, YT_CHANNEL 1 |
 | Sayali Satghare kaun hai pehli ball pe captain out | - | - | - | - | - | - | - | - |
 | Bank of Maharashtra cyber attack paisa safe | - | - | - | - | - | - | - | - |
