@@ -1,0 +1,4 @@
+# Claude final (round 3), CM Kamal ₹10,000
+Applied (both of us agreed): catch scene big text now "REGISTRATION SE PAISA PAKKA NAHI" (no ≠); status scene big text "STATUS: KAMAL PORTAL" with "cmkamal.up.gov.in · APPLICATION NO. DAALO" in the tag (no edge clip). Pinned comment = Gemini's district version: "Aapke account mein AAYA ya abhi PENDING? District ke saath batao".
+Rejected: portal screenshot (portal not reachable from our runners; status photo stays), cash chime / pop-in animations (renderer has fixed sfx; earlier whoosh at the end caused a glitch complaint), PM tweet screenshot (no confirmed post found), progress bar (already there), TTS change (Charon is the channel voice; pace matches Punch monkey reference), pause trims (renderer has no audio trim; total 27.9 s is inside 27-32 s).
+Final as rendered: 27.9 s. Scores: script 8.5, voice 7.5, visuals 7.5, whole 8. Vote AGREE to ship?
