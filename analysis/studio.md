@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026-12-22). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 23 Dec 2026 15:35 IST from the YouTube Analytics API (2026-11-10 to 2026-12-23). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | India ko U19 final mein haraane wala ab England ka kaal | 84 | 62% | 15.0 | 0 | 0 | 2 | 1 | SHORTS 73, YT_SEARCH 4, YT_OTHER_PAGE 3 |
 | 89 all out India ka sabse kam score? Record sirf 1 run se bacha | 256 | 78% | 19.0 | 0 | 0 | 5 | 1 | SHORTS 216, YT_SEARCH 33, YT_OTHER_PAGE 3 |
 | Last ball, 3 run, 1 wicket: India ne Pakistan se final kaise jeeta? | 77 | 79% | 22.0 | 0 | 0 | 3 | 0 | SHORTS 67, YT_SEARCH 8, YT_CHANNEL 2 |
-| Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho | 2346 | 77% | 19.0 | 2 | 0 | 21 | 0 | SHORTS 1869, YT_SEARCH 453, YT_OTHER_PAGE 11 |
+| Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho | 2347 | 77% | 19.0 | 2 | 0 | 21 | 0 | SHORTS 1869, YT_SEARCH 454, YT_OTHER_PAGE 11 |
 | Ramayana ne Jawan ko peeche chhod diya? India mein haan, lekin... | 5 | 53% | 15.0 | 0 | 0 | 0 | 0 | YT_SEARCH 3, YT_CHANNEL 2 |
 | IND vs NZ series win | 1105 | 71% | 21.0 | 3 | 0 | 13 | 0 | SHORTS 1080, YT_SEARCH 16, YT_CHANNEL 5 |
 | Sharjeel Imam vs USCIRF | 150 | 49% | 19.0 | 0 | 0 | 0 | 0 | SHORTS 135, YT_SEARCH 10, YT_OTHER_PAGE 3 |
@@ -31,10 +31,10 @@ Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1206 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 55, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12711 | 64% | 18.0 | 6 | 12 | 132 | 2 | YT_SEARCH 10968, SHORTS 1659, YT_CHANNEL 34 |
+| Mexico pterodactyl real or AI | 12723 | 64% | 18.0 | 6 | 12 | 132 | 2 | YT_SEARCH 10980, SHORTS 1659, YT_CHANNEL 34 |
 | Dhoni retires CSK mentor | 115 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 3 |
 | Vande Bharat 36000 fine | 1257 | 64% | 21.0 | 1 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 83, YT_CHANNEL 6 |
-| GTA 6 India price | 13139 | 73% | 27.0 | 9 | 13 | 188 | 2 | YT_SEARCH 10289, SHORTS 2781, YT_CHANNEL 32 |
+| GTA 6 India price | 13155 | 73% | 27.0 | 9 | 13 | 188 | 2 | YT_SEARCH 10305, SHORTS 2781, YT_CHANNEL 32 |
 | Phone loans warning | 191 | 45% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 40, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
@@ -46,7 +46,7 @@ Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Bisleri unsafe | 257 | 42% | 16.0 | 0 | 0 | 3 | 0 | SHORTS 215, YT_SEARCH 37, YT_CHANNEL 5 |
 | WTC final India | 602 | 55% | 20.0 | 0 | 0 | 6 | 0 | SHORTS 565, YT_SEARCH 35, YT_CHANNEL 2 |
 | Sooryavanshi 204 | 1640 | 72% | 32.0 | 2 | 0 | 34 | 1 | SHORTS 1370, YT_SEARCH 256, YT_CHANNEL 7 |
-| Hycross facelift price | 149 | 76% | 32.0 | 0 | 0 | 1 | 0 | SHORTS 103, YT_SEARCH 40, YT_CHANNEL 4 |
+| Hycross facelift price | 153 | 75% | 31.0 | 0 | 0 | 1 | 0 | SHORTS 103, YT_SEARCH 44, YT_CHANNEL 4 |
 | vivo X500 price | 33 | 64% | 27.0 | 0 | 2 | 0 | 0 | SHORTS 25, YT_SEARCH 7, EXT_URL 1 |
 | India A vs Sri Lanka A semi | 435 | 59% | 22.0 | 0 | 0 | 9 | 0 | SHORTS 407, YT_SEARCH 24, YT_CHANNEL 3 |
 | Rohit MI captain 2027 | 177 | 63% | 17.0 | 0 | 0 | 1 | 0 | SHORTS 175, YT_CHANNEL 1, YT_SEARCH 1 |
@@ -63,18 +63,18 @@ Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Khan Sir accident hadsa ya saazish | 1663 | 77% | 23.0 | 1 | 0 | 39 | 4 | SHORTS 1536, YT_SEARCH 115, YT_CHANNEL 5 |
 | Gauri Khan Torii FDA sahi ya zyaadti | 1521 | 66% | 19.0 | 0 | 0 | 12 | 2 | SHORTS 1462, YT_SEARCH 50, YT_OTHER_PAGE 6 |
 | Kasab biryani sach ya jhooth | 446 | 56% | 17.0 | 0 | 0 | 3 | 1 | SHORTS 415, YT_SEARCH 25, YT_CHANNEL 4 |
-| Punch monkey maut kaise hui | 12349 | 77% | 19.0 | 32 | 4 | 221 | 9 | SHORTS 11833, YT_SEARCH 457, YT_CHANNEL 27 |
-| Royal Stag No.1 whisky Scotch hai bhi | 1504 | 70% | 19.0 | 1 | 0 | 19 | 2 | SHORTS 1373, YT_SEARCH 109, YT_CHANNEL 9 |
+| Punch monkey maut kaise hui | 12361 | 77% | 19.0 | 32 | 4 | 221 | 9 | SHORTS 11844, YT_SEARCH 458, YT_CHANNEL 27 |
+| Royal Stag No.1 whisky Scotch hai bhi | 1518 | 70% | 19.0 | 1 | 0 | 19 | 2 | SHORTS 1375, YT_SEARCH 121, YT_CHANNEL 9 |
 | Kohli-Rohit 2 shatak phir bhi haar | 2141 | 88% | 22.0 | 1 | 0 | 34 | 5 | SHORTS 2054, YT_SEARCH 79, YT_CHANNEL 4 |
-| 840 run 4 run se faisla Sai ya Sooryavanshi | 1039 | 73% | 20.0 | 1 | 0 | 27 | 2 | SHORTS 1027, YT_SEARCH 5, YT_CHANNEL 4 |
+| 840 run 4 run se faisla Sai ya Sooryavanshi | 1039 | 73% | 20.0 | 1 | 0 | 26 | 2 | SHORTS 1027, YT_SEARCH 5, YT_CHANNEL 4 |
 | WhatsApp-Insta down IndiGo flights hacker ka hamla | 973 | 38% | 11.0 | 1 | 0 | 6 | 0 | SHORTS 938, YT_SEARCH 30, YT_CHANNEL 4 |
-| King release se pehle 665 crore Jawan record todegi | 3960 | 78% | 17.0 | 3 | 1 | 45 | 0 | SHORTS 3830, YT_SEARCH 90, SUBSCRIBER 35 |
+| King release se pehle 665 crore Jawan record todegi | 3963 | 78% | 17.0 | 3 | 1 | 45 | 0 | SHORTS 3833, YT_SEARCH 92, SUBSCRIBER 35 |
 | TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | 1190 | 65% | 18.0 | 1 | 0 | 1 | 0 | SHORTS 1168, YT_SEARCH 19, YT_CHANNEL 3 |
-| Doomsday ne Pushpa 2 ka record toda Day 1 | 2348 | 80% | 19.0 | 2 | 0 | 27 | 1 | SHORTS 2216, YT_SEARCH 114, YT_OTHER_PAGE 10 |
-| TEST Bigg Boss 20 winner kaun viral voting list sach | 3942 | 74% | 18.0 | 1 | 0 | 41 | 3 | YT_SEARCH 2074, SHORTS 1856, YT_CHANNEL 4 |
-| IND vs SL decider Gill 172 ya Kohli 57va | 1631 | 73% | 19.0 | 1 | 0 | 28 | 0 | SHORTS 1608, YT_SEARCH 21, YT_CHANNEL 1 |
-| Sayali Satghare kaun hai pehli ball pe captain out | - | - | - | - | - | - | - | - |
-| Bank of Maharashtra cyber attack paisa safe | - | - | - | - | - | - | - | - |
+| Doomsday ne Pushpa 2 ka record toda Day 1 | 2423 | 79% | 18.0 | 2 | 0 | 27 | 1 | SHORTS 2290, YT_SEARCH 115, YT_OTHER_PAGE 10 |
+| TEST Bigg Boss 20 winner kaun viral voting list sach | 4266 | 74% | 18.0 | 1 | 0 | 44 | 3 | YT_SEARCH 2311, SHORTS 1944, YT_CHANNEL 5 |
+| IND vs SL decider Gill 172 ya Kohli 57va | 1824 | 74% | 20.0 | 1 | 0 | 31 | 0 | SHORTS 1798, YT_SEARCH 24, YT_CHANNEL 2 |
+| Sayali Satghare kaun hai pehli ball pe captain out | 1690 | 66% | 15.0 | 0 | 0 | 19 | 0 | SHORTS 1551, YT_SEARCH 129, YT_OTHER_PAGE 5 |
+| Bank of Maharashtra cyber attack paisa safe | 238 | 62% | 16.0 | 0 | 0 | 2 | 0 | SHORTS 227, YT_SEARCH 10, YT_OTHER_PAGE 1 |
 | Bigg Boss 20 winner Yung DSA voting list galat | - | - | - | - | - | - | - | - |
 | Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166 | - | - | - | - | - | - | - | - |
 | Yung DSA ka asli naam BPO night shift se BB20 winner | - | - | - | - | - | - | - | - |
@@ -113,7 +113,7 @@ Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Mexico pterodactyl real or AI | 114 | 97 | 83 | 75 | 70 | 65 | 56 | 52 | 50 | 44 | 26 |
 | Dhoni retires CSK mentor | 100 | 100 | 80 | 70 | 50 | 47 | 43 | 33 | 27 | 23 | 3 |
 | Vande Bharat 36000 fine | 112 | 107 | 84 | 69 | 64 | 62 | 60 | 56 | 53 | 36 | 16 |
-| GTA 6 India price | 118 | 108 | 93 | 86 | 80 | 75 | 71 | 67 | 61 | 41 | 25 |
+| GTA 6 India price | 118 | 108 | 93 | 85 | 80 | 75 | 71 | 67 | 61 | 41 | 25 |
 | Phone loans warning | 101 | 96 | 71 | 58 | 48 | 43 | 33 | 30 | 29 | 12 | 4 |
 | Ananya Birla kaun hai | 106 | 98 | 63 | 53 | 49 | 46 | 40 | 37 | 35 | 23 | 7 |
 | PS5 + GTA 6 | 108 | 103 | 78 | 55 | 47 | 40 | 35 | 29 | 26 | 15 | 11 |
@@ -125,7 +125,7 @@ Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Bisleri unsafe | 103 | 101 | 66 | 47 | 43 | 37 | 27 | 27 | 22 | 16 | 5 |
 | WTC final India | 111 | 103 | 69 | 58 | 53 | 49 | 47 | 43 | 37 | 34 | 25 |
 | Sooryavanshi 204 | 122 | 106 | 90 | 80 | 72 | 68 | 66 | 62 | 59 | 55 | 39 |
-| Hycross facelift price | 124 | 106 | 104 | 90 | 80 | 69 | 65 | 63 | 63 | 59 | 25 |
+| Hycross facelift price | 123 | 104 | 102 | 89 | 79 | 68 | 64 | 62 | 62 | 58 | 25 |
 | vivo X500 price | 117 | 117 | 83 | 67 | 67 | 67 | 58 | 58 | 42 | 25 | 17 |
 | India A vs Sri Lanka A semi | 110 | 103 | 82 | 70 | 59 | 55 | 49 | 46 | 42 | 31 | 13 |
 | Rohit MI captain 2027 | 111 | 106 | 92 | 80 | 76 | 63 | 55 | 48 | 44 | 30 | 15 |
@@ -143,17 +143,17 @@ Updated 22 Dec 2026 15:44 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Gauri Khan Torii FDA sahi ya zyaadti | 114 | 109 | 86 | 74 | 66 | 63 | 60 | 57 | 52 | 43 | 24 |
 | Kasab biryani sach ya jhooth | 114 | 106 | 79 | 60 | 55 | 53 | 47 | 41 | 39 | 34 | 13 |
 | Punch monkey maut kaise hui | 125 | 110 | 103 | 86 | 79 | 75 | 71 | 66 | 62 | 58 | 41 |
-| Royal Stag No.1 whisky Scotch hai bhi | 121 | 114 | 101 | 81 | 71 | 65 | 60 | 55 | 52 | 49 | 37 |
+| Royal Stag No.1 whisky Scotch hai bhi | 121 | 114 | 101 | 80 | 70 | 65 | 60 | 55 | 52 | 49 | 37 |
 | Kohli-Rohit 2 shatak phir bhi haar | 127 | 114 | 106 | 97 | 93 | 89 | 85 | 82 | 75 | 68 | 54 |
 | 840 run 4 run se faisla Sai ya Sooryavanshi | 122 | 114 | 97 | 80 | 71 | 67 | 64 | 62 | 59 | 54 | 38 |
 | WhatsApp-Insta down IndiGo flights hacker ka hamla | 103 | 100 | 71 | 36 | 27 | 25 | 25 | 20 | 18 | 14 | 7 |
-| King release se pehle 665 crore Jawan record todegi | 124 | 112 | 108 | 92 | 79 | 72 | 70 | 66 | 60 | 56 | 47 |
+| King release se pehle 665 crore Jawan record todegi | 124 | 112 | 108 | 92 | 79 | 72 | 70 | 66 | 60 | 55 | 47 |
 | TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | 117 | 108 | 97 | 82 | 68 | 61 | 53 | 47 | 42 | 37 | 31 |
-| Doomsday ne Pushpa 2 ka record toda Day 1 | 132 | 119 | 109 | 91 | 82 | 76 | 71 | 67 | 62 | 58 | 44 |
-| TEST Bigg Boss 20 winner kaun viral voting list sach | 125 | 108 | 101 | 88 | 81 | 74 | 68 | 60 | 56 | 51 | 44 |
-| IND vs SL decider Gill 172 ya Kohli 57va | 129 | 112 | 97 | 82 | 74 | 70 | 68 | 62 | 59 | 52 | 38 |
-| Sayali Satghare kaun hai pehli ball pe captain out | - | - | - | - | - | - | - | - | - | - | - |
-| Bank of Maharashtra cyber attack paisa safe | - | - | - | - | - | - | - | - | - | - | - |
+| Doomsday ne Pushpa 2 ka record toda Day 1 | 132 | 119 | 109 | 91 | 82 | 76 | 70 | 66 | 62 | 57 | 44 |
+| TEST Bigg Boss 20 winner kaun viral voting list sach | 125 | 109 | 102 | 87 | 80 | 73 | 68 | 59 | 56 | 51 | 44 |
+| IND vs SL decider Gill 172 ya Kohli 57va | 130 | 113 | 97 | 82 | 75 | 71 | 69 | 63 | 60 | 53 | 39 |
+| Sayali Satghare kaun hai pehli ball pe captain out | 116 | 108 | 103 | 85 | 72 | 63 | 54 | 48 | 43 | 36 | 26 |
+| Bank of Maharashtra cyber attack paisa safe | 114 | 113 | 96 | 70 | 65 | 61 | 51 | 45 | 39 | 32 | 29 |
 | Bigg Boss 20 winner Yung DSA voting list galat | - | - | - | - | - | - | - | - | - | - | - |
 | Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166 | - | - | - | - | - | - | - | - | - | - | - |
 | Yung DSA ka asli naam BPO night shift se BB20 winner | - | - | - | - | - | - | - | - | - | - | - |
