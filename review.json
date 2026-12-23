@@ -1,0 +1,26 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Gill aur Rahul Australia Test series ke camp mein hain – unverified claim",
+    "Sri Lanka series se pehle Shreyas se vice‑captaincy chheen li gayi thi – unverified claim",
+    "Coach bhi Gambhir nahi, VVS Laxman – speculative claim about coach appointment",
+    "Series teen January ko Kolkata se shuru – specific date without cited source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "use of English word “answer” in Hindi sentence (Bilkul@answer nahi)",
+    "phrase “bench teeno ODI bahar baithe” sounds unnatural for a young Delhi speaker"
+   ],
+   "one_line_verdict": "The script contains several unverified claims and a couple of awkward Hinglish phrases, but no number mismatches; no hook options were provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
