@@ -1,0 +1,38 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unattributed claim presented as fact: 'Modi ne ek crore mahilaon ko das hazaar bheje' does not cite an official scheme or verifiable source."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "The script cuts off abruptly at the end and presents specific cash transfer figures without naming the scheme or source."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Modi ne ek crore mahilaon ko das hazaar bheje – unverified factual claim about a real person without source",
+    "Akhilesh Yadav ne garib mahilaon ko chaalis hazaar saalana ka vaada kiya – unverified promise claim about a politician without source",
+    "baais December ko Varanasi se gaya – vague monetary claim lacking attribution"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Aapka aaya ya nahi? – unnatural phrasing for a young Delhi speaker",
+    "baais December – typo/mispronounced month reference",
+    "catch se paisa pakka nahi – mixing English ‘catch’ awkwardly",
+    "second das hazaar – mixing English ‘second’ with Hindi number",
+    "Status@status – redundant wording",
+    "saalana – should be ‘saal ka’ for natural usage"
+   ],
+   "one_line_verdict": "The script contains unverified political claims and several unnatural Hinglish expressions, but no number mismatches or hook options."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
