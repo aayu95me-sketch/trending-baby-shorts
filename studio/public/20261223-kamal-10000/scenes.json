@@ -1,0 +1,70 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: PTI/THEPRINT, THE WEEK · 22 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "1 CRORE MAHILAON KO ₹10,000!",
+   "color": "gold",
+   "tag": "CM KAMAL YOJANA · PEHLI KISHT · 22 DEC",
+   "img": "20261223-kamal-10000/real/news-1.jpg",
+   "credit": "PHOTO: DD INDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "answer",
+   "big": "22 DEC · VARANASI SE",
+   "color": "green",
+   "tag": "LEKIN TARGET: 3 CRORE MAHILAYEIN",
+   "img": "20261223-kamal-10000/real/news-0.jpg",
+   "credit": "PHOTO: PMINDIA.GOV.IN",
+   "fit": "blur"
+  },
+  {
+   "at": "catch",
+   "big": "REGISTRATION ≠ PAISA PAKKA",
+   "color": "red",
+   "tag": "PEHLE VERIFY, PHIR APPROVE",
+   "img": "20261223-kamal-10000/real/news-3.jpg",
+   "credit": "PHOTO: SWARAJYA",
+   "fit": "blur"
+  },
+  {
+   "at": "second",
+   "big": "DOOSRE ₹10,000: LOAN MANZOOR HONE PAR",
+   "color": "gold",
+   "tag": "LOAN ₹10 LAKH TAK · BINA BYAAJ",
+   "img": "20261223-kamal-10000/real/woman.jpg",
+   "credit": "PHOTO: BUSINESS TODAY",
+   "fit": "blur"
+  },
+  {
+   "at": "status",
+   "big": "STATUS: cmkamal.up.gov.in",
+   "color": "green",
+   "tag": "APPLICATION NUMBER DAALO",
+   "img": "20261223-kamal-10000/real/modi-credit.jpg",
+   "credit": "PHOTO: SARKARITEL",
+   "fit": "blur"
+  },
+  {
+   "at": "twist",
+   "big": "AKHILESH: ₹40,000 SAALANA KA VAADA",
+   "color": "red",
+   "tag": "AAPKE ACCOUNT MEIN AAYA? PINNED COMMENT",
+   "img": "20261223-kamal-10000/real/akhilesh.jpg",
+   "credit": "PHOTO: WIKIMEDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "1 CRORE MAHILAON KO ₹10,000!",
+   "color": "gold",
+   "tag": "CM KAMAL YOJANA · PEHLI KISHT · 22 DEC",
+   "img": "20261223-kamal-10000/real/news-1.jpg",
+   "credit": "PHOTO: DD INDIA",
+   "fit": "blur"
+  }
+ ]
+}

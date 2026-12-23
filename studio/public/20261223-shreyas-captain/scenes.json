@@ -1,0 +1,70 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: ICC, BCCI SQUAD · 23 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "KOHLI-ROHIT AB SHREYAS KE UNDER!",
+   "color": "gold",
+   "tag": "IND vs ZIM · 3 ODI · BCCI SQUAD 23 DEC",
+   "img": "20261223-shreyas-captain/real/split-0.jpg",
+   "credit": "PHOTOS: WIKIMEDIA, SPORTSTAK/GETTY",
+   "fit": "blur"
+  },
+  {
+   "at": "answer",
+   "big": "GILL + RAHUL: TEST CAMP",
+   "color": "green",
+   "tag": "AUSTRALIA TEST SERIES · LEKIN SHREYAS SE VC CHHEENI THI",
+   "img": "20261223-shreyas-captain/real/news-0.jpg",
+   "credit": "PHOTO: CRICTRACKER",
+   "fit": "blur"
+  },
+  {
+   "at": "bench",
+   "big": "SL KE 3 ODI BAHAR → AB CAPTAIN",
+   "color": "gold",
+   "tag": "SHREYAS IYER · ODI CAPTAIN vs ZIMBABWE",
+   "img": "20261223-shreyas-captain/real/shreyas-bat.jpg",
+   "credit": "PHOTO: YAHOO/CRICKET NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "vc",
+   "big": "VC: ISHAN KISHAN",
+   "color": "green",
+   "tag": "NAMAN DHIR BHI SQUAD MEIN · 15 KHILADI",
+   "img": "20261223-shreyas-captain/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "coach",
+   "big": "COACH: VVS LAXMAN",
+   "color": "red",
+   "tag": "GAMBHIR TEST TEAM KE SAATH",
+   "img": "20261223-shreyas-captain/real/news-2.jpg",
+   "credit": "PHOTO: CRICTRACKER",
+   "fit": "blur"
+  },
+  {
+   "at": "twist",
+   "big": "3 JAN KOLKATA · 6 HYD · 9 MUMBAI",
+   "color": "gold",
+   "tag": "SHREYAS SAHI YA GILL HI CHAHIYE? PINNED COMMENT",
+   "img": "20261223-shreyas-captain/real/team.jpg",
+   "credit": "PHOTO: DYNAMITE NEWS",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "KOHLI-ROHIT AB SHREYAS KE UNDER!",
+   "color": "gold",
+   "tag": "IND vs ZIM · 3 ODI · BCCI SQUAD 23 DEC",
+   "img": "20261223-shreyas-captain/real/split-0.jpg",
+   "credit": "PHOTOS: WIKIMEDIA, SPORTSTAK/GETTY",
+   "fit": "blur"
+  }
+ ]
+}
