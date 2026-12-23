@@ -2,7 +2,7 @@
 2 Shorts (evidence in picks.md). Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 Per PLAYBOOK 6c: spoken ending is a loop twist; the comment question lives in the pinned comment + last-beat tag.
 
-## 1. Shreyas captain, proposed 23 Dec 19:30 IST
+## 1. Shreyas captain, proposed 23 Dec 18:00 IST
 File: 20261223-shreyas-captain (render-20261223-shreyas-captain; project files trending-baby/2026-12-23/shreyas-captain.mp4)
 Title: Kohli-Rohit ab Shreyas Iyer ki captaincy mein! Gill ko hata diya? 🏏 #shorts
 Description:
@@ -17,7 +17,7 @@ Tags: ind vs zim, india vs zimbabwe odi squad, shreyas iyer captain, kohli rohit
 Pinned comment: Kohli-Rohit ab Shreyas Iyer ke under 🏏 Aapki raay: SHREYAS sahi captain ya GILL hi chahiye tha? 👇
 Related video: IND vs SL decider Bp0-rrls1ps.
 
-## 2. CM Kamal ₹10,000, proposed 24 Dec 09:30 IST
+## 2. CM Kamal ₹10,000, proposed 23 Dec 21:00 IST
 File: 20261223-kamal-10000 (render-20261223-kamal-10000; project files trending-baby/2026-12-23/kamal-10000.mp4)
 Title: CM Kamal Yojana: 1 crore mahilaon ko ₹10,000! Aapka aaya ya nahi? 💰 #shorts
 Description:
