@@ -1,0 +1,32 @@
+{
+ "news-0.jpg": {
+  "page": "https://sports.yahoo.com/cricket/articles/ind-vs-zim-shreyas-iyer-024551739.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/d23efb505adc5fa64f18e9b88e2ffa2ce2d1de4fc0a99b0cee6b825c4def0271/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F292598c7a5e1542169c25391685fe80b"
+ },
+ "news-1.jpg": {
+  "page": "https://thesportstak.com/cricket/story/bcci-announces-indias-15-member-odi-squad-for-zimbabwe-series-shreyas-iyer-named-captain-abste-3572140-2026-12-23",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://cf-img-a-in.tosshub.com/lingo/stak/images/story/202612/6b2b7ba20a4be-indias-t20i-captain-shreyas-iyer-in-this-frame-getty-234329361-16x9.jpg"
+ },
+ "news-2.jpg": {
+  "page": "https://www.dynamitenews.com/sports/ind-vs-zim-bcci-big-u-turn-shreyas-iyer-captain-full-squad",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s3.ap-south-1.amazonaws.com/static.dynamitenews.com/wp-content/uploads/2026/12/India-Zimbabwe.jpg"
+ },
+ "news-3.jpg": {
+  "page": "https://crickettimes.com/2026/12/india-announce-squad-for-zimbabwe-odis-with-shreyas-iyer-as-captain/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://crickettimes.com/wp-content/uploads/2026/12/India-announce-squad-for-Zimbabwe-ODIs-with-Shreyas-Iyer-as-captain.webp"
+ },
+ "wk-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Virat_Kohli",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+ },
+ "wk-1.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+ }
+}
