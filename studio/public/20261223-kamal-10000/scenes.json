@@ -23,7 +23,7 @@
   },
   {
    "at": "catch",
-   "big": "REGISTRATION ≠ PAISA PAKKA",
+   "big": "REGISTRATION SE PAISA PAKKA NAHI ✗",
    "color": "red",
    "tag": "PEHLE VERIFY, PHIR APPROVE",
    "img": "20261223-kamal-10000/real/news-3.jpg",
@@ -41,9 +41,9 @@
   },
   {
    "at": "status",
-   "big": "STATUS: cmkamal.up.gov.in",
+   "big": "STATUS: KAMAL PORTAL",
    "color": "green",
-   "tag": "APPLICATION NUMBER DAALO",
+   "tag": "cmkamal.up.gov.in · APPLICATION NO. DAALO",
    "img": "20261223-kamal-10000/real/modi-credit.jpg",
    "credit": "PHOTO: SARKARITEL",
    "fit": "blur"
