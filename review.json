@@ -1,0 +1,37 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "BTS ke Jungkook aur V ka Asian record tootne ka daawa bina kisi credible source ya attribution ke directly fact ki tarah present kiya gaya hai.",
+    "Factual inaccuracy: Scout aur Yung DSA Playground show se jude the, Bigg Boss se nahi; winner aur ranking ka context galat show se relate kiya gaya hai."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "'tera lakh' should be spelled 'terah lakh' to avoid confusion with the pronoun 'tera'."
+   ],
+   "one_line_verdict": "Factually incorrect show context (Playground vs Bigg Boss) and unverified record claims need immediate correction before publishing."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Claim that \"Yung DSA ke live pe sirf dedh lakh log aaye the\" is presented as fact without any source.",
+    "Claim that \"kuch second mein paanch lakh log jud gaye\" is presented as fact without any source.",
+    "Claim that \"BTS ke Jungkook aur V ka Asian record bhi peeche chhoot gaya\" is presented as fact without any source."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "\"Bigg\" as a shown word feels forced and unnatural for a young Delhi speaker.",
+    "\"Scout\" used without context may sound odd in casual Hinglish."
+   ],
+   "one_line_verdict": "No number mismatches, but three unsupported numeric claims need sourcing, and the opening word \"Bigg\" feels unnatural; no hook options provided."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
