@@ -4,7 +4,7 @@
  "loopTail": 0.5,
  "scenes": [
   {"at": 0, "big": "KING DAY 1: ~₹49 CR", "color": "gold", "tag": "INDIA NET · EARLY ESTIMATE · 24 DEC", "img": "20261224-king-day-1/real/news-3.jpg", "credit": "PHOTO: RED CHILLIES / NEWS", "fit": "cover", "focus": "70% 30%"},
-  {"at": "answer", "big": "JAWAN: ₹75 CR", "color": "red", "tag": "LEKIN PATHAAN KE ₹57 CR BHI DOOR", "img": "20261224-king-day-1/real/jawan.jpg", "credit": "PHOTO: RED CHILLIES / NEWS", "fit": "blur"},
+  {"at": 5.8, "big": "JAWAN: ₹75 CR", "color": "red", "tag": "LEKIN PATHAAN KE ₹57 CR BHI DOOR", "img": "20261224-king-day-1/real/jawan.jpg", "credit": "PHOTO: RED CHILLIES / NEWS", "fit": "blur"},
   {"at": "rank", "big": "SRK KI #3 OPENING", "color": "green", "tag": "HAPPY NEW YEAR ₹42.6 CR SE AAGE", "img": "20261224-king-day-1/real/poster.jpg", "credit": "POSTER: RED CHILLIES", "fit": "cover", "focus": "50% 30%"},
   {"at": "world", "big": "WORLDWIDE: ~₹99 CR GROSS", "color": "gold", "tag": "PEHLA DIN · EARLY ESTIMATE", "img": "20261224-king-day-1/real/news-0.jpg", "credit": "PHOTO: NEWS", "fit": "cover", "focus": "45% 30%"},
   {"at": "need", "big": "HIT KE LIYE ~₹500 CR NET", "color": "red", "tag": "BREAK-EVEN REPORT 500-550 CR · 10 GUNA", "img": "20261224-king-day-1/real/news-1.jpg", "credit": "PHOTO: NEWS", "fit": "cover", "focus": "50% 30%"},
