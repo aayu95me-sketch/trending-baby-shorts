@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 24 Dec 2026 08:51 IST from the YouTube Data API (public counts). Median latest views: 449. A hit is about 5x the median (playbook rule; re-test).
+Updated 24 Dec 2026 09:50 IST from the YouTube Data API (public counts). Median latest views: 449. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -79,5 +79,6 @@ Updated 24 Dec 2026 08:51 IST from the YouTube Data API (public counts). Median 
 | 2026-12-22 11:00 | [Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166](https://youtube.com/shorts/rBb9lx1pJUs) | - | 115 | 160 | - | 175 | 6 | 0 |  |
 | 2026-12-22 15:00 | [Yung DSA ka asli naam BPO night shift se BB20 winner](https://youtube.com/shorts/N9CCYL03r7A) | 198 | - | 1125 | - | 1220 | 14 | 0 |  |
 | 2026-12-24 10:30 | [Kohli-Rohit ab Shreyas ke under Gill ko hata diya](https://youtube.com/shorts/x3bZvMwmKnQ) | - | - | - | - | - | - | - |  |
+| 2026-12-24 13:30 | [CM Kamal 1 crore mahilaon ko 10000 aapka aaya](https://youtube.com/shorts/olN4ID4JKQg) | - | - | - | - | - | - | - |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.

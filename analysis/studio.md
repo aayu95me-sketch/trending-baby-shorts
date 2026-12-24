@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 24 Dec 2026 08:51 IST from the YouTube Analytics API (2026-11-10 to 2026-12-24). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 24 Dec 2026 09:50 IST from the YouTube Analytics API (2026-11-10 to 2026-12-24). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -79,6 +79,7 @@ Updated 24 Dec 2026 08:51 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166 | 115 | 56% | 17.0 | 0 | 0 | 6 | 0 | SHORTS 107, YT_SEARCH 8, NO_LINK_OTHER 0 |
 | Yung DSA ka asli naam BPO night shift se BB20 winner | - | - | - | - | - | - | - | - |
 | Kohli-Rohit ab Shreyas ke under Gill ko hata diya | - | - | - | - | - | - | - | - |
+| CM Kamal 1 crore mahilaon ko 10000 aapka aaya | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -159,5 +160,6 @@ Updated 24 Dec 2026 08:51 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166 | 131 | 111 | 80 | 61 | 52 | 48 | 44 | 37 | 37 | 31 | 30 |
 | Yung DSA ka asli naam BPO night shift se BB20 winner | - | - | - | - | - | - | - | - | - | - | - |
 | Kohli-Rohit ab Shreyas ke under Gill ko hata diya | - | - | - | - | - | - | - | - | - | - | - |
+| CM Kamal 1 crore mahilaon ko 10000 aapka aaya | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
