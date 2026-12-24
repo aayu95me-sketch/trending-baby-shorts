@@ -17,7 +17,7 @@ Tags: ind vs zim, india vs zimbabwe odi squad, shreyas iyer captain, kohli rohit
 Pinned comment: Kohli-Rohit ab Shreyas Iyer ke under 🏏 Aapki raay: SHREYAS sahi captain ya GILL hi chahiye tha? 👇
 Related video: IND vs SL decider Bp0-rrls1ps.
 
-## 2. CM Kamal ₹10,000, proposed 23 Dec 21:00 IST
+## 2. CM Kamal ₹10,000, scheduled 24 Dec 13:30 IST, olN4ID4JKQg (Ayush tapped card)
 File: 20261223-kamal-10000 (render-20261223-kamal-10000; project files trending-baby/2026-12-23/kamal-10000.mp4)
 Title: CM Kamal Yojana: 1 crore mahilaon ko ₹10,000! Aapka aaya ya nahi? 💰 #shorts
 Description:
