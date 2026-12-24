@@ -1,13 +1,13 @@
 # Doubt Clear comments and engagement
 
-Updated 24 Dec 2026 17:52 IST from the YouTube Data API. 83 public uploads, 102,586 views, 1,414 likes, 73 comments.
+Updated 24 Dec 2026 17:55 IST from the YouTube Data API. 83 public uploads, 102,572 views, 1,414 likes, 73 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
 | 2026-12-24 13:30 | [CM Kamal Yojana: 1 crore mahilaon ko ₹10,000! Aapka aaya ya nahi? 💰 #shorts](https://youtu.be/olN4ID4JKQg) | 1292 | 6 | 0 | 0.5 |
 | 2026-12-24 11:00 | [Scout live pe 13 lakh, winner DSA pe sirf 1.5 lakh! Record sach mein toota? 🔴 #shorts](https://youtu.be/aWAzQ6FMhYs) | 1375 | 9 | 0 | 0.7 |
 | 2026-12-24 10:30 | [Kohli-Rohit ab Shreyas Iyer ki captaincy mein! Gill ko hata diya? 🏏 #shorts](https://youtu.be/x3bZvMwmKnQ) | 1068 | 10 | 0 | 0.9 |
-| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 1245 | 14 | 0 | 1.1 |
+| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 1233 | 14 | 0 | 1.1 |
 | 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 183 | 6 | 0 | 3.3 |
 | 2026-12-21 19:00 | [Bigg Boss 20 winner Yung DSA! Voting list galat nikli? Qazi ke saath galat hua? 🏆 #shorts](https://youtu.be/6ePXf9RYR2s) | 9 | 0 | 0 | 0.0 |
 | 2026-12-20 17:30 | [Bank of Maharashtra par cyber attack! Customers ka paisa safe hai? 🏦 #shorts](https://youtu.be/eZfEKGROckc) | 247 | 2 | 0 | 0.8 |
@@ -59,7 +59,7 @@ Updated 24 Dec 2026 17:52 IST from the YouTube Data API. 83 public uploads, 102,
 | 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13232 | 188 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1257 | 17 | 1 | 1.4 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 117 | 2 | 0 | 1.7 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12767 | 133 | 4 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12765 | 133 | 4 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1206 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |

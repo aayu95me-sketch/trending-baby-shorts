@@ -1,6 +1,6 @@
 # Doubt Clear: long videos
 
-Updated 24 Dec 2026 17:53 IST (Analytics lags 1-2 days).
+Updated 24 Dec 2026 17:55 IST (Analytics lags 1-2 days).
 
 ## Channel since 9 Nov
 
@@ -257,6 +257,7 @@ Devices:
 [['DESKTOP', 1, 0], ['TV', 1, 0], ['MOBILE', 4, 6]]
 
 Retention (ratio of video, audienceWatchRatio, relativeRetentionPerformance):
+- ['ERR', 500, '{\n  "error": {\n    "code": 500,\n    "message": "Internal error encountered.",\n    "errors": [\n      {\n        "message": "Internal error encountered.",\n        ']
 
 Public comments:
 - @doubtclearyt: Hisaab ek line mein: har state x1.5 (UP 80→120, TN 39→59), kul ~816 (aakhri number Commission tay karega). South ka hissa nahi ghata, lekin Rajasthan aur Kerala ke vote ke wazan mein ~1.6 guna farak a (likes 0, replies 0)
@@ -402,24 +403,130 @@ Public comments:
 
 Public stats: {'viewCount': '144', 'likeCount': '1', 'favoriteCount': '0', 'commentCount': '1'} duration PT8M46S
 
-## King Box Office: ₹665 Crore Pehle Hi (ZCJ0LQNQhzc, posted  Phir Bhi Hit Pakki Nahi? Poora hisaab IST)
+## King Box Office: ₹665 Crore Pehle Hi Phir Bhi Hit Pakki Nahi? Poora hisaab (ZCJ0LQNQhzc, posted 2026-12-20 12:00 IST)
 
 views, minutes, avg s, avg %, likes, dislikes, comments, shares, subs+, subs-, playlist starts:
-[['ERR', 400, '{\n  "error": {\n    "code": 400,\n    "message": "Could not parse content ( Phir Bhi ) of field startDate.",\n    "errors": [\n      {\n        "message": "Could not']]
+[[270, 354, 117, 23.79, 6, 0, 0, 1]]
 
-cards/endscreen (card impr, card clicks, annot impr, annot clicks): [['ERR', 400, '{\n  "error": {\n    "code": 400,\n    "message": "Could not parse content ( Phir Bhi ) of field startDate.",\n    "errors": [\n      {\n        "message": "Could not']]
+cards/endscreen (card impr, card clicks, annot impr, annot clicks): [[0, 0, 0, 0]]
 
 Daily (day, views, minutes):
-- ['ERR', 400, '{\n  "error": {\n    "code": 400,\n    "message": "Could not parse content ( Phir Bhi ) of field startDate.",\n    "errors": [\n      {\n        "message": "Could not']
+- ['2026-12-20', 167, 290]
+- ['2026-12-21', 103, 64]
 
 Traffic sources (source, views, minutes):
-- ['ERR', 400, '{\n  "error": {\n    "code": 400,\n    "message": "Could not parse content ( Phir Bhi ) of field startDate.",\n    "errors": [\n      {\n        "message": "Could not']
+- ['RELATED_VIDEO', 146, 291]
+- ['SUBSCRIBER', 120, 46]
+- ['YT_OTHER_PAGE', 2, 4]
+- ['YT_CHANNEL', 1, 4]
+- ['NO_LINK_OTHER', 0, 0]
+  RELATED_VIDEO detail: [['y6hNp2yrG2Q', 5], ['wvjDw9qFX5k', 4], ['mU1DL72BSZ4', 3], ['unD5XbbbK7Y', 3], ['-TpFXIUqJ0k', 2], ['Bu_89PkVqew', 2], ['D6Rp2ojdbxM', 2], ['EsxsAZT85s4', 2], ['F13XTPuF05U', 2], ['FJKPY-hbBQI', 2], ['GfCxsBXDsQs', 2], ['IbzjPElWEkg', 2], ['KXUZUkxuza0', 2], ['V-x-b5QCqls', 2], ['W_Ms9POa3Ig', 2]]
+  YT_CHANNEL detail: [['UCnr4ef3wsderFvW-CKri3ZQ', 1]]
 
 Devices:
-[['ERR', 400, '{\n  "error": {\n    "code": 400,\n    "message": "Could not parse content ( Phir Bhi ) of field startDate.",\n    "errors": [\n      {\n        "message": "Could not']]
+[['DESKTOP', 6, 17], ['TV', 35, 98], ['MOBILE', 228, 231]]
 
 Retention (ratio of video, audienceWatchRatio, relativeRetentionPerformance):
-- ['ERR', 400, '{\n  "error": {\n    "code": 400,\n    "message": "Could not parse content ( Phir Bhi ) of field startDate.",\n    "errors": [\n      {\n        "message": "Could not']
+- [0.01, 0.9813, 0.4275]
+- [0.02, 0.8813, 0.44485]
+- [0.03, 0.8312999999999999, 0.4615]
+- [0.04, 0.775, 0.4712]
+- [0.05, 0.725, 0.4747]
+- [0.06, 0.6938, 0.4747]
+- [0.07, 0.6625, 0.46815]
+- [0.08, 0.6188, 0.44684999999999997]
+- [0.09, 0.6, 0.40985]
+- [0.1, 0.5625, 0.37035]
+- [0.11, 0.5, 0.34765]
+- [0.12, 0.46880000000000005, 0.3553]
+- [0.13, 0.44380000000000003, 0.3901]
+- [0.14, 0.4188, 0.4275]
+- [0.15, 0.3875, 0.44115]
+- [0.16, 0.35, 0.42495]
+- [0.17, 0.33130000000000004, 0.3886]
+- [0.18, 0.33130000000000004, 0.34545000000000003]
+- [0.19, 0.3188, 0.3074]
+- [0.2, 0.3125, 0.2803]
+- [0.21, 0.3063, 0.26280000000000003]
+- [0.22, 0.3063, 0.25229999999999997]
+- [0.23, 0.3188, 0.2503]
+- [0.24, 0.3125, 0.25870000000000004]
+- [0.25, 0.3125, 0.2737]
+- [0.26, 0.3, 0.2924]
+- [0.27, 0.3, 0.31225]
+- [0.28, 0.2938, 0.32420000000000004]
+- [0.29, 0.2938, 0.31645]
+- [0.3, 0.2688, 0.2892]
+- [0.31, 0.2625, 0.255]
+- [0.32, 0.2438, 0.22415000000000002]
+- [0.33, 0.2438, 0.1991]
+- [0.34, 0.25, 0.18019999999999997]
+- [0.35, 0.2563, 0.16479999999999995]
+- [0.36, 0.2375, 0.15000000000000002]
+- [0.37, 0.2188, 0.13955]
+- [0.38, 0.2125, 0.13374999999999998]
+- [0.39, 0.20629999999999998, 0.1271]
+- [0.4, 0.1813, 0.11654999999999999]
+- [0.41, 0.16879999999999998, 0.10389999999999999]
+- [0.42, 0.175, 0.09240000000000004]
+- [0.43, 0.175, 0.08765]
+- [0.44, 0.1875, 0.08840000000000003]
+- [0.45, 0.1813, 0.09055000000000002]
+- [0.46, 0.175, 0.09284999999999999]
+- [0.47, 0.16879999999999998, 0.09515000000000001]
+- [0.48, 0.16879999999999998, 0.09734999999999999]
+- [0.49, 0.175, 0.09960000000000002]
+- [0.5, 0.1625, 0.10200000000000004]
+- [0.51, 0.1625, 0.10479999999999995]
+- [0.52, 0.1625, 0.10810000000000003]
+- [0.53, 0.15, 0.11185]
+- [0.54, 0.1375, 0.11625000000000002]
+- [0.55, 0.1375, 0.12159999999999999]
+- [0.56, 0.1375, 0.12799999999999995]
+- [0.57, 0.1313, 0.13545000000000001]
+- [0.58, 0.1313, 0.1437]
+- [0.59, 0.1313, 0.15380000000000005]
+- [0.6, 0.1313, 0.16920000000000002]
+- [0.61, 0.1375, 0.18980000000000002]
+- [0.62, 0.1375, 0.20925]
+- [0.63, 0.1313, 0.22375]
+- [0.64, 0.1375, 0.2303]
+- [0.65, 0.125, 0.23135]
+- [0.66, 0.125, 0.23350000000000004]
+- [0.67, 0.1188, 0.23774999999999996]
+- [0.68, 0.1313, 0.23985]
+- [0.69, 0.1313, 0.2445]
+- [0.7, 0.125, 0.2613]
+- [0.71, 0.125, 0.29885]
+- [0.72, 0.1313, 0.35695]
+- [0.73, 0.1188, 0.41625]
+- [0.74, 0.1188, 0.45705]
+- [0.75, 0.1188, 0.47815]
+- [0.76, 0.1063, 0.4888]
+- [0.77, 0.1063, 0.4972]
+- [0.78, 0.1125, 0.50885]
+- [0.79, 0.1125, 0.52695]
+- [0.8, 0.1063, 0.55045]
+- [0.81, 0.1063, 0.57475]
+- [0.82, 0.1063, 0.59615]
+- [0.83, 0.1063, 0.61455]
+- [0.84, 0.1063, 0.63125]
+- [0.85, 0.1063, 0.64545]
+- [0.86, 0.1125, 0.6553]
+- [0.87, 0.1125, 0.66075]
+- [0.88, 0.1063, 0.6622]
+- [0.89, 0.1063, 0.66]
+- [0.9, 0.1063, 0.6556]
+- [0.91, 0.1063, 0.65065]
+- [0.92, 0.1063, 0.64575]
+- [0.93, 0.1, 0.6411]
+- [0.94, 0.1, 0.6364]
+- [0.95, 0.09380000000000001, 0.63105]
+- [0.96, 0.09380000000000001, 0.6253]
+- [0.97, 0.0875, 0.6198]
+- [0.98, 0.09380000000000001, 0.61475]
+- [0.99, 0.0875, 0.6102]
+- [1, 0.0688, 0.60695]
 
 Public comments:
 

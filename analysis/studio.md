@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 24 Dec 2026 17:52 IST from the YouTube Analytics API (2026-11-10 to 2026-12-24). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 24 Dec 2026 17:55 IST from the YouTube Analytics API (2026-11-10 to 2026-12-24). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
