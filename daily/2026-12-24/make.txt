@@ -1,2 +1,2 @@
 20261224-king-day-1
-# r2: answer cue fix
+# r3: new voice take (line 5 stutter), trims
