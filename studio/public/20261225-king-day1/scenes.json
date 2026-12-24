@@ -3,13 +3,95 @@
  "note": "SOURCE: SACNILK EARLY ESTIMATE 9:03 PM VIA FILMIBEAT · GULF NEWS (NET, INDIA)",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "KING DAY 1: KITNA KAMAYA?", "color": "gold", "tag": "SHAH RUKH KHAN · 24 DEC · PATHAAN RECORD?", "img": "20261225-king-day1/real/king-3.jpg", "credit": "PHOTO: GOODRETURNS", "fit": "cover", "focus": "35% 30%"},
-  {"at": "answer", "big": "₹47.27 CR NET @ 9 PM", "color": "green", "tag": "SACNILK EARLY ESTIMATE · NIGHT SHOWS BAAKI", "img": "20261225-king-day1/real/king-2.jpg", "credit": "PHOTO: GULF NEWS", "fit": "cover", "focus": "50% 30%"},
-  {"at": "pathaan", "big": "PATHAAN DAY 1: ₹57 CR", "color": "red", "tag": "JAN 2023 · INDIA NET", "img": "20261225-king-day1/real/news-2.jpg", "credit": "PHOTO: DECCAN HERALD", "fit": "cover", "focus": "50% 30%"},
-  {"at": "dunki", "big": "DUNKI ₹29 CR SE 1.6x", "color": "green", "tag": "DUNKI DAY 1 · DEC 2023", "img": "20261225-king-day1/real/king-1.jpg", "credit": "PHOTO: BUSINESS STANDARD", "fit": "cover", "focus": "50% 25%"},
-  {"at": "jawan", "big": "JAWAN ₹75 CR: BAHUT DOOR", "color": "red", "tag": "SRK KA SABSE BADA DAY 1 · SEP 2023", "img": "20261225-king-day1/real/news-1.jpg", "credit": "PHOTO: PINKVILLA", "fit": "cover", "focus": "50% 30%"},
-  {"at": "hindi", "big": "HINDI ₹46.36 CR · 55% BHARE", "color": "gold", "tag": "EVENING OCCUPANCY · 16,241 HINDI SHOWS", "img": "20261225-king-day1/real/king-0.jpg", "credit": "PHOTO: INDIA TV", "fit": "cover", "focus": "30% 30%"},
-  {"at": "twist", "big": "NIGHT SHOWS + CHRISTMAS", "color": "gold", "tag": "PATHAAN KO CHHUEGI? PINNED COMMENT", "img": "20261225-king-day1/real/king-3.jpg", "credit": "PHOTO: GOODRETURNS", "fit": "cover", "focus": "35% 30%"},
-  {"at": "end", "big": "KING DAY 1: KITNA KAMAYA?", "color": "gold", "tag": "SHAH RUKH KHAN · 24 DEC · PATHAAN RECORD?", "img": "20261225-king-day1/real/king-3.jpg", "credit": "PHOTO: GOODRETURNS", "fit": "cover", "focus": "35% 30%"}
+  {
+   "at": 0,
+   "big": "KING DAY 1: ₹47 CR!",
+   "color": "gold",
+   "tag": "SHAH RUKH KHAN · PATHAAN KA ₹57 CR RECORD TOOTA?",
+   "img": "20261225-king-day1/real/king-3.jpg",
+   "credit": "PHOTO: GOODRETURNS",
+   "fit": "cover",
+   "focus": "35% 30%"
+  },
+  {
+   "at": "answer",
+   "big": "₹47.27 CR NET @ 9 PM",
+   "color": "green",
+   "tag": "SACNILK EARLY ESTIMATE · NIGHT SHOWS BAAKI",
+   "img": "20261225-king-day1/real/king-2.jpg",
+   "credit": "PHOTO: GULF NEWS",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "pathaan",
+   "big": "PATHAAN DAY 1: ₹57 CR",
+   "color": "red",
+   "tag": "JAN 2023 · INDIA NET",
+   "img": "20261225-king-day1/real/news-2.jpg",
+   "credit": "PHOTO: DECCAN HERALD",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "dunki",
+   "big": "DUNKI ₹29 CR SE 1.6x",
+   "color": "green",
+   "tag": "DUNKI DAY 1 · DEC 2023",
+   "img": "20261225-king-day1/real/king-1.jpg",
+   "credit": "PHOTO: BUSINESS STANDARD",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "jawan",
+   "big": "JAWAN ₹75 CR: BAHUT DOOR",
+   "color": "red",
+   "tag": "SRK KA SABSE BADA DAY 1 · SEP 2023",
+   "img": "20261225-king-day1/real/news-1.jpg",
+   "credit": "PHOTO: PINKVILLA",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "doomsday",
+   "big": "SAAMNE DOOMSDAY",
+   "color": "red",
+   "tag": "AVENGERS: DOOMSDAY · ~₹400 CR NET IN 6 DAYS (SACNILK)",
+   "img": "20261225-king-day1/real/dd.jpg",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "cover",
+   "focus": "50% 40%"
+  },
+  {
+   "at": "hindi",
+   "big": "HINDI ₹46.36 CR · 55% BHARE",
+   "color": "gold",
+   "tag": "EVENING OCCUPANCY · 16,241 HINDI SHOWS",
+   "img": "20261225-king-day1/real/king-0.jpg",
+   "credit": "PHOTO: INDIA TV",
+   "fit": "cover",
+   "focus": "30% 30%"
+  },
+  {
+   "at": "twist",
+   "big": "NIGHT SHOWS + CHRISTMAS",
+   "color": "gold",
+   "tag": "PATHAAN KO CHHUEGI? PINNED COMMENT",
+   "img": "20261225-king-day1/real/king-3.jpg",
+   "credit": "PHOTO: GOODRETURNS",
+   "fit": "cover",
+   "focus": "35% 30%"
+  },
+  {
+   "at": "end",
+   "big": "KING DAY 1: ₹47 CR!",
+   "color": "gold",
+   "tag": "SHAH RUKH KHAN · PATHAAN KA ₹57 CR RECORD TOOTA?",
+   "img": "20261225-king-day1/real/king-3.jpg",
+   "credit": "PHOTO: GOODRETURNS",
+   "fit": "cover",
+   "focus": "35% 30%"
+  }
  ]
 }
