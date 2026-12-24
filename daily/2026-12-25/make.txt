@@ -1,2 +1,2 @@
 20261225-king-day1
-# r2: +Doomsday line (25 s -> ~28 s), slower style, number on frame 1
+# r3: SRK face on frame 1 (king-2), shorter frame-1 text

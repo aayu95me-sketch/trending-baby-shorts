@@ -5,23 +5,23 @@
  "scenes": [
   {
    "at": 0,
-   "big": "KING DAY 1: ₹47 CR!",
+   "big": "KING: ₹47 CR!",
    "color": "gold",
    "tag": "SHAH RUKH KHAN · PATHAAN KA ₹57 CR RECORD TOOTA?",
-   "img": "20261225-king-day1/real/king-3.jpg",
-   "credit": "PHOTO: GOODRETURNS",
+   "img": "20261225-king-day1/real/king-2.jpg",
+   "credit": "PHOTO: GULF NEWS",
    "fit": "cover",
-   "focus": "35% 30%"
+   "focus": "50% 30%"
   },
   {
    "at": "answer",
    "big": "₹47.27 CR NET @ 9 PM",
    "color": "green",
    "tag": "SACNILK EARLY ESTIMATE · NIGHT SHOWS BAAKI",
-   "img": "20261225-king-day1/real/king-2.jpg",
-   "credit": "PHOTO: GULF NEWS",
+   "img": "20261225-king-day1/real/king-3.jpg",
+   "credit": "PHOTO: GOODRETURNS",
    "fit": "cover",
-   "focus": "50% 30%"
+   "focus": "62% 30%"
   },
   {
    "at": "pathaan",
@@ -78,20 +78,20 @@
    "big": "NIGHT SHOWS + CHRISTMAS",
    "color": "gold",
    "tag": "PATHAAN KO CHHUEGI? PINNED COMMENT",
-   "img": "20261225-king-day1/real/king-3.jpg",
-   "credit": "PHOTO: GOODRETURNS",
+   "img": "20261225-king-day1/real/king-2.jpg",
+   "credit": "PHOTO: GULF NEWS",
    "fit": "cover",
-   "focus": "35% 30%"
+   "focus": "50% 30%"
   },
   {
    "at": "end",
-   "big": "KING DAY 1: ₹47 CR!",
+   "big": "KING: ₹47 CR!",
    "color": "gold",
    "tag": "SHAH RUKH KHAN · PATHAAN KA ₹57 CR RECORD TOOTA?",
-   "img": "20261225-king-day1/real/king-3.jpg",
-   "credit": "PHOTO: GOODRETURNS",
+   "img": "20261225-king-day1/real/king-2.jpg",
+   "credit": "PHOTO: GULF NEWS",
    "fit": "cover",
-   "focus": "35% 30%"
+   "focus": "50% 30%"
   }
  ]
 }
