@@ -15,3 +15,18 @@ Photos: india.com, Daily Jagran, ABP Live (news images).
 Tags: scoutop, scout instagram live record, scout live 1 million, bigg boss 20, yung dsa, scout vs yung dsa, bts jungkook v instagram live, instagram live record india, bb20 winner
 Pinned comment: Trophy DSA ke paas, crowd Scout ke saath 🔴 Aapki nazar mein ASLI WINNER kaun: DSA ya SCOUT? 👇
 Related video: Yung DSA kaun N9CCYL03r7A.
+
+## 2. King day 1, proposed 25 Dec 09:00 IST
+File: 20261224-king-day-1 (render-20261224-king-day-1; project files trending-baby/2026-12-24/king-day-1.mp4)
+Title: King Day 1: ₹49 crore! Jawan ka record toota ya nahi? 🎬 #shorts
+Description:
+Shah Rukh Khan ki King ne 24 Dec 2026 ko pehle din lagbhag ₹49.25 crore India net kamaaye (Sacnilk early estimate, sab bhashayein; Hindi ~₹48.25 Cr).
+SRK ki openings: Jawan ₹75 Cr, Pathaan ₹57 Cr, King ~₹49 Cr (teesri sabse badi), Happy New Year ₹42.6 Cr.
+Worldwide pehla din: lagbhag ₹99 crore gross (Sacnilk).
+Trade reports ke hisaab se break-even ~₹500-550 crore net. Saath mein Avengers: Doomsday bhi chal rahi hai.
+Final numbers baad mein badal sakte hain (early estimate).
+Photos: Sacnilk, Business Standard, Dynamite News, india.com (news images); Red Chillies (posters).
+#king #shahrukhkhan #kingboxoffice
+Tags: king box office collection day 1, king day 1 collection, shah rukh khan king, king vs jawan, king vs pathaan, srk opening day, king movie review, king advance booking, avengers doomsday vs king
+Pinned comment: King ka pehla din ₹49 crore 🎬 Aapko kya lagta hai: ₹500 crore CROSS karegi ya NAHI? 👇
+Related video: King 665 Cr KQisWo_pDwI.
