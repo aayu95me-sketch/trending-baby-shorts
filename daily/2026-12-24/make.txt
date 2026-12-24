@@ -1,1 +1,2 @@
 20261224-scout-live-record
+# r2: cue times from silences (Whisper garbled line 2)

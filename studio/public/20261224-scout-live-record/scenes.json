@@ -3,12 +3,73 @@
  "note": "SOURCE: INDIA.COM, DAILY JAGRAN · 23-24 DEC",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "SCOUT LIVE: ~13 LAKH!", "color": "gold", "tag": "INSTAGRAM LIVE · 23 DEC RAAT · BB20 #3", "img": "20261224-scout-live-record/real/scout.jpg", "credit": "PHOTO: ABP LIVE", "fit": "cover", "focus": "50% 25%"},
-  {"at": "answer", "big": "WINNER DSA: ~1.5 LAKH", "color": "red", "tag": "POST-FINALE LIVE · SCOUT ~8 GUNA AAGE", "img": "20261224-scout-live-record/real/dsa.jpg", "credit": "PHOTO: INDIA.COM", "fit": "cover", "focus": "50% 25%"},
-  {"at": "fast", "big": "5 LAKH · KUCH SECOND MEIN", "color": "green", "tag": "LIVE 9:30 PM SE · PEAK ~12.9 LAKH (FAN-TRACKED)", "img": "20261224-scout-live-record/real/scout2.jpg", "credit": "PHOTO: INDIA.COM", "fit": "cover", "focus": "50% 25%"},
-  {"at": "bts", "big": "BTS JUNGKOOK + V: 9.22 LAKH", "color": "gold", "tag": "REPORTED ASIAN BENCHMARK · AB PEECHE", "img": "20261224-scout-live-record/real/bts.jpg", "credit": "PHOTO: DAILY JAGRAN", "fit": "cover", "focus": "50% 30%"},
-  {"at": "grudge", "big": "\"NO GRUDGES, BAS DISTANCE\"", "color": "green", "tag": "SCOUT ON YUNG DSA · INSTA LIVE", "img": "20261224-scout-live-record/real/split-0.jpg", "credit": "PHOTOS: INDIA.COM", "fit": "cover"},
-  {"at": "twist", "big": "TROPHY DSA · CROWD SCOUT", "color": "red", "tag": "ASLI WINNER KAUN? PINNED COMMENT", "img": "20261224-scout-live-record/real/split-0.jpg", "credit": "PHOTOS: INDIA.COM", "fit": "cover"},
-  {"at": "end", "big": "SCOUT LIVE: ~13 LAKH!", "color": "gold", "tag": "INSTAGRAM LIVE · 23 DEC RAAT · BB20 #3", "img": "20261224-scout-live-record/real/scout.jpg", "credit": "PHOTO: ABP LIVE", "fit": "cover", "focus": "50% 25%"}
+  {
+   "at": 0,
+   "big": "SCOUT LIVE: ~13 LAKH!",
+   "color": "gold",
+   "tag": "INSTAGRAM LIVE · 23 DEC RAAT · BB20 #3",
+   "img": "20261224-scout-live-record/real/scout.jpg",
+   "credit": "PHOTO: ABP LIVE",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": 7.35,
+   "big": "WINNER DSA: ~1.5 LAKH",
+   "color": "red",
+   "tag": "POST-FINALE LIVE · SCOUT ~8 GUNA AAGE",
+   "img": "20261224-scout-live-record/real/dsa.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": 12.65,
+   "big": "5 LAKH · KUCH SECOND MEIN",
+   "color": "green",
+   "tag": "LIVE 9:30 PM SE · PEAK ~12.9 LAKH (FAN-TRACKED)",
+   "img": "20261224-scout-live-record/real/scout2.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": 17.25,
+   "big": "BTS JUNGKOOK + V: 9.22 LAKH",
+   "color": "gold",
+   "tag": "REPORTED ASIAN BENCHMARK · AB PEECHE",
+   "img": "20261224-scout-live-record/real/bts.jpg",
+   "credit": "PHOTO: DAILY JAGRAN",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": 21.3,
+   "big": "\"NO GRUDGES, BAS DISTANCE\"",
+   "color": "green",
+   "tag": "SCOUT ON YUNG DSA · INSTA LIVE",
+   "img": "20261224-scout-live-record/real/split-0.jpg",
+   "credit": "PHOTOS: INDIA.COM",
+   "fit": "cover"
+  },
+  {
+   "at": 25.35,
+   "big": "TROPHY DSA · CROWD SCOUT",
+   "color": "red",
+   "tag": "ASLI WINNER KAUN? PINNED COMMENT",
+   "img": "20261224-scout-live-record/real/split-0.jpg",
+   "credit": "PHOTOS: INDIA.COM",
+   "fit": "cover"
+  },
+  {
+   "at": "end",
+   "big": "SCOUT LIVE: ~13 LAKH!",
+   "color": "gold",
+   "tag": "INSTAGRAM LIVE · 23 DEC RAAT · BB20 #3",
+   "img": "20261224-scout-live-record/real/scout.jpg",
+   "credit": "PHOTO: ABP LIVE",
+   "fit": "cover",
+   "focus": "50% 25%"
+  }
  ]
 }
