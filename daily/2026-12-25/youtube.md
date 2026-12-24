@@ -12,5 +12,5 @@ Night shows ka final number aana baaki; Christmas (25 Dec) chhutti ka din.
 Photos: Goodreturns, Gulf News, Business Standard, India TV, Deccan Herald, Pinkvilla (news images).
 #king #shahrukhkhan #kingboxoffice #shorts
 Tags: king box office collection day 1, king movie collection, king day 1 collection, shah rukh khan king, king vs pathaan, king vs jawan, king review, srk king, king box office
-Pinned comment: Night shows + Christmas ke baad King, Pathaan ke 57 crore ko chhuegi? 🔴 HAAN ya NAHI? 👇
+Pinned comment: Night shows + Christmas ke baad King, Pathaan ke 57 crore ko cross karegi? 🔴 HAAN ya NAHI? 👇
 Related video: King 665 crore KQisWo_pDwI.
