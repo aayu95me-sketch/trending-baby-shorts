@@ -2,7 +2,7 @@
 2 Shorts (evidence in picks.md). Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 Per PLAYBOOK 6c: spoken ending is a loop twist; the comment question lives in the pinned comment + last-beat tag.
 
-## 1. Shreyas captain, proposed 23 Dec 18:00 IST
+## 1. Shreyas captain, scheduled 24 Dec 10:30 IST, x3bZvMwmKnQ (Windows Chrome; 23 Dec slots missed, browser offline)
 File: 20261223-shreyas-captain (render-20261223-shreyas-captain; project files trending-baby/2026-12-23/shreyas-captain.mp4)
 Title: Kohli-Rohit ab Shreyas Iyer ki captaincy mein! Gill ko hata diya? 🏏 #shorts
 Description:
