@@ -1,0 +1,36 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "The film 'King' starring Shah Rukh Khan has not released yet; presenting day 1 box office collections (49 crore net, 99 crore gross) as factual numbers without a source or context violates accuracy/compliance standards."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "The script uses fictional or speculative box office numbers for the unreleased film 'King' without citing any source or clarifying it as a projection."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Shah Rukh ki King ne pehle din kamaaye lagbhag unchaas crore (unverified numeric claim, no source)",
+    "Jawan ne pehle din pachattar crore kiye the (unverified numeric claim, no source)",
+    "Ye Shah Rukh ki teesri sabse badi opening hai (unverified claim, no source)",
+    "Duniya bhar mein pehle din lagbhag ninyanve crore gross (unverified numeric claim, no source)",
+    "Hit hone ke liye kareeb paanch sau crore net chahiye (unverified numeric claim, no source)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "unchaas",
+    "ninyanve"
+   ],
+   "one_line_verdict": "Script has multiple unverified numeric claims without sources, lacks hook options, and contains a couple of unnatural Hinglish terms."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

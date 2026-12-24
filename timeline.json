@@ -1,0 +1,523 @@
+{
+ "total": 30.133,
+ "voice": "20261224-king-day-1/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Shah Rukh ki King ne pehle din kamaaye lagbhag unchaas crore! Jawan ka record toota?",
+   "end": 5.956
+  },
+  {
+   "start": 6.34,
+   "text": "Nahi Jawan ne pehle din pachattar crore kiye the. Lekin Pathaan ke sattavan bhi abhi door hain.",
+   "end": 12.806
+  },
+  {
+   "start": 13.2,
+   "text": "Phir bhi ye Shah Rukh ki teesri sabse badi opening hai, Happy New Year se aage.",
+   "end": 16.779
+  },
+  {
+   "start": 17.113,
+   "text": "Duniya bhar mein pehle din lagbhag ninyanve crore gross.",
+   "end": 20.74
+  },
+  {
+   "start": 20.74,
+   "text": "Par hit hone ke liye chahiye kareeb paanch sau crore net. Matlab, das guna.",
+   "end": 25.795
+  },
+  {
+   "start": 26.13,
+   "text": "Avengers Doomsday bhi saamne hai. Ab sawaal ye hai,",
+   "end": 29.133
+  }
+ ],
+ "words": [
+  {
+   "w": "Shah",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "Rukh",
+   "start": 0.31,
+   "end": 0.6
+  },
+  {
+   "w": "ki",
+   "start": 0.62,
+   "end": 0.995
+  },
+  {
+   "w": "King",
+   "start": 1.015,
+   "end": 1.283
+  },
+  {
+   "w": "ne",
+   "start": 1.303,
+   "end": 1.572
+  },
+  {
+   "w": "pehle",
+   "start": 1.592,
+   "end": 1.92
+  },
+  {
+   "w": "din",
+   "start": 1.94,
+   "end": 2.14
+  },
+  {
+   "w": "kamaaye",
+   "start": 2.16,
+   "end": 2.56
+  },
+  {
+   "w": "lagbhag",
+   "start": 2.58,
+   "end": 3.18
+  },
+  {
+   "w": "unchaas",
+   "start": 3.2,
+   "end": 3.96
+  },
+  {
+   "w": "crore!",
+   "start": 3.98,
+   "end": 4.36
+  },
+  {
+   "w": "Jawan",
+   "start": 4.38,
+   "end": 4.78
+  },
+  {
+   "w": "ka",
+   "start": 4.8,
+   "end": 5.2
+  },
+  {
+   "w": "record",
+   "start": 5.22,
+   "end": 5.52
+  },
+  {
+   "w": "toota?",
+   "start": 5.54,
+   "end": 6.32
+  },
+  {
+   "w": "Nahi",
+   "start": 6.34,
+   "end": 7.14
+  },
+  {
+   "w": "Jawan",
+   "start": 7.18,
+   "end": 7.68
+  },
+  {
+   "w": "ne",
+   "start": 7.7,
+   "end": 7.82
+  },
+  {
+   "w": "pehle",
+   "start": 7.84,
+   "end": 8.14
+  },
+  {
+   "w": "din",
+   "start": 8.16,
+   "end": 8.466
+  },
+  {
+   "w": "pachattar",
+   "start": 8.486,
+   "end": 8.94
+  },
+  {
+   "w": "crore",
+   "start": 8.96,
+   "end": 9.24
+  },
+  {
+   "w": "kiye",
+   "start": 9.26,
+   "end": 9.46
+  },
+  {
+   "w": "the.",
+   "start": 9.48,
+   "end": 9.852
+  },
+  {
+   "w": "Lekin",
+   "start": 9.872,
+   "end": 10.32
+  },
+  {
+   "w": "Pathaan",
+   "start": 10.34,
+   "end": 10.61
+  },
+  {
+   "w": "ke",
+   "start": 10.63,
+   "end": 10.9
+  },
+  {
+   "w": "sattavan",
+   "start": 10.92,
+   "end": 11.52
+  },
+  {
+   "w": "bhi",
+   "start": 11.54,
+   "end": 11.76
+  },
+  {
+   "w": "abhi",
+   "start": 11.78,
+   "end": 12.12
+  },
+  {
+   "w": "door",
+   "start": 12.14,
+   "end": 12.66
+  },
+  {
+   "w": "hain.",
+   "start": 12.68,
+   "end": 13.18
+  },
+  {
+   "w": "Phir",
+   "start": 13.2,
+   "end": 13.3
+  },
+  {
+   "w": "bhi",
+   "start": 13.32,
+   "end": 13.44
+  },
+  {
+   "w": "ye",
+   "start": 13.46,
+   "end": 13.58
+  },
+  {
+   "w": "Shah",
+   "start": 13.6,
+   "end": 13.75
+  },
+  {
+   "w": "Rukh",
+   "start": 13.77,
+   "end": 13.92
+  },
+  {
+   "w": "ki",
+   "start": 13.94,
+   "end": 14.228
+  },
+  {
+   "w": "teesri",
+   "start": 14.248,
+   "end": 14.56
+  },
+  {
+   "w": "sabse",
+   "start": 14.58,
+   "end": 14.9
+  },
+  {
+   "w": "badi",
+   "start": 14.92,
+   "end": 15.1
+  },
+  {
+   "w": "opening",
+   "start": 15.12,
+   "end": 15.44
+  },
+  {
+   "w": "hai,",
+   "start": 15.46,
+   "end": 15.78
+  },
+  {
+   "w": "Happy",
+   "start": 15.8,
+   "end": 15.91
+  },
+  {
+   "w": "New",
+   "start": 15.93,
+   "end": 16.04
+  },
+  {
+   "w": "Year",
+   "start": 16.06,
+   "end": 16.36
+  },
+  {
+   "w": "se",
+   "start": 16.38,
+   "end": 16.52
+  },
+  {
+   "w": "aage.",
+   "start": 16.54,
+   "end": 17.093
+  },
+  {
+   "w": "Duniya",
+   "start": 17.113,
+   "end": 17.6
+  },
+  {
+   "w": "bhar",
+   "start": 17.62,
+   "end": 17.78
+  },
+  {
+   "w": "mein",
+   "start": 17.8,
+   "end": 18.023
+  },
+  {
+   "w": "pehle",
+   "start": 18.043,
+   "end": 18.34
+  },
+  {
+   "w": "din",
+   "start": 18.36,
+   "end": 18.56
+  },
+  {
+   "w": "lagbhag",
+   "start": 18.58,
+   "end": 19.02
+  },
+  {
+   "w": "ninyanve",
+   "start": 19.04,
+   "end": 19.84
+  },
+  {
+   "w": "crore",
+   "start": 19.9,
+   "end": 20.22
+  },
+  {
+   "w": "gross.",
+   "start": 20.24,
+   "end": 20.72
+  },
+  {
+   "w": "Par",
+   "start": 20.74,
+   "end": 21.28
+  },
+  {
+   "w": "hit",
+   "start": 21.3,
+   "end": 21.56
+  },
+  {
+   "w": "hone",
+   "start": 21.58,
+   "end": 21.82
+  },
+  {
+   "w": "ke",
+   "start": 21.84,
+   "end": 21.96
+  },
+  {
+   "w": "liye",
+   "start": 21.98,
+   "end": 22.12
+  },
+  {
+   "w": "chahiye",
+   "start": 22.14,
+   "end": 22.46
+  },
+  {
+   "w": "kareeb",
+   "start": 22.48,
+   "end": 22.911
+  },
+  {
+   "w": "paanch",
+   "start": 22.931,
+   "end": 23.24
+  },
+  {
+   "w": "sau",
+   "start": 23.26,
+   "end": 23.616
+  },
+  {
+   "w": "crore",
+   "start": 23.636,
+   "end": 23.992
+  },
+  {
+   "w": "net.",
+   "start": 24.012,
+   "end": 24.367
+  },
+  {
+   "w": "Matlab,",
+   "start": 24.387,
+   "end": 25.123
+  },
+  {
+   "w": "das",
+   "start": 25.143,
+   "end": 25.32
+  },
+  {
+   "w": "guna.",
+   "start": 25.34,
+   "end": 26.11
+  },
+  {
+   "w": "Avengers",
+   "start": 26.13,
+   "end": 26.66
+  },
+  {
+   "w": "Doomsday",
+   "start": 26.68,
+   "end": 27.1
+  },
+  {
+   "w": "bhi",
+   "start": 27.12,
+   "end": 27.22
+  },
+  {
+   "w": "saamne",
+   "start": 27.24,
+   "end": 27.56
+  },
+  {
+   "w": "hai.",
+   "start": 27.58,
+   "end": 27.87
+  },
+  {
+   "w": "Ab",
+   "start": 27.89,
+   "end": 28.18
+  },
+  {
+   "w": "sawaal",
+   "start": 28.2,
+   "end": 28.64
+  },
+  {
+   "w": "ye",
+   "start": 28.66,
+   "end": 28.88
+  },
+  {
+   "w": "hai,",
+   "start": 28.9,
+   "end": 29.133
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 6.34,
+  "rank": 13.2,
+  "world": 17.113,
+  "need": 20.74,
+  "twist": 26.13
+ },
+ "numbers": [],
+ "heard": [
+  "शारु",
+  "की",
+  "किंगने",
+  "पहले",
+  "दिन",
+  "कमाई",
+  "लक्वबग",
+  "उन्चास",
+  "करोड",
+  "जवान",
+  "करिको",
+  "तूटा?",
+  "नहीं",
+  "जवान",
+  "ने",
+  "पहले...",
+  "दिन",
+  "पचचटर",
+  "करोड",
+  "किये",
+  "थे",
+  "लेकिन",
+  "पथानके",
+  "सतावन",
+  "भी",
+  "आभी",
+  "दोई़",
+  "है",
+  "फिर",
+  "भी",
+  "ये",
+  "शारू",
+  "की",
+  "तीसरी",
+  "सबसे",
+  "बज़ु़ूँँँँँुुुुुुुुुुुुुुुुुुुुुुुुुु",
+  "अपनिग",
+  "है,",
+  "आपी",
+  "निवियर",
+  "से",
+  "आगे",
+  "दून्या",
+  "बहर",
+  "में",
+  "पहले",
+  "दिन",
+  "लगबभग",
+  "निन्यानवे",
+  "करोड",
+  "ग्रोस",
+  "पर",
+  "हिट",
+  "होने",
+  "किलिए",
+  "लिए",
+  "चाहिये",
+  "करी",
+  "पाच",
+  "सो",
+  "करोडनेट",
+  "मतलब",
+  "दस",
+  "गुना",
+  "अवेंजएस",
+  "दुमस",
+  "दे",
+  "भी",
+  "सामने",
+  "है",
+  "अप",
+  "सवाल",
+  "ये",
+  "है"
+ ]
+}
