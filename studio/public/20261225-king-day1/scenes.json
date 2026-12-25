@@ -1,13 +1,13 @@
 {
  "banner": "DOUBT CLEAR",
- "note": "SOURCE: SACNILK EARLY ESTIMATE 9:03 PM VIA FILMIBEAT · GULF NEWS (NET, INDIA)",
+ "note": "SOURCE: SACNILK VIA INDIA.COM · OUTLOOK INDIA (NET, INDIA)",
  "loopTail": 0.5,
  "scenes": [
   {
    "at": 0,
-   "big": "KING: ₹47 CR!",
+   "big": "KING: ₹49 CR!",
    "color": "gold",
-   "tag": "SHAH RUKH KHAN · PATHAAN KA ₹57 CR RECORD TOOTA?",
+   "tag": "SHAH RUKH KHAN · DAY 1 · PATHAAN KA ₹57 CR RECORD TOOTA?",
    "img": "20261225-king-day1/real/king-2.jpg",
    "credit": "PHOTO: GULF NEWS",
    "fit": "cover",
@@ -15,9 +15,9 @@
   },
   {
    "at": "answer",
-   "big": "₹47.27 CR NET @ 9 PM",
+   "big": "DAY 1: ₹49.25 CR NET",
    "color": "green",
-   "tag": "SACNILK EARLY ESTIMATE · NIGHT SHOWS BAAKI",
+   "tag": "SACNILK · GROSS ₹59.05 CR",
    "img": "20261225-king-day1/real/king-3.jpg",
    "credit": "PHOTO: GOODRETURNS",
    "fit": "cover",
@@ -35,7 +35,7 @@
   },
   {
    "at": "dunki",
-   "big": "DUNKI ₹29 CR SE 1.6x",
+   "big": "DUNKI ₹29 CR SE 1.7x",
    "color": "green",
    "tag": "DUNKI DAY 1 NET INDIA · DEC 2023",
    "img": "20261225-king-day1/real/king-1.jpg",
@@ -65,9 +65,9 @@
   },
   {
    "at": "hindi",
-   "big": "HINDI ₹46.36 CR · 55% BHARE",
+   "big": "HINDI ₹48.25 CR · 51% BHARE",
    "color": "gold",
-   "tag": "EVENING OCCUPANCY · 16,241 HINDI SHOWS",
+   "tag": "HINDI OCCUPANCY · 17,246 SHOWS",
    "img": "20261225-king-day1/real/king-0.jpg",
    "credit": "PHOTO: INDIA TV",
    "fit": "cover",
@@ -75,7 +75,7 @@
   },
   {
    "at": "twist",
-   "big": "NIGHT SHOWS + CHRISTMAS",
+   "big": "AAJ CHRISTMAS: ASLI TEST",
    "color": "gold",
    "tag": "PATHAAN KA 57 CROSS HOGA? PINNED COMMENT",
    "img": "20261225-king-day1/real/king-2.jpg",
@@ -85,9 +85,9 @@
   },
   {
    "at": "end",
-   "big": "KING: ₹47 CR!",
+   "big": "KING: ₹49 CR!",
    "color": "gold",
-   "tag": "SHAH RUKH KHAN · PATHAAN KA ₹57 CR RECORD TOOTA?",
+   "tag": "SHAH RUKH KHAN · DAY 1 · PATHAAN KA ₹57 CR RECORD TOOTA?",
    "img": "20261225-king-day1/real/king-2.jpg",
    "credit": "PHOTO: GULF NEWS",
    "fit": "cover",
