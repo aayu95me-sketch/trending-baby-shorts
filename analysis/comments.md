@@ -1,35 +1,38 @@
 # Doubt Clear comments and engagement
 
-Updated 24 Dec 2026 09:58 IST from the YouTube Data API. 80 public uploads, 98,795 views, 1,389 likes, 72 comments.
+Updated 25 Dec 2026 15:34 IST from the YouTube Data API. 83 public uploads, 104,077 views, 1,419 likes, 73 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 1220 | 14 | 0 | 1.1 |
-| 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 175 | 6 | 0 | 3.4 |
+| 2026-12-24 13:30 | [CM Kamal Yojana: 1 crore mahilaon ko ₹10,000! Aapka aaya ya nahi? 💰 #shorts](https://youtu.be/olN4ID4JKQg) | 2333 | 11 | 0 | 0.5 |
+| 2026-12-24 11:00 | [Scout live pe 13 lakh, winner DSA pe sirf 1.5 lakh! Record sach mein toota? 🔴 #shorts](https://youtu.be/aWAzQ6FMhYs) | 1594 | 9 | 0 | 0.6 |
+| 2026-12-24 10:30 | [Kohli-Rohit ab Shreyas Iyer ki captaincy mein! Gill ko hata diya? 🏏 #shorts](https://youtu.be/x3bZvMwmKnQ) | 1206 | 11 | 0 | 0.9 |
+| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 1307 | 14 | 0 | 1.1 |
+| 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 183 | 6 | 0 | 3.3 |
 | 2026-12-21 19:00 | [Bigg Boss 20 winner Yung DSA! Voting list galat nikli? Qazi ke saath galat hua? 🏆 #shorts](https://youtu.be/6ePXf9RYR2s) | 9 | 0 | 0 | 0.0 |
-| 2026-12-20 17:30 | [Bank of Maharashtra par cyber attack! Customers ka paisa safe hai? 🏦 #shorts](https://youtu.be/eZfEKGROckc) | 247 | 2 | 0 | 0.8 |
-| 2026-12-20 14:30 | [Sayali Satghare kaun hai? Pehli ball pe captain out, 4 wicket! 🏏 #shorts](https://youtu.be/LMDkhYYEWNk) | 2016 | 25 | 0 | 1.2 |
+| 2026-12-20 17:30 | [Bank of Maharashtra par cyber attack! Customers ka paisa safe hai? 🏦 #shorts](https://youtu.be/eZfEKGROckc) | 249 | 2 | 0 | 0.8 |
+| 2026-12-20 14:30 | [Sayali Satghare kaun hai? Pehli ball pe captain out, 4 wicket! 🏏 #shorts](https://youtu.be/LMDkhYYEWNk) | 2028 | 25 | 0 | 1.2 |
 | 2026-12-20 12:00 | [King Box Office: ₹665 Crore Pehle Hi, Phir Bhi Hit Pakki Nahi? Jawan Ka Record Tootega? Poora Hisaab](https://youtu.be/ZCJ0LQNQhzc) | 379 | 6 | 0 | 1.6 |
 | 2026-12-20 00:30 | [Pehla match haare, phir bhi series India ki! Gill 172* ya Kohli ka 57va? 🏏 #shorts](https://youtu.be/Bp0-rrls1ps) | 1840 | 31 | 0 | 1.7 |
-| 2026-12-18 15:30 | [Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts](https://youtu.be/77AYDCrBL-Y) | 4886 | 45 | 5 | 0.9 |
-| 2026-12-18 12:30 | [Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts](https://youtu.be/pcAArmpmRrc) | 2442 | 27 | 2 | 1.1 |
-| 2026-12-16 12:30 | [CM Kamal Yojana ₹20,000 sabko muft? Shart kya hai, madad ya chunavi tohfa? #shorts](https://youtu.be/VX3p4sFygvw) | 1192 | 1 | 0 | 0.1 |
-| 2026-12-16 09:30 | [King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts](https://youtu.be/KQisWo_pDwI) | 3964 | 45 | 0 | 1.1 |
+| 2026-12-18 15:30 | [Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts](https://youtu.be/77AYDCrBL-Y) | 4891 | 45 | 6 | 0.9 |
+| 2026-12-18 12:30 | [Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts](https://youtu.be/pcAArmpmRrc) | 2446 | 27 | 2 | 1.1 |
+| 2026-12-16 12:30 | [CM Kamal Yojana ₹20,000 sabko muft? Shart kya hai, madad ya chunavi tohfa? #shorts](https://youtu.be/VX3p4sFygvw) | 1193 | 1 | 0 | 0.1 |
+| 2026-12-16 09:30 | [King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts](https://youtu.be/KQisWo_pDwI) | 3965 | 45 | 0 | 1.1 |
 | 2026-12-15 21:58 | [Doubt Clear Live Stream](https://youtu.be/gjxvYsVmKLY) | 0 | 0 | 0 | - |
 | 2026-12-15 12:30 | [Ek hi din WhatsApp-Insta down aur IndiGo flights cancel: hacker ka hamla? 😳 #shorts](https://youtu.be/BbeSDNhsS-Q) | 973 | 6 | 0 | 0.6 |
-| 2026-12-15 09:30 | [840 run, sirf 4 run se faisla! Sai ya Sooryavanshi, asli hero kaun? 🏏 #shorts](https://youtu.be/A1P6Qc_ukYg) | 1040 | 26 | 4 | 2.5 |
+| 2026-12-15 09:30 | [840 run, sirf 4 run se faisla! Sai ya Sooryavanshi, asli hero kaun? 🏏 #shorts](https://youtu.be/A1P6Qc_ukYg) | 1041 | 26 | 4 | 2.5 |
 | 2026-12-13 23:00 | [Kohli-Rohit ke 2 shatak, phir bhi HAAR! Sachin ka record toota? 🏏 #shorts](https://youtu.be/GPpMb-JE6Vg) | 2141 | 34 | 9 | 1.6 |
-| 2026-12-13 12:00 | [IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab](https://youtu.be/yqnF54Wb26c) | 144 | 1 | 1 | 0.7 |
-| 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 1538 | 19 | 3 | 1.2 |
-| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 12377 | 222 | 12 | 1.8 |
-| 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 449 | 3 | 1 | 0.7 |
+| 2026-12-13 12:00 | [IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab](https://youtu.be/yqnF54Wb26c) | 145 | 1 | 1 | 0.7 |
+| 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 1540 | 19 | 3 | 1.2 |
+| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 12378 | 222 | 12 | 1.8 |
+| 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 450 | 3 | 1 | 0.7 |
 | 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1522 | 12 | 2 | 0.8 |
 | 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1665 | 39 | 7 | 2.3 |
 | 2026-12-11 09:30 | [Teeno format mein 100, sirf 2 Indian! Harmanpreet ka pehla Test shatak 🔥 #shorts](https://youtu.be/cswDqerJvF4) | 428 | 21 | 0 | 4.9 |
 | 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1108 | 7 | 0 | 0.6 |
-| 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1046 | 5 | 0 | 0.5 |
+| 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1048 | 5 | 0 | 0.5 |
 | 2026-12-07 10:00 | [Delimitation Bill: Kis State Ko Kitni Seats? UP 80 se 120, South Ka Nuksaan? Poora Hisaab](https://youtu.be/tueCDxfrgp0) | 6 | 0 | 1 | 0.0 |
-| 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1753 | 20 | 0 | 1.1 |
+| 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1754 | 20 | 0 | 1.1 |
 | 2026-12-04 12:00 | [AI ne Bitcoin TOD diya? Seedha jawab: NAHI 📉 #shorts](https://youtu.be/LhzT5wGe3pQ) | 19 | 1 | 0 | 5.3 |
 | 2026-12-03 15:30 | [T20 mein 326! RECORD hai ya NAHI? Abhishek 140 off 52 🏏 #shorts](https://youtu.be/11Ikj_uNYdk) | 82 | 1 | 0 | 1.2 |
 | 2026-12-03 12:30 | [Warren Buffett ke $160 Billion ab KISKO milenge? Bachchon ko NAHI 💰 #shorts](https://youtu.be/4bYj_6en-ck) | 261 | 3 | 0 | 1.1 |
@@ -43,7 +46,7 @@ Updated 24 Dec 2026 09:58 IST from the YouTube Data API. 80 public uploads, 98,7
 | 2026-11-26 09:30 | [Innova Hycross Facelift ₹19.59 Lakh mein HYBRID? Price ka sach 🚗 #shorts](https://youtu.be/AXZrxK6PCVQ) | 153 | 1 | 0 | 0.7 |
 | 2026-11-25 09:30 | [15 saal, 53 ball mein 204! ODI WORLD RECORD hai ya NAHI? 🏏 #shorts](https://youtu.be/zO0hFKy5K94) | 1640 | 34 | 2 | 2.1 |
 | 2026-11-24 16:00 | [720 run banake bhi DRAW! India WTC Final se BAHAR? Poora hisaab 🏏 #shorts](https://youtu.be/FreOsmPuZEQ) | 602 | 6 | 0 | 1.0 |
-| 2026-11-24 13:00 | [Bisleri ka paani UNSAFE? Bottle phenkne se pehle yeh sach suno 💧 #shorts](https://youtu.be/QIkDxfkG8Lk) | 257 | 3 | 0 | 1.2 |
+| 2026-11-24 13:00 | [Bisleri ka paani UNSAFE? Bottle phenkne se pehle yeh sach suno 💧 #shorts](https://youtu.be/QIkDxfkG8Lk) | 258 | 3 | 0 | 1.2 |
 | 2026-11-23 17:00 | [Gratuity ab 1 saal mein? SABKO nahi! 5 saal ka rule kiske liye 💼 #shorts](https://youtu.be/zTKaOn2_QC0) | 203 | 3 | 0 | 1.5 |
 | 2026-11-23 14:00 | [Tilak ki CENTURY, phir bhi Pakistan A se haar! Galti kiski? 🏏 #shorts](https://youtu.be/reEGffpKle4) | 1263 | 39 | 0 | 3.1 |
 | 2026-11-21 15:00 | [1977 ka yaan, jawab 2 DIN baad! Voyager 1 sach mein itna door? 🚀 #shorts](https://youtu.be/b1FETka_dRw) | 92 | 0 | 0 | 0.0 |
@@ -53,10 +56,10 @@ Updated 24 Dec 2026 09:58 IST from the YouTube Data API. 80 public uploads, 98,7
 | 2026-11-20 12:00 | [Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts](https://youtu.be/Z-sDvDlHaTY) | 1374 | 12 | 3 | 0.9 |
 | 2026-11-20 08:00 | [Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts](https://youtu.be/kDSXPNq8IUs) | 191 | 0 | 1 | 0.0 |
 | 2026-11-19 20:00 | [Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab](https://youtu.be/fnR6xSH7lSo) | 12 | 0 | 2 | 0.0 |
-| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13224 | 188 | 3 | 1.4 |
+| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13237 | 187 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1257 | 17 | 1 | 1.4 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 117 | 2 | 0 | 1.7 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12763 | 133 | 4 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12768 | 133 | 4 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1206 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |
@@ -65,7 +68,7 @@ Updated 24 Dec 2026 09:58 IST from the YouTube Data API. 80 public uploads, 98,7
 | 2026-11-16 12:00 | [USCIRF ne Sharjeel Imam par kya kaha, India ne kya jawab diya? Court record dekho ⚖️ #shorts](https://youtu.be/Ebi0n3w3qTI) | 150 | 0 | 0 | 0.0 |
 | 2026-11-16 08:00 | [89 pe all out, phir bhi series jeet li? India ne NZ mein kaise kiya 🏏 #shorts](https://youtu.be/Y4nzY_Z9V8c) | 1105 | 13 | 0 | 1.2 |
 | 2026-11-15 19:00 | [Ramayana ne Jawan ko peeche chhod diya? India mein haan, lekin... 🎬 #shorts](https://youtu.be/yVQv1Q7KSMI) | 5 | 0 | 0 | 0.0 |
-| 2026-11-15 15:30 | [Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho 🎬 #shorts](https://youtu.be/Fp7cRSWnBeI) | 2347 | 21 | 0 | 0.9 |
+| 2026-11-15 15:30 | [Samay ne Toxic ko flop bola, sach mein flop thi? Aankde dekho 🎬 #shorts](https://youtu.be/Fp7cRSWnBeI) | 2348 | 21 | 0 | 0.9 |
 | 2026-11-15 12:00 | [Last ball, 3 run, 1 wicket: India ne Pakistan se final kaise jeeta? 🏏 #shorts](https://youtu.be/weJrF82U5H8) | 77 | 3 | 0 | 3.9 |
 | 2026-11-14 19:00 | [89 all out India ka sabse kam score? Record sirf 1 run se bacha 🏏 #shorts](https://youtu.be/pilgp9OG3t4) | 256 | 5 | 1 | 2.0 |
 | 2026-11-14 12:00 | [India ko U19 final mein haraane wala ab England ka kaal 😳 #shorts](https://youtu.be/YcyewhPtrcQ) | 84 | 2 | 1 | 2.4 |
@@ -88,7 +91,8 @@ Updated 24 Dec 2026 09:58 IST from the YouTube Data API. 80 public uploads, 98,7
 ## Comment threads
 
 ### Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts (2026-12-18 15:30, https://youtu.be/77AYDCrBL-Y)
-- [2026-12-21 19:04] **@KamalSakpal-y4h** (0 likes, 0 replies, id UgwR7lw-A-Q5csrkKWl4AaABAg): Yung ke
+- [2026-12-21 19:04] **@KamalSakpal-y4h** (0 likes, 1 replies, id UgwR7lw-A-Q5csrkKWl4AaABAg): Yung ke
+  - [2026-12-24 14:15] **CHANNEL**: Sahi pakda bhai 🏆 Yung DSA hi Bigg Boss 20 winner bane! BPO night shift se trophy tak ka poora safar yahan dekho: https://youtu.be/N9CCYL03r7A
 - [2026-12-18 15:53] **@Adixcooked** (0 likes, 1 replies, id UgxD9NWKUVdA55BPaAp4AaABAg): Scout op❤❤❤❤
   - [2026-12-19 15:30] **CHANNEL**: ScoutOP ka ek aur vote ❤ Abhi tak comments mein ScoutOP hi aage hai.
 - [2026-12-18 15:48] **@SANDEEPVAISHNAV9817** (0 likes, 1 replies, id UgwhVCSGJNzwRKWkRp94AaABAg): Ｓ Ｃ Ｏ Ｕ Ｔ Ｏ Ｐ 🇮🇳
