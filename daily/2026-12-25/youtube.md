@@ -2,7 +2,7 @@
 Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 Per PLAYBOOK 6c: spoken ending is a twist; the comment question lives in the pinned comment + last-beat tag.
 
-## 1. King Day 1, scheduled 25 Dec 17:30 IST (Ayush card)
+## 1. King Day 1, SCHEDULED hAKKQ-m3v2w 25 Dec 17:30 IST (Ayush card)
 File: 20261225-king-day1 (render-20261225-king-day1; project files trending-baby/2026-12-25/king-day1.mp4)
 Title: King Day 1: 49 crore! Pathaan ka 57 crore record toota? 🔴 #shorts
 Description:
