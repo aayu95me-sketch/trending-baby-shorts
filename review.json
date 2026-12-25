@@ -1,0 +1,36 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "pehle din unchaas crore net (no source)",
+    "Pathaan ne pehle din sattavan crore kiye the (no source)",
+    "Dunki Dunki ke untees crore se dedh guna se bhi zyada (no source)",
+    "Jawan ka pachattar crore wala record abhi bahut door hai (no source)",
+    "Avengers Doomsday abhi bhi chal rahi hai (unverified claim)",
+    "Hindi mein hi adtalis crore, aur shows ikyavan percent bhare (no source)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Shah@hook",
+    "Rukh ki King",
+    "unchaas",
+    "sattavan",
+    "Dunki Dunki",
+    "dedh guna se bhi zyada",
+    "jawan Jawan",
+    "doomsday",
+    "adtalis crore",
+    "ikyavan percent"
+   ],
+   "one_line_verdict": "Script contains several unsupported numeric claims and many unnatural Hinglish terms, and lacks a clear hook."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
