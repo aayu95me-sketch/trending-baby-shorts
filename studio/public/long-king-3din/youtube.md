@@ -15,7 +15,14 @@ Shah Rukh Khan ki King ne pehle 2 din mein India mein ₹94.5 crore net kamaye (
 Aapka anumaan? A = King ₹500 crore paar karegi, B = nahi. Comment mein apna number likho. Pehle hafte ka asli number pin karenge.
 
 Chapters
-CHAPTERS_AFTER_RENDER
+0:00 Jawab: 3 din ₹129 Cr, hit ya flop?
+0:59 Do din, kitni kamai?
+1:48 Jawan aur Pathaan se tulna
+2:48 Saturday ne kya kaha?
+3:38 Hamara lifetime hisaab
+4:42 Videsh aur duniya bhar
+5:18 Doomsday ka muqabla
+5:58 Pichhle hafte ka anumaan, kitna sahi?
 
 Numbers: box office figures are Sacnilk trade estimates, not official. Lifetime range, distributor share and overseas need are our own calculations from past films' multipliers, not a prediction or news.
 
