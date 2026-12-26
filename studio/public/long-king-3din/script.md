@@ -10,8 +10,8 @@ Known gaps: no fresh day-2 photos; Saturday actual not in (said on air "aaj raat
 ## Script (spoken Roman text; numbers as [digits|spoken])
 
 ### hook
-King ne do din mein kamaye [94.5|chauraanve crore, pachaas lakh] net. Sawaal@open ek hi hai. Hit ya flop?
-Seedha@ans jawab pehle. Abhi ke trend par, hit nahi. Pathaan aur Jawan ne pehle do din mein lagbhag [128|ek sau atthaais] crore kamaye the. King un dono se lagbhag [26|chhabbees] percent peeche hai.
+King ne teen din mein kamaye lagbhag [129|ek sau untees] crore net. Sawaal@open ek hi hai. Hit ya flop?
+Seedha@ans jawab pehle. Abhi ke trend par, hit nahi. Pathaan aur Jawan ne pehle do din mein lagbhag [128|ek sau atthaais] crore kamaye the. King ne do din mein [94.5|chauraanve crore, pachaas lakh]. Yaani lagbhag [26|chhabbees] percent peeche.
 Aur@math agar King unhi ki raftaar se chale, to poori film lagbhag [400|chaar sau] se [470|chaar sau sattar] crore tak pahunchegi. Pichhle hafte humne ginaa tha, break-even ke liye chahiye [500|paanch sau] se [555|paanch sau pachpan] crore.
 Lekin@twist ruko. Christmas ke din King sirf [8|aath] percent giri thi. Par Saturday ko, chhutti ke din, early estimate lagbhag [35|paintees] crore. Christmas se bhi kam. Ye bura sign kyun hai, wo chapter teen mein.
 Aaj@plan hum din-ba-din kamai, Jawan aur Pathaan se tulna, Saturday ka number, hamara lifetime hisaab, videsh, Doomsday ka muqabla, aur pichhle hafte ka anumaan kitna sahi nikla, sab ginenge.

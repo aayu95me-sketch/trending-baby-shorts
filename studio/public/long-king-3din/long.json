@@ -36,9 +36,9 @@
  "scenes": [
   {
    "at": 0,
-   "big": "KING: 2 DIN ₹94.5 CR",
+   "big": "KING: 3 DIN ~₹129 CR",
    "color": "gold",
-   "tag": "INDIA NET · SACNILK",
+   "tag": "INDIA NET · SAT EARLY EST.",
    "img": "long-king-hisaab/real/king-0.jpg",
    "credit": "PHOTO: VIA GULFNEWS.COM"
   },
@@ -75,8 +75,9 @@
     "max": 140
    },
    "say": [
+    "",
     "128",
-    "26"
+    "128"
    ],
    "img": "long-king-hisaab/real/king-1.jpg",
    "credit": "PHOTO: VIA THEFEDERAL.COM"

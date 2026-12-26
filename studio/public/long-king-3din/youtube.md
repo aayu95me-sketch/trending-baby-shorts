@@ -5,12 +5,12 @@ Channel: Doubt Clear. Not made for kids. Altered/synthetic content: NO (AI narra
 Category: Film & Animation. Language: Hindi. Playlist: "Poora Hisaab". Schedule: Sun 27 Dec 2026, 12:00 IST (public).
 
 ## Title + thumbnail options (A/B; Studio "Test & compare" if offered, else option 1)
-1. King Box Office Day 2: ₹94.5 Crore, Phir Bhi Hit Nahi? Pathaan Jawan Se Tulna, Poora Hisaab  + thumb-1.jpg ("₹94.5 CR" / "HIT YA FLOP?")
+1. King Box Office Day 3: ₹129 Crore, Phir Bhi Hit Nahi? Pathaan Jawan Se Tulna, Poora Hisaab  + thumb-1.jpg ("₹129 CR" / "HIT YA FLOP?")
 2. King Collection 2 Din Mein ₹94.5 Cr: Pathaan Se 26% Peechhe? Hit Ya Flop, Poora Hisaab  + thumb-2.jpg ("26% PEECHHE" / "PATHAAN SE")
 3. King Lifetime Collection Kitna Hoga? ₹500 Crore Paar Ya Nahi? Hamara Poora Hisaab  + thumb-3.jpg ("₹470 CR?" / "500 KA TARGET")
 
 ## Description
-Shah Rukh Khan ki King ne pehle 2 din mein India mein ₹94.5 crore net kamaye (Sacnilk estimate). Hit ya flop? Abhi ke trend par hit nahi: Pathaan aur Jawan ne pehle 2 din mein ~₹128 crore kamaye the, King ~26% peeche hai. Unki raftaar se King ~₹400-470 crore tak pahunchegi, jabki hamara break-even hisaab ₹500-555 crore hai. Lekin Christmas par sirf 8% drop aur videsh mein ₹75 crore. Asli faisla Sunday karega.
+Shah Rukh Khan ki King ne pehle 2 din mein India mein ₹94.5 crore net kamaye (Sacnilk estimate). Hit ya flop? Abhi ke trend par hit nahi: Pathaan aur Jawan ne pehle 2 din mein ~₹128 crore kamaye the, King ~26% peeche hai. Unki raftaar se King ~₹400-470 crore tak pahunchegi, jabki hamara break-even hisaab ₹500-555 crore hai. Aur Saturday (chhutti) ko early estimate sirf ~₹35 crore, Christmas se bhi kam. 3 din ~₹129 crore.
 
 Aapka anumaan? A = King ₹500 crore paar karegi, B = nahi. Comment mein apna number likho. Pehle hafte ka asli number pin karenge.
 
@@ -23,6 +23,7 @@ Sources
 - Business Today / Sacnilk, 26 Dec 2026 (day 1-2, overseas, worldwide, Saturday advance): https://www.businesstoday.in/trending/box-office/story/king-box-office-collection-day-2-shah-rukh-khans-film-gets-christmas-boost-worldwide-haul-nears-rs200-crore-575712-2026-12-26
 - Outlook India (day 2 ₹45.25 Cr, -8.1%): https://www.outlookindia.com/art-entertainment/king-box-office-collection-day-2-shah-rukh-khans-film-earns-4525-crore-net-in-india
 - Filmibeat (occupancy, reviews, Dunki day 2): https://www.filmibeat.com/bollywood/box-office/2026/king-movie-box-office-day-2-collection-beats-dunki-srk-suhana-film-nears-100cr-on-christmas-amid-dip-542331.html
+- Bollywood Hungama (Saturday early estimate ~₹35 Cr): https://www.bollywoodhungama.com/news/box-office-special-features/box-office-estimate-day-3-king-collects-rs-35-crores-on-saturday-shah-rukh-khan-starrer-hits-rs-100-crore-in-3-days/
 - Sacnilk (Jawan day-wise): https://sacnilk.com/quicknews/Jawan_2023_Box_Office_Collection_Day_4
 - Sacnilk (Pathaan day-wise): https://www.sacnilk.com/quicknews/Pathan_2022_Box_Office_Collection_Day_Wise_Worldwide
 - Sacnilk (Avengers Doomsday day 8): https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_8
@@ -34,10 +35,10 @@ Photos via Wikimedia Commons: Bollywood Hungama (CC BY 3.0). Stock video: Mixkit
 #King #ShahRukhKhan #KingBoxOffice
 
 ## Tags
-king box office collection, king day 2 collection, king box office collection day 3, king hit or flop, king vs pathaan, king vs jawan, king lifetime collection, king worldwide collection, king vs avengers doomsday, srk king, king break even, doubt clear
+king box office collection, king day 2 collection, king day 3 collection, king box office collection day 3, king hit or flop, king vs pathaan, king vs jawan, king lifetime collection, king worldwide collection, king vs avengers doomsday, srk king, king break even, doubt clear
 
 ## Pinned comment
-Hisaab ek line mein: 2 din ₹94.5 Cr net (Sacnilk) vs Pathaan/Jawan ~₹128 Cr = 26% peeche. Unki raftaar se lifetime ~₹400-470 Cr, break-even ₹500-555 Cr. Lekin Christmas drop sirf 8%, videsh ₹75 Cr.
+Hisaab ek line mein: 2 din ₹94.5 Cr net (Sacnilk) vs Pathaan/Jawan ~₹128 Cr = 26% peeche. Unki raftaar se lifetime ~₹400-470 Cr, break-even ₹500-555 Cr. Saturday early est. ~₹35 Cr (Bollywood Hungama), Christmas se kam.
 A = ₹500 Cr paar, B = nahi. Apna number likho 👇 Pehle hafte ka asli number yahin pin.
 
 ## After release
