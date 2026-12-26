@@ -1,0 +1,709 @@
+{
+ "total": 40.845,
+ "voice": "long-king-3din/ch7/voice.wav",
+ "lines": [
+  {
+   "start": 1.053,
+   "text": "Chapter chhe. Doomsday ka muqabla.",
+   "end": 3.54
+  },
+  {
+   "start": 3.54,
+   "text": "Avengers Doomsday, King se ek hafta pehle aayi. Pehle din India mein 126.5 net. King ke pehle din se dhai guna se bhi zyada.",
+   "end": 13.165
+  },
+  {
+   "start": 13.74,
+   "text": "Aath din mein Doomsday ne India mein 430.65 net kamaye.",
+   "end": 15.792
+  },
+  {
+   "start": 16.146,
+   "text": "Aur King aate hi kya hua? Wednesday ko Doomsday ne kamaye 19.25 . Thursday ko, King ke din, sirf 11.7 . Ek din mein lagbhag 39 percent ki giravat.",
+   "end": 26.86
+  },
+  {
+   "start": 26.86,
+   "text": "Matlab screen aur darshak, dono bat gaye. King ne Doomsday ke shows khaaye, aur Doomsday ne King ke darshak.",
+   "end": 33.587
+  },
+  {
+   "start": 33.92,
+   "text": "Isliye King ka number akele mat dekho. Pathaan aur Jawan ke saamne itni badi Hollywood film nahi chal rahi thi.",
+   "end": 39.845
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 1.053,
+   "end": 1.853
+  },
+  {
+   "w": "chhe.",
+   "start": 2.107,
+   "end": 2.907
+  },
+  {
+   "w": "Doomsday",
+   "start": 3.16,
+   "end": 3.44
+  },
+  {
+   "w": "ka",
+   "start": 3.46,
+   "end": 3.48
+  },
+  {
+   "w": "muqabla.",
+   "start": 3.5,
+   "end": 3.52
+  },
+  {
+   "w": "Avengers",
+   "start": 3.54,
+   "end": 3.56
+  },
+  {
+   "w": "Doomsday,",
+   "start": 3.58,
+   "end": 3.6
+  },
+  {
+   "w": "King",
+   "start": 3.62,
+   "end": 4.06
+  },
+  {
+   "w": "se",
+   "start": 4.08,
+   "end": 4.28
+  },
+  {
+   "w": "ek",
+   "start": 4.3,
+   "end": 4.48
+  },
+  {
+   "w": "hafta",
+   "start": 4.5,
+   "end": 4.76
+  },
+  {
+   "w": "pehle",
+   "start": 4.78,
+   "end": 5.22
+  },
+  {
+   "w": "aayi.",
+   "start": 5.24,
+   "end": 5.586
+  },
+  {
+   "w": "Pehle",
+   "start": 5.606,
+   "end": 5.86
+  },
+  {
+   "w": "din",
+   "start": 5.88,
+   "end": 6.0
+  },
+  {
+   "w": "India",
+   "start": 6.02,
+   "end": 6.32
+  },
+  {
+   "w": "mein",
+   "start": 6.34,
+   "end": 6.7
+  },
+  {
+   "w": "126.5",
+   "start": 6.72,
+   "end": 7.429
+  },
+  {
+   "w": "net.",
+   "start": 7.449,
+   "end": 7.546
+  },
+  {
+   "w": "King",
+   "start": 7.566,
+   "end": 7.663
+  },
+  {
+   "w": "ke",
+   "start": 7.683,
+   "end": 7.78
+  },
+  {
+   "w": "pehle",
+   "start": 7.8,
+   "end": 8.6
+  },
+  {
+   "w": "din",
+   "start": 9.97,
+   "end": 10.77
+  },
+  {
+   "w": "se",
+   "start": 12.14,
+   "end": 12.3
+  },
+  {
+   "w": "dhai",
+   "start": 12.32,
+   "end": 12.78
+  },
+  {
+   "w": "guna",
+   "start": 12.8,
+   "end": 13.26
+  },
+  {
+   "w": "se",
+   "start": 13.28,
+   "end": 13.38
+  },
+  {
+   "w": "bhi",
+   "start": 13.4,
+   "end": 13.55
+  },
+  {
+   "w": "zyada.",
+   "start": 13.57,
+   "end": 13.72
+  },
+  {
+   "w": "Aath",
+   "start": 13.74,
+   "end": 13.735
+  },
+  {
+   "w": "din",
+   "start": 13.755,
+   "end": 13.75
+  },
+  {
+   "w": "mein",
+   "start": 13.77,
+   "end": 13.765
+  },
+  {
+   "w": "Doomsday",
+   "start": 13.785,
+   "end": 13.78
+  },
+  {
+   "w": "ne",
+   "start": 13.8,
+   "end": 13.965
+  },
+  {
+   "w": "India",
+   "start": 13.985,
+   "end": 14.15
+  },
+  {
+   "w": "mein",
+   "start": 14.17,
+   "end": 14.335
+  },
+  {
+   "w": "430.65",
+   "start": 14.355,
+   "end": 15.155
+  },
+  {
+   "w": "net",
+   "start": 15.376,
+   "end": 15.46
+  },
+  {
+   "w": "kamaye.",
+   "start": 15.48,
+   "end": 16.126
+  },
+  {
+   "w": "Aur",
+   "start": 16.146,
+   "end": 16.46
+  },
+  {
+   "w": "King",
+   "start": 16.48,
+   "end": 16.74
+  },
+  {
+   "w": "aate",
+   "start": 16.76,
+   "end": 16.92
+  },
+  {
+   "w": "hi",
+   "start": 16.94,
+   "end": 17.02
+  },
+  {
+   "w": "kya",
+   "start": 17.04,
+   "end": 17.18
+  },
+  {
+   "w": "hua?",
+   "start": 17.2,
+   "end": 17.525
+  },
+  {
+   "w": "Wednesday",
+   "start": 17.545,
+   "end": 17.871
+  },
+  {
+   "w": "ko",
+   "start": 17.891,
+   "end": 18.216
+  },
+  {
+   "w": "Doomsday",
+   "start": 18.236,
+   "end": 18.562
+  },
+  {
+   "w": "ne",
+   "start": 18.582,
+   "end": 18.907
+  },
+  {
+   "w": "kamaye",
+   "start": 18.927,
+   "end": 19.253
+  },
+  {
+   "w": "19.25",
+   "start": 19.273,
+   "end": 20.073
+  },
+  {
+   "w": ".",
+   "start": 20.655,
+   "end": 20.98
+  },
+  {
+   "w": "Thursday",
+   "start": 21.0,
+   "end": 21.16
+  },
+  {
+   "w": "ko,",
+   "start": 21.18,
+   "end": 21.573
+  },
+  {
+   "w": "King",
+   "start": 21.593,
+   "end": 21.796
+  },
+  {
+   "w": "ke",
+   "start": 21.816,
+   "end": 22.02
+  },
+  {
+   "w": "din,",
+   "start": 22.04,
+   "end": 22.358
+  },
+  {
+   "w": "sirf",
+   "start": 22.378,
+   "end": 22.7
+  },
+  {
+   "w": "11.7",
+   "start": 22.72,
+   "end": 23.52
+  },
+  {
+   "w": ".",
+   "start": 24.08,
+   "end": 24.18
+  },
+  {
+   "w": "Ek",
+   "start": 24.2,
+   "end": 24.84
+  },
+  {
+   "w": "din",
+   "start": 24.86,
+   "end": 25.0
+  },
+  {
+   "w": "mein",
+   "start": 25.02,
+   "end": 25.18
+  },
+  {
+   "w": "lagbhag",
+   "start": 25.2,
+   "end": 25.51
+  },
+  {
+   "w": "39",
+   "start": 25.53,
+   "end": 25.84
+  },
+  {
+   "w": "percent",
+   "start": 25.86,
+   "end": 26.17
+  },
+  {
+   "w": "ki",
+   "start": 26.19,
+   "end": 26.5
+  },
+  {
+   "w": "giravat.",
+   "start": 26.52,
+   "end": 26.84
+  },
+  {
+   "w": "Matlab",
+   "start": 26.86,
+   "end": 27.66
+  },
+  {
+   "w": "screen",
+   "start": 27.72,
+   "end": 28.36
+  },
+  {
+   "w": "aur",
+   "start": 28.38,
+   "end": 28.72
+  },
+  {
+   "w": "darshak,",
+   "start": 28.74,
+   "end": 29.216
+  },
+  {
+   "w": "dono",
+   "start": 29.236,
+   "end": 29.56
+  },
+  {
+   "w": "bat",
+   "start": 29.58,
+   "end": 30.025
+  },
+  {
+   "w": "gaye.",
+   "start": 30.045,
+   "end": 30.489
+  },
+  {
+   "w": "King",
+   "start": 30.509,
+   "end": 30.7
+  },
+  {
+   "w": "ne",
+   "start": 30.72,
+   "end": 30.84
+  },
+  {
+   "w": "Doomsday",
+   "start": 30.86,
+   "end": 31.24
+  },
+  {
+   "w": "ke",
+   "start": 31.26,
+   "end": 31.38
+  },
+  {
+   "w": "shows",
+   "start": 31.4,
+   "end": 31.64
+  },
+  {
+   "w": "khaaye,",
+   "start": 31.66,
+   "end": 32.207
+  },
+  {
+   "w": "aur",
+   "start": 32.227,
+   "end": 32.36
+  },
+  {
+   "w": "Doomsday",
+   "start": 32.38,
+   "end": 32.74
+  },
+  {
+   "w": "ne",
+   "start": 32.76,
+   "end": 32.88
+  },
+  {
+   "w": "King",
+   "start": 32.9,
+   "end": 33.1
+  },
+  {
+   "w": "ke",
+   "start": 33.12,
+   "end": 33.18
+  },
+  {
+   "w": "darshak.",
+   "start": 33.2,
+   "end": 33.9
+  },
+  {
+   "w": "Isliye",
+   "start": 33.92,
+   "end": 34.5
+  },
+  {
+   "w": "King",
+   "start": 34.52,
+   "end": 34.8
+  },
+  {
+   "w": "ka",
+   "start": 34.82,
+   "end": 34.9
+  },
+  {
+   "w": "number",
+   "start": 34.92,
+   "end": 35.2
+  },
+  {
+   "w": "akele",
+   "start": 35.22,
+   "end": 35.6
+  },
+  {
+   "w": "mat",
+   "start": 35.62,
+   "end": 35.84
+  },
+  {
+   "w": "dekho.",
+   "start": 35.86,
+   "end": 36.52
+  },
+  {
+   "w": "Pathaan",
+   "start": 36.54,
+   "end": 36.88
+  },
+  {
+   "w": "aur",
+   "start": 36.9,
+   "end": 37.06
+  },
+  {
+   "w": "Jawan",
+   "start": 37.08,
+   "end": 37.34
+  },
+  {
+   "w": "ke",
+   "start": 37.36,
+   "end": 37.52
+  },
+  {
+   "w": "saamne",
+   "start": 37.54,
+   "end": 37.9
+  },
+  {
+   "w": "itni",
+   "start": 37.92,
+   "end": 38.24
+  },
+  {
+   "w": "badi",
+   "start": 38.26,
+   "end": 38.42
+  },
+  {
+   "w": "Hollywood",
+   "start": 38.44,
+   "end": 38.8
+  },
+  {
+   "w": "film",
+   "start": 38.82,
+   "end": 38.98
+  },
+  {
+   "w": "nahi",
+   "start": 39.0,
+   "end": 39.24
+  },
+  {
+   "w": "chal",
+   "start": 39.26,
+   "end": 39.38
+  },
+  {
+   "w": "rahi",
+   "start": 39.4,
+   "end": 39.5
+  },
+  {
+   "w": "thi.",
+   "start": 39.52,
+   "end": 39.845
+  }
+ ],
+ "cues": {
+  "c6": 1.053,
+  "doom": 3.54,
+  "d8": 13.74,
+  "hit": 16.146,
+  "split": 26.86,
+  "why": 33.92
+ },
+ "numbers": [
+  {
+   "show": "126.5",
+   "spoken": "ek sau chhabbees crore, pachaas lakh",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "430.65",
+   "spoken": "chaar sau tees crore, painsath lakh",
+   "heard": 0.33,
+   "digit_diff": null
+  },
+  {
+   "show": "19.25",
+   "spoken": "unnees crore, pacchees lakh",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "11.7",
+   "spoken": "gyaarah crore, sattar lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "39",
+   "spoken": "untaalis",
+   "heard": 0.0,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "अवेंजर्स",
+  "दूम्स",
+  "दे",
+  "किंख",
+  "से",
+  "एक",
+  "हबता",
+  "पहले",
+  "आई",
+  "आई",
+  "पहले",
+  "दिन",
+  "इन्दिया",
+  "में",
+  "एक",
+  "सो",
+  "जब",
+  "भी",
+  "सकरोड़",
+  "पचाए।",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "टलाकनेद",
+  "कमाए,",
+  "और",
+  "किंग",
+  "आते",
+  "ही",
+  "क्या",
+  "हूँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँ",
+  "तुज़े",
+  "को",
+  "किंके",
+  "दिन",
+  "सिर्फ",
+  "ग्यारा",
+  "करोर",
+  "सत्तर",
+  "लाक",
+  "एक",
+  "दिन",
+  "में",
+  "लगब",
+  "अं",
+  "तालिस",
+  "पोँसंकी",
+  "ग्रावट",
+  "मतलब",
+  "स्क्रीन",
+  "और",
+  "दर्षाटा",
+  "दोनो",
+  "बड़गै.",
+  "किंग",
+  "ने",
+  "दूम्स",
+  "दे",
+  "के",
+  "शोँस",
+  "खाए.",
+  "और",
+  "दूम्स",
+  "दे",
+  "ने",
+  "किंग",
+  "के",
+  "दर्षक.",
+  "इसलिये",
+  "किंग",
+  "का",
+  "नमबर",
+  "अकेले",
+  "मद्धे",
+  "को.",
+  "बद्हान",
+  "और",
+  "जबान",
+  "के",
+  "सामने",
+  "इतनी",
+  "बडी",
+  "होलीवोट",
+  "फिम",
+  "नहीं",
+  "चल",
+  "रही",
+  "थी"
+ ]
+}

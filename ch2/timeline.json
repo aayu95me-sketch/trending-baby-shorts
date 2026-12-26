@@ -1,0 +1,827 @@
+{
+ "total": 48.374,
+ "voice": "long-king-3din/ch2/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Chapter ek. Do din, kitni kamai?",
+   "end": 3.302
+  },
+  {
+   "start": 3.302,
+   "text": "Pehla din, Thursday, chaubees December. India mein 49.25 net. Gross 59.05 . Lagbhag 18232 shows.",
+   "end": 12.972
+  },
+  {
+   "start": 13.24,
+   "text": "Doosra din, Christmas. 45.25 net. Yaani pehle din se sirf 8.1 percent kam.",
+   "end": 21.0
+  },
+  {
+   "start": 21.38,
+   "text": "Do din ka total 94.5 net. Gross 113.3 .",
+   "end": 24.733
+  },
+  {
+   "start": 24.85,
+   "text": "Isme Hindi ka hissa 92.75 . Telugu aur Tamil milakar do crore se bhi kam. Yaani King lagbhag poori tarah Hindi film ki tarah chal rahi hai.",
+   "end": 32.914
+  },
+  {
+   "start": 33.436,
+   "text": "Christmas ki shaam ko Hindi shows mein 64 percent seatein bhari thi. Subah sirf 24 percent. Matlab log shaam ko gaye, subah nahi.",
+   "end": 39.88
+  },
+  {
+   "start": 40.326,
+   "text": "Aur ek baat jo number se pehle dikhti hai. Filmibeat ke hisaab se film ko audience aur critics, dono se mixed reviews mile hain.",
+   "end": 47.374
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "ek.",
+   "start": 0.32,
+   "end": 1.12
+  },
+  {
+   "w": "Do",
+   "start": 1.233,
+   "end": 1.44
+  },
+  {
+   "w": "din,",
+   "start": 1.46,
+   "end": 1.813
+  },
+  {
+   "w": "kitni",
+   "start": 1.833,
+   "end": 2.34
+  },
+  {
+   "w": "kamai?",
+   "start": 2.36,
+   "end": 3.16
+  },
+  {
+   "w": "Pehla",
+   "start": 3.302,
+   "end": 3.6
+  },
+  {
+   "w": "din,",
+   "start": 3.62,
+   "end": 4.156
+  },
+  {
+   "w": "Thursday,",
+   "start": 4.176,
+   "end": 4.52
+  },
+  {
+   "w": "chaubees",
+   "start": 4.54,
+   "end": 5.06
+  },
+  {
+   "w": "December.",
+   "start": 5.08,
+   "end": 5.88
+  },
+  {
+   "w": "India",
+   "start": 6.118,
+   "end": 6.46
+  },
+  {
+   "w": "mein",
+   "start": 6.48,
+   "end": 6.72
+  },
+  {
+   "w": "49.25",
+   "start": 6.74,
+   "end": 7.54
+  },
+  {
+   "w": "net.",
+   "start": 8.04,
+   "end": 8.648
+  },
+  {
+   "w": "Gross",
+   "start": 8.668,
+   "end": 8.96
+  },
+  {
+   "w": "59.05",
+   "start": 8.98,
+   "end": 9.78
+  },
+  {
+   "w": ".",
+   "start": 10.168,
+   "end": 10.336
+  },
+  {
+   "w": "Lagbhag",
+   "start": 10.356,
+   "end": 10.88
+  },
+  {
+   "w": "18232",
+   "start": 10.9,
+   "end": 11.7
+  },
+  {
+   "w": "shows.",
+   "start": 12.28,
+   "end": 13.08
+  },
+  {
+   "w": "Doosra",
+   "start": 13.24,
+   "end": 13.58
+  },
+  {
+   "w": "din,",
+   "start": 13.6,
+   "end": 14.062
+  },
+  {
+   "w": "Christmas.",
+   "start": 14.082,
+   "end": 14.804
+  },
+  {
+   "w": "45.25",
+   "start": 14.824,
+   "end": 15.624
+  },
+  {
+   "w": "net.",
+   "start": 17.792,
+   "end": 18.514
+  },
+  {
+   "w": "Yaani",
+   "start": 18.534,
+   "end": 19.256
+  },
+  {
+   "w": "pehle",
+   "start": 19.276,
+   "end": 19.998
+  },
+  {
+   "w": "din",
+   "start": 20.018,
+   "end": 20.74
+  },
+  {
+   "w": "se",
+   "start": 20.76,
+   "end": 20.947
+  },
+  {
+   "w": "sirf",
+   "start": 20.967,
+   "end": 21.154
+  },
+  {
+   "w": "8.1",
+   "start": 21.174,
+   "end": 21.24
+  },
+  {
+   "w": "percent",
+   "start": 21.26,
+   "end": 21.3
+  },
+  {
+   "w": "kam.",
+   "start": 21.32,
+   "end": 21.36
+  },
+  {
+   "w": "Do",
+   "start": 21.38,
+   "end": 21.56
+  },
+  {
+   "w": "din",
+   "start": 21.58,
+   "end": 21.76
+  },
+  {
+   "w": "ka",
+   "start": 21.78,
+   "end": 21.84
+  },
+  {
+   "w": "total",
+   "start": 21.86,
+   "end": 21.964
+  },
+  {
+   "w": "94.5",
+   "start": 21.984,
+   "end": 22.46
+  },
+  {
+   "w": "net.",
+   "start": 22.48,
+   "end": 23.0
+  },
+  {
+   "w": "Gross",
+   "start": 23.02,
+   "end": 23.26
+  },
+  {
+   "w": "113.3",
+   "start": 23.28,
+   "end": 24.08
+  },
+  {
+   "w": ".",
+   "start": 24.515,
+   "end": 24.83
+  },
+  {
+   "w": "Isme",
+   "start": 24.85,
+   "end": 25.34
+  },
+  {
+   "w": "Hindi",
+   "start": 25.36,
+   "end": 25.72
+  },
+  {
+   "w": "ka",
+   "start": 25.74,
+   "end": 25.88
+  },
+  {
+   "w": "hissa",
+   "start": 25.9,
+   "end": 26.18
+  },
+  {
+   "w": "92.75",
+   "start": 26.2,
+   "end": 27.0
+  },
+  {
+   "w": ".",
+   "start": 27.467,
+   "end": 27.634
+  },
+  {
+   "w": "Telugu",
+   "start": 27.654,
+   "end": 28.24
+  },
+  {
+   "w": "aur",
+   "start": 28.26,
+   "end": 28.34
+  },
+  {
+   "w": "Tamil",
+   "start": 28.36,
+   "end": 28.56
+  },
+  {
+   "w": "milakar",
+   "start": 28.58,
+   "end": 28.848
+  },
+  {
+   "w": "do",
+   "start": 28.868,
+   "end": 29.135
+  },
+  {
+   "w": "crore",
+   "start": 29.155,
+   "end": 29.423
+  },
+  {
+   "w": "se",
+   "start": 29.443,
+   "end": 29.711
+  },
+  {
+   "w": "bhi",
+   "start": 29.731,
+   "end": 29.998
+  },
+  {
+   "w": "kam.",
+   "start": 30.018,
+   "end": 30.286
+  },
+  {
+   "w": "Yaani",
+   "start": 30.306,
+   "end": 30.6
+  },
+  {
+   "w": "King",
+   "start": 30.62,
+   "end": 30.88
+  },
+  {
+   "w": "lagbhag",
+   "start": 30.9,
+   "end": 31.14
+  },
+  {
+   "w": "poori",
+   "start": 31.16,
+   "end": 31.58
+  },
+  {
+   "w": "tarah",
+   "start": 31.6,
+   "end": 31.8
+  },
+  {
+   "w": "Hindi",
+   "start": 31.82,
+   "end": 32.06
+  },
+  {
+   "w": "film",
+   "start": 32.08,
+   "end": 32.11
+  },
+  {
+   "w": "ki",
+   "start": 32.13,
+   "end": 32.16
+  },
+  {
+   "w": "tarah",
+   "start": 32.18,
+   "end": 32.44
+  },
+  {
+   "w": "chal",
+   "start": 32.46,
+   "end": 32.6
+  },
+  {
+   "w": "rahi",
+   "start": 32.62,
+   "end": 32.78
+  },
+  {
+   "w": "hai.",
+   "start": 32.8,
+   "end": 33.416
+  },
+  {
+   "w": "Christmas",
+   "start": 33.436,
+   "end": 33.74
+  },
+  {
+   "w": "ki",
+   "start": 33.76,
+   "end": 33.88
+  },
+  {
+   "w": "shaam",
+   "start": 33.9,
+   "end": 34.06
+  },
+  {
+   "w": "ko",
+   "start": 34.08,
+   "end": 34.26
+  },
+  {
+   "w": "Hindi",
+   "start": 34.28,
+   "end": 34.58
+  },
+  {
+   "w": "shows",
+   "start": 34.6,
+   "end": 34.78
+  },
+  {
+   "w": "mein",
+   "start": 34.8,
+   "end": 34.96
+  },
+  {
+   "w": "64",
+   "start": 34.98,
+   "end": 35.26
+  },
+  {
+   "w": "percent",
+   "start": 35.28,
+   "end": 35.56
+  },
+  {
+   "w": "seatein",
+   "start": 35.58,
+   "end": 35.74
+  },
+  {
+   "w": "bhari",
+   "start": 35.76,
+   "end": 36.56
+  },
+  {
+   "w": "thi.",
+   "start": 36.6,
+   "end": 37.01
+  },
+  {
+   "w": "Subah",
+   "start": 37.03,
+   "end": 37.44
+  },
+  {
+   "w": "sirf",
+   "start": 37.46,
+   "end": 37.87
+  },
+  {
+   "w": "24",
+   "start": 37.89,
+   "end": 38.3
+  },
+  {
+   "w": "percent.",
+   "start": 38.32,
+   "end": 38.551
+  },
+  {
+   "w": "Matlab",
+   "start": 38.571,
+   "end": 38.802
+  },
+  {
+   "w": "log",
+   "start": 38.822,
+   "end": 39.052
+  },
+  {
+   "w": "shaam",
+   "start": 39.072,
+   "end": 39.303
+  },
+  {
+   "w": "ko",
+   "start": 39.323,
+   "end": 39.554
+  },
+  {
+   "w": "gaye,",
+   "start": 39.574,
+   "end": 39.805
+  },
+  {
+   "w": "subah",
+   "start": 39.825,
+   "end": 40.055
+  },
+  {
+   "w": "nahi.",
+   "start": 40.075,
+   "end": 40.306
+  },
+  {
+   "w": "Aur",
+   "start": 40.326,
+   "end": 40.557
+  },
+  {
+   "w": "ek",
+   "start": 40.577,
+   "end": 40.808
+  },
+  {
+   "w": "baat",
+   "start": 40.828,
+   "end": 41.058
+  },
+  {
+   "w": "jo",
+   "start": 41.078,
+   "end": 41.309
+  },
+  {
+   "w": "number",
+   "start": 41.329,
+   "end": 41.56
+  },
+  {
+   "w": "se",
+   "start": 41.58,
+   "end": 41.98
+  },
+  {
+   "w": "pehle",
+   "start": 42.0,
+   "end": 42.04
+  },
+  {
+   "w": "dikhti",
+   "start": 42.06,
+   "end": 42.48
+  },
+  {
+   "w": "hai.",
+   "start": 42.5,
+   "end": 43.15
+  },
+  {
+   "w": "Filmibeat",
+   "start": 43.17,
+   "end": 43.66
+  },
+  {
+   "w": "ke",
+   "start": 43.68,
+   "end": 43.8
+  },
+  {
+   "w": "hisaab",
+   "start": 43.82,
+   "end": 44.1
+  },
+  {
+   "w": "se",
+   "start": 44.12,
+   "end": 44.42
+  },
+  {
+   "w": "film",
+   "start": 44.44,
+   "end": 44.62
+  },
+  {
+   "w": "ko",
+   "start": 44.64,
+   "end": 44.8
+  },
+  {
+   "w": "audience",
+   "start": 44.82,
+   "end": 45.24
+  },
+  {
+   "w": "aur",
+   "start": 45.26,
+   "end": 45.38
+  },
+  {
+   "w": "critics,",
+   "start": 45.4,
+   "end": 45.841
+  },
+  {
+   "w": "dono",
+   "start": 45.861,
+   "end": 46.1
+  },
+  {
+   "w": "se",
+   "start": 46.12,
+   "end": 46.26
+  },
+  {
+   "w": "mixed",
+   "start": 46.28,
+   "end": 46.52
+  },
+  {
+   "w": "reviews",
+   "start": 46.54,
+   "end": 46.84
+  },
+  {
+   "w": "mile",
+   "start": 46.86,
+   "end": 47.04
+  },
+  {
+   "w": "hain.",
+   "start": 47.06,
+   "end": 47.374
+  }
+ ],
+ "cues": {
+  "c1": 0.0,
+  "d1": 3.302,
+  "d2": 13.24,
+  "sum": 21.38,
+  "lang": 24.85,
+  "occ": 33.436,
+  "wom": 40.326
+ },
+ "numbers": [
+  {
+   "show": "49.25",
+   "spoken": "unchaas crore, pacchees lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "59.05",
+   "spoken": "unsath crore, paanch lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "18232",
+   "spoken": "athaarah hazaar, do sau battees",
+   "heard": 0.4,
+   "digit_diff": null
+  },
+  {
+   "show": "45.25",
+   "spoken": "Paintaalis crore, pacchees lakh",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "8.1",
+   "spoken": "aath point ek",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "94.5",
+   "spoken": "chauraanve crore, pachaas lakh",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "113.3",
+   "spoken": "ek sau terah crore, tees lakh",
+   "heard": 0.67,
+   "digit_diff": null
+  },
+  {
+   "show": "92.75",
+   "spoken": "baanve crore, pachhattar lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "64",
+   "spoken": "chausath",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "24",
+   "spoken": "chaubees",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "चाँप्तर",
+  "एक,",
+  "दो",
+  "दिन",
+  "कितनी",
+  "कमाई,",
+  "पहला",
+  "दिन,",
+  "ठुज्दे",
+  "चाँबिस",
+  "दिसमबर,",
+  "इन्दिया",
+  "में",
+  "उन्चास",
+  "करोड",
+  "पच्छिस",
+  "लाख,",
+  "नेट",
+  "ग्वास",
+  "उन",
+  "सरत",
+  "करुड़",
+  "पाज",
+  "लाक",
+  "लगबग",
+  "अट्फारा",
+  "हजार",
+  "थोसवात्ती",
+  "शोज",
+  "तुस्रा",
+  "दिन",
+  "क्रिस्मिस",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "नेट,",
+  "ग्रोस",
+  "एक",
+  "सुतेरा",
+  "करोड",
+  "तीसलाक",
+  "इसे",
+  "हिंदी",
+  "का",
+  "हिस्चा",
+  "बानवे",
+  "करोड",
+  "पिच्थटर",
+  "लाक",
+  "तलगू",
+  "और",
+  "तम्ल",
+  "मिलाकर",
+  "यानी",
+  "किंग",
+  "लगबख",
+  "पूरी",
+  "तरा",
+  "हिंदी",
+  "फिम",
+  "कितरा",
+  "चल",
+  "रही",
+  "है",
+  "क्रिस्मिस",
+  "की",
+  "शाम",
+  "को",
+  "हिंदी",
+  "शोज",
+  "में",
+  "चाँसर",
+  "प्रसेंट",
+  "सीटें",
+  "बहुरी",
+  "filled,",
+  "in",
+  "the",
+  "morning",
+  "24%.",
+  "Means",
+  "people",
+  "went",
+  "in",
+  "the",
+  "not",
+  "in",
+  "the",
+  "morning.",
+  "And",
+  "one",
+  "more",
+  "thing,",
+  "which",
+  "is",
+  "यह",
+  "दिक्ती",
+  "है.",
+  "फिल्मी",
+  "भीट",
+  "के",
+  "हिसाथ",
+  "से,",
+  "फिल्म",
+  "को",
+  "अडियन्स",
+  "और",
+  "क्रिटिक्स",
+  "दोनो",
+  "से",
+  "मिएक्स",
+  "त्रीवूस",
+  "मेले",
+  "है।"
+ ]
+}

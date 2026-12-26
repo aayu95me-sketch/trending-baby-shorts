@@ -1,0 +1,936 @@
+{
+ "total": 50.297,
+ "voice": "long-king-3din/ch4/voice.wav",
+ "lines": [
+  {
+   "start": 0.322,
+   "text": "Chapter teen. Saturday ne kya kaha?",
+   "end": 1.9
+  },
+  {
+   "start": 2.276,
+   "text": "Saturday ki advance booking thi, block seats hata kar 16.45 . Lagbhag 495000 ticket.",
+   "end": 8.515
+  },
+  {
+   "start": 8.966,
+   "text": "Lekin collection? Bollywood Hungama ke early estimate ke hisaab se, Saturday ko lagbhag 35 crore net. Christmas ke 45.25 se lagbhag 23 percent kam.",
+   "end": 18.36
+  },
+  {
+   "start": 18.915,
+   "text": "Ye ajeeb hai. Saturday chhutti ka din hai. Badi hit filmein Saturday ko badhti hain. Jawan Friday ke 53 crore se Saturday ko 78 crore par gayi thi.",
+   "end": 27.049
+  },
+  {
+   "start": 27.553,
+   "text": "Humne ek test rakha tha. Saturday pachaas crore paar, to weekend majboot. Chaalis ke neeche, to hafte ke din bahut bhaari. King chaalis ke neeche hai.",
+   "end": 35.471
+  },
+  {
+   "start": 35.75,
+   "text": "Teen din ka total lagbhag 129 crore net.",
+   "end": 38.698
+  },
+  {
+   "start": 38.698,
+   "text": "Aur Bollywood Hungama ka andaaza hamare hisaab se bhi kam hai. Unke hisaab se poori film lagbhag 250 crore tak jaayegi.",
+   "end": 44.927
+  },
+  {
+   "start": 45.412,
+   "text": "Ye early estimate hai. Final number thoda alag ho sakta hai.",
+   "end": 49.297
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.322,
+   "end": 0.623
+  },
+  {
+   "w": "teen.",
+   "start": 0.643,
+   "end": 0.945
+  },
+  {
+   "w": "Saturday",
+   "start": 0.965,
+   "end": 1.32
+  },
+  {
+   "w": "ne",
+   "start": 1.34,
+   "end": 1.5
+  },
+  {
+   "w": "kya",
+   "start": 1.52,
+   "end": 1.64
+  },
+  {
+   "w": "kaha?",
+   "start": 1.66,
+   "end": 2.256
+  },
+  {
+   "w": "Saturday",
+   "start": 2.276,
+   "end": 2.72
+  },
+  {
+   "w": "ki",
+   "start": 2.74,
+   "end": 2.86
+  },
+  {
+   "w": "advance",
+   "start": 2.88,
+   "end": 3.24
+  },
+  {
+   "w": "booking",
+   "start": 3.26,
+   "end": 3.54
+  },
+  {
+   "w": "thi,",
+   "start": 3.56,
+   "end": 3.7
+  },
+  {
+   "w": "block",
+   "start": 3.72,
+   "end": 4.08
+  },
+  {
+   "w": "seats",
+   "start": 4.1,
+   "end": 4.38
+  },
+  {
+   "w": "hata",
+   "start": 4.4,
+   "end": 4.73
+  },
+  {
+   "w": "kar",
+   "start": 4.75,
+   "end": 5.08
+  },
+  {
+   "w": "16.45",
+   "start": 5.1,
+   "end": 5.9
+  },
+  {
+   "w": ".",
+   "start": 6.18,
+   "end": 6.28
+  },
+  {
+   "w": "Lagbhag",
+   "start": 6.3,
+   "end": 7.06
+  },
+  {
+   "w": "495000",
+   "start": 7.08,
+   "end": 7.88
+  },
+  {
+   "w": "ticket.",
+   "start": 8.513,
+   "end": 8.946
+  },
+  {
+   "w": "Lekin",
+   "start": 8.966,
+   "end": 9.26
+  },
+  {
+   "w": "collection?",
+   "start": 9.28,
+   "end": 10.08
+  },
+  {
+   "w": "Bollywood",
+   "start": 10.166,
+   "end": 10.54
+  },
+  {
+   "w": "Hungama",
+   "start": 10.56,
+   "end": 10.94
+  },
+  {
+   "w": "ke",
+   "start": 10.96,
+   "end": 11.1
+  },
+  {
+   "w": "early",
+   "start": 11.12,
+   "end": 11.38
+  },
+  {
+   "w": "estimate",
+   "start": 11.4,
+   "end": 11.74
+  },
+  {
+   "w": "ke",
+   "start": 11.76,
+   "end": 11.86
+  },
+  {
+   "w": "hisaab",
+   "start": 11.88,
+   "end": 12.12
+  },
+  {
+   "w": "se,",
+   "start": 12.14,
+   "end": 12.44
+  },
+  {
+   "w": "Saturday",
+   "start": 12.46,
+   "end": 13.02
+  },
+  {
+   "w": "ko",
+   "start": 13.04,
+   "end": 13.16
+  },
+  {
+   "w": "lagbhag",
+   "start": 13.18,
+   "end": 13.46
+  },
+  {
+   "w": "35",
+   "start": 13.48,
+   "end": 13.633
+  },
+  {
+   "w": "crore",
+   "start": 13.653,
+   "end": 13.807
+  },
+  {
+   "w": "net.",
+   "start": 13.827,
+   "end": 13.98
+  },
+  {
+   "w": "Christmas",
+   "start": 14.0,
+   "end": 14.8
+  },
+  {
+   "w": "ke",
+   "start": 15.22,
+   "end": 15.43
+  },
+  {
+   "w": "45.25",
+   "start": 15.45,
+   "end": 16.25
+  },
+  {
+   "w": "se",
+   "start": 16.76,
+   "end": 17.14
+  },
+  {
+   "w": "lagbhag",
+   "start": 17.16,
+   "end": 17.58
+  },
+  {
+   "w": "23",
+   "start": 17.6,
+   "end": 17.84
+  },
+  {
+   "w": "percent",
+   "start": 17.86,
+   "end": 18.18
+  },
+  {
+   "w": "kam.",
+   "start": 18.2,
+   "end": 18.895
+  },
+  {
+   "w": "Ye",
+   "start": 18.915,
+   "end": 19.06
+  },
+  {
+   "w": "ajeeb",
+   "start": 19.08,
+   "end": 19.36
+  },
+  {
+   "w": "hai.",
+   "start": 19.38,
+   "end": 19.82
+  },
+  {
+   "w": "Saturday",
+   "start": 19.84,
+   "end": 20.24
+  },
+  {
+   "w": "chhutti",
+   "start": 20.26,
+   "end": 20.54
+  },
+  {
+   "w": "ka",
+   "start": 20.56,
+   "end": 20.7
+  },
+  {
+   "w": "din",
+   "start": 20.72,
+   "end": 20.84
+  },
+  {
+   "w": "hai.",
+   "start": 20.86,
+   "end": 21.4
+  },
+  {
+   "w": "Badi",
+   "start": 21.42,
+   "end": 21.66
+  },
+  {
+   "w": "hit",
+   "start": 21.68,
+   "end": 22.0
+  },
+  {
+   "w": "filmein",
+   "start": 22.02,
+   "end": 22.18
+  },
+  {
+   "w": "Saturday",
+   "start": 22.2,
+   "end": 22.48
+  },
+  {
+   "w": "ko",
+   "start": 22.5,
+   "end": 22.58
+  },
+  {
+   "w": "badhti",
+   "start": 22.6,
+   "end": 22.9
+  },
+  {
+   "w": "hain.",
+   "start": 22.92,
+   "end": 23.5
+  },
+  {
+   "w": "Jawan",
+   "start": 23.52,
+   "end": 23.92
+  },
+  {
+   "w": "Friday",
+   "start": 23.94,
+   "end": 24.26
+  },
+  {
+   "w": "ke",
+   "start": 24.28,
+   "end": 24.42
+  },
+  {
+   "w": "53",
+   "start": 24.44,
+   "end": 24.82
+  },
+  {
+   "w": "crore",
+   "start": 24.84,
+   "end": 25.1
+  },
+  {
+   "w": "se",
+   "start": 25.12,
+   "end": 25.26
+  },
+  {
+   "w": "Saturday",
+   "start": 25.28,
+   "end": 25.68
+  },
+  {
+   "w": "ko",
+   "start": 25.7,
+   "end": 25.86
+  },
+  {
+   "w": "78",
+   "start": 25.88,
+   "end": 26.34
+  },
+  {
+   "w": "crore",
+   "start": 26.36,
+   "end": 26.58
+  },
+  {
+   "w": "par",
+   "start": 26.6,
+   "end": 26.74
+  },
+  {
+   "w": "gayi",
+   "start": 26.76,
+   "end": 27.137
+  },
+  {
+   "w": "thi.",
+   "start": 27.157,
+   "end": 27.533
+  },
+  {
+   "w": "Humne",
+   "start": 27.553,
+   "end": 27.667
+  },
+  {
+   "w": "ek",
+   "start": 27.687,
+   "end": 27.8
+  },
+  {
+   "w": "test",
+   "start": 27.82,
+   "end": 28.12
+  },
+  {
+   "w": "rakha",
+   "start": 28.14,
+   "end": 28.479
+  },
+  {
+   "w": "tha.",
+   "start": 28.499,
+   "end": 28.838
+  },
+  {
+   "w": "Saturday",
+   "start": 28.858,
+   "end": 29.28
+  },
+  {
+   "w": "pachaas",
+   "start": 29.3,
+   "end": 29.66
+  },
+  {
+   "w": "crore",
+   "start": 29.68,
+   "end": 29.92
+  },
+  {
+   "w": "paar,",
+   "start": 29.94,
+   "end": 30.39
+  },
+  {
+   "w": "to",
+   "start": 30.41,
+   "end": 30.54
+  },
+  {
+   "w": "weekend",
+   "start": 30.56,
+   "end": 31.128
+  },
+  {
+   "w": "majboot.",
+   "start": 31.148,
+   "end": 31.717
+  },
+  {
+   "w": "Chaalis",
+   "start": 31.737,
+   "end": 32.06
+  },
+  {
+   "w": "ke",
+   "start": 32.08,
+   "end": 32.22
+  },
+  {
+   "w": "neeche,",
+   "start": 32.24,
+   "end": 32.74
+  },
+  {
+   "w": "to",
+   "start": 32.76,
+   "end": 32.82
+  },
+  {
+   "w": "hafte",
+   "start": 32.84,
+   "end": 33.14
+  },
+  {
+   "w": "ke",
+   "start": 33.16,
+   "end": 33.3
+  },
+  {
+   "w": "din",
+   "start": 33.32,
+   "end": 33.4
+  },
+  {
+   "w": "bahut",
+   "start": 33.42,
+   "end": 33.66
+  },
+  {
+   "w": "bhaari.",
+   "start": 33.68,
+   "end": 34.022
+  },
+  {
+   "w": "King",
+   "start": 34.042,
+   "end": 34.383
+  },
+  {
+   "w": "chaalis",
+   "start": 34.403,
+   "end": 34.94
+  },
+  {
+   "w": "ke",
+   "start": 34.96,
+   "end": 35.06
+  },
+  {
+   "w": "neeche",
+   "start": 35.08,
+   "end": 35.34
+  },
+  {
+   "w": "hai.",
+   "start": 35.36,
+   "end": 35.73
+  },
+  {
+   "w": "Teen",
+   "start": 35.75,
+   "end": 36.12
+  },
+  {
+   "w": "din",
+   "start": 36.14,
+   "end": 36.24
+  },
+  {
+   "w": "ka",
+   "start": 36.26,
+   "end": 36.4
+  },
+  {
+   "w": "total",
+   "start": 36.42,
+   "end": 36.76
+  },
+  {
+   "w": "lagbhag",
+   "start": 36.78,
+   "end": 37.06
+  },
+  {
+   "w": "129",
+   "start": 37.08,
+   "end": 37.88
+  },
+  {
+   "w": "crore",
+   "start": 38.051,
+   "end": 38.355
+  },
+  {
+   "w": "net.",
+   "start": 38.375,
+   "end": 38.678
+  },
+  {
+   "w": "Aur",
+   "start": 38.698,
+   "end": 39.002
+  },
+  {
+   "w": "Bollywood",
+   "start": 39.022,
+   "end": 39.325
+  },
+  {
+   "w": "Hungama",
+   "start": 39.345,
+   "end": 39.649
+  },
+  {
+   "w": "ka",
+   "start": 39.669,
+   "end": 39.972
+  },
+  {
+   "w": "andaaza",
+   "start": 39.992,
+   "end": 40.296
+  },
+  {
+   "w": "hamare",
+   "start": 40.316,
+   "end": 40.619
+  },
+  {
+   "w": "hisaab",
+   "start": 40.639,
+   "end": 40.943
+  },
+  {
+   "w": "se",
+   "start": 40.963,
+   "end": 41.266
+  },
+  {
+   "w": "bhi",
+   "start": 41.286,
+   "end": 41.59
+  },
+  {
+   "w": "kam",
+   "start": 41.61,
+   "end": 41.913
+  },
+  {
+   "w": "hai.",
+   "start": 41.933,
+   "end": 42.237
+  },
+  {
+   "w": "Unke",
+   "start": 42.257,
+   "end": 42.5
+  },
+  {
+   "w": "hisaab",
+   "start": 42.52,
+   "end": 42.78
+  },
+  {
+   "w": "se",
+   "start": 42.8,
+   "end": 42.96
+  },
+  {
+   "w": "poori",
+   "start": 42.98,
+   "end": 43.22
+  },
+  {
+   "w": "film",
+   "start": 43.24,
+   "end": 43.48
+  },
+  {
+   "w": "lagbhag",
+   "start": 43.5,
+   "end": 43.82
+  },
+  {
+   "w": "250",
+   "start": 43.84,
+   "end": 44.18
+  },
+  {
+   "w": "crore",
+   "start": 44.2,
+   "end": 44.46
+  },
+  {
+   "w": "tak",
+   "start": 44.48,
+   "end": 44.54
+  },
+  {
+   "w": "jaayegi.",
+   "start": 44.56,
+   "end": 45.36
+  },
+  {
+   "w": "Ye",
+   "start": 45.412,
+   "end": 45.58
+  },
+  {
+   "w": "early",
+   "start": 45.6,
+   "end": 45.9
+  },
+  {
+   "w": "estimate",
+   "start": 45.92,
+   "end": 46.3
+  },
+  {
+   "w": "hai.",
+   "start": 46.32,
+   "end": 46.95
+  },
+  {
+   "w": "Final",
+   "start": 46.97,
+   "end": 47.24
+  },
+  {
+   "w": "number",
+   "start": 47.26,
+   "end": 47.66
+  },
+  {
+   "w": "thoda",
+   "start": 47.68,
+   "end": 48.16
+  },
+  {
+   "w": "alag",
+   "start": 48.18,
+   "end": 48.5
+  },
+  {
+   "w": "ho",
+   "start": 48.52,
+   "end": 48.64
+  },
+  {
+   "w": "sakta",
+   "start": 48.66,
+   "end": 48.94
+  },
+  {
+   "w": "hai.",
+   "start": 48.96,
+   "end": 49.297
+  }
+ ],
+ "cues": {
+  "c3": 0.322,
+  "adv": 2.276,
+  "est": 8.966,
+  "rise": 18.915,
+  "test": 27.553,
+  "tot": 35.75,
+  "bh": 38.698,
+  "fin": 45.412
+ },
+ "numbers": [
+  {
+   "show": "16.45",
+   "spoken": "solah crore, paintaalis lakh",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "495000",
+   "spoken": "chaar lakh, pachaanve hazaar",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "35",
+   "spoken": "paintees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "45.25",
+   "spoken": "paintaalis crore, pacchees lakh",
+   "heard": 0.75,
+   "digit_diff": null
+  },
+  {
+   "show": "23",
+   "spoken": "teyees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "53",
+   "spoken": "tirpan",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "78",
+   "spoken": "athhattar",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "129",
+   "spoken": "ek sau untees",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "250",
+   "spoken": "do sau pachaas",
+   "heard": 0.67,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "साटर्टे",
+  "ने",
+  "क्या",
+  "कहा?",
+  "साटर्टे",
+  "की",
+  "अद्वान्स",
+  "बुकिंग",
+  "ती",
+  "ब्लोक",
+  "सीटें",
+  "हताकर",
+  "सो",
+  "ला",
+  "करोड",
+  "प्यंटालिस",
+  "लाक",
+  "लक्भक",
+  "चार",
+  "लाक",
+  "पन्चान्वि...",
+  "हजा",
+  "दिकर्ट",
+  "लेकिन",
+  "कलेक्षिन",
+  "बोलिवोड",
+  "हंगामा",
+  "के",
+  "और्ली",
+  "अस्टिमेट",
+  "के",
+  "हिसाप",
+  "से",
+  "साटर",
+  "दे",
+  "को",
+  "लगबक",
+  "पन्टीस",
+  "करोडनेट",
+  "क्रिस्मस",
+  "के",
+  "45",
+  "करोड",
+  "पच्ची",
+  "स्लाख",
+  "से",
+  "लगबभक",
+  "तेइस",
+  "परसंद",
+  "काम",
+  "यह",
+  "आजीब",
+  "है,",
+  "साटरे",
+  "चुट्टी",
+  "का",
+  "दन",
+  "है,",
+  "बढ़ी",
+  "हिट",
+  "फिल्ड़।",
+  "में",
+  "साटरेदे",
+  "को",
+  "बड़ती",
+  "है",
+  "जवान",
+  "फ्रीटे",
+  "के",
+  "तिरेपन",
+  "करोड",
+  "से",
+  "साटरेदे",
+  "को",
+  "अछटर",
+  "करोड",
+  "पर",
+  "गयती",
+  "हमनी",
+  "तेस्ट",
+  "रखादा",
+  "साटर्टे",
+  "पचास",
+  "करोर",
+  "पार,",
+  "तो",
+  "वीकन",
+  "मस्वुध,",
+  "चालीस",
+  "के",
+  "नीचे,",
+  "तो",
+  "हबते",
+  "के",
+  "दिन",
+  "बहुत",
+  "भारी,",
+  "किंचालीस",
+  "के",
+  "नीचे",
+  "है.",
+  "दन",
+  "का",
+  "तोटल",
+  "लगबख",
+  "एक",
+  "सु",
+  "उँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँ",
+  "उनके",
+  "हिसाब",
+  "से",
+  "पूरी",
+  "फिल्म",
+  "लगभक",
+  "ड़ाई",
+  "सो",
+  "करोड़",
+  "तक",
+  "जाएगी",
+  "ये",
+  "औरली",
+  "आस्टमेट",
+  "है",
+  "फाणल",
+  "नम्वर",
+  "थोड़ा",
+  "अलग",
+  "हो",
+  "सकता",
+  "है"
+ ]
+}

@@ -1,0 +1,744 @@
+{
+ "total": 40.192,
+ "voice": "long-king-3din/ch6/voice.wav",
+ "lines": [
+  {
+   "start": 0.733,
+   "text": "Chapter paanch. Videsh aur duniya bhar.",
+   "end": 2.625
+  },
+  {
+   "start": 2.919,
+   "text": "Videsh mein do din mein 75 crore gross. Sirf Friday ko 35 crore.",
+   "end": 6.417
+  },
+  {
+   "start": 6.93,
+   "text": "Duniya bhar ka total, do din mein 188.3 gross.",
+   "end": 11.82
+  },
+  {
+   "start": 11.82,
+   "text": "Pichhle hafte ka hisaab yaad karo. Phars Films ne videsh ke liye 175 crore diye the. Unka paisa wapas aane ke liye videsh mein lagbhag 440 crore gross chahiye.",
+   "end": 21.36
+  },
+  {
+   "start": 21.36,
+   "text": "Do din mein 75 . Matlab lagbhag 17 percent raasta tay ho gaya. Baahar ke deshon mein Hindi filmein aksar lambi chalti hain, to yahan umeed India se zyada hai.",
+   "end": 31.352
+  },
+  {
+   "start": 31.542,
+   "text": "Aur Netflix ka deal yaad hai? 150 crore, box office se juda. Film jitni kam chalegi, ye rakam utni ghat sakti hai.",
+   "end": 39.192
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.733,
+   "end": 1.447
+  },
+  {
+   "w": "paanch.",
+   "start": 1.467,
+   "end": 2.18
+  },
+  {
+   "w": "Videsh",
+   "start": 2.2,
+   "end": 2.36
+  },
+  {
+   "w": "aur",
+   "start": 2.38,
+   "end": 2.539
+  },
+  {
+   "w": "duniya",
+   "start": 2.559,
+   "end": 2.719
+  },
+  {
+   "w": "bhar.",
+   "start": 2.739,
+   "end": 2.899
+  },
+  {
+   "w": "Videsh",
+   "start": 2.919,
+   "end": 3.078
+  },
+  {
+   "w": "mein",
+   "start": 3.098,
+   "end": 3.345
+  },
+  {
+   "w": "do",
+   "start": 3.365,
+   "end": 3.613
+  },
+  {
+   "w": "din",
+   "start": 3.633,
+   "end": 3.88
+  },
+  {
+   "w": "mein",
+   "start": 3.9,
+   "end": 4.04
+  },
+  {
+   "w": "75",
+   "start": 4.06,
+   "end": 4.2
+  },
+  {
+   "w": "crore",
+   "start": 4.22,
+   "end": 4.64
+  },
+  {
+   "w": "gross.",
+   "start": 4.66,
+   "end": 4.98
+  },
+  {
+   "w": "Sirf",
+   "start": 5.0,
+   "end": 5.8
+  },
+  {
+   "w": "Friday",
+   "start": 5.82,
+   "end": 6.2
+  },
+  {
+   "w": "ko",
+   "start": 6.22,
+   "end": 6.47
+  },
+  {
+   "w": "35",
+   "start": 6.49,
+   "end": 6.74
+  },
+  {
+   "w": "crore.",
+   "start": 6.76,
+   "end": 6.91
+  },
+  {
+   "w": "Duniya",
+   "start": 6.93,
+   "end": 7.08
+  },
+  {
+   "w": "bhar",
+   "start": 7.1,
+   "end": 7.9
+  },
+  {
+   "w": "ka",
+   "start": 8.22,
+   "end": 8.32
+  },
+  {
+   "w": "total,",
+   "start": 8.34,
+   "end": 9.14
+  },
+  {
+   "w": "do",
+   "start": 9.167,
+   "end": 9.147
+  },
+  {
+   "w": "din",
+   "start": 9.167,
+   "end": 9.54
+  },
+  {
+   "w": "mein",
+   "start": 9.56,
+   "end": 9.9
+  },
+  {
+   "w": "188.3",
+   "start": 9.92,
+   "end": 10.72
+  },
+  {
+   "w": "gross.",
+   "start": 11.5,
+   "end": 11.8
+  },
+  {
+   "w": "Pichhle",
+   "start": 11.82,
+   "end": 12.62
+  },
+  {
+   "w": "hafte",
+   "start": 12.66,
+   "end": 12.84
+  },
+  {
+   "w": "ka",
+   "start": 12.86,
+   "end": 13.06
+  },
+  {
+   "w": "hisaab",
+   "start": 13.08,
+   "end": 13.24
+  },
+  {
+   "w": "yaad",
+   "start": 13.26,
+   "end": 13.42
+  },
+  {
+   "w": "karo.",
+   "start": 13.44,
+   "end": 14.02
+  },
+  {
+   "w": "Phars",
+   "start": 14.04,
+   "end": 14.54
+  },
+  {
+   "w": "Films",
+   "start": 14.56,
+   "end": 14.84
+  },
+  {
+   "w": "ne",
+   "start": 14.86,
+   "end": 15.07
+  },
+  {
+   "w": "videsh",
+   "start": 15.09,
+   "end": 15.3
+  },
+  {
+   "w": "ke",
+   "start": 15.32,
+   "end": 15.46
+  },
+  {
+   "w": "liye",
+   "start": 15.48,
+   "end": 15.62
+  },
+  {
+   "w": "175",
+   "start": 15.64,
+   "end": 16.28
+  },
+  {
+   "w": "crore",
+   "start": 16.3,
+   "end": 16.52
+  },
+  {
+   "w": "diye",
+   "start": 16.54,
+   "end": 16.82
+  },
+  {
+   "w": "the.",
+   "start": 16.84,
+   "end": 17.274
+  },
+  {
+   "w": "Unka",
+   "start": 17.294,
+   "end": 17.8
+  },
+  {
+   "w": "paisa",
+   "start": 17.82,
+   "end": 18.08
+  },
+  {
+   "w": "wapas",
+   "start": 18.1,
+   "end": 18.42
+  },
+  {
+   "w": "aane",
+   "start": 18.44,
+   "end": 18.62
+  },
+  {
+   "w": "ke",
+   "start": 18.64,
+   "end": 18.74
+  },
+  {
+   "w": "liye",
+   "start": 18.76,
+   "end": 18.82
+  },
+  {
+   "w": "videsh",
+   "start": 18.84,
+   "end": 19.1
+  },
+  {
+   "w": "mein",
+   "start": 19.12,
+   "end": 19.26
+  },
+  {
+   "w": "lagbhag",
+   "start": 19.28,
+   "end": 19.854
+  },
+  {
+   "w": "440",
+   "start": 19.874,
+   "end": 20.674
+  },
+  {
+   "w": "crore",
+   "start": 20.74,
+   "end": 21.02
+  },
+  {
+   "w": "gross",
+   "start": 21.04,
+   "end": 21.32
+  },
+  {
+   "w": "chahiye.",
+   "start": 21.34,
+   "end": 21.34
+  },
+  {
+   "w": "Do",
+   "start": 21.36,
+   "end": 21.36
+  },
+  {
+   "w": "din",
+   "start": 21.38,
+   "end": 21.38
+  },
+  {
+   "w": "mein",
+   "start": 21.4,
+   "end": 21.4
+  },
+  {
+   "w": "75",
+   "start": 21.42,
+   "end": 21.42
+  },
+  {
+   "w": ".",
+   "start": 21.44,
+   "end": 21.44
+  },
+  {
+   "w": "Matlab",
+   "start": 21.46,
+   "end": 21.46
+  },
+  {
+   "w": "lagbhag",
+   "start": 21.48,
+   "end": 21.48
+  },
+  {
+   "w": "17",
+   "start": 21.5,
+   "end": 21.5
+  },
+  {
+   "w": "percent",
+   "start": 21.52,
+   "end": 21.52
+  },
+  {
+   "w": "raasta",
+   "start": 21.54,
+   "end": 21.54
+  },
+  {
+   "w": "tay",
+   "start": 21.56,
+   "end": 21.56
+  },
+  {
+   "w": "ho",
+   "start": 21.58,
+   "end": 22.38
+  },
+  {
+   "w": "gaya.",
+   "start": 23.93,
+   "end": 24.73
+  },
+  {
+   "w": "Baahar",
+   "start": 26.28,
+   "end": 26.72
+  },
+  {
+   "w": "ke",
+   "start": 26.74,
+   "end": 26.84
+  },
+  {
+   "w": "deshon",
+   "start": 26.86,
+   "end": 27.06
+  },
+  {
+   "w": "mein",
+   "start": 27.08,
+   "end": 27.2
+  },
+  {
+   "w": "Hindi",
+   "start": 27.22,
+   "end": 27.42
+  },
+  {
+   "w": "filmein",
+   "start": 27.44,
+   "end": 27.78
+  },
+  {
+   "w": "aksar",
+   "start": 27.8,
+   "end": 28.02
+  },
+  {
+   "w": "lambi",
+   "start": 28.04,
+   "end": 28.32
+  },
+  {
+   "w": "chalti",
+   "start": 28.34,
+   "end": 28.62
+  },
+  {
+   "w": "hain,",
+   "start": 28.64,
+   "end": 29.195
+  },
+  {
+   "w": "to",
+   "start": 29.215,
+   "end": 29.26
+  },
+  {
+   "w": "yahan",
+   "start": 29.28,
+   "end": 29.54
+  },
+  {
+   "w": "umeed",
+   "start": 29.56,
+   "end": 30.041
+  },
+  {
+   "w": "India",
+   "start": 30.061,
+   "end": 30.38
+  },
+  {
+   "w": "se",
+   "start": 30.4,
+   "end": 30.48
+  },
+  {
+   "w": "zyada",
+   "start": 30.5,
+   "end": 30.78
+  },
+  {
+   "w": "hai.",
+   "start": 30.8,
+   "end": 31.522
+  },
+  {
+   "w": "Aur",
+   "start": 31.542,
+   "end": 31.78
+  },
+  {
+   "w": "Netflix",
+   "start": 31.8,
+   "end": 32.3
+  },
+  {
+   "w": "ka",
+   "start": 32.32,
+   "end": 32.4
+  },
+  {
+   "w": "deal",
+   "start": 32.42,
+   "end": 32.56
+  },
+  {
+   "w": "yaad",
+   "start": 32.58,
+   "end": 32.76
+  },
+  {
+   "w": "hai?",
+   "start": 32.78,
+   "end": 33.36
+  },
+  {
+   "w": "150",
+   "start": 33.38,
+   "end": 34.04
+  },
+  {
+   "w": "crore,",
+   "start": 34.06,
+   "end": 34.722
+  },
+  {
+   "w": "box",
+   "start": 34.742,
+   "end": 34.94
+  },
+  {
+   "w": "office",
+   "start": 34.96,
+   "end": 35.1
+  },
+  {
+   "w": "se",
+   "start": 35.12,
+   "end": 35.26
+  },
+  {
+   "w": "juda.",
+   "start": 35.28,
+   "end": 35.831
+  },
+  {
+   "w": "Film",
+   "start": 35.851,
+   "end": 36.46
+  },
+  {
+   "w": "jitni",
+   "start": 36.48,
+   "end": 36.72
+  },
+  {
+   "w": "kam",
+   "start": 36.74,
+   "end": 36.96
+  },
+  {
+   "w": "chalegi,",
+   "start": 36.98,
+   "end": 37.46
+  },
+  {
+   "w": "ye",
+   "start": 37.48,
+   "end": 37.76
+  },
+  {
+   "w": "rakam",
+   "start": 37.78,
+   "end": 38.04
+  },
+  {
+   "w": "utni",
+   "start": 38.06,
+   "end": 38.38
+  },
+  {
+   "w": "ghat",
+   "start": 38.4,
+   "end": 38.6
+  },
+  {
+   "w": "sakti",
+   "start": 38.62,
+   "end": 38.86
+  },
+  {
+   "w": "hai.",
+   "start": 38.88,
+   "end": 39.192
+  }
+ ],
+ "cues": {
+  "c5": 0.733,
+  "ovs": 2.919,
+  "ww": 6.93,
+  "phars": 11.82,
+  "ovspace": 21.36,
+  "ott": 31.542
+ },
+ "numbers": [
+  {
+   "show": "75",
+   "spoken": "pachhattar",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "35",
+   "spoken": "paintees",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "188.3",
+   "spoken": "ek sau athaasi crore, tees lakh",
+   "heard": 0.83,
+   "digit_diff": null
+  },
+  {
+   "show": "175",
+   "spoken": "ek sau pachhattar",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "440",
+   "spoken": "chaar sau chaalis",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "75",
+   "spoken": "pachhattar",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "17",
+   "spoken": "satrah",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "150",
+   "spoken": "Ek sau pachaas",
+   "heard": 1.0,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "विदेश",
+  "में",
+  "2",
+  "में",
+  "75",
+  "करोड",
+  "ग्रोज",
+  "सिर",
+  "फ्रीटे",
+  "को",
+  "35",
+  "करोड",
+  "ॐ",
+  "दून्याबर",
+  "का",
+  "टोटल",
+  "ु",
+  "दिन",
+  "में",
+  "एक",
+  "सो",
+  "अथासी",
+  "करोट",
+  "तीसलाग",
+  "ग्रूस",
+  "पिष्ली",
+  "हाँते",
+  "का",
+  "ही",
+  "साभ",
+  "याद",
+  "करो।",
+  "पार",
+  "स्विम्स",
+  "ने",
+  "प्रउआट",
+  "के",
+  "लिए",
+  "एक",
+  "सो",
+  "पच्ट्टर",
+  "करोड",
+  "दिये",
+  "देएद",
+  "है",
+  "उनका",
+  "पैसा",
+  "वापिसा",
+  "अने",
+  "के",
+  "लिए",
+  "विदेश",
+  "में",
+  "लगभाग",
+  "चार",
+  "सो",
+  "चालिस",
+  "करोड",
+  "ग्रोज",
+  "चाही",
+  "है",
+  "बाहर",
+  "के",
+  "दीशो",
+  "में",
+  "हिंदी",
+  "फिल्में",
+  "अकसर",
+  "लंभी",
+  "चलती",
+  "हैं",
+  "तो",
+  "यहां",
+  "उमीद",
+  "एंद्या",
+  "से",
+  "जादा",
+  "है.",
+  "और",
+  "नेट्फलिक्स",
+  "का",
+  "दील",
+  "याद",
+  "है.",
+  "एक",
+  "सु",
+  "पचास",
+  "करोड,",
+  "बोक",
+  "सोफिस",
+  "जोडा.",
+  "फिल्म",
+  "जितनी",
+  "कम",
+  "चलेगी",
+  "ये",
+  "रकम",
+  "उतनी",
+  "गड़",
+  "सकती",
+  "है"
+ ]
+}
