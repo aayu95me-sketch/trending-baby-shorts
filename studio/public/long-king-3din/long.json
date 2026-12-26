@@ -1,0 +1,1057 @@
+{
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Jawab"
+  },
+  {
+   "at": "c1",
+   "title": "2 Din"
+  },
+  {
+   "at": "c2",
+   "title": "Tulna"
+  },
+  {
+   "at": "c3",
+   "title": "Saturday"
+  },
+  {
+   "at": "c4",
+   "title": "Lifetime"
+  },
+  {
+   "at": "c5",
+   "title": "Videsh"
+  },
+  {
+   "at": "c6",
+   "title": "Doomsday"
+  },
+  {
+   "at": "c7",
+   "title": "Anumaan"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "big": "KING: 2 DIN ₹94.5 CR",
+   "color": "gold",
+   "tag": "INDIA NET · SACNILK",
+   "img": "long-king-hisaab/real/king-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "open",
+   "big": "HIT YA FLOP?",
+   "color": "white",
+   "tag": "SEEDHA JAWAB 10 SEC MEIN",
+   "img": "long-king-hisaab/real/king-6.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "ans",
+   "chart": {
+    "type": "compare",
+    "title": "Pehle 2 din, India net (₹ Cr)",
+    "rows": [
+     [
+      "King",
+      94.5,
+      "red"
+     ],
+     [
+      "Pathaan",
+      127.5,
+      "white"
+     ],
+     [
+      "Jawan",
+      128.2,
+      "white"
+     ]
+    ],
+    "max": 140
+   },
+   "say": [
+    "128",
+    "26"
+   ],
+   "img": "long-king-hisaab/real/king-1.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "math",
+   "chart": {
+    "type": "compare",
+    "title": "Raftaar se lifetime vs break-even (₹ Cr)",
+    "rows": [
+     [
+      "King (raftaar)",
+      470,
+      "red"
+     ],
+     [
+      "Break-even",
+      555,
+      "gold"
+     ],
+     [
+      "Jawan",
+      640,
+      "white"
+     ]
+    ],
+    "max": 700
+   },
+   "say": [
+    "400",
+    "470",
+    "500",
+    "555"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "twist",
+   "big": "CHRISTMAS DROP SIRF 8%",
+   "color": "gold",
+   "tag": "VIDESH ₹75 CR · FAISLA SUNDAY",
+   "img": "long-king-hisaab/ai/xmas.jpg"
+  },
+  {
+   "at": "plan",
+   "chart": {
+    "type": "steps",
+    "title": "Aaj ka hisaab",
+    "items": [
+     "Din-ba-din kamai",
+     "Jawan-Pathaan se tulna",
+     "Saturday",
+     "Lifetime hisaab",
+     "Videsh",
+     "Doomsday muqabla",
+     "Pichhla anumaan"
+    ]
+   },
+   "say": [
+    "kamai",
+    "Jawan",
+    "Saturday",
+    "lifetime",
+    "videsh",
+    "Doomsday",
+    "anumaan"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "note",
+   "big": "SACNILK TRADE ESTIMATE",
+   "color": "white",
+   "tag": "OFFICIAL NUMBER ALAG HO SAKTE HAIN",
+   "img": "long-king-hisaab/real/adv-1.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "c1",
+   "big": "DO DIN, KITNI KAMAI?",
+   "color": "gold",
+   "tag": "CHAPTER 1",
+   "img": "long-king-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "d1",
+   "chart": {
+    "type": "numbers",
+    "title": "Day 1, Thu 24 Dec",
+    "items": [
+     [
+      "Net",
+      "₹49.25 Cr",
+      "gold"
+     ],
+     [
+      "Gross",
+      "₹59.05 Cr",
+      "white"
+     ],
+     [
+      "Shows",
+      "18,232",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "49.25",
+    "59.05"
+   ],
+   "img": "long-king-hisaab/real/king-2.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "d2",
+   "chart": {
+    "type": "bars",
+    "title": "India net (₹ Cr)",
+    "bars": [
+     [
+      "Day 1",
+      49.25
+     ],
+     [
+      "Day 2 (Christmas)",
+      45.25
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Drop sirf 8.1%"
+   },
+   "say": [
+    "45.25",
+    "8.1"
+   ],
+   "img": "long-king-hisaab/real/king-3.jpg",
+   "credit": "PHOTO: VIA OPENTHEMAGAZINE.COM"
+  },
+  {
+   "at": "sum",
+   "chart": {
+    "type": "numbers",
+    "title": "2 din ka total",
+    "items": [
+     [
+      "Net",
+      "₹94.5 Cr",
+      "gold"
+     ],
+     [
+      "Gross",
+      "₹113.3 Cr",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "94.5",
+    "113.3"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "lang",
+   "chart": {
+    "type": "stack",
+    "title": "2 din, bhasha (₹ Cr net)",
+    "unit": " Cr",
+    "parts": [
+     [
+      "Hindi",
+      92.75,
+      "gold"
+     ],
+     [
+      "Telugu + Tamil",
+      1.75,
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "92.75"
+   ],
+   "img": "long-king-hisaab/real/king-5.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "occ",
+   "chart": {
+    "type": "bars",
+    "title": "Christmas, Hindi occupancy (%)",
+    "bars": [
+     [
+      "Subah",
+      24
+     ],
+     [
+      "Dopahar",
+      57
+     ],
+     [
+      "Shaam",
+      64
+     ]
+    ],
+    "hi": [
+     2
+    ],
+    "unit": "Sacnilk"
+   },
+   "say": [
+    "64",
+    "24"
+   ],
+   "img": "long-king-hisaab/ai/theatre.jpg"
+  },
+  {
+   "at": "wom",
+   "big": "REVIEWS: MIXED",
+   "color": "white",
+   "tag": "AUDIENCE + CRITICS (FILMIBEAT)",
+   "img": "long-king-hisaab/real/king-7.jpg",
+   "credit": "PHOTO: VIA T2ONLINE.IN"
+  },
+  {
+   "at": "c2",
+   "big": "JAWAN · PATHAAN SE TULNA",
+   "color": "gold",
+   "tag": "CHAPTER 2",
+   "img": "long-king-hisaab/real/srk-0.jpg",
+   "credit": "PHOTO: BOLLYWOOD HUNGAMA, CC BY 3.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "jaw",
+   "chart": {
+    "type": "bars",
+    "title": "Jawan, India net (₹ Cr)",
+    "bars": [
+     [
+      "Day 1",
+      75
+     ],
+     [
+      "Day 2",
+      53.23
+     ]
+    ],
+    "hi": [
+     0
+    ],
+    "unit": "2 din: ~₹128 Cr"
+   },
+   "say": [
+    "75",
+    "53.23",
+    "128"
+   ],
+   "img": "long-king-hisaab/real/old-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "pat",
+   "chart": {
+    "type": "bars",
+    "title": "Pathaan, India net (₹ Cr)",
+    "bars": [
+     [
+      "Day 1",
+      57
+     ],
+     [
+      "Day 2 (26 Jan)",
+      70.5
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "2 din: ₹127.5 Cr"
+   },
+   "say": [
+    "57",
+    "70.5",
+    "127.5"
+   ],
+   "img": "long-king-hisaab/real/old-1.jpg",
+   "credit": "PHOTO: VIA PINKVILLA.COM"
+  },
+  {
+   "at": "king",
+   "chart": {
+    "type": "compare",
+    "title": "Pehle 2 din (₹ Cr)",
+    "rows": [
+     [
+      "King",
+      94.5,
+      "red"
+     ],
+     [
+      "Pathaan",
+      127.5,
+      "white"
+     ],
+     [
+      "Jawan",
+      128.2,
+      "white"
+     ]
+    ],
+    "max": 140
+   },
+   "say": [
+    "94.5",
+    "33"
+   ],
+   "img": "long-king-hisaab/real/king-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "pct",
+   "chart": {
+    "type": "numbers",
+    "title": "King ka Day 1, unke Day 1 ka",
+    "items": [
+     [
+      "Jawan ka",
+      "66%",
+      "red"
+     ],
+     [
+      "Pathaan ka",
+      "86%",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "66",
+    "86"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "dunki",
+   "chart": {
+    "type": "compare",
+    "title": "Pehle 2 din (₹ Cr)",
+    "rows": [
+     [
+      "Dunki",
+      49.3,
+      "white"
+     ],
+     [
+      "King",
+      94.5,
+      "gold"
+     ]
+    ],
+    "max": 140
+   },
+   "say": [
+    "29.2",
+    "20.12",
+    "50"
+   ],
+   "img": "long-king-hisaab/real/old-2.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "place",
+   "chart": {
+    "type": "compare",
+    "title": "Pehle 2 din (₹ Cr)",
+    "rows": [
+     [
+      "Dunki",
+      49.3,
+      "white"
+     ],
+     [
+      "King",
+      94.5,
+      "gold"
+     ],
+     [
+      "Pathaan",
+      127.5,
+      "white"
+     ],
+     [
+      "Jawan",
+      128.2,
+      "white"
+     ]
+    ],
+    "max": 140
+   },
+   "say": [
+    "Dunki",
+    "Pathaan"
+   ],
+   "img": "long-king-hisaab/real/king-6.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "hol",
+   "big": "DONO KA DAY 2 = CHHUTTI",
+   "color": "white",
+   "tag": "26 JAN vs CHRISTMAS: BARABAR TULNA",
+   "img": "long-king-hisaab/ai/xmas.jpg"
+  },
+  {
+   "at": "c3",
+   "big": "SATURDAY KYA KEH RAHA HAI?",
+   "color": "gold",
+   "tag": "CHAPTER 3",
+   "img": "long-king-hisaab/ai/booking.jpg"
+  },
+  {
+   "at": "adv",
+   "chart": {
+    "type": "numbers",
+    "title": "Sat advance (Sacnilk, bina block)",
+    "items": [
+     [
+      "Gross",
+      "₹16.45 Cr",
+      "gold"
+     ],
+     [
+      "Ticket",
+      "4.95 lakh",
+      "white"
+     ],
+     [
+      "Shows",
+      "17,487",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "16.45",
+    "495000",
+    "17487"
+   ],
+   "img": "long-king-hisaab/real/adv-0.jpg",
+   "credit": "PHOTO: VIA BOLLYWOODHUNGAMA.COM"
+  },
+  {
+   "at": "city",
+   "chart": {
+    "type": "steps",
+    "title": "Top shehar",
+    "items": [
+     "NCR",
+     "Mumbai",
+     "Bengaluru",
+     "Kolkata",
+     "Hyderabad"
+    ]
+   },
+   "say": [
+    "NCR",
+    "Mumbai",
+    "Bengaluru",
+    "Kolkata",
+    "Hyderabad"
+   ],
+   "img": "long-king-hisaab/ai/queue.jpg"
+  },
+  {
+   "at": "cmp",
+   "chart": {
+    "type": "compare",
+    "title": "Advance gross (₹ Cr)",
+    "rows": [
+     [
+      "Day 1 final",
+      30.11,
+      "white"
+     ],
+     [
+      "Sat (abhi tak)",
+      16.45,
+      "gold"
+     ]
+    ],
+    "max": 35
+   },
+   "say": [
+    "30"
+   ],
+   "img": "long-king-hisaab/real/adv-2.jpg",
+   "credit": "PHOTO: VIA PINKVILLA.COM"
+  },
+  {
+   "at": "mean",
+   "chart": {
+    "type": "numbers",
+    "title": "Saturday ka test",
+    "items": [
+     [
+      "₹50 Cr+",
+      "weekend majboot",
+      "gold"
+     ],
+     [
+      "₹40 Cr se kam",
+      "mushkil",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "pachaas",
+    "chaalis"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "later",
+   "big": "ASLI NUMBER: AAJ RAAT",
+   "color": "white",
+   "tag": "ABHI TAK KA DATA",
+   "img": "long-king-hisaab/real/king-2.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "c4",
+   "big": "HAMARA LIFETIME HISAAB",
+   "color": "gold",
+   "tag": "CHAPTER 4",
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "how",
+   "big": "LIFETIME ÷ PEHLE 2 DIN = ?",
+   "color": "white",
+   "tag": "PICHHLI FILMON SE",
+   "img": "long-king-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "xpat",
+   "chart": {
+    "type": "numbers",
+    "title": "Pathaan",
+    "items": [
+     [
+      "Lifetime",
+      "₹543 Cr",
+      "white"
+     ],
+     [
+      "2 din",
+      "₹127.5 Cr",
+      "white"
+     ],
+     [
+      "Guna",
+      "~4.3x",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "543",
+    "4.3"
+   ],
+   "img": "long-king-hisaab/real/old-1.jpg",
+   "credit": "PHOTO: VIA PINKVILLA.COM"
+  },
+  {
+   "at": "xjaw",
+   "chart": {
+    "type": "numbers",
+    "title": "Jawan",
+    "items": [
+     [
+      "Lifetime",
+      "₹640 Cr",
+      "white"
+     ],
+     [
+      "Guna",
+      "~5x",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "640",
+    "5"
+   ],
+   "img": "long-king-hisaab/real/old-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "xdun",
+   "chart": {
+    "type": "numbers",
+    "title": "Dunki",
+    "items": [
+     [
+      "Lifetime",
+      "₹227 Cr",
+      "white"
+     ],
+     [
+      "Guna",
+      "~4.6x",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "227",
+    "4.6"
+   ],
+   "img": "long-king-hisaab/real/old-2.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "apply",
+   "chart": {
+    "type": "bars",
+    "title": "King lifetime, hamara hisaab (₹ Cr)",
+    "bars": [
+     [
+      "94.5 x 4.3",
+      400
+     ],
+     [
+      "94.5 x 5",
+      470
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Raftaar ka hisaab"
+   },
+   "say": [
+    "400",
+    "470"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "line",
+   "chart": {
+    "type": "compare",
+    "title": "India net (₹ Cr)",
+    "rows": [
+     [
+      "King (kam)",
+      400,
+      "red"
+     ],
+     [
+      "King (zyada)",
+      470,
+      "red"
+     ],
+     [
+      "Break-even",
+      555,
+      "gold"
+     ]
+    ],
+    "max": 600
+   },
+   "say": [
+    "500",
+    "555"
+   ],
+   "img": "long-king-hisaab/real/king-1.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "pen",
+   "chart": {
+    "type": "scale",
+    "left": [
+     "Pen ne diye",
+     250
+    ],
+    "right": [
+     "Pen ko milenge",
+     235
+    ],
+    "title": "Hamara hisaab @ ₹470 Cr, share 50%",
+    "unit": ""
+   },
+   "say": [
+    "250",
+    "200",
+    "50",
+    "235",
+    "15"
+   ],
+   "img": "long-king-hisaab/real/deal-2.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "caveat",
+   "big": "RAFTAAR, BHAVISHYAVANI NAHI",
+   "color": "white",
+   "tag": "SUNDAY + MONDAY SABSE ZAROORI",
+   "img": "long-king-hisaab/real/king-5.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "c5",
+   "big": "VIDESH AUR DUNIYA BHAR",
+   "color": "gold",
+   "tag": "CHAPTER 5",
+   "img": "long-king-hisaab/ai/crown.jpg"
+  },
+  {
+   "at": "ovs",
+   "chart": {
+    "type": "numbers",
+    "title": "Videsh gross",
+    "items": [
+     [
+      "2 din",
+      "₹75 Cr",
+      "gold"
+     ],
+     [
+      "Sirf Friday",
+      "₹35 Cr",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "75",
+    "35"
+   ],
+   "img": "long-king-hisaab/real/adv-1.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "ww",
+   "big": "WORLDWIDE: ₹188.3 CR",
+   "color": "gold",
+   "tag": "2 DIN · GROSS",
+   "img": "long-king-hisaab/real/king-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "phars",
+   "chart": {
+    "type": "scale",
+    "left": [
+     "Phars ne diye",
+     175
+    ],
+    "right": [
+     "Videsh gross chahiye",
+     440
+    ],
+    "title": "Pichhle hafte ka hisaab: 175 ÷ 40%",
+    "unit": ""
+   },
+   "say": [
+    "175",
+    "440"
+   ],
+   "img": "long-king-hisaab/real/deal-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "ovspace",
+   "chart": {
+    "type": "compare",
+    "title": "Videsh gross (₹ Cr)",
+    "rows": [
+     [
+      "Abhi tak",
+      75,
+      "gold"
+     ],
+     [
+      "Chahiye",
+      440,
+      "white"
+     ]
+    ],
+    "max": 480
+   },
+   "say": [
+    "17"
+   ],
+   "video": "long-king-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "ott",
+   "big": "NETFLIX ₹150 CR: BOX OFFICE SE JUDA",
+   "color": "red",
+   "tag": "KAM CHALI = KAM PAISA",
+   "img": "long-king-hisaab/real/king-7.jpg",
+   "credit": "PHOTO: VIA T2ONLINE.IN"
+  },
+  {
+   "at": "c6",
+   "big": "DOOMSDAY KA MUQABLA",
+   "color": "gold",
+   "tag": "CHAPTER 6",
+   "img": "long-king-hisaab/ai/clash.jpg"
+  },
+  {
+   "at": "doom",
+   "chart": {
+    "type": "compare",
+    "title": "Day 1, India net (₹ Cr)",
+    "rows": [
+     [
+      "Doomsday",
+      126.5,
+      "red"
+     ],
+     [
+      "King",
+      49.25,
+      "gold"
+     ]
+    ],
+    "max": 140
+   },
+   "say": [
+    "126.5",
+    "dhai"
+   ],
+   "img": "long-king-hisaab/real/doom-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "d8",
+   "big": "DOOMSDAY 8 DIN: ₹430.65 CR",
+   "color": "red",
+   "tag": "INDIA NET · SACNILK",
+   "img": "long-king-hisaab/real/doom-1.jpg",
+   "credit": "PHOTO: VIA HOLLYWOODREPORTERINDIA.COM"
+  },
+  {
+   "at": "hit",
+   "chart": {
+    "type": "bars",
+    "title": "Doomsday, India net (₹ Cr)",
+    "bars": [
+     [
+      "Wed 23",
+      19.25
+     ],
+     [
+      "Thu 24 (King)",
+      11.7
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Ek din mein -39%"
+   },
+   "say": [
+    "19.25",
+    "11.7",
+    "39"
+   ],
+   "img": "long-king-hisaab/real/doom-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "split",
+   "big": "SCREEN + DARSHAK BAT GAYE",
+   "color": "white",
+   "tag": "DONO NE EK DOOSRE KO KHAAYA",
+   "img": "long-king-hisaab/ai/clash.jpg"
+  },
+  {
+   "at": "why",
+   "big": "AKELE MAT DEKHO",
+   "color": "gold",
+   "tag": "PATHAAN-JAWAN KE SAAMNE DOOMSDAY NAHI THI",
+   "img": "long-king-hisaab/ai/theatre.jpg"
+  },
+  {
+   "at": "c7",
+   "big": "PICHHLA ANUMAAN: KITNA SAHI?",
+   "color": "gold",
+   "tag": "CHAPTER 7",
+   "img": "long-king-hisaab/real/king-5.jpg",
+   "credit": "PHOTO: VIA OUTLOOKINDIA.COM"
+  },
+  {
+   "at": "last",
+   "chart": {
+    "type": "numbers",
+    "title": "Pichhle hafte vs aaj",
+    "items": [
+     [
+      "Kaha tha",
+      "Pathaan ke aas-paas",
+      "white"
+     ],
+     [
+      "Abhi",
+      "26% peeche",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "26"
+   ],
+   "img": "long-king-hisaab/real/king-1.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
+  },
+  {
+   "at": "right",
+   "big": "PRODUCER SAFE · DABAV DISTRIBUTOR PAR",
+   "color": "gold",
+   "tag": "YE ABHI BHI SACH",
+   "img": "long-king-hisaab/real/deal-1.jpg",
+   "credit": "PHOTO: VIA BUSINESSTODAY.IN"
+  },
+  {
+   "at": "jawan",
+   "chart": {
+    "type": "numbers",
+    "title": "Jawan record ₹640 Cr",
+    "items": [
+     [
+      "Chahiye",
+      "~7x",
+      "red"
+     ],
+     [
+      "Mila (Jawan)",
+      "5x",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "640",
+    "saat"
+   ],
+   "img": "long-king-hisaab/real/old-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "ask",
+   "big": "A: ₹500 CR PAAR · B: NAHI",
+   "color": "gold",
+   "tag": "COMMENT: A/B + APNA NUMBER",
+   "img": "long-king-hisaab/real/king-6.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "pin",
+   "big": "ASLI NUMBER PIN HOGA",
+   "color": "white",
+   "tag": "SABSE PAAS WALE KA NAAM BHI",
+   "img": "long-king-hisaab/real/adv-0.jpg",
+   "credit": "PHOTO: VIA BOLLYWOODHUNGAMA.COM"
+  }
+ ]
+}
