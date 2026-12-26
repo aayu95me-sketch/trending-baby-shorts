@@ -21,8 +21,8 @@ Chapters
 2:48 Saturday ne kya kaha?
 3:38 Hamara lifetime hisaab
 4:42 Videsh aur duniya bhar
-5:18 Doomsday ka muqabla
-5:58 Pichhle hafte ka anumaan, kitna sahi?
+5:22 Doomsday ka muqabla
+6:02 Pichhle hafte ka anumaan, kitna sahi?
 
 Numbers: box office figures are Sacnilk trade estimates, not official. Lifetime range, distributor share and overseas need are our own calculations from past films' multipliers, not a prediction or news.
 
