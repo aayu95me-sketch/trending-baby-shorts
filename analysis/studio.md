@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 24 Dec 2026 17:55 IST from the YouTube Analytics API (2026-11-10 to 2026-12-24). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 26 Dec 2026 14:06 IST from the YouTube Analytics API (2026-11-10 to 2026-12-26). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -31,10 +31,10 @@ Updated 24 Dec 2026 17:55 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1206 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 55, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12737 | 63% | 18.0 | 6 | 12 | 132 | 2 | YT_SEARCH 10993, SHORTS 1660, YT_CHANNEL 34 |
-| Dhoni retires CSK mentor | 115 | 51% | 21.0 | 0 | 0 | 1 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 3 |
+| Mexico pterodactyl real or AI | 12764 | 63% | 18.0 | 6 | 12 | 133 | 2 | YT_SEARCH 11018, SHORTS 1661, YT_CHANNEL 35 |
+| Dhoni retires CSK mentor | 117 | 52% | 21.0 | 0 | 0 | 2 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 5 |
 | Vande Bharat 36000 fine | 1257 | 64% | 21.0 | 1 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 83, YT_CHANNEL 6 |
-| GTA 6 India price | 13204 | 73% | 27.0 | 9 | 13 | 188 | 2 | YT_SEARCH 10352, SHORTS 2783, YT_CHANNEL 32 |
+| GTA 6 India price | 13228 | 73% | 27.0 | 9 | 13 | 188 | 2 | YT_SEARCH 10374, SHORTS 2785, YT_CHANNEL 32 |
 | Phone loans warning | 191 | 45% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 40, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
@@ -57,21 +57,25 @@ Updated 24 Dec 2026 17:55 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Punjab 326 record | 82 | 62% | 17.0 | 0 | 0 | 1 | 0 | SHORTS 69, YT_SEARCH 10, YT_CHANNEL 3 |
 | Bitcoin crash AI ne tod diya | 19 | 81% | 24.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, YT_CHANNEL 2 |
 | Vrinda Dinesh 5 sixes kaun hai | 1753 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 448, YT_OTHER_PAGE 6 |
-| Rs 1000 ki gaddi Rs 1500 note shortage | 1042 | 52% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 65, YT_CHANNEL 4 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 1046 | 52% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 69, YT_CHANNEL 4 |
 | WhatsApp SIM rule 1 Jan band | 1108 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1075, YT_SEARCH 21, EXT_URL 8 |
 | Harmanpreet Test 100 teeno format | 428 | 66% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 415, YT_SEARCH 6, SUBSCRIBER 5 |
-| Khan Sir accident hadsa ya saazish | 1664 | 77% | 23.0 | 1 | 0 | 39 | 4 | SHORTS 1536, YT_SEARCH 115, YT_CHANNEL 5 |
+| Khan Sir accident hadsa ya saazish | 1665 | 77% | 23.0 | 1 | 0 | 39 | 4 | SHORTS 1536, YT_SEARCH 116, YT_CHANNEL 5 |
 | Gauri Khan Torii FDA sahi ya zyaadti | 1522 | 66% | 19.0 | 0 | 0 | 12 | 2 | SHORTS 1462, YT_SEARCH 50, YT_OTHER_PAGE 6 |
-| Kasab biryani sach ya jhooth | 446 | 56% | 17.0 | 0 | 0 | 3 | 1 | SHORTS 415, YT_SEARCH 25, YT_CHANNEL 4 |
-| Punch monkey maut kaise hui | 12370 | 77% | 19.0 | 32 | 4 | 221 | 9 | SHORTS 11851, YT_SEARCH 460, YT_CHANNEL 27 |
-| Royal Stag No.1 whisky Scotch hai bhi | 1526 | 70% | 19.0 | 1 | 0 | 19 | 2 | SHORTS 1380, YT_SEARCH 124, YT_CHANNEL 9 |
+| Kasab biryani sach ya jhooth | 450 | 56% | 17.0 | 0 | 0 | 3 | 1 | SHORTS 415, YT_SEARCH 28, YT_CHANNEL 4 |
+| Punch monkey maut kaise hui | 12377 | 77% | 19.0 | 32 | 4 | 222 | 9 | SHORTS 11851, YT_SEARCH 467, YT_CHANNEL 27 |
+| Royal Stag No.1 whisky Scotch hai bhi | 1538 | 70% | 19.0 | 1 | 0 | 19 | 2 | SHORTS 1390, YT_SEARCH 126, YT_CHANNEL 9 |
 | Kohli-Rohit 2 shatak phir bhi haar | 2141 | 88% | 22.0 | 1 | 0 | 34 | 5 | SHORTS 2054, YT_SEARCH 79, YT_CHANNEL 4 |
 | 840 run 4 run se faisla Sai ya Sooryavanshi | 1040 | 73% | 20.0 | 1 | 0 | 26 | 2 | SHORTS 1027, YT_CHANNEL 5, YT_SEARCH 5 |
 | WhatsApp-Insta down IndiGo flights hacker ka hamla | 973 | 38% | 11.0 | 1 | 0 | 6 | 0 | SHORTS 938, YT_SEARCH 30, YT_CHANNEL 4 |
 | King release se pehle 665 crore Jawan record todegi | 3964 | 78% | 17.0 | 3 | 1 | 45 | 0 | SHORTS 3833, YT_SEARCH 92, SUBSCRIBER 35 |
-| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | 1191 | 65% | 18.0 | 1 | 0 | 1 | 0 | SHORTS 1168, YT_SEARCH 19, YT_CHANNEL 4 |
-| Doomsday ne Pushpa 2 ka record toda Day 1 | 2436 | 79% | 18.0 | 2 | 0 | 27 | 1 | SHORTS 2300, YT_SEARCH 119, YT_OTHER_PAGE 10 |
-| TEST Bigg Boss 20 winner kaun viral voting list sach | 4848 | 73% | 18.0 | 1 | 0 | 45 | 4 | YT_SEARCH 2832, SHORTS 2001, YT_OTHER_PAGE 6 |
+| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | 1192 | 65% | 18.0 | 1 | 0 | 1 | 0 | SHORTS 1168, YT_SEARCH 20, YT_CHANNEL 4 |
+| Doomsday ne Pushpa 2 ka record toda Day 1 | 2442 | 79% | 18.0 | 2 | 0 | 27 | 1 | SHORTS 2301, YT_SEARCH 124, YT_OTHER_PAGE 10 |
+| TEST Bigg Boss 20 winner kaun viral voting list sach | 4887 | 73% | 18.0 | 1 | 0 | 45 | 4 | YT_SEARCH 2874, SHORTS 2000, YT_OTHER_PAGE 6 |
+| IND vs SL decider Gill 172 ya Kohli 57va | 1840 | 74% | 20.0 | 1 | 0 | 31 | 0 | SHORTS 1812, YT_SEARCH 25, YT_CHANNEL 2 |
+| Sayali Satghare kaun hai pehli ball pe captain out | 2021 | 67% | 16.0 | 0 | 0 | 25 | 0 | SHORTS 1818, YT_SEARCH 190, YT_OTHER_PAGE 7 |
+| Bank of Maharashtra cyber attack paisa safe | 247 | 62% | 16.0 | 0 | 0 | 2 | 0 | SHORTS 234, YT_SEARCH 12, YT_OTHER_PAGE 1 |
+| Bigg Boss 20 winner Yung DSA voting list galat | 9 | 60% | 12.0 | 0 | 0 | 0 | 0 | YT_SEARCH 7, YT_CHANNEL 1, SHORTS 1 |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -104,10 +108,10 @@ Updated 24 Dec 2026 17:55 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 128 | 111 | 92 | 78 | 67 | 56 | 56 | 47 | 47 | 44 | 39 |
 | Robert Pattinson as James Bond | 112 | 105 | 51 | 39 | 37 | 34 | 29 | 22 | 22 | 20 | 12 |
 | India vs Pakistan SAFF final | 131 | 124 | 106 | 90 | 74 | 68 | 65 | 62 | 57 | 56 | 47 |
-| Mexico pterodactyl real or AI | 114 | 97 | 83 | 75 | 70 | 65 | 56 | 52 | 50 | 44 | 26 |
-| Dhoni retires CSK mentor | 100 | 100 | 80 | 70 | 50 | 47 | 43 | 33 | 27 | 23 | 3 |
+| Mexico pterodactyl real or AI | 114 | 96 | 83 | 75 | 70 | 65 | 56 | 52 | 50 | 44 | 26 |
+| Dhoni retires CSK mentor | 100 | 100 | 81 | 71 | 52 | 48 | 45 | 35 | 32 | 23 | 3 |
 | Vande Bharat 36000 fine | 112 | 107 | 84 | 69 | 64 | 62 | 60 | 56 | 53 | 36 | 16 |
-| GTA 6 India price | 118 | 108 | 93 | 85 | 80 | 75 | 71 | 67 | 61 | 41 | 24 |
+| GTA 6 India price | 118 | 108 | 93 | 85 | 80 | 75 | 70 | 67 | 61 | 41 | 24 |
 | Phone loans warning | 101 | 96 | 71 | 58 | 48 | 43 | 33 | 30 | 29 | 12 | 4 |
 | Ananya Birla kaun hai | 106 | 98 | 63 | 53 | 49 | 46 | 40 | 37 | 35 | 23 | 7 |
 | PS5 + GTA 6 | 108 | 103 | 78 | 55 | 47 | 40 | 35 | 29 | 26 | 15 | 11 |
@@ -130,20 +134,24 @@ Updated 24 Dec 2026 17:55 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Punjab 326 record | 109 | 106 | 88 | 67 | 61 | 52 | 52 | 52 | 48 | 42 | 33 |
 | Bitcoin crash AI ne tod diya | - | - | - | - | - | - | - | - | - | - | - |
 | Vrinda Dinesh 5 sixes kaun hai | 113 | 104 | 92 | 67 | 58 | 54 | 46 | 44 | 42 | 37 | 22 |
-| Rs 1000 ki gaddi Rs 1500 note shortage | 109 | 102 | 83 | 70 | 54 | 44 | 35 | 30 | 28 | 24 | 13 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 109 | 102 | 83 | 70 | 54 | 44 | 35 | 30 | 27 | 24 | 13 |
 | WhatsApp SIM rule 1 Jan band | 112 | 107 | 88 | 72 | 63 | 57 | 45 | 37 | 36 | 33 | 14 |
 | Harmanpreet Test 100 teeno format | 117 | 107 | 92 | 77 | 72 | 63 | 60 | 49 | 46 | 43 | 29 |
 | Khan Sir accident hadsa ya saazish | 125 | 110 | 97 | 88 | 83 | 78 | 71 | 68 | 63 | 57 | 42 |
 | Gauri Khan Torii FDA sahi ya zyaadti | 114 | 109 | 86 | 74 | 66 | 63 | 60 | 57 | 52 | 42 | 24 |
-| Kasab biryani sach ya jhooth | 114 | 106 | 79 | 60 | 55 | 53 | 47 | 41 | 39 | 34 | 13 |
+| Kasab biryani sach ya jhooth | 114 | 106 | 79 | 60 | 55 | 53 | 47 | 41 | 40 | 34 | 13 |
 | Punch monkey maut kaise hui | 125 | 110 | 103 | 86 | 79 | 75 | 71 | 66 | 62 | 58 | 41 |
-| Royal Stag No.1 whisky Scotch hai bhi | 121 | 114 | 101 | 80 | 71 | 65 | 60 | 55 | 52 | 49 | 37 |
+| Royal Stag No.1 whisky Scotch hai bhi | 121 | 114 | 100 | 80 | 71 | 65 | 60 | 55 | 52 | 49 | 37 |
 | Kohli-Rohit 2 shatak phir bhi haar | 127 | 114 | 106 | 97 | 93 | 89 | 85 | 82 | 75 | 68 | 54 |
 | 840 run 4 run se faisla Sai ya Sooryavanshi | 122 | 114 | 97 | 80 | 71 | 67 | 64 | 62 | 59 | 54 | 38 |
 | WhatsApp-Insta down IndiGo flights hacker ka hamla | 103 | 100 | 71 | 36 | 27 | 25 | 25 | 20 | 18 | 14 | 7 |
 | King release se pehle 665 crore Jawan record todegi | 124 | 112 | 108 | 92 | 79 | 72 | 70 | 66 | 60 | 55 | 47 |
-| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | 117 | 108 | 97 | 82 | 68 | 61 | 53 | 47 | 42 | 36 | 31 |
-| Doomsday ne Pushpa 2 ka record toda Day 1 | 132 | 119 | 109 | 91 | 82 | 75 | 70 | 66 | 61 | 57 | 44 |
+| TEST CM Kamal Yojana 20000 sabko muft madad ya chunavi tohfa | 117 | 108 | 97 | 82 | 68 | 61 | 53 | 47 | 42 | 37 | 31 |
+| Doomsday ne Pushpa 2 ka record toda Day 1 | 132 | 119 | 109 | 91 | 82 | 75 | 70 | 66 | 62 | 57 | 44 |
 | TEST Bigg Boss 20 winner kaun viral voting list sach | 124 | 108 | 101 | 86 | 79 | 72 | 66 | 58 | 54 | 49 | 42 |
+| IND vs SL decider Gill 172 ya Kohli 57va | 130 | 113 | 97 | 82 | 75 | 71 | 69 | 63 | 60 | 53 | 40 |
+| Sayali Satghare kaun hai pehli ball pe captain out | 116 | 109 | 103 | 85 | 72 | 64 | 55 | 48 | 43 | 37 | 26 |
+| Bank of Maharashtra cyber attack paisa safe | 114 | 112 | 96 | 69 | 65 | 60 | 50 | 44 | 39 | 32 | 28 |
+| Bigg Boss 20 winner Yung DSA voting list galat | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
