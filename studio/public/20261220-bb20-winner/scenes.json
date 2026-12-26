@@ -1,0 +1,14 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: ZEE NEWS LIVE, VARIETY INDIA, SIASAT (20-21 DEC)",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "WINNER: YUNG DSA!", "color": "gold", "tag": "BIGG BOSS 20 · FINALE 20 DEC", "img": "20261220-bb20-winner/real/news-0.jpg", "credit": "PHOTO: VARIETY INDIA", "fit": "blur"},
+  {"at": "list", "big": "VOTING LIST: GALAT", "color": "red", "tag": "SCOUTOP 3RD · GULLU 4TH · ARISHFA 5TH", "img": "20261220-bb20-winner/real/news-2.jpg", "credit": "PHOTO: ZEE NEWS", "fit": "blur"},
+  {"at": "final", "big": "QAZI: RUNNER-UP", "color": "red", "tag": "PEHLA FINALIST THA (TICKET TO FINALE)", "img": "20261220-bb20-winner/real/news-3.jpg", "credit": "PHOTO: INDIA TV", "fit": "blur"},
+  {"at": "who", "big": "YERWADA KA RAPPER", "color": "gold", "tag": "YUNG DSA = HARSH MACHARE", "img": "20261220-bb20-winner/real/dsa.jpg", "credit": "PHOTO: VARIETY INDIA", "fit": "blur"},
+  {"at": "prize", "big": "TROPHY + ₹50 LAKH", "color": "gold", "tag": "SALMAN KHAN NE DIYA", "img": "20261220-bb20-winner/real/dsa.jpg", "credit": "PHOTO: VARIETY INDIA", "fit": "blur"},
+  {"at": "cta", "big": "DESERVED YA GALAT?", "color": "red", "tag": "COMMENT: DSA YA QAZI?", "img": "20261220-bb20-winner/real/qazi.jpg", "credit": "PHOTO: VARIETY INDIA", "fit": "blur"},
+  {"at": "end", "big": "WINNER: YUNG DSA!", "color": "gold", "tag": "BIGG BOSS 20 · FINALE 20 DEC", "img": "20261220-bb20-winner/real/news-0.jpg", "credit": "PHOTO: VARIETY INDIA", "fit": "blur"}
+ ]
+}

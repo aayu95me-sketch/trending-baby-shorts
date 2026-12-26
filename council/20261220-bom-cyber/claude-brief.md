@@ -1,0 +1,7 @@
+# Claude round 0, Bank of Maharashtra cyber attack: "customers ka paisa safe?" (written before any reply)
+Scores: script 8, voice 7.5, visuals 7, whole reel 7.5.
+Why it can win: "bank of maharashtra cyber attack" 5K+ in the 19 Dec MH CSV; BoM is Pune-HQ, so the MH audience holds accounts there. Lane (b)/(f) scare debate: WhatsApp-Insta down "hacker ka hamla" 973 (2.2x median 446), WhatsApp SIM rule 1,108, Vande Bharat fine 1,257. Frame 1 = real BoM building + "BANK PAR CYBER ATTACK!". Either/or end "paisa safe? haan ya na". Practical OTP tip = share reason.
+Facts (19 Dec 2026, after your training; "unverified" flags come from not seeing sources.txt): BoM disclosed a cybersecurity incident to stock exchanges on 19 Dec (SEBI LODR Reg 30); "expected not to have a material impact on Bank's operation / business continuity"; detailed assessment underway (ANI via Tribune, Inc42). Bank did NOT say whether customer data/transactions were hit, nature or timing. Earlier (ANI): SBI 21 Oct (customer data on dark web), AU SFB Nov (vehicle-loan customer data via third party), Kotak 14 Dec (suspicious cloud activity, services paused, no data loss).
+Length 26.7 s, 82 words. Voice heard clean (r1 voice read accent notes aloud for 13 s; replaced).
+Concerns: (1) visuals are mostly stock/logo (no live footage exists); (2) gap scene image is a text-heavy article graphic; (3) is the hook too alarmist given "no material impact"? (we answer it in beat 3).
+Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.

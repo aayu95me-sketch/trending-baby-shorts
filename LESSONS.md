@@ -101,3 +101,21 @@ New order from 10 Dec: (a) viral real/AI (no new data), (b) India #1 trend with 
 - Shorts do not feed long videos: Delimitation Short (1,639) has Related video = the long AND a pinned link, long still 6. GTA Short 12,970 -> long 26. Grow longs via search titles. Related video mismatches found 11 Dec: GTA 6 -> Pattinson, Khan Sir -> Vande Bharat, WhatsApp -> Delimitation.
 - Rules from 11 Dec (re-check 16 Dec): debate picks get an either/or title; pin only on debate Shorts (facts + same binary), none on utility;
   reply + heart every viewer comment within ~2 h. Success = 1+ viewer comment per 1,000 views. Plan doc: https://claude.ai/artifact/AvAf3KiCELuSTkzd1KuazU
+
+## 21 Dec drop-off read (60 API retention curves to 15 Dec + Studio "stayed to watch" for 15 recent Shorts and 3 longs, 21 Dec)
+
+Full report: https://claude.ai/artifact/QMbgv3Db1zDRv6jkMUAMFt. Rules now in PLAYBOOK 6c.
+- **Swipe at 0 s decides reach.** Stayed to watch: 840 run 65.8%, BB list 61.8%, King 60.1%, Doomsday 59.4%, Kohli-Rohit 57.4%, IND-SL 55.1%,
+  Punch 55.0%, Royal Stag 53.9%, Kasab 53.8%, Sayali 49.7%, Kamal Yojana 48.0%, Khan Sir 45.7%, Harmanpreet 35.6%, BoM cyber 30.7%,
+  WhatsApp-Insta-IndiGo 25.8%. Losers' frame 1: no known face (bank building, outage collage, quiz line instead of Harmanpreet), day-after
+  deflating answer ("hack nahi tha"), low stakes. 66% stayed is not enough if the topic is narrow (840 run, 1.0K).
+- **Inside the Short:** avg drop per 10%: 8, 19, 15, 9, 7, 5, 4, 4, 9, 15. Lines 2-3 and the CTA are the leaks.
+  Small 3-9 s drop when line 2 = answer + new number fight (Outlook 8, Delimitation 15, Toxic 15, India 89 16).
+  Big drop when line 2 is a flat yes (Pattinson 66, Navi Mumbai 47) or background-first (Bisleri 53, Gratuity 47).
+- **Length:** <27 s median 261 views, 27-32 s 839, >32 s 246.
+- **Lanes (median views, 71 Shorts):** viral clip/claim 2,364 (3 of 6 hit 2K+); Bollywood money 1,554 (3 of 7); India men's cricket 1,156;
+  civic/#1 news 615 (0 of 18 hit 2K); women/junior/domestic cricket 237; celeb personal 177; mass price 153; tech/Hollywood/space 72.
+  Channel grew: first 36 Shorts median 247, last 20 median 1,520.
+- **Slots:** weak effect once topic is controlled; late-night cricket results did 1.8-2.1K. Keep "post when it breaks".
+- **Longs:** GTA 702 impr 2.0% CTR, IPL 7.0K 0.9%, King 4.7K 2.7% (2 days, avg 2:00 = 24%). 98-99% new viewers on everything.
+- Stats API sign-in expired ~17 Dec; Studio read in the Mac built-in browser (switch account to Doubt Clear first).

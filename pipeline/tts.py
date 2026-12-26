@@ -28,7 +28,7 @@ models = [first] + [m for m in sorted(listed, reverse=True) if m != first]
 # Length guard (18 Dec): gemini-3.8-flash-tts started reading the director's notes aloud before the script (15 Dec King, every take on 18 Dec),
 # which shows up as a take far longer than the words need. A normal take runs ~2.7 words/s; reject takes over 1.3x that + 2 s.
 # A too-long take gets one more try on the same model, then the next TTS model (2.5-flash-preview-tts gave a clean take on 18 Dec). Keep the shortest.
-words = len(text.split()); limit = words / 2.7 * 1.3 + 2
+words = len(text.split()); limit = words / 2.7 * 1.1 + 1  # tightened 20 Dec: a 13 s accent-notes preamble passed at 1.3x+2
 best = None; tries = 0
 for model in models:
     for attempt in range(2):

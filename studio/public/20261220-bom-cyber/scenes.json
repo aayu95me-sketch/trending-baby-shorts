@@ -1,0 +1,79 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: ANI, INC42, BANK FILING · 19 DEC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "BANK PAR CYBER ATTACK!",
+   "color": "red",
+   "tag": "BANK OF MAHARASHTRA · 19 DEC",
+   "img": "20261220-bom-cyber/real/news-2.jpg",
+   "credit": "PHOTO: PUNE PULSE",
+   "fit": "blur"
+  },
+  {
+   "at": "filing",
+   "big": "BANK NE KHUD BATAYA",
+   "color": "gold",
+   "tag": "SEBI FILING · 19 DEC 2026 · CYBER SECURITY INCIDENT",
+   "img": "20261220-bom-cyber/real/news-0.jpg",
+   "credit": "PHOTO: THE TRIBUNE",
+   "fit": "blur"
+  },
+  {
+   "at": "bank",
+   "big": "'KOI BADA ASAR NAHI'",
+   "color": "green",
+   "tag": "BANK: KAAM-KAAJ CHALU · DETAILED JAANCH JAARI",
+   "img": "20261220-bom-cyber/real/news-2.jpg",
+   "credit": "PHOTO: PUNE PULSE",
+   "fit": "blur"
+  },
+  {
+   "at": "gap",
+   "big": "DATA GAYA YA NAHI?",
+   "color": "red",
+   "tag": "BANK NE ABHI NAHI BATAYA",
+   "img": "20261220-bom-cyber/real/news-1.jpg",
+   "credit": "PHOTO: INC42",
+   "fit": "blur"
+  },
+  {
+   "at": "list",
+   "big": "AKELA NAHI",
+   "color": "gold",
+   "tag": "SBI (OCT) · AU (NOV) · KOTAK (14 DEC) · AB BoM",
+   "img": "20261220-bom-cyber/real/news-2.jpg",
+   "credit": "PHOTO: PUNE PULSE",
+   "fit": "blur"
+  },
+  {
+   "at": "tip",
+   "big": "OTP / PIN KISI KO NAHI",
+   "color": "green",
+   "tag": "BANK KABHI CALL PE OTP NAHI MAANGTA",
+   "img": "20261220-bom-cyber/real/news-4.jpg",
+   "credit": "PHOTO: NATION PRESS",
+   "fit": "blur"
+  },
+  {
+   "at": "cta",
+   "big": "PAISA SAFE? HAAN YA NA",
+   "color": "gold",
+   "tag": "COMMENT KARO",
+   "img": "20261220-bom-cyber/real/news-0.jpg",
+   "credit": "PHOTO: THE TRIBUNE",
+   "fit": "blur"
+  },
+  {
+   "at": "end",
+   "big": "BANK PAR CYBER ATTACK!",
+   "color": "red",
+   "tag": "BANK OF MAHARASHTRA · 19 DEC",
+   "img": "20261220-bom-cyber/real/news-2.jpg",
+   "credit": "PHOTO: PUNE PULSE",
+   "fit": "blur"
+  }
+ ]
+}

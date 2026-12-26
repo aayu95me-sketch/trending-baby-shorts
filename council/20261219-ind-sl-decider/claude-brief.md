@@ -1,0 +1,7 @@
+# Claude round 0, IND vs SL decider: India win series 2-1 (written before any reply)
+Scores: script 8, voice 7.5, visuals 7.5, whole reel 8.
+Why it can win: the 19 Dec MH CSV is this match (sri lanka vs india 200K+, 40x the next row; Hindi rows, nissanka, kusal mendis, siraj, bumrah). Lane (c) Indian player feat + India men's result, posted the same night: Kohli-Rohit "phir bhi haar" 2,140 with 9 comments (same series, 13 Dec), India 89 all out 1,926, NZ series win 1,105. Frame 1 = Gill + Kohli celebrating + "PEHLA HAARE, SERIES JEETE!". Either/or end "Gill ya Kohli?" (debate CTAs get comments: Kohli 9, Punch 12, Khan Sir 7).
+Facts (19 Dec 2026, after your training; "unverified" flags come from not seeing sources.txt): SL 311/5 (Mendis 108 off 113, Shanaka 79* off 61, Nissanka 63; IANS). India 9 wickets, 16 balls left, series 2-1 after losing the 1st ODI (SportsAdda, News Nation). Gill 172* off 157 (22x4, 3x6), captain. Kohli 107* off 111, 57th ODI 100, 12th vs SL = most by a batter vs one team, 88th international 100 vs Sachin 100 (Daily Jagran, NewsBytes). Unbroken 273 stand.
+Length 26.2 s, 76 words. Voice heard clean (no style words read aloud).
+Concerns: (1) Gill scene reuses the frame-1 photo (no solo Gill shot fetched); (2) "sattaawanvaan" is a mouthful, voice said "fifty seventh"; (3) the record scene photo is Gill+Kohli from behind, weak for a Kohli record.
+Rules: no captions, Charon voice, no new spend, confirmed facts only, Hinglish.

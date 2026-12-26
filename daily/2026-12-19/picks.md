@@ -20,3 +20,7 @@ Stats: analysis/scorecard.md (18 Dec 13:24 IST, median 428) + LESSONS.md. Lane o
 | rrb group d new vacancy | 1K+ | Utility notice lookup |
 | रणबीर कपूर, jio hotstar (OM Operation Mole) | 500+ | Celeb/OTT release, no number doubt; tiny |
 | विजय हजारे ट्रॉफी | 100+ | Tiny; VHT Short already 15 Dec |
+
+## Match notes (19:50 IST)
+- SL 311/5 (50 ov): Kusal Mendis 108 (113, 9th ODI 100), Shanaka 79* (61), Nissanka 63 (72, dropped by Siraj on 33). 140/4 -> 149 stand for 5th wkt; last 5 overs 66, last over 18. Bumrah 2-63. Source: IANS 19 Dec 18:06.
+- India chase of 312: 133/1 in 21 ov (VAVEL headline), Gill 50 off 44 (india.com), Kohli batting. Result Short after the last ball.
