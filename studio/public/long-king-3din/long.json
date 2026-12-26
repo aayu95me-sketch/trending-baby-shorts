@@ -115,9 +115,9 @@
   },
   {
    "at": "twist",
-   "big": "CHRISTMAS DROP SIRF 8%",
-   "color": "gold",
-   "tag": "VIDESH ₹75 CR · FAISLA SUNDAY",
+   "big": "SATURDAY ~₹35 CR < CHRISTMAS",
+   "color": "red",
+   "tag": "EARLY ESTIMATE · CHAPTER 3",
    "img": "long-king-hisaab/ai/xmas.jpg"
   },
   {
@@ -482,7 +482,9 @@
    },
    "say": [
     "Dunki",
-    "Pathaan"
+    "",
+    "Pathaan",
+    ""
    ],
    "img": "long-king-hisaab/real/king-6.jpg",
    "credit": "PHOTO: VIA GULFNEWS.COM"
@@ -516,100 +518,152 @@
       "Ticket",
       "4.95 lakh",
       "white"
-     ],
-     [
-      "Shows",
-      "17,487",
-      "white"
      ]
     ]
    },
    "say": [
     "16.45",
-    "495000",
-    "17487"
+    "495000"
    ],
    "img": "long-king-hisaab/real/adv-0.jpg",
    "credit": "PHOTO: VIA BOLLYWOODHUNGAMA.COM"
   },
   {
-   "at": "city",
+   "at": "est",
    "chart": {
-    "type": "steps",
-    "title": "Top shehar",
-    "items": [
-     "NCR",
-     "Mumbai",
-     "Bengaluru",
-     "Kolkata",
-     "Hyderabad"
-    ]
-   },
-   "say": [
-    "NCR",
-    "Mumbai",
-    "Bengaluru",
-    "Kolkata",
-    "Hyderabad"
-   ],
-   "img": "long-king-hisaab/ai/queue.jpg"
-  },
-  {
-   "at": "cmp",
-   "chart": {
-    "type": "compare",
-    "title": "Advance gross (₹ Cr)",
-    "rows": [
+    "type": "bars",
+    "title": "King, India net (₹ Cr)",
+    "bars": [
      [
-      "Day 1 final",
-      30.11,
-      "white"
+      "Thu",
+      49.25
      ],
      [
-      "Sat (abhi tak)",
-      16.45,
-      "gold"
+      "Christmas",
+      45.25
+     ],
+     [
+      "Sat (early est.)",
+      35
      ]
     ],
-    "max": 35
+    "hi": [
+     2
+    ],
+    "unit": "Sat: Bollywood Hungama early estimate"
    },
    "say": [
-    "30"
+    "",
+    "",
+    "35"
    ],
-   "img": "long-king-hisaab/real/adv-2.jpg",
-   "credit": "PHOTO: VIA PINKVILLA.COM"
+   "img": "long-king-hisaab/real/king-2.jpg",
+   "credit": "PHOTO: VIA THEFEDERAL.COM"
   },
   {
-   "at": "mean",
+   "at": "rise",
+   "chart": {
+    "type": "bars",
+    "title": "Jawan, India net (₹ Cr)",
+    "bars": [
+     [
+      "Fri",
+      53.23
+     ],
+     [
+      "Sat",
+      77.83
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Hit film: Saturday badhti hai"
+   },
+   "say": [
+    "53",
+    "78"
+   ],
+   "img": "long-king-hisaab/real/old-0.jpg",
+   "credit": "PHOTO: VIA SACNILK.COM"
+  },
+  {
+   "at": "test",
    "chart": {
     "type": "numbers",
-    "title": "Saturday ka test",
+    "title": "Hamara Saturday test",
     "items": [
      [
       "₹50 Cr+",
-      "weekend majboot",
-      "gold"
+      "majboot",
+      "white"
      ],
      [
       "₹40 Cr se kam",
-      "mushkil",
+      "bhaari",
+      "red"
+     ],
+     [
+      "King",
+      "~₹35 Cr",
       "red"
      ]
     ]
    },
    "say": [
     "pachaas",
-    "chaalis"
+    "Chaalis",
+    "King"
    ],
    "video": "long-king-hisaab/ft/calc.mp4"
   },
   {
-   "at": "later",
-   "big": "ASLI NUMBER: AAJ RAAT",
+   "at": "tot",
+   "big": "3 DIN: ~₹129 CR NET",
+   "color": "gold",
+   "tag": "SACNILK 2 DIN + SAT EARLY EST.",
+   "img": "long-king-hisaab/real/king-0.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
+  },
+  {
+   "at": "bh",
+   "chart": {
+    "type": "compare",
+    "title": "Lifetime andaaza (₹ Cr)",
+    "rows": [
+     [
+      "Bollywood Hungama",
+      250,
+      "red"
+     ],
+     [
+      "Hamara (raftaar)",
+      470,
+      "gold"
+     ],
+     [
+      "Break-even",
+      555,
+      "white"
+     ]
+    ],
+    "max": 600
+   },
+   "say": [
+    "250",
+    "",
+    ""
+   ],
+   "img": "long-king-hisaab/real/adv-2.jpg",
+   "credit": "PHOTO: VIA PINKVILLA.COM"
+  },
+  {
+   "at": "fin",
+   "big": "EARLY ESTIMATE",
    "color": "white",
-   "tag": "ABHI TAK KA DATA",
-   "img": "long-king-hisaab/real/king-2.jpg",
-   "credit": "PHOTO: VIA THEFEDERAL.COM"
+   "tag": "FINAL NUMBER ALAG HO SAKTA HAI",
+   "img": "long-king-hisaab/real/king-6.jpg",
+   "credit": "PHOTO: VIA GULFNEWS.COM"
   },
   {
    "at": "c4",
@@ -756,7 +810,8 @@
     "max": 600
    },
    "say": [
-    "500",
+    "",
+    "",
     "555"
    ],
    "img": "long-king-hisaab/real/king-1.jpg",
