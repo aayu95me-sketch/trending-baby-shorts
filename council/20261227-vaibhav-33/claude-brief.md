@@ -1,0 +1,8 @@
+# Claude round 0, Vaibhav Sooryavanshi 33 in one over, IND vs SL 3rd T20I Pune (written before any reply)
+Scores: script 8, voice 7.5, visuals 7.5, whole reel 8.
+Why it can win: #1 CSV row (india vs sri lanka 100K+, MH 27 Dec 20:48) + #2 row "chamindu wickramasinghe" 20K+ whose breakdown is vaibhav sooryavanshi = people searching the bowler who got smashed. Proof: India men's cricket median 1,156; late-night cricket results 1.8-2.1K (Kohli-Rohit 2,141, IND-SL decider 1,840); Sooryavanshi 204 = 1,640. Posting the same night.
+RULES (PLAYBOOK 6c): frame 1 = known face/name + number; line 2 = answer + "lekin" new number; no spoken "comment karo", end on twist/loop (question in pin + last tag); 27-32 s; gate 4 = first-second stop 8+.
+Facts (27 Dec 2026, after your training; BCCI via SportsTiger, CricketAddictor, CricketWinner, Free Press Journal, Ada Derana, SportsTak scorecard, Wikipedia): 2nd over, Chamindu Wickramasinghe 1-0-33-0 (sixes, fours, no-balls). 33 = 2nd-most by an Indian batter in a T20I over (BCCI); No. 1 Yuvraj 36 off Broad, 2007 T20 WC. Vaibhav 42 in the first two overs = men's T20I world record (de Kock 39*, 2022). Vaibhav 66 off 25 (5x4, 7x6), lbw Viyaskanth. India 259/6 (Iyer 51 off 26, Tilak 54 off 31). Vaibhav born 27 Mar 2011 (15 y 275 d). Result not final at script time, so not said.
+Frame 1: Vaibhav mid-shot (MyKhel photo) + big "33 RUN, 1 OVER!" + tag "VAIBHAV · 15 SAAL · IND vs SL · PUNE · YUVRAJ KA RECORD GAYA?".
+Ending: "Jab Yuvraj ne chhe chhakke maare the, 2007 mein? Tab Vaibhav paida bhi nahi hua tha." (twist, loops). Pin: Vaibhav Yuvraj ka 36 todega? Haan ya nahi.
+Weak spots I see: Yuvraj photo is a suit/event photo (no 2007 batting photo found); India-259 line sits on a file photo; no SL/bowler photo.
