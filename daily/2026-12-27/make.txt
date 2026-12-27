@@ -1,2 +1,2 @@
-# r2: council fixes
+# r3: T20 spelled out for number check
 20261227-shafali-61
