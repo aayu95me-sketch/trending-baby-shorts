@@ -2,7 +2,7 @@
 Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 Per PLAYBOOK 6c: spoken ending is a twist; the comment question lives in the pinned comment + last-beat tag.
 
-## 1. IND-W vs SA-W 1st T20I: Shafali 61* (not scheduled yet)
+## 1. IND-W vs SA-W 1st T20I: Shafali 61*, SCHEDULED pNLauW_IiOk 27 Dec 15:30 IST (Ayush card)
 File: 20261227-shafali-61 (render-20261227-shafali-61; project files trending-baby/2026-12-27/shafali-61.mp4)
 Title: Shafali 61*! South Africa ke ghar mein India kaise jeeti? 🏏 #shorts
 Description:
