@@ -16,7 +16,7 @@ Tags: india women vs south africa women, ind w vs sa w, sa w vs ind w 1st t20i, 
 Pinned comment: 29 Dec ko India T20 series bhi pakki kar legi? 🏏 HAAN ya NAHI? 👇
 Related video: Sayali Satghare kaun hai LMDkhYYEWNk (same tour).
 
-## 2. IND vs SL 3rd T20I: Vaibhav 33 in an over (night batch, MH CSV 20:48)
+## 2. IND vs SL 3rd T20I: Vaibhav 33 in an over (night batch, MH CSV 20:48) , SCHEDULED fqZbowxYZo0 27 Dec 22:30 IST (Ayush card)
 File: 20261227-vaibhav-33 (render-20261227-vaibhav-33; project files trending-baby/2026-12-27/vaibhav-33.mp4)
 Title: 15 saal ke Vaibhav ne 1 over mein 33 maare! Yuvraj ka record gaya? 🏏 #shorts
 Description:
