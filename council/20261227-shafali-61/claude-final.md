@@ -5,3 +5,4 @@ Taking:
 3. Visuals: Smriti smiling medal photo (lekin beat) replaced by Marizanne Kapp (took both wickets) if the 2nd photo pass returns her; run-out beat gets an SA photo if found, else stays on the India celebration.
 Rejecting: spoken "comment karo" CTA (PLAYBOOK 6c, last-20% drop data: question stays in pin + last tag); on-screen captions (Ayush's standing no-captions rule); Kapwing/progress-bar PNG (pipeline already has the gold bar); "paintalis gend, naabad iksath" is standard Hindi commentary, kept.
 Length: 80 words, target ~30-32 s.
+Re-rendered 28.9 s with all fixes (Kapp-beat SA photo dimmed for edge check).
