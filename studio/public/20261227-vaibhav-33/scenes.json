@@ -1,15 +1,97 @@
 {
  "banner": "DOUBT CLEAR",
- "note": "SOURCE: BCCI VIA SPORTSTIGER · CRICKETADDICTOR · ADA DERANA",
+ "note": "SOURCE: BCCI VIA SPORTSTIGER \u00b7 FREE PRESS JOURNAL \u00b7 ADA DERANA",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "33 RUN, 1 OVER!", "color": "gold", "tag": "VAIBHAV · 15 SAAL · IND vs SL · PUNE · YUVRAJ KA RECORD GAYA?", "img": "20261227-vaibhav-33/real/news-0.jpg", "credit": "PHOTO: MYKHEL", "fit": "cover", "focus": "75% 30%"},
-  {"at": "answer", "big": "NAHI GAYA...", "color": "green", "tag": "YUVRAJ 36 (2007) · ABHI BHI NO. 1", "img": "20261227-vaibhav-33/real/p1-wk-1.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "cover", "focus": "50% 25%"},
-  {"at": "lekin", "big": "LEKIN NO. 2: VAIBHAV 33", "color": "gold", "tag": "INDIA, T20I EK OVER: 1. YUVRAJ 36 · 2. VAIBHAV 33", "img": "20261227-vaibhav-33/real/news-2.jpg", "credit": "PHOTO: ADA DERANA", "fit": "cover", "focus": "55% 25%"},
-  {"at": "knock", "big": "66 (25) · 7 CHHAKKE", "color": "gold", "tag": "5 CHAUKE · 2 OVER BAAD INDIA 46/0", "img": "20261227-vaibhav-33/real/news-1.jpg", "credit": "PHOTO: SPORTSTIGER", "fit": "cover", "focus": "45% 30%"},
-  {"at": "total", "big": "INDIA 259/6", "color": "green", "tag": "SHREYAS 51 (26) · TILAK 54 (31)", "img": "20261227-vaibhav-33/real/p1-news-3.jpg", "credit": "PHOTO: OUTLOOK INDIA (FILE)", "fit": "cover", "focus": "50% 30%"},
-  {"at": "twist", "big": "2007: YUVRAJ 6x6", "color": "red", "tag": "BROAD KE OVER MEIN CHHE CHHAKKE", "img": "20261227-vaibhav-33/real/p1-wk-1.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "cover", "focus": "50% 25%"},
-  {"at": "born", "big": "VAIBHAV JANMA: 2011", "color": "gold", "tag": "VAIBHAV YUVRAJ KA 36 TODEGA? PINNED COMMENT", "img": "20261227-vaibhav-33/real/p1-wk-0.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "cover", "focus": "40% 30%"},
-  {"at": "end", "big": "33 RUN, 1 OVER!", "color": "gold", "tag": "VAIBHAV · 15 SAAL · IND vs SL · PUNE · YUVRAJ KA RECORD GAYA?", "img": "20261227-vaibhav-33/real/news-0.jpg", "credit": "PHOTO: MYKHEL", "fit": "cover", "focus": "75% 30%"}
+  {
+   "at": 0,
+   "big": "33 RUN, 1 OVER!",
+   "color": "gold",
+   "tag": "VAIBHAV \u00b7 15 SAAL \u00b7 IND vs SL \u00b7 PUNE \u00b7 YUVRAJ KA RECORD GAYA?",
+   "img": "20261227-vaibhav-33/real/news-0.jpg",
+   "credit": "PHOTO: MYKHEL",
+   "fit": "cover",
+   "focus": "75% 30%"
+  },
+  {
+   "at": "answer",
+   "big": "NAHI GAYA...",
+   "color": "green",
+   "tag": "YUVRAJ 36 (2007) \u00b7 ABHI BHI NO. 1",
+   "img": "20261227-vaibhav-33/real/p1-wk-1.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "lekin",
+   "big": "LEKIN NO. 2: VAIBHAV 33",
+   "color": "gold",
+   "tag": "INDIA, T20I EK OVER: 1. YUVRAJ 36 \u00b7 2. VAIBHAV 33",
+   "img": "20261227-vaibhav-33/real/news-2.jpg",
+   "credit": "PHOTO: ADA DERANA",
+   "fit": "cover",
+   "focus": "55% 25%"
+  },
+  {
+   "at": "record",
+   "big": "42 RUN, 2 OVER",
+   "color": "gold",
+   "tag": "MEN'S T20I WORLD RECORD \u00b7 DE KOCK 39* PEECHHE",
+   "img": "20261227-vaibhav-33/real/p1-news-0.jpg",
+   "credit": "PHOTO: CRICKETWINNER",
+   "fit": "cover",
+   "focus": "12% 30%"
+  },
+  {
+   "at": "knock",
+   "big": "66 (25) \u00b7 7 CHHAKKE",
+   "color": "gold",
+   "tag": "5 CHAUKE \u00b7 LBW VIYASKANTH",
+   "img": "20261227-vaibhav-33/real/news-1.jpg",
+   "credit": "PHOTO: SPORTSTIGER",
+   "fit": "cover",
+   "focus": "45% 30%"
+  },
+  {
+   "at": "total",
+   "big": "INDIA 259/6",
+   "color": "green",
+   "tag": "SHREYAS 51 (26) \u00b7 TILAK 54 (31)",
+   "img": "20261227-vaibhav-33/real/p1-news-3.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA (FILE)",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "twist",
+   "big": "2007: YUVRAJ 6x6",
+   "color": "red",
+   "tag": "BROAD KE OVER MEIN CHHE CHHAKKE",
+   "img": "20261227-vaibhav-33/real/p1-wk-1.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "born",
+   "big": "VAIBHAV JANMA: 2011",
+   "color": "gold",
+   "tag": "VAIBHAV YUVRAJ KA 36 TODEGA? PINNED COMMENT",
+   "img": "20261227-vaibhav-33/real/p1-wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "focus": "40% 30%"
+  },
+  {
+   "at": "end",
+   "big": "33 RUN, 1 OVER!",
+   "color": "gold",
+   "tag": "VAIBHAV \u00b7 15 SAAL \u00b7 IND vs SL \u00b7 PUNE \u00b7 YUVRAJ KA RECORD GAYA?",
+   "img": "20261227-vaibhav-33/real/news-0.jpg",
+   "credit": "PHOTO: MYKHEL",
+   "fit": "cover",
+   "focus": "75% 30%"
+  }
  ]
 }
