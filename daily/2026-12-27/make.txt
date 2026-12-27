@@ -1,2 +1,2 @@
-# r6: retry voice (takes 34-35 s vs 33.6 limit)
+# r7: numeric cues from silencedetect (whisper drifted)
 20261227-shafali-61
