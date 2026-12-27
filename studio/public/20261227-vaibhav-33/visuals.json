@@ -1,14 +1,15 @@
 {
  "news": [
-  {"og": "https://cricketaddictor.com/cricket-news/vaibhav-sooryavanshi-smashes-33-runs-in-an-over-against-sri-lanka-in-3rd-t20i-467508/"},
-  {"og": "https://www.cricketwinner.com/cricket-news/vaibhav-sooryavanshi-33-runs-over-wickramasinghe-ind-vs-sl-3rd-t20i/"},
-  {"og": "https://crex.com/cricket-news/watch-664464-vaibhav-sooryavanshi-storm-rattles-sri-lanka-in-pune-t20i-6b311f4ddb854581342880ef"},
-  {"og": "https://news24online.com/sports/ind-vs-sl-3rd-t20i-live-score-india-vs-sri-lanka-cricket-match-today-shreyas-iyer-vs-kusal-mendis-vaibhav-suryavanshi-sooryavanshi-pune-latest-news/966469"},
-  {"og": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-ind-vs-sl-live-blog-playing-11-match-updates-latest-scorecard-commentary"}
+  {"og": "https://www.mykhel.com/cricket/ind-vs-sl-vaibhav-sooryavanshi-smashes-33-runs-in-an-over-goes-6-4-4-6-4-watch-463203.html"},
+  {"og": "https://www.sportstiger.com/cricket/watch-vaibhav-sooryavanshi-smashes-33-runs-in-an-over-against-sri-lanka-records-second-most-runs-by-an-indian-in-a-t20i-over/"},
+  {"og": "https://www.india.com/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-can-ind-complete-a-3-0-whitewash-or-will-sl-spoil-the-party-8557191/"},
+  {"og": "https://adaderana.lk/news/253971"}
+ ],
+ "yuvi": [
+  {"wiki": "Yuvraj Singh batting", "n": 3}
  ],
  "wk": [
-  {"og": "https://en.wikipedia.org/wiki/Vaibhav_Sooryavanshi", "n": 1},
-  {"og": "https://en.wikipedia.org/wiki/Yuvraj_Singh", "n": 1},
-  {"og": "https://en.wikipedia.org/wiki/Chamindu_Wickramasinghe", "n": 1}
+  {"og": "https://en.wikipedia.org/wiki/Shreyas_Iyer", "n": 1},
+  {"og": "https://en.wikipedia.org/wiki/Tilak_Varma", "n": 1}
  ]
 }
