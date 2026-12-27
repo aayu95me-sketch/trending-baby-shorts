@@ -1,0 +1,37 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [
+    {
+     "shown": "Pandrah",
+     "spoken": "ek hi over mein taintees run",
+     "mismatch": "shown 15 vs spoken 30"
+    },
+    {
+     "shown": "Pachchees",
+     "spoken": "chhiyaasath run, saat chhakke",
+     "mismatch": "shown 55 vs spoken 66 and 7"
+    }
+   ],
+   "compliance_flags": [
+    "World record claim without source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "hook saal ka",
+    "Nahi answer gaya",
+    "ab number do yahi hai",
+    "knock gend",
+    "born Vaibhav paida bhi nahi hua tha"
+   ],
+   "one_line_verdict": "Script contains number mismatches, an unverified world‑record claim, and several unnatural Hinglish phrases."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
