@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 27 Dec 2026 14:27 IST from the YouTube Analytics API (2026-11-10 to 2026-12-27). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 27 Dec 2026 21:33 IST from the YouTube Analytics API (2026-11-10 to 2026-12-27). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -81,6 +81,7 @@ Updated 27 Dec 2026 14:27 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Scout live pe 13 lakh winner DSA pe sirf 1.5 lakh | 1597 | 66% | 19.0 | 1 | 0 | 9 | 0 | SHORTS 1515, YT_SEARCH 61, YT_OTHER_PAGE 11 |
 | King Day 1 49 crore Pathaan ka 57 crore record toota | - | - | - | - | - | - | - | - |
 | Shafali 61 South Africa ke ghar mein India kaise jeeti | - | - | - | - | - | - | - | - |
+| 15 saal ke Vaibhav ne 1 over mein 33 maare Yuvraj ka record gaya | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -163,5 +164,6 @@ Updated 27 Dec 2026 14:27 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Scout live pe 13 lakh winner DSA pe sirf 1.5 lakh | 136 | 114 | 99 | 77 | 66 | 60 | 53 | 49 | 46 | 42 | 38 |
 | King Day 1 49 crore Pathaan ka 57 crore record toota | - | - | - | - | - | - | - | - | - | - | - |
 | Shafali 61 South Africa ke ghar mein India kaise jeeti | - | - | - | - | - | - | - | - | - | - | - |
+| 15 saal ke Vaibhav ne 1 over mein 33 maare Yuvraj ka record gaya | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
