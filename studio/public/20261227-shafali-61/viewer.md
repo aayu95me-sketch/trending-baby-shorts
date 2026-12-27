@@ -1,0 +1,7 @@
+Who: Maharashtra/India viewers searching "south africa women vs india women" 100K+ (#1 row, 5x the next) with scorecard, renuka singh, richa ghosh, prema rawat, deepti, shafali, harmanpreet, 27 Dec morning.
+Doubt: India jeeta? Kaise? Scorecard kya bolta hai?
+Answer (confirmed: Daily Dispatch, India.com, Outlook, The Indian Wire): 1st T20I Benoni 26 Dec. SA 157/9 (Brits 51 off 38, Dercksen 40 off 25, Wolvaardt 0). India 159/5 in 17.3 ov, won by 5 wkts, 15 balls left. India 22/2 after 3 ov: Mandhana 8, Jemimah 8 (both Kapp). Harmanpreet 34 (22), 55 stand with Shafali. Shafali 61* (45, 3x4, 3x6), PoM, 24th T20I fifty, past 3,500 T20I runs. Richa 26* (10, 4x4, 1x6), winning six, her 100th T20I. 4 SA run-outs (Tunnicliffe, Kapp, Tryon, Jafta). Renuka 2/23, Prema Rawat 1/25 (Dercksen). ODI series 3-0 India. T20Is 3 matches: 2nd 29 Dec Potchefstroom, 3rd 30 Dec, 9:30 PM IST. Smriti full-time captain since Oct 2026 (Harmanpreet stepped down).
+Not said: "1,000 runs in calendar year" (one live blog only), "5 of last 6 lost vs SA" (one source).
+Second-1 feeling: Shafali face + 61* = "kal raat kya hua?"
+Ask (pin): Potchefstroom mein series pakki? Haan ya nahi. Spoken end = twist (ek jeet aur), loops.
+Lane: (b) #1 trend + number and (c) Indian player feat in women's cricket. Closest: Sayali Satghare (same tour, 100K+ row) 2,039; Vrinda Dinesh 1,754; against: Harmanpreet Test 100 428, women/junior lane median 237.

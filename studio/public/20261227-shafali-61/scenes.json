@@ -1,0 +1,87 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: DAILY DISPATCH · INDIA.COM · OUTLOOK INDIA",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "SHAFALI 61*!",
+   "color": "gold",
+   "tag": "IND-W vs SA-W · 1ST T20I · BENONI · INDIA JEETI KAISE?",
+   "img": "20261227-shafali-61/real/news-3.jpg",
+   "credit": "PHOTO: THE PIONEER",
+   "fit": "cover",
+   "focus": "40% 30%"
+  },
+  {
+   "at": "answer",
+   "big": "5 WICKET SE JEET",
+   "color": "green",
+   "tag": "SA 157/9 · INDIA 159/5 (17.3 OV) · 15 BALL BAAKI",
+   "img": "20261227-shafali-61/real/news-0.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "lekin",
+   "big": "22/2: SMRITI 8, JEMIMAH 8",
+   "color": "red",
+   "tag": "3 OVER MEIN 2 WICKET · DONO KAPP KO",
+   "img": "20261227-shafali-61/real/wk-1.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "shafali",
+   "big": "SHAFALI 61* (45)",
+   "color": "gold",
+   "tag": "3 CHAUKE · 3 CHHAKKE · PLAYER OF THE MATCH",
+   "img": "20261227-shafali-61/real/news-1.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "cover",
+   "focus": "55% 30%"
+  },
+  {
+   "at": "richa",
+   "big": "RICHA 26* (10)",
+   "color": "green",
+   "tag": "JEET WALA CHHAKKA · 100VA T20I",
+   "img": "20261227-shafali-61/real/news-0.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "cover",
+   "focus": "22% 30%"
+  },
+  {
+   "at": "runout",
+   "big": "SA KE 4 RUN OUT",
+   "color": "red",
+   "tag": "TUNNICLIFFE · KAPP · TRYON · JAFTA",
+   "img": "20261227-shafali-61/real/news-2.jpg",
+   "credit": "PHOTO: METRO VAARTHA",
+   "fit": "cover",
+   "focus": "75% 30%"
+  },
+  {
+   "at": "twist",
+   "big": "ODI 3-0 · T20 1-0",
+   "color": "gold",
+   "tag": "2ND T20I 29 DEC · SERIES PAKKI? PINNED COMMENT",
+   "img": "20261227-shafali-61/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "end",
+   "big": "SHAFALI 61*!",
+   "color": "gold",
+   "tag": "IND-W vs SA-W · 1ST T20I · BENONI · INDIA JEETI KAISE?",
+   "img": "20261227-shafali-61/real/news-3.jpg",
+   "credit": "PHOTO: THE PIONEER",
+   "fit": "cover",
+   "focus": "40% 30%"
+  }
+ ]
+}
