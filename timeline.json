@@ -1,0 +1,508 @@
+{
+ "total": 29.097,
+ "voice": "20261227-shafali-61/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Shafali ke chhakke, aur South Africa apne hi ghar mein haari. Par India jeeti kaise?",
+   "end": 4.285
+  },
+  {
+   "start": 4.7,
+   "text": "Jeeti zaroor. Lekin teesre over tak Smriti aur Jemimah, dono aath pe out.",
+   "end": 9.308
+  },
+  {
+   "start": 9.703,
+   "text": "Phir Shafali tiki rahi: paintalis gend, naabad iksath.",
+   "end": 12.78
+  },
+  {
+   "start": 12.78,
+   "text": "Aakhir mein Richa Ghosh: das gend, chhabbis run, aur chhakke se jeet.",
+   "end": 16.021
+  },
+  {
+   "start": 16.531,
+   "text": "Asli raaz? Fielding. South Africa ke chaar batter run out, isliye target sirf ek sau atthavan.",
+   "end": 23.12
+  },
+  {
+   "start": 23.12,
+   "text": "Aur ODI series pehle hi teen-zero. Ab bas ek jeet, aur tee-twenty series bhi India ki.",
+   "end": 28.097
+  }
+ ],
+ "words": [
+  {
+   "w": "Shafali",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "w": "ke",
+   "start": 0.5,
+   "end": 0.62
+  },
+  {
+   "w": "chhakke,",
+   "start": 0.64,
+   "end": 1.0
+  },
+  {
+   "w": "aur",
+   "start": 1.02,
+   "end": 1.24
+  },
+  {
+   "w": "South",
+   "start": 1.26,
+   "end": 1.48
+  },
+  {
+   "w": "Africa",
+   "start": 1.5,
+   "end": 1.727
+  },
+  {
+   "w": "apne",
+   "start": 1.747,
+   "end": 1.973
+  },
+  {
+   "w": "hi",
+   "start": 1.993,
+   "end": 2.22
+  },
+  {
+   "w": "ghar",
+   "start": 2.24,
+   "end": 2.42
+  },
+  {
+   "w": "mein",
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "w": "haari.",
+   "start": 2.62,
+   "end": 3.211
+  },
+  {
+   "w": "Par",
+   "start": 3.231,
+   "end": 3.26
+  },
+  {
+   "w": "India",
+   "start": 3.28,
+   "end": 3.58
+  },
+  {
+   "w": "jeeti",
+   "start": 3.6,
+   "end": 3.9
+  },
+  {
+   "w": "kaise?",
+   "start": 3.92,
+   "end": 4.68
+  },
+  {
+   "w": "Jeeti",
+   "start": 4.7,
+   "end": 5.06
+  },
+  {
+   "w": "zaroor.",
+   "start": 5.08,
+   "end": 5.655
+  },
+  {
+   "w": "Lekin",
+   "start": 5.675,
+   "end": 6.16
+  },
+  {
+   "w": "teesre",
+   "start": 6.18,
+   "end": 6.58
+  },
+  {
+   "w": "over",
+   "start": 6.6,
+   "end": 6.86
+  },
+  {
+   "w": "tak",
+   "start": 6.88,
+   "end": 7.08
+  },
+  {
+   "w": "Smriti",
+   "start": 7.1,
+   "end": 7.62
+  },
+  {
+   "w": "aur",
+   "start": 7.64,
+   "end": 7.76
+  },
+  {
+   "w": "Jemimah,",
+   "start": 7.78,
+   "end": 8.145
+  },
+  {
+   "w": "dono",
+   "start": 8.165,
+   "end": 8.529
+  },
+  {
+   "w": "aath",
+   "start": 8.549,
+   "end": 8.914
+  },
+  {
+   "w": "pe",
+   "start": 8.934,
+   "end": 9.298
+  },
+  {
+   "w": "out.",
+   "start": 9.318,
+   "end": 9.683
+  },
+  {
+   "w": "Phir",
+   "start": 9.703,
+   "end": 10.068
+  },
+  {
+   "w": "Shafali",
+   "start": 10.088,
+   "end": 10.452
+  },
+  {
+   "w": "tiki",
+   "start": 10.472,
+   "end": 10.837
+  },
+  {
+   "w": "rahi:",
+   "start": 10.857,
+   "end": 11.222
+  },
+  {
+   "w": "paintalis",
+   "start": 11.242,
+   "end": 11.606
+  },
+  {
+   "w": "gend,",
+   "start": 11.626,
+   "end": 11.991
+  },
+  {
+   "w": "naabad",
+   "start": 12.011,
+   "end": 12.375
+  },
+  {
+   "w": "iksath.",
+   "start": 12.395,
+   "end": 12.76
+  },
+  {
+   "w": "Aakhir",
+   "start": 12.78,
+   "end": 13.58
+  },
+  {
+   "w": "mein",
+   "start": 13.76,
+   "end": 13.86
+  },
+  {
+   "w": "Richa",
+   "start": 13.88,
+   "end": 13.98
+  },
+  {
+   "w": "Ghosh:",
+   "start": 14.0,
+   "end": 14.52
+  },
+  {
+   "w": "das",
+   "start": 14.54,
+   "end": 14.769
+  },
+  {
+   "w": "gend,",
+   "start": 14.789,
+   "end": 15.018
+  },
+  {
+   "w": "chhabbis",
+   "start": 15.038,
+   "end": 15.267
+  },
+  {
+   "w": "run,",
+   "start": 15.287,
+   "end": 15.516
+  },
+  {
+   "w": "aur",
+   "start": 15.536,
+   "end": 15.764
+  },
+  {
+   "w": "chhakke",
+   "start": 15.784,
+   "end": 16.013
+  },
+  {
+   "w": "se",
+   "start": 16.033,
+   "end": 16.262
+  },
+  {
+   "w": "jeet.",
+   "start": 16.282,
+   "end": 16.511
+  },
+  {
+   "w": "Asli",
+   "start": 16.531,
+   "end": 16.76
+  },
+  {
+   "w": "raaz?",
+   "start": 16.78,
+   "end": 17.092
+  },
+  {
+   "w": "Fielding.",
+   "start": 17.112,
+   "end": 17.424
+  },
+  {
+   "w": "South",
+   "start": 17.444,
+   "end": 17.757
+  },
+  {
+   "w": "Africa",
+   "start": 17.777,
+   "end": 18.089
+  },
+  {
+   "w": "ke",
+   "start": 18.109,
+   "end": 18.421
+  },
+  {
+   "w": "chaar",
+   "start": 18.441,
+   "end": 19.241
+  },
+  {
+   "w": "batter",
+   "start": 19.58,
+   "end": 20.38
+  },
+  {
+   "w": "run",
+   "start": 20.82,
+   "end": 21.27
+  },
+  {
+   "w": "out,",
+   "start": 21.29,
+   "end": 21.74
+  },
+  {
+   "w": "isliye",
+   "start": 21.76,
+   "end": 21.96
+  },
+  {
+   "w": "target",
+   "start": 21.98,
+   "end": 22.1
+  },
+  {
+   "w": "sirf",
+   "start": 22.12,
+   "end": 22.22
+  },
+  {
+   "w": "ek",
+   "start": 22.24,
+   "end": 22.34
+  },
+  {
+   "w": "sau",
+   "start": 22.36,
+   "end": 22.64
+  },
+  {
+   "w": "atthavan.",
+   "start": 22.66,
+   "end": 23.1
+  },
+  {
+   "w": "Aur",
+   "start": 23.12,
+   "end": 23.82
+  },
+  {
+   "w": "ODI",
+   "start": 23.84,
+   "end": 23.98
+  },
+  {
+   "w": "series",
+   "start": 24.0,
+   "end": 24.28
+  },
+  {
+   "w": "pehle",
+   "start": 24.3,
+   "end": 24.6
+  },
+  {
+   "w": "hi",
+   "start": 24.62,
+   "end": 24.74
+  },
+  {
+   "w": "teen-zero.",
+   "start": 24.76,
+   "end": 25.447
+  },
+  {
+   "w": "Ab",
+   "start": 25.467,
+   "end": 25.78
+  },
+  {
+   "w": "bas",
+   "start": 25.8,
+   "end": 25.94
+  },
+  {
+   "w": "ek",
+   "start": 25.96,
+   "end": 26.28
+  },
+  {
+   "w": "jeet,",
+   "start": 26.3,
+   "end": 26.52
+  },
+  {
+   "w": "aur",
+   "start": 26.54,
+   "end": 26.86
+  },
+  {
+   "w": "tee-twenty",
+   "start": 26.88,
+   "end": 27.2
+  },
+  {
+   "w": "series",
+   "start": 27.22,
+   "end": 27.5
+  },
+  {
+   "w": "bhi",
+   "start": 27.52,
+   "end": 27.62
+  },
+  {
+   "w": "India",
+   "start": 27.64,
+   "end": 27.92
+  },
+  {
+   "w": "ki.",
+   "start": 27.94,
+   "end": 28.097
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 4.7,
+  "lekin": 5.675,
+  "shafali": 9.703,
+  "richa": 12.78,
+  "runout": 16.531,
+  "twist": 23.12
+ },
+ "numbers": [],
+ "heard": [
+  "शिपाली",
+  "के",
+  "चक्के",
+  "और",
+  "सुद",
+  "अप्री",
+  "का",
+  "अपने",
+  "गर",
+  "में",
+  "हारी",
+  "और",
+  "अदिया",
+  "जीती",
+  "कैसे?",
+  "जीती",
+  "जरुर",
+  "लेकिन",
+  "तीसरे",
+  "अवर",
+  "तक",
+  "स्म्रिती",
+  "और",
+  "जैम",
+  "अखिर",
+  "में",
+  "रिचागोश",
+  "ड़ाज's",
+  "अज़ी",
+  "चार",
+  "बैटा",
+  "रनाउत",
+  "इसलि",
+  "तागगे",
+  "चार",
+  "सिर्फ",
+  "एकसो",
+  "अप्टावन",
+  "और",
+  "वन",
+  "दे",
+  "सीरीज",
+  "पहले",
+  "ही",
+  "तीन",
+  "सीरो",
+  "अब",
+  "बस",
+  "एक",
+  "जीत",
+  "और",
+  "ती",
+  "जीन्टी",
+  "सीरीज",
+  "भी",
+  "अन्ध्या",
+  "की",
+  "ॐॐॐौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौौ"
+ ]
+}

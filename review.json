@@ -1,0 +1,22 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "paintalis",
+    "naabad",
+    "tee‑twenty"
+   ],
+   "one_line_verdict": "Script passes number and compliance checks; no hook options provided; minor Hinglish phrasing tweaks suggested."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
