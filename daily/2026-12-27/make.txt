@@ -1,2 +1,2 @@
-# r3: T20 spelled out for number check
+# r4: shorter tags (edge check)
 20261227-shafali-61
