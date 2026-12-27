@@ -10,7 +10,7 @@ India Women ne South Africa ko 1st T20I (Benoni, 26 Dec 2026) mein 5 wicket se h
 India 22/2 the (Smriti 8, Jemimah 8). Shafali Verma 61* (45 ball, 3 chauke, 3 chhakke), Player of the Match. Richa Ghosh 26* (10 ball) ne jeet wala chhakka maara, apne 100th T20I mein. SA ke 4 batter run out.
 ODI series India 3-0. T20I series India 1-0; 2nd T20I 29 Dec, Potchefstroom.
 Sources: Daily Dispatch, India.com, Outlook India, The Indian Wire.
-Photos: The Pioneer, India.com, Outlook India, Metro Vaartha (news images); Wikimedia Commons.
+Photos: The Pioneer, India.com, Outlook India, Metro Vaartha, SuperSport (news images); Wikimedia Commons.
 #indwvssaw #shafaliverma #richaghosh #womenscricket #shorts
 Tags: india women vs south africa women, ind w vs sa w, sa w vs ind w 1st t20i, shafali verma, richa ghosh, smriti mandhana, india women t20, india vs south africa women scorecard
 Pinned comment: 29 Dec ko India T20 series bhi pakki kar legi? 🏏 HAAN ya NAHI? 👇
