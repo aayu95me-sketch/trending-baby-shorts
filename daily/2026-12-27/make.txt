@@ -1,2 +1,2 @@
-# r5: desaturated SA photo (yellow jerseys tripped edge check)
+# r6: retry voice (takes 34-35 s vs 33.6 limit)
 20261227-shafali-61
