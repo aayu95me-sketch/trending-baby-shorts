@@ -1,0 +1,30 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Claim that 90% of advanced chips are made in Taiwan has no source",
+    "Statement that Taiwan is part of China is presented as fact without attribution",
+    "Speculation that a China‑US chip export war could lead to World War III lacks source",
+    "Prediction that the export law will pass without Trump’s signature is unverified"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "nabbe percent (unnatural, use 90% or ninety percent)",
+    "banata hai (should be banate hain)",
+    "mauka lapka (awkward phrasing)",
+    "World War Three (usually said as World War III)",
+    "bina Trump ke sign ke (awkward construction)",
+    "jawaabii kaarwai (unnatural)"
+   ],
+   "one_line_verdict": "Script lacks a hook, contains several unsubstantiated factual claims and several Hinglish phrasing issues that need correction."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
