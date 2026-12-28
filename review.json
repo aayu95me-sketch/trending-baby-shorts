@@ -1,0 +1,29 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified claim: Trump says the US dropped bombs on Cuba",
+    "Unverified claim: Drones were hidden in four ‘godaamon’ in Havana",
+    "Unverified claim: Cuba’s president says only one person injured and no weapons exist",
+    "Unverified claim: This is America’s third major attack this year after Venezuela and Iran",
+    "Potential defamation: Implying the US is aggressor without verifiable evidence"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "battees (unnatural for Delhi youth)",
+    "godaamon (non‑standard word)",
+    "paintaalis kilometre (should be ‘panchasath’ or ‘150 km’)",
+    "twist ye is saal (awkward phrasing)"
+   ],
+   "one_line_verdict": "Script contains multiple unverified geopolitical claims and a few unnatural Hinglish terms, but no number mismatches or hook options."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

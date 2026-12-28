@@ -1,0 +1,572 @@
+{
+ "total": 32.4,
+ "voice": "20261229-cuba-32/voice.wav",
+ "lines": [
+  {
+   "start": 0.278,
+   "text": "Trump bole: Cuba pe battees bomb giraaye! Toh kya jung shuru ho gayi?",
+   "end": 4.489
+  },
+  {
+   "start": 4.876,
+   "text": "Abhi nahi, ab tak ye ek raat ka hamla hai. Lekin America ka daava: Havana ke chaar godaamon mein drone chhupe the.",
+   "end": 11.727
+  },
+  {
+   "start": 12.115,
+   "text": "Cuba ke President bole: sirf ek aadmi zakhmi, aur aise hathiyaar hain hi nahi.",
+   "end": 16.495
+  },
+  {
+   "start": 16.892,
+   "text": "Toh America ko darr kyun? Cuba, Florida se sirf ek sau paintaalis kilometre door hai.",
+   "end": 21.834
+  },
+  {
+   "start": 22.206,
+   "text": "Aur ye is saal America ka teesra bada hamla hai, Venezuela aur Iran ke baad. Trump ki dhamki: Cuba ne palat ke maara, toh agla vaar aur bada.",
+   "end": 31.4
+  }
+ ],
+ "words": [
+  {
+   "w": "Trump",
+   "start": 0.278,
+   "end": 0.535
+  },
+  {
+   "w": "bole:",
+   "start": 0.555,
+   "end": 0.813
+  },
+  {
+   "w": "Cuba",
+   "start": 0.833,
+   "end": 1.09
+  },
+  {
+   "w": "pe",
+   "start": 1.11,
+   "end": 1.368
+  },
+  {
+   "w": "battees",
+   "start": 1.388,
+   "end": 1.645
+  },
+  {
+   "w": "bomb",
+   "start": 1.665,
+   "end": 1.923
+  },
+  {
+   "w": "giraaye!",
+   "start": 1.943,
+   "end": 2.2
+  },
+  {
+   "w": "Toh",
+   "start": 2.22,
+   "end": 2.781
+  },
+  {
+   "w": "kya",
+   "start": 2.801,
+   "end": 3.363
+  },
+  {
+   "w": "jung",
+   "start": 3.383,
+   "end": 3.96
+  },
+  {
+   "w": "shuru",
+   "start": 3.98,
+   "end": 4.16
+  },
+  {
+   "w": "ho",
+   "start": 4.18,
+   "end": 4.508
+  },
+  {
+   "w": "gayi?",
+   "start": 4.528,
+   "end": 4.856
+  },
+  {
+   "w": "Abhi",
+   "start": 4.876,
+   "end": 4.879
+  },
+  {
+   "w": "nahi,",
+   "start": 4.899,
+   "end": 4.903
+  },
+  {
+   "w": "ab",
+   "start": 4.923,
+   "end": 4.926
+  },
+  {
+   "w": "tak",
+   "start": 4.946,
+   "end": 4.95
+  },
+  {
+   "w": "ye",
+   "start": 4.97,
+   "end": 4.973
+  },
+  {
+   "w": "ek",
+   "start": 4.993,
+   "end": 4.997
+  },
+  {
+   "w": "raat",
+   "start": 5.017,
+   "end": 5.02
+  },
+  {
+   "w": "ka",
+   "start": 5.04,
+   "end": 5.674
+  },
+  {
+   "w": "hamla",
+   "start": 5.694,
+   "end": 5.747
+  },
+  {
+   "w": "hai.",
+   "start": 5.767,
+   "end": 5.82
+  },
+  {
+   "w": "Lekin",
+   "start": 5.84,
+   "end": 6.64
+  },
+  {
+   "w": "America",
+   "start": 6.696,
+   "end": 7.496
+  },
+  {
+   "w": "ka",
+   "start": 7.552,
+   "end": 8.352
+  },
+  {
+   "w": "daava:",
+   "start": 8.408,
+   "end": 9.208
+  },
+  {
+   "w": "Havana",
+   "start": 9.264,
+   "end": 9.74
+  },
+  {
+   "w": "ke",
+   "start": 9.76,
+   "end": 9.94
+  },
+  {
+   "w": "chaar",
+   "start": 9.96,
+   "end": 10.3
+  },
+  {
+   "w": "godaamon",
+   "start": 10.32,
+   "end": 10.78
+  },
+  {
+   "w": "mein",
+   "start": 10.8,
+   "end": 11.0
+  },
+  {
+   "w": "drone",
+   "start": 11.02,
+   "end": 11.24
+  },
+  {
+   "w": "chhupe",
+   "start": 11.26,
+   "end": 11.52
+  },
+  {
+   "w": "the.",
+   "start": 11.54,
+   "end": 12.095
+  },
+  {
+   "w": "Cuba",
+   "start": 12.115,
+   "end": 12.36
+  },
+  {
+   "w": "ke",
+   "start": 12.38,
+   "end": 12.5
+  },
+  {
+   "w": "President",
+   "start": 12.52,
+   "end": 12.9
+  },
+  {
+   "w": "bole:",
+   "start": 12.92,
+   "end": 13.539
+  },
+  {
+   "w": "sirf",
+   "start": 13.559,
+   "end": 13.949
+  },
+  {
+   "w": "ek",
+   "start": 13.969,
+   "end": 14.16
+  },
+  {
+   "w": "aadmi",
+   "start": 14.18,
+   "end": 14.44
+  },
+  {
+   "w": "zakhmi,",
+   "start": 14.46,
+   "end": 15.036
+  },
+  {
+   "w": "aur",
+   "start": 15.056,
+   "end": 15.3
+  },
+  {
+   "w": "aise",
+   "start": 15.32,
+   "end": 15.62
+  },
+  {
+   "w": "hathiyaar",
+   "start": 15.64,
+   "end": 15.82
+  },
+  {
+   "w": "hain",
+   "start": 15.84,
+   "end": 16.02
+  },
+  {
+   "w": "hi",
+   "start": 16.04,
+   "end": 16.3
+  },
+  {
+   "w": "nahi.",
+   "start": 16.32,
+   "end": 16.872
+  },
+  {
+   "w": "Toh",
+   "start": 16.892,
+   "end": 17.042
+  },
+  {
+   "w": "America",
+   "start": 17.062,
+   "end": 17.44
+  },
+  {
+   "w": "ko",
+   "start": 17.46,
+   "end": 17.58
+  },
+  {
+   "w": "darr",
+   "start": 17.6,
+   "end": 17.82
+  },
+  {
+   "w": "kyun?",
+   "start": 17.84,
+   "end": 18.496
+  },
+  {
+   "w": "Cuba,",
+   "start": 18.516,
+   "end": 18.88
+  },
+  {
+   "w": "Florida",
+   "start": 18.9,
+   "end": 19.46
+  },
+  {
+   "w": "se",
+   "start": 19.48,
+   "end": 19.66
+  },
+  {
+   "w": "sirf",
+   "start": 19.68,
+   "end": 20.029
+  },
+  {
+   "w": "ek",
+   "start": 20.049,
+   "end": 20.24
+  },
+  {
+   "w": "sau",
+   "start": 20.26,
+   "end": 20.516
+  },
+  {
+   "w": "paintaalis",
+   "start": 20.536,
+   "end": 21.06
+  },
+  {
+   "w": "kilometre",
+   "start": 21.08,
+   "end": 21.52
+  },
+  {
+   "w": "door",
+   "start": 21.54,
+   "end": 21.853
+  },
+  {
+   "w": "hai.",
+   "start": 21.873,
+   "end": 22.186
+  },
+  {
+   "w": "Aur",
+   "start": 22.206,
+   "end": 22.36
+  },
+  {
+   "w": "ye",
+   "start": 22.38,
+   "end": 22.64
+  },
+  {
+   "w": "is",
+   "start": 22.66,
+   "end": 22.9
+  },
+  {
+   "w": "saal",
+   "start": 22.92,
+   "end": 23.16
+  },
+  {
+   "w": "America",
+   "start": 23.18,
+   "end": 23.64
+  },
+  {
+   "w": "ka",
+   "start": 23.66,
+   "end": 23.986
+  },
+  {
+   "w": "teesra",
+   "start": 24.006,
+   "end": 24.34
+  },
+  {
+   "w": "bada",
+   "start": 24.36,
+   "end": 24.58
+  },
+  {
+   "w": "hamla",
+   "start": 24.6,
+   "end": 25.03
+  },
+  {
+   "w": "hai,",
+   "start": 25.05,
+   "end": 25.48
+  },
+  {
+   "w": "Venezuela",
+   "start": 25.5,
+   "end": 26.0
+  },
+  {
+   "w": "aur",
+   "start": 26.02,
+   "end": 26.24
+  },
+  {
+   "w": "Iran",
+   "start": 26.26,
+   "end": 26.58
+  },
+  {
+   "w": "ke",
+   "start": 26.6,
+   "end": 26.76
+  },
+  {
+   "w": "baad.",
+   "start": 26.78,
+   "end": 27.261
+  },
+  {
+   "w": "Trump",
+   "start": 27.281,
+   "end": 27.52
+  },
+  {
+   "w": "ki",
+   "start": 27.54,
+   "end": 27.58
+  },
+  {
+   "w": "dhamki:",
+   "start": 27.6,
+   "end": 27.64
+  },
+  {
+   "w": "Cuba",
+   "start": 27.66,
+   "end": 28.225
+  },
+  {
+   "w": "ne",
+   "start": 28.245,
+   "end": 28.811
+  },
+  {
+   "w": "palat",
+   "start": 28.831,
+   "end": 28.995
+  },
+  {
+   "w": "ke",
+   "start": 29.015,
+   "end": 29.18
+  },
+  {
+   "w": "maara,",
+   "start": 29.2,
+   "end": 29.52
+  },
+  {
+   "w": "toh",
+   "start": 29.54,
+   "end": 30.096
+  },
+  {
+   "w": "agla",
+   "start": 30.116,
+   "end": 30.46
+  },
+  {
+   "w": "vaar",
+   "start": 30.48,
+   "end": 30.909
+  },
+  {
+   "w": "aur",
+   "start": 30.929,
+   "end": 31.14
+  },
+  {
+   "w": "bada.",
+   "start": 31.16,
+   "end": 31.4
+  }
+ ],
+ "cues": {
+  "hook": 0.278,
+  "answer": 4.876,
+  "drones": 5.84,
+  "cuba": 12.115,
+  "why": 16.892,
+  "twist": 22.206
+ },
+ "numbers": [],
+ "heard": [
+  "तो",
+  "जँंग",
+  "शुरू",
+  "होगँए",
+  "आब",
+  "देखाए,",
+  "अप",
+  "देखाए",
+  "अगँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँँ�",
+  "अवाना",
+  "की",
+  "चार",
+  "गोदामो",
+  "में",
+  "द्रोन",
+  "शुपे",
+  "दे,",
+  "क्यूबा",
+  "के",
+  "प्रेज़न्द",
+  "बोले,",
+  "सर्फ",
+  "एक",
+  "आद्मी",
+  "जक्मी।",
+  "और",
+  "एसे",
+  "हत्यार",
+  "हैही",
+  "नहीं,",
+  "तो",
+  "आमेरेका",
+  "को",
+  "दर",
+  "क्यों,",
+  "क्यूबा",
+  "फलोरेदा",
+  "से",
+  "सर्फ",
+  "एक",
+  "सो",
+  "पैटालिस",
+  "किलमेटर",
+  "दूरे.",
+  "और",
+  "ये",
+  "इस",
+  "याल",
+  "आमेरिका",
+  "का",
+  "तीस्रा",
+  "बड़ा",
+  "हम्लाए.",
+  "वेनेजोएला",
+  "और",
+  "इरान",
+  "के",
+  "बाद,",
+  "तरमप",
+  "की",
+  "दूबाने",
+  "पलड़...",
+  "मारा",
+  "तो",
+  "अगला",
+  "वार",
+  "और",
+  "बड़ा"
+ ]
+}
