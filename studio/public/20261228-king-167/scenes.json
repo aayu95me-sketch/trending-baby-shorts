@@ -1,0 +1,15 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: SACNILK (HINDI NET, FIRST 4 DAYS) · OUTLOOK INDIA · DNA",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "KING 4 DIN: ₹167 CR", "color": "gold", "tag": "SHAH RUKH KHAN · OPENING WEEKEND · HIT YA FLOP?", "img": "20261225-king-day1/real/king-2.jpg", "credit": "PHOTO: GULF NEWS", "fit": "cover", "focus": "50% 30%"},
+  {"at": "answer", "big": "TIGER 3 (₹165 CR) PEECHHE", "color": "green", "tag": "FIRST 4 DAYS HINDI NET · KING ₹166.75 CR · RANK 13", "img": "20261225-king-day1/real/king-1.jpg", "credit": "PHOTO: BUSINESS STANDARD", "fit": "cover", "focus": "50% 25%"},
+  {"at": "pathaan", "big": "PATHAAN 4 DIN: ₹212 CR", "color": "red", "tag": "PATHAAN FIRST 4 DAYS HINDI NET · JAN 2023", "img": "20261225-king-day1/real/news-2.jpg", "credit": "PHOTO: DECCAN HERALD", "fit": "cover", "focus": "50% 30%"},
+  {"at": "jawan", "big": "JAWAN ₹252 CR: BAHUT DOOR", "color": "red", "tag": "JAWAN FIRST 4 DAYS HINDI NET · SEP 2023", "img": "20261225-king-day1/real/news-1.jpg", "credit": "PHOTO: PINKVILLA", "fit": "cover", "focus": "50% 30%"},
+  {"at": "ramayana", "big": "RAMAYANA ₹173 CR · SIRF ₹6 CR FARAK", "color": "gold", "tag": "RAMAYANA FIRST 4 DAYS HINDI NET ₹172.75 CR", "img": "20261130-ramayana-1000-crore/real/news-2.jpg", "credit": "PHOTO: BOLLYWOOD HUNGAMA", "fit": "blur"},
+  {"at": "sunday", "big": "SUNDAY ₹36.75 CR", "color": "green", "tag": "SAT ₹36.55 CR · SUN ₹36.75 CR · INDIA NET", "img": "20261225-king-day1/real/king-3.jpg", "credit": "PHOTO: GOODRETURNS", "fit": "cover", "focus": "62% 30%"},
+  {"at": "twist", "big": "WORLDWIDE ₹300 CR+", "color": "gold", "tag": "AAJ MONDAY: ASLI IMTIHAAN · RAMAYANA KO PEECHHE CHHODEGI? PINNED COMMENT", "img": "20261225-king-day1/real/king-0.jpg", "credit": "PHOTO: INDIA TV", "fit": "cover", "focus": "30% 30%"},
+  {"at": "end", "big": "KING 4 DIN: ₹167 CR", "color": "gold", "tag": "SHAH RUKH KHAN · OPENING WEEKEND · HIT YA FLOP?", "img": "20261225-king-day1/real/king-2.jpg", "credit": "PHOTO: GULF NEWS", "fit": "cover", "focus": "50% 30%"}
+ ]
+}

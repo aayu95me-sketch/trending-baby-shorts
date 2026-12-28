@@ -1,14 +1,14 @@
 {
  "news": [
-  {"og": "https://adaderana.lk/news/253977"},
-  {"og": "https://sports.yahoo.com/cricket/articles/vaibhav-sooryavanshis-carnage-india-survive-230400388.html"},
-  {"og": "https://www.thestatesman.com/sports/india-beat-sri-lanka-by-17-runs-in-high-scoring-thriller-to-seal-3-0-clean-sweep-1503679333.html"},
-  {"og": "https://crickettimes.com/2026/12/watch-vaibhav-sooryavanshi-smashes-chamindu-wickramasinghe-for-33-runs-in-an-over-during-ind-vs-sl-3rd-t20i/"},
-  {"og": "https://www.nationpress.com/sports/india-sweep-sri-lanka-3-0-after-17-run-pune-win"}
+  {"og": "https://island.lk/sri-lanka-hoping-batting-comes-good-in-pune/"},
+  {"og": "https://tribune.com.pk/story/2647778/sooryavanshi-stars-as-india-sweep-t20-series-against-sri-lanka"},
+  {"og": "https://goachronicle.com/india-beat-sri-lanka-by-17-runs-to-sweep-t20i-series-3-0-in-pune/"},
+  {"og": "https://www.morungexpress.com/3rd-t20i-india-hold-off-sri-lanka-fightback-to-win-by-17-runs-complete-3-0-sweep"},
+  {"og": "https://www.cricketwinner.com/cricket-news/vaibhav-sooryavanshi-33-runs-over-wickramasinghe-ind-vs-sl-3rd-t20i/"}
  ],
- "wk": [
-  {"og": "https://en.wikipedia.org/wiki/Chamindu_Wickramasinghe", "n": 1},
-  {"og": "https://en.wikipedia.org/wiki/Dasun_Shanaka", "n": 1},
-  {"og": "https://en.wikipedia.org/wiki/Shivam_Dube", "n": 1}
+ "sl": [
+  {"wiki": "Dasun Shanaka", "n": 2},
+  {"wiki": "Chamindu Wickramasinghe", "n": 2},
+  {"wiki": "Sri Lanka cricket team T20", "n": 2}
  ]
 }
