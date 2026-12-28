@@ -1,2 +1,2 @@
-# r2: +7 words (take 28.9 s over limit)
+# r2b: +6 words, no "akele"
 20261228-chamindu-48
