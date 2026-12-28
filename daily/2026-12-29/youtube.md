@@ -1,7 +1,7 @@
 # YouTube metadata, 28 Dec 20:25 IST Maharashtra CSV (post 29 Dec)
 Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 
-## 1. Cuba 32 bomb (TEST), NOT uploaded
+## 1. Cuba 32 bomb (TEST), SCHEDULED EATAx9_JdC8 29 Dec 08:00 IST (Ayush card)
 File: 20261229-cuba-32 (render-20261229-cuba-32; project files trending-baby/2026-12-29/cuba-32.mp4)
 Title: Trump bole: Cuba pe 32 bomb giraaye! Kya jung shuru ho gayi? #shorts
 Description:
@@ -14,4 +14,4 @@ Photos: White House, US Air Force (Wikimedia); AP via Military.com, AFP via Al J
 #cuba #trump #usattackcuba #worldnews #shorts
 Tags: cuba, us attack cuba, cuba news, donald trump cuba, us attacks cuba, us cuba, havana strike, trump 32 bombs
 Pinned comment: Cuba jawaab dega? HAAN ya NAHI? 👇
-Related video: King 167 (5gfY1tjtKFY), no topical match on the channel.
+Related video: not set (no topical match on the channel).
