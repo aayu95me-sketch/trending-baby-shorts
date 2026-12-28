@@ -1,6 +1,6 @@
 # Doubt Clear: Studio numbers
 
-Updated 27 Dec 2026 21:33 IST from the YouTube Analytics API (2026-11-10 to 2026-12-27). Analytics lags 1-2 days, so the newest reels may show nothing yet.
+Updated 28 Dec 2026 11:58 IST from the YouTube Analytics API (2026-11-10 to 2026-12-28). Analytics lags 1-2 days, so the newest reels may show nothing yet.
 
 | Video | Views | Avg % viewed | Avg s viewed | Subs gained | Shares | Likes | Comments | Top traffic sources |
 |---|---|---|---|---|---|---|---|---|
@@ -31,15 +31,15 @@ Updated 27 Dec 2026 21:33 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Census self-form | 140 | 65% | 27.0 | 0 | 0 | 0 | 0 | YT_SEARCH 99, SHORTS 38, YT_CHANNEL 2 |
 | Robert Pattinson as James Bond | 103 | 41% | 15.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 7, SHORTS_CONTENT_LINKS 3 |
 | India vs Pakistan SAFF final | 1206 | 77% | 21.0 | 2 | 0 | 28 | 0 | SHORTS 1142, YT_SEARCH 55, SUBSCRIBER 4 |
-| Mexico pterodactyl real or AI | 12768 | 63% | 18.0 | 6 | 12 | 133 | 2 | YT_SEARCH 11022, SHORTS 1661, YT_CHANNEL 35 |
+| Mexico pterodactyl real or AI | 12775 | 63% | 18.0 | 6 | 12 | 133 | 2 | YT_SEARCH 11028, SHORTS 1662, YT_CHANNEL 35 |
 | Dhoni retires CSK mentor | 117 | 52% | 21.0 | 0 | 0 | 2 | 0 | SHORTS 104, YT_SEARCH 8, YT_CHANNEL 5 |
 | Vande Bharat 36000 fine | 1257 | 64% | 21.0 | 1 | 0 | 17 | 1 | SHORTS 1161, YT_SEARCH 83, YT_CHANNEL 6 |
-| GTA 6 India price | 13237 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10381, SHORTS 2785, YT_CHANNEL 32 |
+| GTA 6 India price | 13258 | 73% | 27.0 | 9 | 13 | 187 | 2 | YT_SEARCH 10399, SHORTS 2788, YT_CHANNEL 32 |
 | Phone loans warning | 191 | 45% | 20.0 | 0 | 0 | 0 | 1 | SHORTS 143, YT_SEARCH 40, YT_CHANNEL 3 |
 | Ananya Birla kaun hai | 1374 | 48% | 23.0 | 1 | 0 | 12 | 2 | SHORTS 1277, YT_SEARCH 81, SUBSCRIBER 5 |
 | PS5 + GTA 6 | 1478 | 47% | 18.0 | 1 | 0 | 26 | 1 | SHORTS 1251, YT_SEARCH 222, YT_CHANNEL 4 |
 | India A 332 vs Nepal 26 | 640 | 73% | 27.0 | 1 | 0 | 16 | 0 | SHORTS 614, YT_SEARCH 25, YT_CHANNEL 1 |
-| Gold 11000 sasta | 2136 | 53% | 23.0 | 1 | 1 | 16 | 0 | SHORTS 2014, YT_SEARCH 111, YT_OTHER_PAGE 7 |
+| Gold 11000 sasta | 2137 | 53% | 23.0 | 1 | 1 | 16 | 0 | SHORTS 2014, YT_SEARCH 112, YT_OTHER_PAGE 7 |
 | Voyager 1 light-day | 92 | 55% | 22.0 | 0 | 0 | 0 | 0 | SHORTS 90, YT_SEARCH 2, YT_CHANNEL 0 |
 | India A vs Pakistan A Tilak 100 | 1263 | 58% | 24.0 | 2 | 0 | 39 | 0 | SHORTS 1228, YT_SEARCH 30, YT_CHANNEL 3 |
 | Gratuity 1 saal ya 5 saal | 203 | 53% | 19.0 | 0 | 0 | 3 | 0 | SHORTS 142, YT_SEARCH 61, NO_LINK_OTHER 0 |
@@ -57,7 +57,7 @@ Updated 27 Dec 2026 21:33 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Punjab 326 record | 82 | 62% | 17.0 | 0 | 0 | 1 | 0 | SHORTS 69, YT_SEARCH 10, YT_CHANNEL 3 |
 | Bitcoin crash AI ne tod diya | 19 | 81% | 24.0 | 0 | 0 | 1 | 0 | SHORTS 12, YT_SEARCH 5, YT_CHANNEL 2 |
 | Vrinda Dinesh 5 sixes kaun hai | 1754 | 59% | 16.0 | 2 | 0 | 20 | 0 | SHORTS 1293, YT_SEARCH 449, YT_OTHER_PAGE 6 |
-| Rs 1000 ki gaddi Rs 1500 note shortage | 1048 | 52% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 71, YT_CHANNEL 4 |
+| Rs 1000 ki gaddi Rs 1500 note shortage | 1050 | 52% | 14.0 | 1 | 0 | 5 | 0 | SHORTS 973, YT_SEARCH 73, YT_CHANNEL 4 |
 | WhatsApp SIM rule 1 Jan band | 1108 | 58% | 19.0 | 0 | 2 | 7 | 0 | SHORTS 1075, YT_SEARCH 21, EXT_URL 8 |
 | Harmanpreet Test 100 teeno format | 428 | 66% | 19.0 | 0 | 0 | 21 | 0 | SHORTS 415, YT_SEARCH 6, SUBSCRIBER 5 |
 | Khan Sir accident hadsa ya saazish | 1665 | 77% | 23.0 | 1 | 0 | 39 | 4 | SHORTS 1536, YT_SEARCH 116, YT_CHANNEL 5 |
@@ -73,15 +73,17 @@ Updated 27 Dec 2026 21:33 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Doomsday ne Pushpa 2 ka record toda Day 1 | 2446 | 79% | 18.0 | 2 | 0 | 27 | 1 | SHORTS 2303, YT_SEARCH 126, YT_OTHER_PAGE 10 |
 | TEST Bigg Boss 20 winner kaun viral voting list sach | 4891 | 73% | 18.0 | 1 | 0 | 45 | 4 | YT_SEARCH 2876, SHORTS 2000, YT_CHANNEL 7 |
 | IND vs SL decider Gill 172 ya Kohli 57va | 1840 | 74% | 20.0 | 1 | 0 | 31 | 0 | SHORTS 1812, YT_SEARCH 25, YT_CHANNEL 2 |
-| Sayali Satghare kaun hai pehli ball pe captain out | 2029 | 67% | 16.0 | 0 | 0 | 25 | 0 | SHORTS 1819, YT_SEARCH 196, YT_OTHER_PAGE 7 |
-| Bank of Maharashtra cyber attack paisa safe | 249 | 64% | 17.0 | 0 | 0 | 2 | 0 | SHORTS 234, YT_SEARCH 14, YT_OTHER_PAGE 1 |
+| Sayali Satghare kaun hai pehli ball pe captain out | 2036 | 67% | 16.0 | 0 | 0 | 25 | 0 | SHORTS 1819, YT_SEARCH 204, YT_OTHER_PAGE 7 |
+| Bank of Maharashtra cyber attack paisa safe | 251 | 64% | 17.0 | 0 | 0 | 2 | 0 | SHORTS 234, YT_SEARCH 16, YT_OTHER_PAGE 1 |
 | Bigg Boss 20 winner Yung DSA voting list galat | 9 | 60% | 12.0 | 0 | 0 | 0 | 0 | YT_SEARCH 7, YT_CHANNEL 1, SHORTS 1 |
-| Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166 | 183 | 50% | 15.0 | 0 | 0 | 6 | 0 | SHORTS 122, YT_SEARCH 61, NO_LINK_OTHER 0 |
-| Yung DSA ka asli naam BPO night shift se BB20 winner | 1309 | 60% | 19.0 | 0 | 0 | 14 | 0 | SHORTS 1052, YT_SEARCH 254, YT_OTHER_PAGE 3 |
-| Scout live pe 13 lakh winner DSA pe sirf 1.5 lakh | 1597 | 66% | 19.0 | 1 | 0 | 9 | 0 | SHORTS 1515, YT_SEARCH 61, YT_OTHER_PAGE 11 |
-| King Day 1 49 crore Pathaan ka 57 crore record toota | - | - | - | - | - | - | - | - |
+| Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166 | 184 | 50% | 15.0 | 0 | 0 | 6 | 0 | SHORTS 122, YT_SEARCH 62, NO_LINK_OTHER 0 |
+| Yung DSA ka asli naam BPO night shift se BB20 winner | 1316 | 60% | 19.0 | 0 | 0 | 14 | 0 | SHORTS 1055, YT_SEARCH 258, YT_OTHER_PAGE 3 |
+| Scout live pe 13 lakh winner DSA pe sirf 1.5 lakh | 1615 | 66% | 19.0 | 1 | 0 | 9 | 0 | SHORTS 1542, YT_SEARCH 62, YT_OTHER_PAGE 11 |
+| King Day 1 49 crore Pathaan ka 57 crore record toota | 7263 | 85% | 27.0 | 5 | 1 | 141 | 1 | SHORTS 7154, YT_SEARCH 98, SUBSCRIBER 7 |
 | Shafali 61 South Africa ke ghar mein India kaise jeeti | - | - | - | - | - | - | - | - |
 | 15 saal ke Vaibhav ne 1 over mein 33 maare Yuvraj ka record gaya | - | - | - | - | - | - | - | - |
+| 33 run khaaye phir 48 maare Chamindu ka badla | - | - | - | - | - | - | - | - |
+| King 4 din mein 167 crore hit ya flop | - | - | - | - | - | - | - | - |
 
 ## Retention (share of viewers still watching at each point of the reel; above 100% = rewatches)
 
@@ -160,10 +162,12 @@ Updated 27 Dec 2026 21:33 IST from the YouTube Analytics API (2026-11-10 to 2026
 | Bank of Maharashtra cyber attack paisa safe | 115 | 114 | 97 | 71 | 67 | 62 | 52 | 47 | 41 | 33 | 29 |
 | Bigg Boss 20 winner Yung DSA voting list galat | - | - | - | - | - | - | - | - | - | - | - |
 | Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166 | 125 | 105 | 74 | 58 | 46 | 40 | 38 | 31 | 31 | 25 | 24 |
-| Yung DSA ka asli naam BPO night shift se BB20 winner | 131 | 108 | 93 | 71 | 60 | 51 | 45 | 42 | 39 | 35 | 32 |
-| Scout live pe 13 lakh winner DSA pe sirf 1.5 lakh | 136 | 114 | 99 | 77 | 66 | 60 | 53 | 49 | 46 | 42 | 38 |
-| King Day 1 49 crore Pathaan ka 57 crore record toota | - | - | - | - | - | - | - | - | - | - | - |
+| Yung DSA ka asli naam BPO night shift se BB20 winner | 131 | 108 | 92 | 71 | 60 | 51 | 45 | 42 | 39 | 35 | 32 |
+| Scout live pe 13 lakh winner DSA pe sirf 1.5 lakh | 136 | 114 | 99 | 76 | 66 | 60 | 52 | 49 | 45 | 41 | 38 |
+| King Day 1 49 crore Pathaan ka 57 crore record toota | 153 | 121 | 104 | 94 | 87 | 81 | 78 | 72 | 67 | 63 | 56 |
 | Shafali 61 South Africa ke ghar mein India kaise jeeti | - | - | - | - | - | - | - | - | - | - | - |
 | 15 saal ke Vaibhav ne 1 over mein 33 maare Yuvraj ka record gaya | - | - | - | - | - | - | - | - | - | - | - |
+| 33 run khaaye phir 48 maare Chamindu ka badla | - | - | - | - | - | - | - | - | - | - | - |
+| King 4 din mein 167 crore hit ya flop | - | - | - | - | - | - | - | - | - | - | - |
 
 Viewed vs swiped away is only shown in YouTube Studio (not in the API).
