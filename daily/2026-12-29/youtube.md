@@ -16,7 +16,7 @@ Tags: cuba, us attack cuba, cuba news, donald trump cuba, us attacks cuba, us cu
 Pinned comment: Cuba jawaab dega? HAAN ya NAHI? 👇
 Related video: not set (no topical match on the channel).
 
-## 2. Trump Taiwan = China? (TEST, Ayush 28 Dec 22:06 IST), NOT SCHEDULED YET
+## 2. Trump Taiwan = China? (TEST, Ayush 28 Dec 22:06 IST), SCHEDULED MgADMw2DaSY 28 Dec 23:15 IST (Ayush card)
 File: 20261229-taiwan-china (render-20261229-taiwan-china; project files trending-baby/2026-12-29/taiwan-china.mp4)
 Title: Trump ne Taiwan ko China bola? China ka jawaab aaya! #shorts
 Description:
