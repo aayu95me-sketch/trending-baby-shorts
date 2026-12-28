@@ -1,3 +1,2 @@
-# r1b: marker fix
+# r2: +7 words (take 28.9 s over limit)
 20261228-chamindu-48
-20261228-king-167
