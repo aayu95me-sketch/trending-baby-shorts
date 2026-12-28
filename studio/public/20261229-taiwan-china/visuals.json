@@ -1,0 +1,13 @@
+{
+ "mn": [{"og": "https://en.wikipedia.org/wiki/Mao_Ning"}, {"wiki": "Mao Ning spokesperson", "n": 2}],
+ "tw": [{"og": "https://en.wikipedia.org/wiki/Taipei_101"}, {"og": "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_China"}, {"og": "https://en.wikipedia.org/wiki/Lai_Ching-te"}],
+ "chip": [{"og": "https://en.wikipedia.org/wiki/TSMC"}, {"wiki": "silicon wafer semiconductor", "n": 2}],
+ "cap": [{"og": "https://en.wikipedia.org/wiki/United_States_Capitol"}, {"og": "https://en.wikipedia.org/wiki/Xi_Jinping"}],
+ "news": [
+  {"og": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"},
+  {"og": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227"},
+  {"og": "https://focustaiwan.tw/politics/202612280007"},
+  {"og": "https://qz.com/taiwan-rejects-trump-remark-island-part-china-122826"},
+  {"og": "https://www.turkiyetoday.com/world/taiwan-rejects-trumps-invasion-warning-as-us-china-chip-tensions-escalate-3235414"}
+ ]
+}
