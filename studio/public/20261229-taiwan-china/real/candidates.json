@@ -1,0 +1,52 @@
+{
+ "tw-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Taipei_101",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Taipei_101_logo.svg/1280px-Taipei_101_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "tw-1.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Lai_Ching-te",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%E8%B3%B4%E6%B8%85%E5%BE%B7%E7%B8%BD%E7%B5%B1_%28cropped_2%29.jpg/960px-%E8%B3%B4%E6%B8%85%E5%BE%B7%E7%B8%BD%E7%B5%B1_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "chip-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/TSMC",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Tsmc.svg/1280px-Tsmc.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "cap-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/United_States_Capitol",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "cap-1.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Xi_Jinping",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/960px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "news-0.jpg": {
+  "page": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2003-10-17T120000Z_946442326_PBEAHUOMODZ_RTRMADP_3_TAIPEI-1798442560.jpg?resize=1920%2C1440"
+ },
+ "news-1.jpg": {
+  "page": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://img.taipeitimes.com/images/2026/12/28/6b32077f3e8e6.jpg"
+ },
+ "news-2.jpg": {
+  "page": "https://focustaiwan.tw/politics/202612280007",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261228/1024x538_64143456098.jpg"
+ },
+ "news-3.jpg": {
+  "page": "https://focustaiwan.tw/politics/202612280007",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebCover/800/2026/20261228/768x576_995344197495.jpg"
+ },
+ "news-4.jpg": {
+  "page": "https://www.turkiyetoday.com/world/taiwan-rejects-trumps-invasion-warning-as-us-china-chip-tensions-escalate-3235414",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://img.turkiyetoday.com/images/2026/12/28/taiwan-rejects-trumps-invasion-warning-as-us-china-chip-tensions-escalate-3235414_20261228125811.jpg"
+ }
+}
