@@ -5,10 +5,11 @@
  "scenes": [
   {"at": 0, "big": "TRUMP: CUBA PE 32 BOMB", "color": "red", "tag": "HAVANA, 28 DEC · KYA JUNG SHURU?", "img": "20261229-cuba-32/real/tr-2.jpg", "credit": "PHOTO: WHITE HOUSE (WIKIMEDIA)", "fit": "cover", "focus": "50% 0%"},
   {"at": "answer", "big": "JUNG? ABHI NAHI", "color": "green", "tag": "AB TAK EK RAAT KA HAMLA · F-35 JETS", "img": "20261229-cuba-32/real/wk-1.jpg", "credit": "PHOTO: US AIR FORCE (WIKIMEDIA)", "fit": "blur"},
-  {"at": "drones", "big": "4 GODAAM, DRONE KA DAAVA", "color": "gold", "tag": "AMERICA KA DAAVA · PAKKA SABOOT NAHI", "img": "20261229-cuba-32/real/news-0.jpg", "credit": "PHOTO: AP VIA MILITARY.COM", "fit": "cover", "focus": "45% 50%"},
+  {"at": 7.67, "big": "4 GODAAM, DRONE KA DAAVA", "color": "gold", "tag": "AMERICA KA DAAVA · PAKKA SABOOT NAHI", "img": "20261229-cuba-32/real/news-0.jpg", "credit": "PHOTO: AP VIA MILITARY.COM", "fit": "cover", "focus": "45% 50%"},
   {"at": "cuba", "big": "SIRF 1 ZAKHMI", "color": "green", "tag": "CUBA KE PRESIDENT DIAZ-CANEL KA BAYAAN", "img": "20261229-cuba-32/real/news-6.jpg", "credit": "PHOTO: AFP VIA AL JAZEERA", "fit": "cover", "focus": "35% 35%"},
   {"at": "why", "big": "FLORIDA SE SIRF 145 KM", "color": "gold", "tag": "CUBA SE KEY WEST ~90 MILES", "img": "20261229-cuba-32/real/map-0.jpg", "credit": "MAP: NATURAL EARTH", "fit": "cover", "focus": "50% 0%"},
   {"at": "twist", "big": "2026 KA 3RA BADA HAMLA", "color": "red", "tag": "VENEZUELA · IRAN · AB CUBA", "img": "20261229-cuba-32/real/news-5.jpg", "credit": "PHOTO: REUTERS VIA PBS", "fit": "cover", "focus": "50% 50%"},
+  {"at": 27.28, "big": "AGLA VAAR AUR BADA?", "color": "red", "tag": "TRUMP KI DHAMKI", "img": "20261229-cuba-32/real/news-2.jpg", "credit": "PHOTO: AFP VIA SOFREP", "fit": "cover", "focus": "40% 50%"},
   {"at": "end", "big": "TRUMP: CUBA PE 32 BOMB", "color": "red", "tag": "HAVANA, 28 DEC · KYA JUNG SHURU?", "img": "20261229-cuba-32/real/tr-2.jpg", "credit": "PHOTO: WHITE HOUSE (WIKIMEDIA)", "fit": "cover", "focus": "50% 0%"}
  ]
 }
