@@ -1,0 +1,15 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: ADA DERANA · YAHOO/WILLOW · IANS · THE STATESMAN",
+ "loopTail": 0.5,
+ "scenes": [
+  {"at": 0, "big": "33 KHAAYE... BADLA?", "color": "gold", "tag": "CHAMINDU WICKRAMASINGHE · IND vs SL 3rd T20I · PUNE", "img": "20261228-chamindu-48/real/news-0.jpg", "credit": "PHOTO: WISDEN (FILE)", "fit": "cover", "focus": "35% 25%"},
+  {"at": "answer", "big": "48 RUN, 18 GEND", "color": "green", "tag": "CHAMINDU KI BATTING · SRI LANKA CHASE", "img": "20261228-chamindu-48/real/news-0.jpg", "credit": "PHOTO: WISDEN (FILE)", "fit": "blur"},
+  {"at": "lekin", "big": "LEKIN 17 RUN SE HAARE", "color": "red", "tag": "INDIA JEETI · SERIES 3-0", "img": "20261228-chamindu-48/real/p1-news-0.jpg", "credit": "PHOTO: YAHOO / WILLOW", "fit": "cover", "focus": "50% 30%"},
+  {"at": "chase", "big": "TARGET 260", "color": "gold", "tag": "INDIA 259/6 · SHURU MEIN 3 WICKET (SIRAJ 2, BRAR 1)", "img": "20261228-chamindu-48/real/p2-news-1.jpg", "credit": "PHOTO: MORUNG EXPRESS", "fit": "cover", "focus": "55% 30%"},
+  {"at": "shanaka", "big": "SHANAKA 76 (29)", "color": "gold", "tag": "6 CHAUKE · 7 CHHAKKE", "img": "20261228-chamindu-48/real/news-1.jpg", "credit": "PHOTO: DAWN (FILE)", "fit": "cover", "focus": "45% 30%"},
+  {"at": "chamindu", "big": "242 ALL OUT · 19.4 OVER", "color": "red", "tag": "CHAMINDU 48 (18) · MATCH AAKHRI OVERS TAK", "img": "20261228-chamindu-48/real/news-0.jpg", "credit": "PHOTO: WISDEN (FILE)", "fit": "cover", "focus": "35% 25%"},
+  {"at": "twist", "big": "17 SE HAARE · 1 OVER MEIN 33", "color": "red", "tag": "BADLA POORA HUA? PINNED COMMENT", "img": "20261228-chamindu-48/real/p2-news-0.jpg", "credit": "PHOTO: TRIBUNE", "fit": "cover", "focus": "45% 30%"},
+  {"at": "end", "big": "33 KHAAYE... BADLA?", "color": "gold", "tag": "CHAMINDU WICKRAMASINGHE · IND vs SL 3rd T20I · PUNE", "img": "20261228-chamindu-48/real/news-0.jpg", "credit": "PHOTO: WISDEN (FILE)", "fit": "cover", "focus": "35% 25%"}
+ ]
+}
