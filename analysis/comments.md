@@ -1,22 +1,24 @@
 # Doubt Clear comments and engagement
 
-Updated 28 Dec 2026 11:58 IST from the YouTube Data API. 87 public uploads, 120,647 views, 1,673 likes, 87 comments.
+Updated 28 Dec 2026 21:46 IST from the YouTube Data API. 89 public uploads, 126,891 views, 1,732 likes, 87 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-27 22:30 | [15 saal ke Vaibhav ne 1 over mein 33 maare! Yuvraj ka record gaya? 🏏 #shorts](https://youtu.be/fqZbowxYZo0) | 2294 | 30 | 0 | 1.3 |
-| 2026-12-27 15:30 | [Shafali 61*! South Africa ke ghar mein India kaise jeeti? 🏏 #shorts](https://youtu.be/pNLauW_IiOk) | 1310 | 27 | 1 | 2.1 |
-| 2026-12-27 14:00 | [King Box Office Day 3: ₹129 Crore, Phir Bhi Hit Nahi? Pathaan Jawan Se Tulna, Poora Hisaab](https://youtu.be/vWjkXVXH6Oo) | 162 | 1 | 1 | 0.6 |
-| 2026-12-25 17:30 | [King Day 1: 49 crore! Pathaan ka 57 crore record toota? 🔴 #shorts](https://youtu.be/hAKKQ-m3v2w) | 11668 | 190 | 3 | 1.6 |
-| 2026-12-24 13:30 | [CM Kamal Yojana: 1 crore mahilaon ko ₹10,000! Aapka aaya ya nahi? 💰 #shorts](https://youtu.be/olN4ID4JKQg) | 3221 | 14 | 1 | 0.4 |
+| 2026-12-28 17:30 | [King 4 din mein ₹167 crore! Hit ya flop? Pathaan, Jawan, Ramayana se kitna peeche 👑 #shorts](https://youtu.be/5gfY1tjtKFY) | 1035 | 18 | 0 | 1.7 |
+| 2026-12-28 12:30 | [33 run khaaye, phir 48 maare! Chamindu ka badla poora hua? 🏏 #shorts](https://youtu.be/oKrI1eZ5NMY) | 1377 | 20 | 0 | 1.5 |
+| 2026-12-27 22:30 | [15 saal ke Vaibhav ne 1 over mein 33 maare! Yuvraj ka record gaya? 🏏 #shorts](https://youtu.be/fqZbowxYZo0) | 5953 | 47 | 0 | 0.8 |
+| 2026-12-27 15:30 | [Shafali 61*! South Africa ke ghar mein India kaise jeeti? 🏏 #shorts](https://youtu.be/pNLauW_IiOk) | 1368 | 30 | 1 | 2.2 |
+| 2026-12-27 14:00 | [King Box Office Day 3: ₹129 Crore, Phir Bhi Hit Nahi? Pathaan Jawan Se Tulna, Poora Hisaab](https://youtu.be/vWjkXVXH6Oo) | 168 | 1 | 1 | 0.6 |
+| 2026-12-25 17:30 | [King Day 1: 49 crore! Pathaan ka 57 crore record toota? 🔴 #shorts](https://youtu.be/hAKKQ-m3v2w) | 11741 | 191 | 3 | 1.6 |
+| 2026-12-24 13:30 | [CM Kamal Yojana: 1 crore mahilaon ko ₹10,000! Aapka aaya ya nahi? 💰 #shorts](https://youtu.be/olN4ID4JKQg) | 3237 | 14 | 1 | 0.4 |
 | 2026-12-24 11:00 | [Scout live pe 13 lakh, winner DSA pe sirf 1.5 lakh! Record sach mein toota? 🔴 #shorts](https://youtu.be/aWAzQ6FMhYs) | 1634 | 9 | 1 | 0.6 |
 | 2026-12-24 10:30 | [Kohli-Rohit ab Shreyas Iyer ki captaincy mein! Gill ko hata diya? 🏏 #shorts](https://youtu.be/x3bZvMwmKnQ) | 1288 | 12 | 1 | 0.9 |
-| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 1324 | 14 | 1 | 1.1 |
+| 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 1325 | 14 | 1 | 1.1 |
 | 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 187 | 6 | 0 | 3.2 |
 | 2026-12-21 19:00 | [Bigg Boss 20 winner Yung DSA! Voting list galat nikli? Qazi ke saath galat hua? 🏆 #shorts](https://youtu.be/6ePXf9RYR2s) | 9 | 0 | 0 | 0.0 |
 | 2026-12-20 17:30 | [Bank of Maharashtra par cyber attack! Customers ka paisa safe hai? 🏦 #shorts](https://youtu.be/eZfEKGROckc) | 252 | 2 | 0 | 0.8 |
-| 2026-12-20 14:30 | [Sayali Satghare kaun hai? Pehli ball pe captain out, 4 wicket! 🏏 #shorts](https://youtu.be/LMDkhYYEWNk) | 2039 | 25 | 1 | 1.2 |
-| 2026-12-20 12:00 | [King Box Office: ₹665 Crore Pehle Hi, Phir Bhi Hit Pakki Nahi? Jawan Ka Record Tootega? Poora Hisaab](https://youtu.be/ZCJ0LQNQhzc) | 380 | 6 | 0 | 1.6 |
+| 2026-12-20 14:30 | [Sayali Satghare kaun hai? Pehli ball pe captain out, 4 wicket! 🏏 #shorts](https://youtu.be/LMDkhYYEWNk) | 2040 | 25 | 1 | 1.2 |
+| 2026-12-20 12:00 | [King Box Office: ₹665 Crore Pehle Hi, Phir Bhi Hit Pakki Nahi? Jawan Ka Record Tootega? Poora Hisaab](https://youtu.be/ZCJ0LQNQhzc) | 382 | 6 | 0 | 1.6 |
 | 2026-12-20 00:30 | [Pehla match haare, phir bhi series India ki! Gill 172* ya Kohli ka 57va? 🏏 #shorts](https://youtu.be/Bp0-rrls1ps) | 1840 | 31 | 1 | 1.7 |
 | 2026-12-18 15:30 | [Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts](https://youtu.be/77AYDCrBL-Y) | 4893 | 45 | 7 | 0.9 |
 | 2026-12-18 12:30 | [Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts](https://youtu.be/pcAArmpmRrc) | 2447 | 27 | 3 | 1.1 |
@@ -28,7 +30,7 @@ Updated 28 Dec 2026 11:58 IST from the YouTube Data API. 87 public uploads, 120,
 | 2026-12-13 23:00 | [Kohli-Rohit ke 2 shatak, phir bhi HAAR! Sachin ka record toota? 🏏 #shorts](https://youtu.be/GPpMb-JE6Vg) | 2141 | 34 | 9 | 1.6 |
 | 2026-12-13 12:00 | [IPL 2027 Auction: Kis Team Ke Paas Kitna Paisa? Pant Ka ₹27 Crore Record Tootega? Poora Hisaab](https://youtu.be/yqnF54Wb26c) | 145 | 1 | 1 | 0.7 |
 | 2026-12-13 09:30 | [₹570 ki Royal Stag duniya ki No.1 whisky? Scotch hai bhi? 🤔 #shorts](https://youtu.be/COWPWlvhQOE) | 1542 | 19 | 3 | 1.2 |
-| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 12379 | 222 | 12 | 1.8 |
+| 2026-12-12 17:00 | [Khilone wala bandar Punch nahi raha: maut kaise hui? 💔 #shorts](https://youtu.be/w1T_aQfOkAg) | 12380 | 222 | 12 | 1.8 |
 | 2026-12-12 14:00 | [Kasab ne biryani maangi thi? Sach ya jhooth? Nikam ne khud bataya 😳 #shorts](https://youtu.be/8tCEubbzeuU) | 454 | 3 | 1 | 0.7 |
 | 2026-12-12 11:00 | [Gauri Khan ka Torii band: FDA sahi ya zyaadti? 🤔 #shorts](https://youtu.be/KYaAPc3pQ_M) | 1523 | 12 | 2 | 0.8 |
 | 2026-12-11 12:30 | [Khan Sir ka accident: hadsa ya saazish? Jo pakka pata hai 🙏 #shorts](https://youtu.be/DbGcn4YM10Y) | 1665 | 39 | 7 | 2.3 |
@@ -48,7 +50,7 @@ Updated 28 Dec 2026 11:58 IST from the YouTube Data API. 87 public uploads, 120,
 | 2026-11-27 12:30 | [India A 317 banake bhi kaise HAARA? Sri Lanka A ne 8 wicket se semi-final jeeta 🏏 #shorts](https://youtu.be/I3gSDYAohYM) | 435 | 9 | 0 | 2.1 |
 | 2026-11-27 09:30 | [vivo X500 Price in India: ₹1.2 Lakh se ₹2.3 Lakh tak! Kaunsa kitne ka? 📱 #shorts](https://youtu.be/UCuA2HOgt0k) | 33 | 0 | 0 | 0.0 |
 | 2026-11-26 09:30 | [Innova Hycross Facelift ₹19.59 Lakh mein HYBRID? Price ka sach 🚗 #shorts](https://youtu.be/AXZrxK6PCVQ) | 153 | 1 | 0 | 0.7 |
-| 2026-11-25 09:30 | [15 saal, 53 ball mein 204! ODI WORLD RECORD hai ya NAHI? 🏏 #shorts](https://youtu.be/zO0hFKy5K94) | 1640 | 34 | 2 | 2.1 |
+| 2026-11-25 09:30 | [15 saal, 53 ball mein 204! ODI WORLD RECORD hai ya NAHI? 🏏 #shorts](https://youtu.be/zO0hFKy5K94) | 1642 | 34 | 2 | 2.1 |
 | 2026-11-24 16:00 | [720 run banake bhi DRAW! India WTC Final se BAHAR? Poora hisaab 🏏 #shorts](https://youtu.be/FreOsmPuZEQ) | 602 | 6 | 0 | 1.0 |
 | 2026-11-24 13:00 | [Bisleri ka paani UNSAFE? Bottle phenkne se pehle yeh sach suno 💧 #shorts](https://youtu.be/QIkDxfkG8Lk) | 258 | 3 | 0 | 1.2 |
 | 2026-11-23 17:00 | [Gratuity ab 1 saal mein? SABKO nahi! 5 saal ka rule kiske liye 💼 #shorts](https://youtu.be/zTKaOn2_QC0) | 203 | 3 | 0 | 1.5 |
@@ -60,10 +62,10 @@ Updated 28 Dec 2026 11:58 IST from the YouTube Data API. 87 public uploads, 120,
 | 2026-11-20 12:00 | [Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts](https://youtu.be/Z-sDvDlHaTY) | 1374 | 12 | 3 | 0.9 |
 | 2026-11-20 08:00 | [Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts](https://youtu.be/kDSXPNq8IUs) | 191 | 0 | 1 | 0.0 |
 | 2026-11-19 20:00 | [Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab](https://youtu.be/fnR6xSH7lSo) | 12 | 0 | 2 | 0.0 |
-| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13279 | 188 | 3 | 1.4 |
+| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13290 | 188 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1260 | 17 | 1 | 1.3 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 117 | 2 | 0 | 1.7 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12794 | 133 | 4 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12796 | 133 | 4 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1206 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 103 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 140 | 0 | 0 | 0.0 |
