@@ -1,0 +1,17 @@
+{
+ "news-0.jpg": {
+  "page": "https://sports.yahoo.com/cricket/articles/vaibhav-sooryavanshis-carnage-india-survive-230400388.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/d6309b3a16629061f87d411137bdceb8a5305647007059c0270cc382d40695e1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwillow_sports_articles_673%2Feae3dfa8caabe47c0490fa3c0a89af55.png"
+ },
+ "news-1.jpg": {
+  "page": "https://www.thestatesman.com/sports/india-beat-sri-lanka-by-17-runs-in-high-scoring-thriller-to-seal-3-0-clean-sweep-1503679333.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://www.thestatesman.com/wp-content/uploads/2026/12/Ind-vs-SL.webp"
+ },
+ "news-2.jpg": {
+  "page": "https://www.nationpress.com/sports/india-sweep-sri-lanka-3-0-after-17-run-pune-win",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://nation-press.s3.ap-south-1.amazonaws.com/3rd_t20i_india_hold_off_sri_lanka_fightback_to_win_by_17_runs_complete_3_0_sweep_banner_40452e9b_7157_4f34_a482_c5e7829c6595_98599d6e1d.webp"
+ }
+}
