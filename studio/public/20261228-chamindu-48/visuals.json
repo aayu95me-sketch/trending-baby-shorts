@@ -1,14 +1,13 @@
 {
  "news": [
-  {"og": "https://island.lk/sri-lanka-hoping-batting-comes-good-in-pune/"},
-  {"og": "https://tribune.com.pk/story/2647778/sooryavanshi-stars-as-india-sweep-t20-series-against-sri-lanka"},
-  {"og": "https://goachronicle.com/india-beat-sri-lanka-by-17-runs-to-sweep-t20i-series-3-0-in-pune/"},
-  {"og": "https://www.morungexpress.com/3rd-t20i-india-hold-off-sri-lanka-fightback-to-win-by-17-runs-complete-3-0-sweep"},
-  {"og": "https://www.cricketwinner.com/cricket-news/vaibhav-sooryavanshi-33-runs-over-wickramasinghe-ind-vs-sl-3rd-t20i/"}
+  {"og": "https://sportskeeda.com/cricket/who-chamindu-wickramasinghe-5-interesting-facts-sri-lanka-s-debutant-3rd-t20i-vs-india"},
+  {"og": "https://wisden.com/series/sri-lanka-vs-india-men-2024/cricket-news/who-is-chamindu-wickramasinghe-the-uncapped-all-rounder-in-sri-lankas-t20i-squad-against-india"},
+  {"og": "https://www.newsbytesapp.com/news/sports/shanaka-attains-milestones-with-unbeaten-76-versus-pakistan/story"},
+  {"og": "https://www.dawn.com/news/1730108"},
+  {"og": "https://www.espncricinfo.com/cricketers/chamindu-wickramasinghe-1186658"},
+  {"og": "https://khelnow.com/cricket/player/chamindu-wickramasinghe-56659"}
  ],
- "sl": [
-  {"wiki": "Dasun Shanaka", "n": 2},
-  {"wiki": "Chamindu Wickramasinghe", "n": 2},
-  {"wiki": "Sri Lanka cricket team T20", "n": 2}
+ "wk": [
+  {"og": "https://en.wikipedia.org/wiki/Dasun_Shanaka", "n": 1}
  ]
 }
