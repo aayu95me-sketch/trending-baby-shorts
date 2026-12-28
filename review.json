@@ -1,0 +1,26 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "taintees (should be tees)",
+    "adtalis (should be asi)",
+    "sau saath (should be ek sau sattar)",
+    "untees (should be unnees)",
+    "chhihattar (should be adhattar)",
+    "Chamindu (uncommon name for Delhi youth)",
+    "shankaka (should be Shanaka)"
+   ],
+   "one_line_verdict": "No compliance issues, but the script contains several misspelled Hindi numbers and lacks a clear hook."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

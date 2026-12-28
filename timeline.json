@@ -1,0 +1,504 @@
+{
+ "total": 29.111,
+ "voice": "20261228-chamindu-48/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Chamindu Wickramasinghe: ek over mein taintees run khaaye. Phir badla liya?",
+   "end": 4.658
+  },
+  {
+   "start": 5.054,
+   "text": "Liya bhi, zabardast. Atharah gend, adtalis run.",
+   "end": 8.37
+  },
+  {
+   "start": 8.76,
+   "text": "Lekin Sri Lanka phir bhi satrah run se haari.",
+   "end": 11.162
+  },
+  {
+   "start": 11.219,
+   "text": "Do sau saath ka target, aur shuru mein hi teen wicket gir gaye.",
+   "end": 14.808
+  },
+  {
+   "start": 15.201,
+   "text": "Phir Shanaka aaye: untees gend, chhihattar run, saat chhakke.",
+   "end": 18.918
+  },
+  {
+   "start": 19.3,
+   "text": "Aur Chamindu ne match aakhri overs tak kheencha, India ki saans atak gayi.",
+   "end": 23.303
+  },
+  {
+   "start": 23.642,
+   "text": "Aur socho: match satrah run se gaya. Aur us ek over mein? Taintees.",
+   "end": 28.111
+  }
+ ],
+ "words": [
+  {
+   "w": "Chamindu",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "w": "Wickramasinghe:",
+   "start": 0.52,
+   "end": 1.32
+  },
+  {
+   "w": "ek",
+   "start": 1.36,
+   "end": 2.0
+  },
+  {
+   "w": "over",
+   "start": 2.02,
+   "end": 2.3
+  },
+  {
+   "w": "mein",
+   "start": 2.32,
+   "end": 2.62
+  },
+  {
+   "w": "taintees",
+   "start": 2.64,
+   "end": 2.94
+  },
+  {
+   "w": "run",
+   "start": 2.96,
+   "end": 3.12
+  },
+  {
+   "w": "khaaye.",
+   "start": 3.14,
+   "end": 3.811
+  },
+  {
+   "w": "Phir",
+   "start": 3.831,
+   "end": 3.98
+  },
+  {
+   "w": "badla",
+   "start": 4.0,
+   "end": 4.32
+  },
+  {
+   "w": "liya?",
+   "start": 4.34,
+   "end": 5.034
+  },
+  {
+   "w": "Liya",
+   "start": 5.054,
+   "end": 5.4
+  },
+  {
+   "w": "bhi,",
+   "start": 5.42,
+   "end": 5.58
+  },
+  {
+   "w": "zabardast.",
+   "start": 5.6,
+   "end": 6.4
+  },
+  {
+   "w": "Atharah",
+   "start": 6.533,
+   "end": 7.08
+  },
+  {
+   "w": "gend,",
+   "start": 7.1,
+   "end": 7.591
+  },
+  {
+   "w": "adtalis",
+   "start": 7.611,
+   "end": 8.12
+  },
+  {
+   "w": "run.",
+   "start": 8.14,
+   "end": 8.74
+  },
+  {
+   "w": "Lekin",
+   "start": 8.76,
+   "end": 8.87
+  },
+  {
+   "w": "Sri",
+   "start": 8.89,
+   "end": 9.0
+  },
+  {
+   "w": "Lanka",
+   "start": 9.02,
+   "end": 9.48
+  },
+  {
+   "w": "phir",
+   "start": 9.5,
+   "end": 9.66
+  },
+  {
+   "w": "bhi",
+   "start": 9.68,
+   "end": 9.88
+  },
+  {
+   "w": "satrah",
+   "start": 9.9,
+   "end": 10.52
+  },
+  {
+   "w": "run",
+   "start": 10.54,
+   "end": 10.7
+  },
+  {
+   "w": "se",
+   "start": 10.72,
+   "end": 10.88
+  },
+  {
+   "w": "haari.",
+   "start": 10.9,
+   "end": 11.199
+  },
+  {
+   "w": "Do",
+   "start": 11.219,
+   "end": 11.518
+  },
+  {
+   "w": "sau",
+   "start": 11.538,
+   "end": 11.88
+  },
+  {
+   "w": "saath",
+   "start": 11.9,
+   "end": 12.2
+  },
+  {
+   "w": "ka",
+   "start": 12.22,
+   "end": 12.38
+  },
+  {
+   "w": "target,",
+   "start": 12.4,
+   "end": 12.959
+  },
+  {
+   "w": "aur",
+   "start": 12.979,
+   "end": 13.32
+  },
+  {
+   "w": "shuru",
+   "start": 13.34,
+   "end": 13.45
+  },
+  {
+   "w": "mein",
+   "start": 13.47,
+   "end": 13.58
+  },
+  {
+   "w": "hi",
+   "start": 13.6,
+   "end": 14.015
+  },
+  {
+   "w": "teen",
+   "start": 14.035,
+   "end": 14.2
+  },
+  {
+   "w": "wicket",
+   "start": 14.22,
+   "end": 14.44
+  },
+  {
+   "w": "gir",
+   "start": 14.46,
+   "end": 14.6
+  },
+  {
+   "w": "gaye.",
+   "start": 14.62,
+   "end": 15.181
+  },
+  {
+   "w": "Phir",
+   "start": 15.201,
+   "end": 15.32
+  },
+  {
+   "w": "Shanaka",
+   "start": 15.34,
+   "end": 15.82
+  },
+  {
+   "w": "aaye:",
+   "start": 15.84,
+   "end": 16.384
+  },
+  {
+   "w": "untees",
+   "start": 16.404,
+   "end": 16.84
+  },
+  {
+   "w": "gend,",
+   "start": 16.86,
+   "end": 17.14
+  },
+  {
+   "w": "chhihattar",
+   "start": 17.16,
+   "end": 17.74
+  },
+  {
+   "w": "run,",
+   "start": 17.76,
+   "end": 18.1
+  },
+  {
+   "w": "saat",
+   "start": 18.12,
+   "end": 18.46
+  },
+  {
+   "w": "chhakke.",
+   "start": 18.48,
+   "end": 19.28
+  },
+  {
+   "w": "Aur",
+   "start": 19.3,
+   "end": 19.42
+  },
+  {
+   "w": "Chamindu",
+   "start": 19.44,
+   "end": 19.75
+  },
+  {
+   "w": "ne",
+   "start": 19.77,
+   "end": 20.08
+  },
+  {
+   "w": "match",
+   "start": 20.1,
+   "end": 20.38
+  },
+  {
+   "w": "aakhri",
+   "start": 20.4,
+   "end": 20.88
+  },
+  {
+   "w": "overs",
+   "start": 20.9,
+   "end": 21.14
+  },
+  {
+   "w": "tak",
+   "start": 21.16,
+   "end": 21.3
+  },
+  {
+   "w": "kheencha,",
+   "start": 21.32,
+   "end": 21.777
+  },
+  {
+   "w": "India",
+   "start": 21.797,
+   "end": 22.38
+  },
+  {
+   "w": "ki",
+   "start": 22.4,
+   "end": 22.54
+  },
+  {
+   "w": "saans",
+   "start": 22.56,
+   "end": 22.9
+  },
+  {
+   "w": "atak",
+   "start": 22.92,
+   "end": 23.1
+  },
+  {
+   "w": "gayi.",
+   "start": 23.12,
+   "end": 23.622
+  },
+  {
+   "w": "Aur",
+   "start": 23.642,
+   "end": 23.82
+  },
+  {
+   "w": "socho:",
+   "start": 23.84,
+   "end": 24.14
+  },
+  {
+   "w": "match",
+   "start": 24.16,
+   "end": 24.82
+  },
+  {
+   "w": "satrah",
+   "start": 24.84,
+   "end": 25.22
+  },
+  {
+   "w": "run",
+   "start": 25.24,
+   "end": 25.36
+  },
+  {
+   "w": "se",
+   "start": 25.38,
+   "end": 25.56
+  },
+  {
+   "w": "gaya.",
+   "start": 25.58,
+   "end": 26.174
+  },
+  {
+   "w": "Aur",
+   "start": 26.194,
+   "end": 26.34
+  },
+  {
+   "w": "us",
+   "start": 26.36,
+   "end": 26.5
+  },
+  {
+   "w": "ek",
+   "start": 26.52,
+   "end": 26.8
+  },
+  {
+   "w": "over",
+   "start": 26.82,
+   "end": 27.02
+  },
+  {
+   "w": "mein?",
+   "start": 27.04,
+   "end": 27.606
+  },
+  {
+   "w": "Taintees.",
+   "start": 27.626,
+   "end": 28.111
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 5.054,
+  "lekin": 8.76,
+  "chase": 11.219,
+  "shanaka": 15.201,
+  "chamindu": 19.3,
+  "twist": 23.642
+ },
+ "numbers": [],
+ "heard": [
+  "चमिन्दु",
+  "विक्राम",
+  "सिंगे",
+  "एक",
+  "वोवर",
+  "में",
+  "ख्यदिस",
+  "रन",
+  "ख़ाए",
+  "फिर",
+  "बढ़ा",
+  "लिया",
+  "लिया",
+  "भी",
+  "सबर्दसत",
+  "अटारा",
+  "गेंद",
+  "अटालेप..",
+  "रन",
+  "लेकिन",
+  "श्रीलंका",
+  "फिर",
+  "भी",
+  "सत्रा",
+  "रन",
+  "से",
+  "हारी",
+  "दोसो",
+  "साथ",
+  "का",
+  "तार्गेट",
+  "और",
+  "शूरू",
+  "मेही",
+  "तीन",
+  "विकेट",
+  "गर",
+  "गय",
+  "फिर",
+  "शना",
+  "का",
+  "आए,",
+  "उन्तीस",
+  "गेंद",
+  "चेहब्तर",
+  "रन,",
+  "साज",
+  "चखके,",
+  "और",
+  "चमेंदूने",
+  "मैच",
+  "आखरी",
+  "ओरो",
+  "तक",
+  "खीचा.",
+  "अदिया",
+  "की",
+  "साज़ा",
+  "तग",
+  "ग़ी",
+  "और",
+  "सोचो",
+  "मैज",
+  "सत्रा",
+  "रन",
+  "से",
+  "गया",
+  "और",
+  "उस",
+  "एक",
+  "अवर",
+  "में",
+  "टेटेस",
+  "वाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबाँबा"
+ ]
+}
