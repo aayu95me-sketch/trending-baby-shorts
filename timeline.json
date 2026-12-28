@@ -1,0 +1,546 @@
+{
+ "total": 29.113,
+ "voice": "20261228-king-167/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Shah Rukh ki King: chaar din, ek sau sadsath crore. Hit ya flop?",
+   "end": 4.236
+  },
+  {
+   "start": 4.522,
+   "text": "Hit ki raah pe: Salman ki Tiger Teen peeche chhoot gayi. Lekin Pathaan ne chaar din mein do sau baarah kiye the.",
+   "end": 10.42
+  },
+  {
+   "start": 10.795,
+   "text": "Aur Jawan? Do sau baawan. Wo abhi bahut door hai.",
+   "end": 14.07
+  },
+  {
+   "start": 14.402,
+   "text": "Sabse zyada chubhne wali baat? Ramayana ke ek sau tihattar se, King sirf chhe crore peeche.",
+   "end": 19.893
+  },
+  {
+   "start": 20.285,
+   "text": "Aur Sunday ko chhattees crore, Saturday se bhi zyada.",
+   "end": 22.977
+  },
+  {
+   "start": 23.347,
+   "text": "Aur duniya bhar mein teen sau crore paar. Lekin asli imtihaan aaj hai: Monday.",
+   "end": 28.113
+  }
+ ],
+ "words": [
+  {
+   "w": "Shah",
+   "start": 0.0,
+   "end": 0.246
+  },
+  {
+   "w": "Rukh",
+   "start": 0.266,
+   "end": 0.511
+  },
+  {
+   "w": "ki",
+   "start": 0.531,
+   "end": 0.74
+  },
+  {
+   "w": "King:",
+   "start": 0.76,
+   "end": 1.404
+  },
+  {
+   "w": "chaar",
+   "start": 1.424,
+   "end": 1.68
+  },
+  {
+   "w": "din,",
+   "start": 1.7,
+   "end": 1.82
+  },
+  {
+   "w": "ek",
+   "start": 1.84,
+   "end": 1.96
+  },
+  {
+   "w": "sau",
+   "start": 1.98,
+   "end": 2.34
+  },
+  {
+   "w": "sadsath",
+   "start": 2.36,
+   "end": 2.78
+  },
+  {
+   "w": "crore.",
+   "start": 2.8,
+   "end": 3.557
+  },
+  {
+   "w": "Hit",
+   "start": 3.577,
+   "end": 3.72
+  },
+  {
+   "w": "ya",
+   "start": 3.74,
+   "end": 3.86
+  },
+  {
+   "w": "flop?",
+   "start": 3.88,
+   "end": 4.502
+  },
+  {
+   "w": "Hit",
+   "start": 4.522,
+   "end": 4.68
+  },
+  {
+   "w": "ki",
+   "start": 4.7,
+   "end": 4.84
+  },
+  {
+   "w": "raah",
+   "start": 4.86,
+   "end": 5.165
+  },
+  {
+   "w": "pe:",
+   "start": 5.185,
+   "end": 5.49
+  },
+  {
+   "w": "Salman",
+   "start": 5.51,
+   "end": 5.98
+  },
+  {
+   "w": "ki",
+   "start": 6.0,
+   "end": 6.14
+  },
+  {
+   "w": "Tiger",
+   "start": 6.16,
+   "end": 6.5
+  },
+  {
+   "w": "Teen",
+   "start": 6.52,
+   "end": 6.72
+  },
+  {
+   "w": "peeche",
+   "start": 6.74,
+   "end": 7.02
+  },
+  {
+   "w": "chhoot",
+   "start": 7.04,
+   "end": 7.32
+  },
+  {
+   "w": "gayi.",
+   "start": 7.34,
+   "end": 7.62
+  },
+  {
+   "w": "Lekin",
+   "start": 7.64,
+   "end": 7.96
+  },
+  {
+   "w": "Pathaan",
+   "start": 7.98,
+   "end": 8.48
+  },
+  {
+   "w": "ne",
+   "start": 8.5,
+   "end": 8.62
+  },
+  {
+   "w": "chaar",
+   "start": 8.64,
+   "end": 8.94
+  },
+  {
+   "w": "din",
+   "start": 8.96,
+   "end": 9.12
+  },
+  {
+   "w": "mein",
+   "start": 9.14,
+   "end": 9.28
+  },
+  {
+   "w": "do",
+   "start": 9.3,
+   "end": 9.44
+  },
+  {
+   "w": "sau",
+   "start": 9.46,
+   "end": 9.6
+  },
+  {
+   "w": "baarah",
+   "start": 9.62,
+   "end": 9.76
+  },
+  {
+   "w": "kiye",
+   "start": 9.78,
+   "end": 10.26
+  },
+  {
+   "w": "the.",
+   "start": 10.28,
+   "end": 10.775
+  },
+  {
+   "w": "Aur",
+   "start": 10.795,
+   "end": 10.92
+  },
+  {
+   "w": "Jawan?",
+   "start": 10.94,
+   "end": 11.38
+  },
+  {
+   "w": "Do",
+   "start": 11.4,
+   "end": 11.84
+  },
+  {
+   "w": "sau",
+   "start": 11.86,
+   "end": 12.3
+  },
+  {
+   "w": "baawan.",
+   "start": 12.32,
+   "end": 12.919
+  },
+  {
+   "w": "Wo",
+   "start": 12.939,
+   "end": 13.2
+  },
+  {
+   "w": "abhi",
+   "start": 13.22,
+   "end": 13.42
+  },
+  {
+   "w": "bahut",
+   "start": 13.44,
+   "end": 13.76
+  },
+  {
+   "w": "door",
+   "start": 13.78,
+   "end": 13.96
+  },
+  {
+   "w": "hai.",
+   "start": 13.98,
+   "end": 14.382
+  },
+  {
+   "w": "Sabse",
+   "start": 14.402,
+   "end": 14.78
+  },
+  {
+   "w": "zyada",
+   "start": 14.8,
+   "end": 15.1
+  },
+  {
+   "w": "chubhne",
+   "start": 15.12,
+   "end": 15.44
+  },
+  {
+   "w": "wali",
+   "start": 15.46,
+   "end": 15.83
+  },
+  {
+   "w": "baat?",
+   "start": 15.85,
+   "end": 16.22
+  },
+  {
+   "w": "Ramayana",
+   "start": 16.24,
+   "end": 16.453
+  },
+  {
+   "w": "ke",
+   "start": 16.473,
+   "end": 16.687
+  },
+  {
+   "w": "ek",
+   "start": 16.707,
+   "end": 16.92
+  },
+  {
+   "w": "sau",
+   "start": 16.94,
+   "end": 17.321
+  },
+  {
+   "w": "tihattar",
+   "start": 17.341,
+   "end": 17.74
+  },
+  {
+   "w": "se,",
+   "start": 17.76,
+   "end": 18.3
+  },
+  {
+   "w": "King",
+   "start": 18.32,
+   "end": 18.54
+  },
+  {
+   "w": "sirf",
+   "start": 18.56,
+   "end": 18.93
+  },
+  {
+   "w": "chhe",
+   "start": 18.95,
+   "end": 19.18
+  },
+  {
+   "w": "crore",
+   "start": 19.2,
+   "end": 19.52
+  },
+  {
+   "w": "peeche.",
+   "start": 19.54,
+   "end": 20.265
+  },
+  {
+   "w": "Aur",
+   "start": 20.285,
+   "end": 20.42
+  },
+  {
+   "w": "Sunday",
+   "start": 20.44,
+   "end": 20.912
+  },
+  {
+   "w": "ko",
+   "start": 20.932,
+   "end": 21.403
+  },
+  {
+   "w": "chhattees",
+   "start": 21.423,
+   "end": 21.895
+  },
+  {
+   "w": "crore,",
+   "start": 21.915,
+   "end": 21.895
+  },
+  {
+   "w": "Saturday",
+   "start": 21.915,
+   "end": 22.4
+  },
+  {
+   "w": "se",
+   "start": 22.42,
+   "end": 22.56
+  },
+  {
+   "w": "bhi",
+   "start": 22.58,
+   "end": 22.68
+  },
+  {
+   "w": "zyada.",
+   "start": 22.7,
+   "end": 23.327
+  },
+  {
+   "w": "Aur",
+   "start": 23.347,
+   "end": 23.46
+  },
+  {
+   "w": "duniya",
+   "start": 23.48,
+   "end": 23.82
+  },
+  {
+   "w": "bhar",
+   "start": 23.84,
+   "end": 23.96
+  },
+  {
+   "w": "mein",
+   "start": 23.98,
+   "end": 24.3
+  },
+  {
+   "w": "teen",
+   "start": 24.32,
+   "end": 24.47
+  },
+  {
+   "w": "sau",
+   "start": 24.49,
+   "end": 24.64
+  },
+  {
+   "w": "crore",
+   "start": 24.66,
+   "end": 24.92
+  },
+  {
+   "w": "paar.",
+   "start": 24.94,
+   "end": 25.516
+  },
+  {
+   "w": "Lekin",
+   "start": 25.536,
+   "end": 25.94
+  },
+  {
+   "w": "asli",
+   "start": 25.96,
+   "end": 26.36
+  },
+  {
+   "w": "imtihaan",
+   "start": 26.38,
+   "end": 26.94
+  },
+  {
+   "w": "aaj",
+   "start": 26.96,
+   "end": 27.16
+  },
+  {
+   "w": "hai:",
+   "start": 27.18,
+   "end": 27.74
+  },
+  {
+   "w": "Monday.",
+   "start": 27.76,
+   "end": 28.113
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 4.522,
+  "pathaan": 7.64,
+  "jawan": 10.795,
+  "ramayana": 14.402,
+  "sunday": 20.285,
+  "twist": 23.347
+ },
+ "numbers": [],
+ "heard": [
+  "शारुग",
+  "की",
+  "किंग",
+  "चार",
+  "दिन",
+  "एकसो",
+  "सबसच",
+  "करोड",
+  "हिट",
+  "या",
+  "फलोप",
+  "हिट",
+  "की",
+  "रहापे",
+  "सल्मान",
+  "की",
+  "ताइगर",
+  "त्री",
+  "पीचे",
+  "चुड़गाई",
+  "लेकिन",
+  "बद्हान",
+  "लिए",
+  "चार",
+  "दिन",
+  "में",
+  "212",
+  "किये",
+  "ते",
+  "और",
+  "जवान,",
+  "225",
+  "वन,",
+  "वो",
+  "अभी",
+  "बहुत",
+  "दूर",
+  "है.",
+  "सब",
+  "से",
+  "जाज़।",
+  "छुबने",
+  "वात,",
+  "रामायंके",
+  "एकसो",
+  "तिओटर",
+  "से",
+  "किंख",
+  "सर्फ",
+  "छे",
+  "करोड",
+  "पीचे",
+  "और",
+  "सनदेको",
+  "छतिस",
+  "करोड",
+  "सच्तिक,",
+  "सेटर्टे",
+  "से",
+  "भी",
+  "जादा",
+  "और",
+  "दूनिया",
+  "बर",
+  "में,",
+  "तीनसो",
+  "करोड",
+  "पार",
+  "लेकिन",
+  "अस्ली",
+  "इम्तिहान",
+  "आज",
+  "है,",
+  "मुन्टे",
+  "त्रीएव,",
+  "this"
+ ]
+}

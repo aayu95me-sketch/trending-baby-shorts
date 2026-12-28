@@ -1,0 +1,33 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Salman ki Tiger Teen peeche chhoot gayi (unverified claim)",
+    "Pathaan ne chaar din mein do sau baarah kiye the (unverified box‑office figure)",
+    "Jawan? Do sau baawan (unverified box‑office figure)",
+    "Ramayana ke ek sau tihattar se, King sirf chhe crore peeche (unverified box‑office figure)",
+    "Sunday ko chhattees crore, Saturday se bhi zyada (unverified box‑office figure)",
+    "duniya bhar mein teen sau crore paar (unverified box‑office figure)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "sadsath (unnatural)",
+    "tihattar (unnatural)",
+    "baawan (unnatural)",
+    "chhattees (unnatural)",
+    "paar (odd usage)",
+    "Rukh ki King (awkward phrasing)",
+    "Shah@hook (format confusion)"
+   ],
+   "one_line_verdict": "The script is riddled with unverified box‑office numbers, inconsistent phrasing and unnatural Hinglish, and lacks proper shown/spoken pairing and source attribution."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
