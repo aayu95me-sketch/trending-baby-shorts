@@ -1,18 +1,6 @@
 {
- "news": [
-  {"og": "https://www.military.com/trump-orders-f-35-strike-on-havana-shipyard-warns-cuba-against-retaliation"},
-  {"og": "https://sofrep.com/news/trump-unleashes-f-35s-on-havana-warns-cuba-a-bigger-attack-could-follow"},
-  {"og": "https://www.vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html"},
-  {"og": "https://southfloridareporter.com/overnight-u-s-f-35s-strike-havana-shipyard-igniting-new-standoff-video-reports/"},
-  {"og": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"},
-  {"og": "https://aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"},
-  {"og": "https://aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"},
-  {"og": "https://piqmarkets.com/story/cuba-s-diaz-canel-rejects-us-justification-for-havana-strike-says-military-ready"}
- ],
- "wk": [
-  {"og": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"},
-  {"og": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"},
-  {"og": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"},
-  {"wiki": "Havana harbour Malecon aerial", "n": 2}
+ "tr": [
+  {"og": "https://en.wikipedia.org/wiki/Donald_Trump"},
+  {"og": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"}
  ]
 }
