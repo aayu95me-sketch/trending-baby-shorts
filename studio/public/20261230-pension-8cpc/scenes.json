@@ -1,0 +1,87 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: LOK SABHA WRITTEN REPLY 28 DEC (VIA BUSINESS STANDARD) · UPSTOX",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "69 LAKH PENSIONERS",
+   "color": "gold",
+   "tag": "8TH PAY COMMISSION · PURANI PENSION BADHEGI?",
+   "img": "20261230-pension-8cpc/real/fm-0.jpg",
+   "credit": "PHOTO: MINISTRY OF FINANCE (GODL-INDIA)",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "answer",
+   "big": "PENSION DAAYRE MEIN HAI",
+   "color": "green",
+   "tag": "FINANCE MINISTRY · LOK SABHA WRITTEN REPLY · 28 DEC 2026",
+   "img": "20261230-pension-8cpc/real/news2-0.jpg",
+   "credit": "PHOTO: MENAFN",
+   "fit": "cover",
+   "focus": "50% 40%"
+  },
+  {
+   "at": "lekin",
+   "big": "KITNI BADHEGI? ₹0 ANNOUNCE",
+   "color": "red",
+   "tag": "NA FITMENT FACTOR · NA AMOUNT · NA DATE",
+   "img": "20261230-pension-8cpc/real/news-0.jpg",
+   "credit": "PHOTO: UPSTOX",
+   "fit": "cover",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "tor",
+   "big": "1 JAN 2026 SE PEHLE RETIRE? ZIKR NAHI",
+   "color": "red",
+   "tag": "8TH CPC TERMS OF REFERENCE · 3 NOV 2025",
+   "img": "20261230-pension-8cpc/real/news-1.jpg",
+   "credit": "PHOTO: UPSTOX",
+   "fit": "cover",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "railway",
+   "big": "13 DEC: FM KO CHITTHI",
+   "color": "gold",
+   "tag": "RAILWAY SENIOR CITIZENS WELFARE SOCIETY, CHANDIGARH → NIRMALA SITHARAMAN",
+   "img": "20261230-pension-8cpc/real/rail-1.jpg",
+   "credit": "PHOTO: GEOEVAN, CC BY 4.0",
+   "fit": "cover",
+   "focus": "50% 40%"
+  },
+  {
+   "at": "seventh",
+   "big": "7TH CPC: SHAAMIL · 8TH CPC: ?",
+   "color": "gold",
+   "tag": "7TH CPC MANDATE MEIN PURANE PENSIONERS THE",
+   "img": "20261230-pension-8cpc/real/rail-0.jpg",
+   "credit": "PHOTO: GEOEVAN, CC BY 4.0",
+   "fit": "cover",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "twist",
+   "big": "FITMENT FACTOR: ZERO ANNOUNCEMENT",
+   "color": "red",
+   "tag": "WHATSAPP KA 'PAKKA HISAAB' = ANDAAZA · PINNED COMMENT",
+   "img": "20261230-pension-8cpc/real/news2-1.jpg",
+   "credit": "PHOTO: TRIBUNE",
+   "fit": "cover",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "end",
+   "big": "69 LAKH PENSIONERS",
+   "color": "gold",
+   "tag": "8TH PAY COMMISSION · PURANI PENSION BADHEGI?",
+   "img": "20261230-pension-8cpc/real/fm-0.jpg",
+   "credit": "PHOTO: MINISTRY OF FINANCE (GODL-INDIA)",
+   "fit": "cover",
+   "focus": "50% 25%"
+  }
+ ]
+}
