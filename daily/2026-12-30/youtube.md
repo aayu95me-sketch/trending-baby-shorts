@@ -2,7 +2,7 @@
 Description ends with the channel footer (AI voice disclosure). "Altered content": No.
 Per PLAYBOOK 6c: spoken ending is a twist; the comment question lives in the pinned comment + last-beat tag.
 
-## 1. King hack (20261230-king-hack), planned 29 Dec 22:30 IST
+## 1. King hack, SCHEDULED rcq9wQLnBqs 29 Dec 22:30 IST (Ayush card)
 File: render-20261230-king-hack; project files trending-baby/2026-12-30/king-hack.mp4 (28.2 s)
 Title: Red Chillies website hack? King Monday ₹38 se ₹15 crore 😱 Sach kya hai #shorts
 Description:
@@ -17,7 +17,7 @@ Tags: red chillies entertainment, red chillies website hacked, hacked by clara, 
 Pinned comment: Red Chillies ka hack sach hai ya sirf shor? 🤔 SACH ya SHOR? 👇
 Related video: King 167 (5gfY1tjtKFY).
 
-## 2. 8th Pay pension (20261230-pension-8cpc), planned 30 Dec 09:30 IST
+## 2. 8th Pay pension, SCHEDULED 2CSaphO6hMs 30 Dec 09:30 IST (Ayush card)
 File: render-20261230-pension-8cpc; project files trending-baby/2026-12-30/pension-8cpc.mp4 (28.1 s)
 Title: 8th Pay Commission: purani pension badhegi? Sarkar ka Lok Sabha jawaab 🧓 #shorts
 Description:
