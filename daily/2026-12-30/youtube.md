@@ -24,8 +24,8 @@ Lekin ab tak na fitment factor, na koi amount, na koi date announce hui hai.
 Commission ke Terms of Reference (3 Nov 2025) mein 1 Jan 2026 se pehle retire hue logon ka alag zikr nahi hai. Railway Senior Citizens Welfare Society (Chandigarh) ne 13 Dec ko Finance Minister ko chitthi likh kar ye clause jodne ki maang ki, lagbhag 69 lakh pensioners aur family pensioners ke liye. 7th CPC ke mandate mein purane pensioners shaamil the.
 Jo bhi "pakka pension table" forward ho raha hai, wo abhi andaaza hai.
 Sources: Business Standard, Upstox.
-Photos: Ministry of Finance (GODL-India), GeoEvan CC BY 4.0 (Wikimedia Commons); Upstox, MENAFN, Tribune (news images).
+Photos: Ministry of Finance (GODL-India), Gannu03 CC BY-SA 4.0 (Wikimedia Commons); Upstox, MENAFN, Tribune (news images).
 #8thpaycommission #pension #pensioners #govtemployees #shorts
 Tags: 8th pay commission, 8th pay commission pension, pension revision 8th pay commission, 8th cpc pensioners, 8th pay commission latest news, pre 2026 pensioners, fitment factor 8th pay commission, central government pensioners
-Pinned comment: Aapke ghar mein koi central pensioner hai? Unhe ye bhejo, aur batao: pension kitni badhni chahiye? 👇
+Pinned comment: Ghar ya WhatsApp group mein 8th Pay Commission ka "pakka pension table" aaya hai? Wo official nahi hai. Kisi central pensioner ko ye video bhejo 👇
 Related video: none.
