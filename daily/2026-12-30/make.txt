@@ -1,2 +1,3 @@
 # King r4: shorter line 2 (r3 takes 34.9 s > limit)
 20261230-king-hack
+# go
