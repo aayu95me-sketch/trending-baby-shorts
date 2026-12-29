@@ -1,3 +1,2 @@
-# King r4: shorter line 2 (r3 takes 34.9 s > limit)
+# King r5: r1 voice kept (Gemini takes too long tonight), screen says site back online
 20261230-king-hack
-# go
