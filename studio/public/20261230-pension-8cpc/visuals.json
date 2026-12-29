@@ -1,15 +1,11 @@
 {
- "news": [
-  {"og": "https://www.business-standard.com/amp/finance/personal-finance/8th-pay-commission-centre-clarifies-pensioners-status-what-changes-now-126122900368_1.html"},
-  {"og": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-69-lakh-pensioners-in-focus-as-railway-body-seeks-clarity-on-pre-2026-pension-revision/article-205441/"},
-  {"og": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-pension-included-in-panel-s-mandate-govt-replies-in-lok-sabha/article-205701/"},
-  {"og": "https://www.indianewsnetwork.com/en/centre-confirms-pension-falls-within-8th-pay-commission-mandate-20261229"}
- ],
- "wiki": [
-  {"og": "https://en.wikipedia.org/wiki/Nirmala_Sitharaman"},
-  {"og": "https://en.wikipedia.org/wiki/Lok_Sabha"},
-  {"og": "https://en.wikipedia.org/wiki/Ranjana_Prakash_Desai"},
-  {"og": "https://en.wikipedia.org/wiki/Indian_Railways"},
-  {"og": "https://en.wikipedia.org/wiki/Seventh_Central_Pay_Commission"}
+ "fm": [{"wiki": "Nirmala Sitharaman", "n": 3}],
+ "parl": [{"wiki": "New Parliament House India Lok Sabha chamber", "n": 3}],
+ "senior": [{"wiki": "elderly Indian man pension", "n": 3}],
+ "rail": [{"wiki": "Indian Railways train station", "n": 2}],
+ "news2": [
+  {"og": "https://www.barristery.in/2026/12/8th-pay-commission-pension-revision.html"},
+  {"og": "https://menafn.com/1112174800/8Th-Pay-Commission-Centre-Confirms-Pensioners-Inclusion-Will-Pensions-Increase"},
+  {"og": "https://www.tribuneindia.com/news/india/on-delhi-poll-eve-cabinet-clears-8th-pay-commission"}
  ]
 }
