@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Government statement about pension range in Lok Sabha lacks source",
+    "Claim that the increase amount is unknown is unverified",
+    "Assertion that rules exclude retirees before age 26 is unverified",
+    "Statement that railway pensioners wrote a letter to the Finance Minister is unverified",
+    "Mention that the Seventh Pay Commission included old pensioners is unverified",
+    "Claim that the fitment factor is zero and no announcement has been made is unverified"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "'tor niyamon' unnatural phrasing",
+    "'railway railway' repetition"
+   ],
+   "one_line_verdict": "The script contains several unverified factual claims without attribution, no number mismatches, no hook options, and minor Hinglish phrasing issues."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

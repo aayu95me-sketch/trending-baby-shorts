@@ -1,0 +1,529 @@
+{
+ "total": 28.253,
+ "voice": "20261230-pension-8cpc/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Unhattar lakh pensioners ka sawaal: Aathve Pay Commission mein purani pension badhegi?",
+   "end": 4.276
+  },
+  {
+   "start": 4.668,
+   "text": "Jawaab aaya: sarkar ne Lok Sabha mein kaha, pension daayre mein hai. Lekin kitni badhegi, kisi ko nahi pata.",
+   "end": 10.729
+  },
+  {
+   "start": 11.02,
+   "text": "Kyunki niyamon mein, chhabbees se pehle retire hue logon ka zikr hi nahi.",
+   "end": 14.647
+  },
+  {
+   "start": 15.07,
+   "text": "Isiliye railway pensioners ne Finance Minister ko chitthi likhi.",
+   "end": 18.208
+  },
+  {
+   "start": 18.272,
+   "text": "Saatve Pay Commission mein purane pensioners shaamil the. Is baar likhit mein nahi.",
+   "end": 22.269
+  },
+  {
+   "start": 22.651,
+   "text": "Aur fitment factor? Zero announcement. Jo pakka hisaab bhej raha hai, wo andaaza hai.",
+   "end": 27.253
+  }
+ ],
+ "words": [
+  {
+   "w": "Unhattar",
+   "start": 0.0,
+   "end": 0.23
+  },
+  {
+   "w": "lakh",
+   "start": 0.25,
+   "end": 0.48
+  },
+  {
+   "w": "pensioners",
+   "start": 0.5,
+   "end": 1.18
+  },
+  {
+   "w": "ka",
+   "start": 1.2,
+   "end": 1.34
+  },
+  {
+   "w": "sawaal:",
+   "start": 1.36,
+   "end": 1.873
+  },
+  {
+   "w": "Aathve",
+   "start": 1.893,
+   "end": 2.4
+  },
+  {
+   "w": "Pay",
+   "start": 2.42,
+   "end": 2.54
+  },
+  {
+   "w": "Commission",
+   "start": 2.56,
+   "end": 2.96
+  },
+  {
+   "w": "mein",
+   "start": 2.98,
+   "end": 3.14
+  },
+  {
+   "w": "purani",
+   "start": 3.16,
+   "end": 3.48
+  },
+  {
+   "w": "pension",
+   "start": 3.5,
+   "end": 3.8
+  },
+  {
+   "w": "badhegi?",
+   "start": 3.82,
+   "end": 4.62
+  },
+  {
+   "w": "Jawaab",
+   "start": 4.668,
+   "end": 5.04
+  },
+  {
+   "w": "aaya:",
+   "start": 5.06,
+   "end": 5.3
+  },
+  {
+   "w": "sarkar",
+   "start": 5.32,
+   "end": 6.02
+  },
+  {
+   "w": "ne",
+   "start": 6.04,
+   "end": 6.14
+  },
+  {
+   "w": "Lok",
+   "start": 6.16,
+   "end": 6.36
+  },
+  {
+   "w": "Sabha",
+   "start": 6.38,
+   "end": 6.58
+  },
+  {
+   "w": "mein",
+   "start": 6.6,
+   "end": 6.74
+  },
+  {
+   "w": "kaha,",
+   "start": 6.76,
+   "end": 7.311
+  },
+  {
+   "w": "pension",
+   "start": 7.331,
+   "end": 7.66
+  },
+  {
+   "w": "daayre",
+   "start": 7.68,
+   "end": 8.02
+  },
+  {
+   "w": "mein",
+   "start": 8.04,
+   "end": 8.22
+  },
+  {
+   "w": "hai.",
+   "start": 8.24,
+   "end": 8.66
+  },
+  {
+   "w": "Lekin",
+   "start": 8.68,
+   "end": 8.96
+  },
+  {
+   "w": "kitni",
+   "start": 8.98,
+   "end": 9.26
+  },
+  {
+   "w": "badhegi,",
+   "start": 9.28,
+   "end": 9.906
+  },
+  {
+   "w": "kisi",
+   "start": 9.926,
+   "end": 10.12
+  },
+  {
+   "w": "ko",
+   "start": 10.14,
+   "end": 10.28
+  },
+  {
+   "w": "nahi",
+   "start": 10.3,
+   "end": 10.46
+  },
+  {
+   "w": "pata.",
+   "start": 10.48,
+   "end": 11.0
+  },
+  {
+   "w": "Kyunki",
+   "start": 11.02,
+   "end": 11.36
+  },
+  {
+   "w": "niyamon",
+   "start": 11.38,
+   "end": 11.74
+  },
+  {
+   "w": "mein,",
+   "start": 11.76,
+   "end": 12.16
+  },
+  {
+   "w": "chhabbees",
+   "start": 12.18,
+   "end": 12.56
+  },
+  {
+   "w": "se",
+   "start": 12.58,
+   "end": 12.74
+  },
+  {
+   "w": "pehle",
+   "start": 12.76,
+   "end": 13.04
+  },
+  {
+   "w": "retire",
+   "start": 13.06,
+   "end": 13.36
+  },
+  {
+   "w": "hue",
+   "start": 13.38,
+   "end": 13.56
+  },
+  {
+   "w": "logon",
+   "start": 13.58,
+   "end": 13.84
+  },
+  {
+   "w": "ka",
+   "start": 13.86,
+   "end": 14.0
+  },
+  {
+   "w": "zikr",
+   "start": 14.02,
+   "end": 14.28
+  },
+  {
+   "w": "hi",
+   "start": 14.3,
+   "end": 14.4
+  },
+  {
+   "w": "nahi.",
+   "start": 14.42,
+   "end": 15.05
+  },
+  {
+   "w": "Isiliye",
+   "start": 15.07,
+   "end": 15.7
+  },
+  {
+   "w": "railway",
+   "start": 15.72,
+   "end": 16.12
+  },
+  {
+   "w": "pensioners",
+   "start": 16.14,
+   "end": 16.62
+  },
+  {
+   "w": "ne",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "Finance",
+   "start": 16.74,
+   "end": 17.1
+  },
+  {
+   "w": "Minister",
+   "start": 17.12,
+   "end": 17.48
+  },
+  {
+   "w": "ko",
+   "start": 17.5,
+   "end": 17.62
+  },
+  {
+   "w": "chitthi",
+   "start": 17.64,
+   "end": 17.94
+  },
+  {
+   "w": "likhi.",
+   "start": 17.96,
+   "end": 18.253
+  },
+  {
+   "w": "Saatve",
+   "start": 18.273,
+   "end": 18.565
+  },
+  {
+   "w": "Pay",
+   "start": 18.585,
+   "end": 18.878
+  },
+  {
+   "w": "Commission",
+   "start": 18.898,
+   "end": 19.19
+  },
+  {
+   "w": "mein",
+   "start": 19.21,
+   "end": 19.503
+  },
+  {
+   "w": "purane",
+   "start": 19.523,
+   "end": 19.815
+  },
+  {
+   "w": "pensioners",
+   "start": 19.835,
+   "end": 20.128
+  },
+  {
+   "w": "shaamil",
+   "start": 20.148,
+   "end": 20.44
+  },
+  {
+   "w": "the.",
+   "start": 20.46,
+   "end": 21.109
+  },
+  {
+   "w": "Is",
+   "start": 21.129,
+   "end": 21.346
+  },
+  {
+   "w": "baar",
+   "start": 21.366,
+   "end": 21.584
+  },
+  {
+   "w": "likhit",
+   "start": 21.604,
+   "end": 21.822
+  },
+  {
+   "w": "mein",
+   "start": 21.842,
+   "end": 22.06
+  },
+  {
+   "w": "nahi.",
+   "start": 22.08,
+   "end": 22.631
+  },
+  {
+   "w": "Aur",
+   "start": 22.651,
+   "end": 22.76
+  },
+  {
+   "w": "fitment",
+   "start": 22.78,
+   "end": 23.18
+  },
+  {
+   "w": "factor?",
+   "start": 23.2,
+   "end": 23.867
+  },
+  {
+   "w": "Zero",
+   "start": 23.887,
+   "end": 24.22
+  },
+  {
+   "w": "announcement.",
+   "start": 24.24,
+   "end": 24.858
+  },
+  {
+   "w": "Jo",
+   "start": 24.878,
+   "end": 25.24
+  },
+  {
+   "w": "pakka",
+   "start": 25.26,
+   "end": 25.56
+  },
+  {
+   "w": "hisaab",
+   "start": 25.58,
+   "end": 25.82
+  },
+  {
+   "w": "bhej",
+   "start": 25.84,
+   "end": 26.1
+  },
+  {
+   "w": "raha",
+   "start": 26.12,
+   "end": 26.32
+  },
+  {
+   "w": "hai,",
+   "start": 26.34,
+   "end": 26.58
+  },
+  {
+   "w": "wo",
+   "start": 26.6,
+   "end": 26.72
+  },
+  {
+   "w": "andaaza",
+   "start": 26.74,
+   "end": 27.12
+  },
+  {
+   "w": "hai.",
+   "start": 27.14,
+   "end": 27.253
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 4.668,
+  "lekin": 8.68,
+  "tor": 11.02,
+  "railway": 15.07,
+  "seventh": 18.273,
+  "twist": 22.651
+ },
+ "numbers": [],
+ "heard": [
+  "अवल",
+  "ग़ाग",
+  "प्यजिनर्ष",
+  "का",
+  "सबाल",
+  "आपवे",
+  "पे",
+  "कमशिन",
+  "में",
+  "पुरानी",
+  "प्यजिन",
+  "बड़ेगी.",
+  "जवाब",
+  "आया",
+  "सरकार",
+  "ने",
+  "लोग",
+  "सबह",
+  "में",
+  "कहा,",
+  "प्यजिन",
+  "दाईरे",
+  "प्यजिनर्ष",
+  "में",
+  "है,",
+  "लेकिन",
+  "कितनी",
+  "बड़ेगी",
+  "किसी",
+  "को",
+  "नहीं",
+  "पता,",
+  "क्योंकि",
+  "नियमो",
+  "में",
+  "चब",
+  "भी",
+  "से",
+  "पहले",
+  "रेटार",
+  "हुए",
+  "लोगों",
+  "का",
+  "जिकर",
+  "ही",
+  "नहीं।",
+  "लिए",
+  "रेल्वे",
+  "पैंशिनाज",
+  "ने",
+  "फिनान्स",
+  "मिनिस्टर",
+  "को",
+  "चिट्ठी",
+  "लिखिए.",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "तो",
+  "नहीं",
+  "और",
+  "फिट्मिन्ट",
+  "खाक्तर",
+  "जीरो",
+  "अनाँस्मिन्ट",
+  "जो",
+  "पक्का",
+  "हिसा",
+  "भेज",
+  "रहा",
+  "है,",
+  "वो",
+  "अंदाजा",
+  "है"
+ ]
+}
