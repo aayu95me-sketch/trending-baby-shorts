@@ -1,0 +1,30 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Claim that Sunday earned 'adtees crore' and Monday only 'pandrah' lacks a source",
+    "Statement that Red Chillies has not confirmed anything may be an unverified rumor",
+    "Allegation that Clara accused Bollywood of mocking faith could be defamatory",
+    "Mention of Monday's six‑percent drop and Jawan's decline with 'tetees crore' lacks a source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "adtees crore (non‑standard number)",
+    "tetees crore (non‑standard number)",
+    "pandal pandal (awkward repetition)",
+    "use of @ symbols in dialogue (e.g., Shah@hook, Hack@answer)",
+    "Rukh ki King (unnatural phrasing)",
+    "aastha ke mazaak ka ilzaam lagaya (awkward construction)"
+   ],
+   "one_line_verdict": "The script contains multiple unverified numeric claims and potentially defamatory allegations, uses several unnatural Hinglish expressions, and provides no viable hook option."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
