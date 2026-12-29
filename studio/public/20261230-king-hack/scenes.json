@@ -3,13 +3,83 @@
  "note": "SOURCE: SACNILK (INDIA NET, ALL LANGUAGES) · BUSINESS TODAY · GULF NEWS",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "SUNDAY ₹38 CR → MONDAY ₹15 CR", "color": "red", "tag": "SHAH RUKH KHAN · KING DAY 5 · UPAR SE WEBSITE HACK?", "img": "20261230-king-hack/real/row-0.jpg", "credit": "PHOTO: GULF NEWS", "fit": "cover", "focus": "50% 30%"},
-  {"at": "answer", "big": "SCREENSHOTS VIRAL · SITE BAND", "color": "gold", "tag": "REDCHILLIES.COM · 29 DEC · 'THIS SITE CAN'T BE REACHED'", "img": "20261230-king-hack/real/hack-2.jpg", "credit": "PHOTO: THE LOGICAL INDIAN", "fit": "blur"},
-  {"at": "confirm", "big": "RED CHILLIES: KOI STATEMENT NAHI", "color": "red", "tag": "HACK INDEPENDENTLY VERIFIED NAHI · BUSINESS TODAY, GULF NEWS", "img": "20261230-king-hack/real/hack-2.jpg", "credit": "PHOTO: THE LOGICAL INDIAN", "fit": "cover", "focus": "30% 50%"},
-  {"at": "clara", "big": "'HACKED BY CLARA'", "color": "red", "tag": "VIRAL SCREENSHOT · BOLLYWOOD PE AASTHA KE MAZAAK KA ILZAAM", "img": "20261230-king-hack/real/hack-0.jpg", "credit": "SCREENSHOT VIA BUSINESS TODAY", "fit": "blur"},
-  {"at": "pandal", "big": "DURGA PANDAL SCENE HATAYA", "color": "gold", "tag": "26 DEC · SRK + SIDDHARTH ANAND NE CONFIRM KIYA", "img": "20261230-king-hack/real/bo-0.jpg", "credit": "PHOTO: SACNILK", "fit": "cover", "focus": "45% 40%"},
-  {"at": "monday", "big": "MONDAY -60% · ₹15.35 CR", "color": "red", "tag": "JAWAN BHI -59% GIRI · PAR JAWAN KA MONDAY ₹32.92 CR", "img": "20261230-king-hack/real/bo-3.jpg", "credit": "PHOTO: DAILY JAGRAN", "fit": "cover", "focus": "55% 35%"},
-  {"at": "twist", "big": "WORLDWIDE ₹350 CR+", "color": "green", "tag": "5 DIN INDIA NET ₹184.90 CR · HACK SACH YA SHOR? PINNED COMMENT", "img": "20261230-king-hack/real/bo-1.jpg", "credit": "PHOTO: INDIA.COM", "fit": "cover", "focus": "50% 30%"},
-  {"at": "end", "big": "SUNDAY ₹38 CR → MONDAY ₹15 CR", "color": "red", "tag": "SHAH RUKH KHAN · KING DAY 5 · UPAR SE WEBSITE HACK?", "img": "20261230-king-hack/real/row-0.jpg", "credit": "PHOTO: GULF NEWS", "fit": "cover", "focus": "50% 30%"}
+  {
+   "at": 0,
+   "big": "SUNDAY ₹38 CR → MONDAY ₹15 CR",
+   "color": "red",
+   "tag": "SHAH RUKH KHAN · KING DAY 5 · UPAR SE WEBSITE HACK?",
+   "img": "20261230-king-hack/real/bo-3.jpg",
+   "credit": "PHOTO: DAILY JAGRAN",
+   "fit": "cover",
+   "focus": "58% 35%"
+  },
+  {
+   "at": "answer",
+   "big": "SCREENSHOTS VIRAL · SITE BAND",
+   "color": "gold",
+   "tag": "REDCHILLIES.COM · 29 DEC · 'THIS SITE CAN'T BE REACHED'",
+   "img": "20261230-king-hack/real/hack-2.jpg",
+   "credit": "PHOTO: THE LOGICAL INDIAN",
+   "fit": "blur"
+  },
+  {
+   "at": "confirm",
+   "big": "RED CHILLIES: KOI STATEMENT NAHI",
+   "color": "red",
+   "tag": "HACK INDEPENDENTLY VERIFIED NAHI · BUSINESS TODAY, GULF NEWS",
+   "img": "20261230-king-hack/real/hack-2.jpg",
+   "credit": "PHOTO: THE LOGICAL INDIAN",
+   "fit": "cover",
+   "focus": "30% 50%"
+  },
+  {
+   "at": "clara",
+   "big": "'HACKED BY CLARA'",
+   "color": "red",
+   "tag": "VIRAL SCREENSHOT · BOLLYWOOD PE AASTHA KE MAZAAK KA ILZAAM",
+   "img": "20261230-king-hack/real/hack-0.jpg",
+   "credit": "SCREENSHOT VIA BUSINESS TODAY",
+   "fit": "blur"
+  },
+  {
+   "at": "pandal",
+   "big": "DURGA PANDAL SCENE HATAYA",
+   "color": "gold",
+   "tag": "26 DEC · SRK + SIDDHARTH ANAND NE CONFIRM KIYA",
+   "img": "20261230-king-hack/real/bo-0.jpg",
+   "credit": "PHOTO: SACNILK",
+   "fit": "cover",
+   "focus": "45% 40%"
+  },
+  {
+   "at": "monday",
+   "big": "MONDAY -60% · ₹15.35 CR",
+   "color": "red",
+   "tag": "JAWAN BHI -59% GIRI · PAR JAWAN KA MONDAY ₹32.92 CR",
+   "img": "20261230-king-hack/real/row-0.jpg",
+   "credit": "PHOTO: GULF NEWS",
+   "fit": "blur",
+   "focus": "55% 35%"
+  },
+  {
+   "at": "twist",
+   "big": "WORLDWIDE ₹350 CR+",
+   "color": "green",
+   "tag": "5 DIN INDIA NET ₹184.90 CR · HACK SACH YA SHOR? PINNED COMMENT",
+   "img": "20261230-king-hack/real/bo-1.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "end",
+   "big": "SUNDAY ₹38 CR → MONDAY ₹15 CR",
+   "color": "red",
+   "tag": "SHAH RUKH KHAN · KING DAY 5 · UPAR SE WEBSITE HACK?",
+   "img": "20261230-king-hack/real/bo-3.jpg",
+   "credit": "PHOTO: DAILY JAGRAN",
+   "fit": "cover",
+   "focus": "58% 35%"
+  }
  ]
 }
