@@ -1,0 +1,31 @@
+# YouTube metadata, 29 Dec 20:25 IST Maharashtra CSV
+Description ends with the channel footer (AI voice disclosure). "Altered content": No.
+Per PLAYBOOK 6c: spoken ending is a twist; the comment question lives in the pinned comment + last-beat tag.
+
+## 1. King hack (20261230-king-hack)
+Title: Red Chillies website hack? King Monday ₹38 se ₹15 crore 😱 Sach kya hai #shorts
+Description:
+29 Dec 2026: social media pe screenshots viral hue ki Shah Rukh Khan ki Red Chillies Entertainment ki website "Hacked by Clara" ho gayi. Site khul nahi rahi thi. Lekin Red Chillies ya SRK ne koi statement nahi diya, aur hack independently verify nahi hua.
+Ye sab King ke Durga pandal fight scene par vivaad ke baad hua; 26 Dec ko SRK aur Siddharth Anand ne bataya ki scene hata diya gaya.
+Box office (Sacnilk, India net, sab bhashayein): Sunday ₹38.00 cr, Monday ₹15.35 cr (-59.6%). Jawan ka Monday ₹32.92 cr (-58.9%). 5 din India net ₹184.90 cr, worldwide lagbhag ₹353.73 cr.
+Box office numbers estimates hain.
+Sources: Business Today, Gulf News, Sacnilk.
+Photos/screenshots: Gulf News, The Logical Indian, Business Today, Sacnilk, Daily Jagran, India.com (news images).
+#king #shahrukhkhan #redchillies #boxoffice #shorts
+Tags: red chillies entertainment, red chillies website hacked, hacked by clara, king box office collection day 5, king monday collection, shah rukh khan king, king durga pandal scene, srk king controversy
+Pinned comment: Red Chillies ka hack sach hai ya sirf shor? 🤔 SACH ya SHOR? 👇
+Related video: King 167 (5gfY1tjtKFY).
+
+## 2. 8th Pay pension (20261230-pension-8cpc)
+Title: 8th Pay Commission: purani pension badhegi? Sarkar ka Lok Sabha jawaab 🧓 #shorts
+Description:
+28 Dec 2026 ko Finance Ministry ne Lok Sabha mein likhit jawaab diya: 8th Central Pay Commission pay, allowances aur pension par sifarish karega.
+Lekin ab tak na fitment factor, na koi amount, na koi date announce hui hai.
+Commission ke Terms of Reference (3 Nov 2025) mein 1 Jan 2026 se pehle retire hue logon ka alag zikr nahi hai. Railway Senior Citizens Welfare Society (Chandigarh) ne 13 Dec ko Finance Minister ko chitthi likh kar ye clause jodne ki maang ki, lagbhag 69 lakh pensioners aur family pensioners ke liye. 7th CPC ke mandate mein purane pensioners shaamil the.
+Jo bhi "pakka pension table" forward ho raha hai, wo abhi andaaza hai.
+Sources: Business Standard, Upstox.
+Photos: Ministry of Finance (GODL-India), GeoEvan CC BY 4.0 (Wikimedia Commons); Upstox, MENAFN, Tribune (news images).
+#8thpaycommission #pension #pensioners #govtemployees #shorts
+Tags: 8th pay commission, 8th pay commission pension, pension revision 8th pay commission, 8th cpc pensioners, 8th pay commission latest news, pre 2026 pensioners, fitment factor 8th pay commission, central government pensioners
+Pinned comment: Aapke ghar mein koi central pensioner hai? Unhe ye bhejo, aur batao: pension kitni badhni chahiye? 👇
+Related video: none.
