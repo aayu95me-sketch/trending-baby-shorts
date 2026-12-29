@@ -6,4 +6,4 @@ Facts (after your training): Finance Ministry written Lok Sabha reply 28 Dec 202
 Not said: any % or rupee increase, any date.
 Frame 1: Nirmala Sitharaman (official photo) + "69 LAKH PENSIONERS" + tag "8TH PAY COMMISSION · PURANI PENSION BADHEGI?".
 Ending: "Jo pakka hisaab bhej raha hai, wo andaaza hai." Pin: share to a central pensioner at home.
-Weak spots I see: answer is "no number yet" (weaker payoff); stock-style money photos (news images), no Parliament photo; railway station photo is from Assam. Length 28.1 s.
+Weak spots I see: answer is "no number yet" (weaker payoff); stock-style money photos (news images), no Parliament photo; railway photo. Length 28.1 s.

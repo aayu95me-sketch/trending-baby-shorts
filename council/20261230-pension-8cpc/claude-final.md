@@ -1,0 +1,3 @@
+# Claude final, pension 8CPC
+Adopted: (1) Assam station photo -> Chandigarh railway station (Commons, CC BY-SA), matches the Chandigarh society. (2) Tag drops the year ("28 DEC"): 2026 is correct (reply dated 28 Dec 2026, after the models' training), but no year avoids the doubt. (3) Pin = Gemini's WhatsApp "pakka table" line.
+Rejected: changing 2026 to 2024 (wrong); share/CTA overlay (PLAYBOOK 6c, CTA lives in pin); extra progress bar (one already exists); TTS prosody edits (new voice take, voice checks passed); Lok Sabha PDF screenshot (not reachable tonight). Source line already sits above the UI safe zone.
