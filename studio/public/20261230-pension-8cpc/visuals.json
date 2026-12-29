@@ -1,11 +1,3 @@
 {
- "fm": [{"wiki": "Nirmala Sitharaman", "n": 3}],
- "parl": [{"wiki": "New Parliament House India Lok Sabha chamber", "n": 3}],
- "senior": [{"wiki": "elderly Indian man pension", "n": 3}],
- "rail": [{"wiki": "Indian Railways train station", "n": 2}],
- "news2": [
-  {"og": "https://www.barristery.in/2026/12/8th-pay-commission-pension-revision.html"},
-  {"og": "https://menafn.com/1112174800/8Th-Pay-Commission-Centre-Confirms-Pensioners-Inclusion-Will-Pensions-Increase"},
-  {"og": "https://www.tribuneindia.com/news/india/on-delhi-poll-eve-cabinet-clears-8th-pay-commission"}
- ]
+ "chd": [{"wiki": "Chandigarh railway station", "n": 3}]
 }
