@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 28 Dec 2026 22:35 IST from the YouTube Data API (public counts). Median latest views: 715. A hit is about 5x the median (playbook rule; re-test).
+Updated 29 Dec 2026 22:22 IST from the YouTube Data API (public counts). Median latest views: 715. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -31,10 +31,10 @@ Updated 28 Dec 2026 22:35 IST from the YouTube Data API (public counts). Median 
 | 2026-11-17 12:00 | [Census self-form](https://youtube.com/shorts/8K1Mh8ipl30) | - | - | - | - | 140 | 0 | 0 |  |
 | 2026-11-17 19:00 | [Robert Pattinson as James Bond](https://youtube.com/shorts/l0VR46JunoA) | - | - | - | - | 103 | 0 | 0 |  |
 | 2026-11-18 08:00 | [India vs Pakistan SAFF final](https://youtube.com/shorts/4-ig0iKmD_M) | - | - | - | - | 1206 | 28 | 0 |  |
-| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12796 | 133 | 4 | yes |
+| 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12802 | 133 | 4 | yes |
 | 2026-11-18 19:00 | [Dhoni retires CSK mentor](https://youtube.com/shorts/2a2L7hBvLVU) | - | - | - | - | 117 | 2 | 0 |  |
 | 2026-11-19 12:00 | [Vande Bharat 36000 fine](https://youtube.com/shorts/54XFyTdPbrI) | - | - | - | - | 1260 | 17 | 1 |  |
-| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 13291 | 188 | 3 | yes |
+| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 13298 | 189 | 3 | yes |
 | 2026-11-20 08:00 | [Phone loans warning](https://youtube.com/shorts/kDSXPNq8IUs) | - | - | - | - | 191 | 0 | 1 |  |
 | 2026-11-20 12:00 | [Ananya Birla kaun hai](https://youtube.com/shorts/Z-sDvDlHaTY) | - | - | - | - | 1374 | 12 | 3 |  |
 | 2026-11-20 15:00 | [PS5 + GTA 6](https://youtube.com/shorts/argEAZpmXY8) | - | - | - | - | 1478 | 26 | 1 |  |
@@ -48,7 +48,7 @@ Updated 28 Dec 2026 22:35 IST from the YouTube Data API (public counts). Median 
 | 2026-11-25 09:30 | [Sooryavanshi 204](https://youtube.com/shorts/zO0hFKy5K94) | - | - | - | 1633 | 1642 | 34 | 2 |  |
 | 2026-11-26 09:30 | [Hycross facelift price](https://youtube.com/shorts/AXZrxK6PCVQ) | - | - | - | 144 | 153 | 1 | 0 |  |
 | 2026-11-27 09:30 | [vivo X500 price](https://youtube.com/shorts/UCuA2HOgt0k) | - | - | - | 32 | 33 | 0 | 0 |  |
-| 2026-11-27 12:30 | [India A vs Sri Lanka A semi](https://youtube.com/shorts/I3gSDYAohYM) | - | - | - | 429 | 435 | 9 | 0 |  |
+| 2026-11-27 12:30 | [India A vs Sri Lanka A semi](https://youtube.com/shorts/I3gSDYAohYM) | - | - | - | 429 | 436 | 9 | 0 |  |
 | 2026-11-28 08:00 | [Rohit MI captain 2027](https://youtube.com/shorts/udpIG5BJm3Q) | - | - | - | 176 | 177 | 1 | 0 |  |
 | 2026-11-28 12:00 | [Drishyam 3 OTT](https://youtube.com/shorts/UNXQn4nAUJg) | - | - | - | 282 | 292 | 4 | 0 |  |
 | 2026-11-30 12:00 | [Ramayana 1000 Cr vs Pushpa 2](https://youtube.com/shorts/bpYP1IsT7pk) | - | - | - | 959 | 964 | 19 | 0 |  |
@@ -57,14 +57,14 @@ Updated 28 Dec 2026 22:35 IST from the YouTube Data API (public counts). Median 
 | 2026-12-03 15:30 | [Punjab 326 record](https://youtube.com/shorts/11Ikj_uNYdk) | - | - | - | 81 | 82 | 1 | 0 |  |
 | 2026-12-04 12:00 | [Bitcoin crash AI ne tod diya](https://youtube.com/shorts/LhzT5wGe3pQ) | - | - | - | 17 | 19 | 1 | 0 |  |
 | 2026-12-06 22:30 | [Vrinda Dinesh 5 sixes kaun hai](https://youtube.com/shorts/amaRcnkPqBA) | - | - | 1651 | 1739 | 1756 | 21 | 0 |  |
-| 2026-12-08 09:30 | [Rs 1000 ki gaddi Rs 1500 note shortage](https://youtube.com/shorts/eI0l3Lh8080) | - | - | 597 | 1003 | 1050 | 5 | 0 |  |
+| 2026-12-08 09:30 | [Rs 1000 ki gaddi Rs 1500 note shortage](https://youtube.com/shorts/eI0l3Lh8080) | - | - | 597 | 1003 | 1051 | 5 | 0 |  |
 | 2026-12-09 09:30 | [WhatsApp SIM rule 1 Jan band](https://youtube.com/shorts/vZdk_rV7qIA) | - | - | - | 1097 | 1108 | 7 | 0 |  |
 | 2026-12-11 09:30 | [Harmanpreet Test 100 teeno format](https://youtube.com/shorts/cswDqerJvF4) | - | - | 401 | 427 | 428 | 21 | 0 |  |
 | 2026-12-11 12:30 | [Khan Sir accident hadsa ya saazish](https://youtube.com/shorts/DbGcn4YM10Y) | - | - | 1607 | 1659 | 1665 | 39 | 7 |  |
 | 2026-12-12 11:00 | [Gauri Khan Torii FDA sahi ya zyaadti](https://youtube.com/shorts/KYaAPc3pQ_M) | - | - | - | 1516 | 1523 | 12 | 2 |  |
-| 2026-12-12 14:00 | [Kasab biryani sach ya jhooth](https://youtube.com/shorts/8tCEubbzeuU) | - | - | - | 430 | 454 | 3 | 1 |  |
+| 2026-12-12 14:00 | [Kasab biryani sach ya jhooth](https://youtube.com/shorts/8tCEubbzeuU) | - | - | - | 430 | 455 | 3 | 1 |  |
 | 2026-12-12 17:00 | [Punch monkey maut kaise hui](https://youtube.com/shorts/w1T_aQfOkAg) | - | 1480 | 9543 | 12101 | 12380 | 222 | 12 | yes |
-| 2026-12-13 09:30 | [Royal Stag No.1 whisky Scotch hai bhi](https://youtube.com/shorts/COWPWlvhQOE) | - | - | 778 | 1335 | 1542 | 19 | 3 |  |
+| 2026-12-13 09:30 | [Royal Stag No.1 whisky Scotch hai bhi](https://youtube.com/shorts/COWPWlvhQOE) | - | - | 778 | 1335 | 1543 | 19 | 3 |  |
 | 2026-12-13 23:00 | [Kohli-Rohit 2 shatak phir bhi haar](https://youtube.com/shorts/GPpMb-JE6Vg) | - | - | - | - | 2141 | 34 | 9 |  |
 | 2026-12-15 09:30 | [840 run 4 run se faisla Sai ya Sooryavanshi](https://youtube.com/shorts/A1P6Qc_ukYg) | - | - | - | 1035 | 1041 | 26 | 4 |  |
 | 2026-12-15 12:30 | [WhatsApp-Insta down IndiGo flights hacker ka hamla](https://youtube.com/shorts/BbeSDNhsS-Q) | - | - | - | 973 | 973 | 6 | 0 |  |
@@ -73,18 +73,20 @@ Updated 28 Dec 2026 22:35 IST from the YouTube Data API (public counts). Median 
 | 2026-12-18 12:30 | [Doomsday ne Pushpa 2 ka record toda Day 1](https://youtube.com/shorts/pcAArmpmRrc) | 372 | - | 2221 | 2425 | 2447 | 27 | 3 |  |
 | 2026-12-18 15:30 | [TEST Bigg Boss 20 winner kaun viral voting list sach](https://youtube.com/shorts/77AYDCrBL-Y) | - | - | 3760 | 4281 | 4893 | 45 | 7 | yes |
 | 2026-12-20 00:30 | [IND vs SL decider Gill 172 ya Kohli 57va](https://youtube.com/shorts/Bp0-rrls1ps) | - | - | - | 1836 | 1840 | 31 | 1 |  |
-| 2026-12-20 14:30 | [Sayali Satghare kaun hai pehli ball pe captain out](https://youtube.com/shorts/LMDkhYYEWNk) | - | - | 1735 | 2005 | 2040 | 26 | 1 |  |
-| 2026-12-20 17:30 | [Bank of Maharashtra cyber attack paisa safe](https://youtube.com/shorts/eZfEKGROckc) | - | - | 240 | 247 | 252 | 2 | 0 |  |
+| 2026-12-20 14:30 | [Sayali Satghare kaun hai pehli ball pe captain out](https://youtube.com/shorts/LMDkhYYEWNk) | - | - | 1735 | 2005 | 2041 | 26 | 1 |  |
+| 2026-12-20 17:30 | [Bank of Maharashtra cyber attack paisa safe](https://youtube.com/shorts/eZfEKGROckc) | - | - | 240 | 247 | 253 | 2 | 0 |  |
 | 2026-12-21 19:00 | [Bigg Boss 20 winner Yung DSA voting list galat](https://youtube.com/shorts/6ePXf9RYR2s) | - | - | 7 | 9 | 9 | 0 | 0 |  |
-| 2026-12-22 11:00 | [Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166](https://youtube.com/shorts/rBb9lx1pJUs) | - | 115 | 160 | 183 | 187 | 6 | 0 |  |
-| 2026-12-22 15:00 | [Yung DSA ka asli naam BPO night shift se BB20 winner](https://youtube.com/shorts/N9CCYL03r7A) | 198 | - | 1125 | 1307 | 1325 | 14 | 1 |  |
+| 2026-12-22 11:00 | [Musheer Khan kaun hai 21 saal 10 chhakke 139 Jaiswal 166](https://youtube.com/shorts/rBb9lx1pJUs) | - | 115 | 160 | 183 | 190 | 6 | 0 |  |
+| 2026-12-22 15:00 | [Yung DSA ka asli naam BPO night shift se BB20 winner](https://youtube.com/shorts/N9CCYL03r7A) | 198 | - | 1125 | 1307 | 1326 | 14 | 1 |  |
 | 2026-12-24 11:00 | [Scout live pe 13 lakh winner DSA pe sirf 1.5 lakh](https://youtube.com/shorts/aWAzQ6FMhYs) | - | - | 1594 | 1623 | 1634 | 9 | 1 |  |
-| 2026-12-25 17:30 | [King Day 1 49 crore Pathaan ka 57 crore record toota](https://youtube.com/shorts/hAKKQ-m3v2w) | - | - | - | 11741 | 11741 | 191 | 3 | yes |
-| 2026-12-27 15:30 | [Shafali 61 South Africa ke ghar mein India kaise jeeti](https://youtube.com/shorts/pNLauW_IiOk) | - | - | 1310 | - | 1369 | 31 | 1 |  |
-| 2026-12-27 22:30 | [15 saal ke Vaibhav ne 1 over mein 33 maare Yuvraj ka record gaya](https://youtube.com/shorts/fqZbowxYZo0) | - | - | 6314 | - | 6314 | 49 | 0 | yes |
-| 2026-12-28 12:30 | [33 run khaaye phir 48 maare Chamindu ka badla](https://youtube.com/shorts/oKrI1eZ5NMY) | - | - | - | - | 1521 | 21 | 0 |  |
-| 2026-12-28 17:30 | [King 4 din mein 167 crore hit ya flop](https://youtube.com/shorts/5gfY1tjtKFY) | - | 1035 | - | - | 1311 | 26 | 0 |  |
-| 2026-12-29 08:00 | [TEST Trump bole Cuba pe 32 bomb kya jung shuru](https://youtube.com/shorts/EATAx9_JdC8) | - | - | - | - | - | - | - |  |
-| 2026-12-28 23:15 | [TEST Trump ne Taiwan ko China bola China ka jawaab](https://youtube.com/shorts/MgADMw2DaSY) | - | - | - | - | - | - | - |  |
+| 2026-12-25 17:30 | [King Day 1 49 crore Pathaan ka 57 crore record toota](https://youtube.com/shorts/hAKKQ-m3v2w) | - | - | - | 11741 | 11802 | 191 | 3 | yes |
+| 2026-12-27 15:30 | [Shafali 61 South Africa ke ghar mein India kaise jeeti](https://youtube.com/shorts/pNLauW_IiOk) | - | - | 1310 | 1415 | 1415 | 34 | 1 |  |
+| 2026-12-27 22:30 | [15 saal ke Vaibhav ne 1 over mein 33 maare Yuvraj ka record gaya](https://youtube.com/shorts/fqZbowxYZo0) | - | - | 6314 | - | 9404 | 55 | 0 | yes |
+| 2026-12-28 12:30 | [33 run khaaye phir 48 maare Chamindu ka badla](https://youtube.com/shorts/oKrI1eZ5NMY) | - | - | - | - | 1829 | 25 | 0 |  |
+| 2026-12-28 17:30 | [King 4 din mein 167 crore hit ya flop](https://youtube.com/shorts/5gfY1tjtKFY) | - | 1035 | 21889 | - | 21889 | 263 | 0 | yes |
+| 2026-12-29 08:00 | [TEST Trump bole Cuba pe 32 bomb kya jung shuru](https://youtube.com/shorts/EATAx9_JdC8) | - | - | - | - | 2296 | 19 | 0 |  |
+| 2026-12-28 23:15 | [TEST Trump ne Taiwan ko China bola China ka jawaab](https://youtube.com/shorts/MgADMw2DaSY) | - | - | 158 | - | 158 | 0 | 0 |  |
+| 2026-12-29 22:30 | [Red Chillies website hack King Monday 38 se 15 crore](https://youtube.com/shorts/rcq9wQLnBqs) | - | - | - | - | - | - | - |  |
+| 2026-12-30 09:30 | [8th Pay Commission purani pension badhegi Lok Sabha jawaab](https://youtube.com/shorts/2CSaphO6hMs) | - | - | - | - | - | - | - |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.
