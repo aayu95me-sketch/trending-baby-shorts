@@ -5,11 +5,11 @@ Per PLAYBOOK 6c: spoken ending is a twist; the comment question lives in the pin
 ## 1. King hack (20261230-king-hack)
 Title: Red Chillies website hack? King Monday ₹38 se ₹15 crore 😱 Sach kya hai #shorts
 Description:
-29 Dec 2026: social media pe screenshots viral hue ki Shah Rukh Khan ki Red Chillies Entertainment ki website "Hacked by Clara" ho gayi. Site khul nahi rahi thi. Lekin Red Chillies ya SRK ne koi statement nahi diya, aur hack independently verify nahi hua.
+29 Dec 2026: social media pe screenshots viral hue ki Shah Rukh Khan ki Red Chillies Entertainment ki website "Hacked by Clara" ho gayi. Site kuch der khul nahi rahi thi, shaam tak wapas online (Daily Jagran). Lekin Red Chillies ya SRK ne koi statement nahi diya, aur hack independently verify nahi hua.
 Ye sab King ke Durga pandal fight scene par vivaad ke baad hua; 26 Dec ko SRK aur Siddharth Anand ne bataya ki scene hata diya gaya.
 Box office (Sacnilk, India net, sab bhashayein): Sunday ₹38.00 cr, Monday ₹15.35 cr (-59.6%). Jawan ka Monday ₹32.92 cr (-58.9%). 5 din India net ₹184.90 cr, worldwide lagbhag ₹353.73 cr.
 Box office numbers estimates hain.
-Sources: Business Today, Gulf News, Sacnilk.
+Sources: Business Today, Gulf News, Daily Jagran, Sacnilk.
 Photos/screenshots: Gulf News, The Logical Indian, Business Today, Sacnilk, Daily Jagran, India.com (news images).
 #king #shahrukhkhan #redchillies #boxoffice #shorts
 Tags: red chillies entertainment, red chillies website hacked, hacked by clara, king box office collection day 5, king monday collection, shah rukh khan king, king durga pandal scene, srk king controversy
