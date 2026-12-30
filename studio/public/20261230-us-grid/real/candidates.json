@@ -1,0 +1,50 @@
+{
+ "trump-0.jpg": {
+  "page": "https://www.yahoo.com/news/us/articles/power-grid-emergency-declared-across-191808285.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/28fa01140786cdd56340e9907003133e2f3fd4d9b01f31e39a6ba9c1905be25f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F2e8a6a55b8d77589561240152216627a.jpg"
+ },
+ "trump-1.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Donald_Trump",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "trump-2.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Chris_Wright",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Secretary_Chris_Wright_Official_Portrait.png/960px-Secretary_Chris_Wright_Official_Portrait.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "plant-0.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Centralia_Power_Plant.jpg",
+  "title": "File:Centralia Power Plant.jpg",
+  "lic": "CC BY 3.0",
+  "author": "Pete Forsyth",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Centralia_Power_Plant.jpg/1920px-Centralia_Power_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "plant-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Centralia_Washington_-_Big_Hanaford_Power_Station.jpg",
+  "title": "File:Centralia Washington - Big Hanaford Power Station.jpg",
+  "lic": "CC0",
+  "author": "Hatchetman86",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Centralia_Washington_-_Big_Hanaford_Power_Station.jpg/1920px-Centralia_Washington_-_Big_Hanaford_Power_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "plant-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cumberland_Fossil_Plant-3.jpg",
+  "title": "File:Cumberland Fossil Plant-3.jpg",
+  "lic": "CC BY 2.0",
+  "author": "TVA Web Team",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cumberland_Fossil_Plant-3.jpg/1920px-Cumberland_Fossil_Plant-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "plant-3.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cumberland_fossil_plant_2.jpg",
+  "title": "File:Cumberland fossil plant 2.jpg",
+  "lic": "CC BY 2.0",
+  "author": "TVA Web Team",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cumberland_fossil_plant_2.jpg/1920px-Cumberland_fossil_plant_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "camp-0.jpg": {
+  "page": "https://www.utilitydive.com/news/appeals-court-vacates-doe-emergency-order-michigan-power-plant/830189/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://imgproxy.divecdn.com/aKadooqNDIUJRstwLymSNpanSKKMx30aXe93HMTQhB0/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DTVNXZXN0T2xpdmVDYW1wYmVsbDA0MjAyMDE3LTEwNi5qcGc=.webp"
+ }
+}
