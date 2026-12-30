@@ -34,7 +34,7 @@ Related video: none.
 
 # 30 Dec evening, 17:29 IST Maharashtra CSV
 
-## 3. Shree Charani 50, planned 30 Dec 19:30 IST (before tonight's 21:30 decider)
+## 3. Shree Charani 50, SCHEDULED -N0-J7xlQnM 30 Dec 19:30 IST (Ayush card)
 File: render-20261230-charani-50; project files trending-baby/2026-12-30/charani-50.mp4 (28.6 s)
 Title: Shree Charani: 1 saal mein 50 T20 wicket! Pehle kisi ne kiya? 🏏 #shorts
 Description:
@@ -50,7 +50,7 @@ Tags: shree charani, sree charani, shree charani 50 wickets, ind w vs sa w, indi
 Pinned comment: Aaj decider mein Charani kitne wicket legi? 1, 2 ya 3+? 👇
 Related video: Shafali 61 (pNLauW_IiOk).
 
-## 4. Kohli 100 shatak, planned 30 Dec 22:30 IST
+## 4. Kohli 100 shatak, SCHEDULED rfpXX3W61VE 30 Dec 22:30 IST (Ayush card)
 File: render-20261230-kohli-100; project files trending-baby/2026-12-30/kohli-100.mp4 (26.5 s)
 Title: Kohli 88 shatak: Sachin ke 100 tak pahunchenge? Poora hisaab 🏏 #shorts
 Description:
