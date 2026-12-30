@@ -1,15 +1,7 @@
 {
- "news": [
-  {"og": "https://www.outlookindia.com/sports/cricket/virat-kohli-87th-international-century-india-vs-sri-lanka-1st-odi"},
-  {"og": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-odi-2026-virat-kohli-century-record-sachin-tendulkar"},
-  {"og": "https://news24online.com/sports/virat-kohli-opens-up-after-88th-odi-century-against-sri-lanka/964505/"},
-  {"og": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-weighs-in-virat-kohli-s-chase-of-100-centuries-ahead-of-zimbabwe-series-2026-12-29-1063142"},
-  {"og": "https://khelnow.com/cricket/virat-kohli-anushka-sharma-vacation-202612"},
-  {"og": "https://www.icc-cricket.com/news/india-announce-strong-squad-for-home-zimbabwe-odi-series"}
+ "sachin": [
+  {"wiki": "Sachin Tendulkar batting", "n": 3},
+  {"og": "https://www.khaleejtimes.com/cricket/kohli-can-reach-tendulkars-100-ton-mark-says-childhood-coach"}
  ],
- "wk": [
-  {"og": "https://en.wikipedia.org/wiki/Sachin_Tendulkar", "n": 1},
-  {"og": "https://en.wikipedia.org/wiki/Aakash_Chopra", "n": 1},
-  {"og": "https://en.wikipedia.org/wiki/Eden_Gardens", "n": 1}
- ]
+ "chopra": [{"wiki": "Aakash Chopra", "n": 2}]
 }
