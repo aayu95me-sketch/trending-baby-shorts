@@ -1,0 +1,59 @@
+{
+ "trump": [
+  {
+   "og": "https://www.yahoo.com/news/us/articles/power-grid-emergency-declared-across-191808285.html"
+  },
+  {
+   "og": "https://en.wikipedia.org/wiki/Donald_Trump"
+  },
+  {
+   "og": "https://en.wikipedia.org/wiki/Chris_Wright"
+  }
+ ],
+ "plant": [
+  {
+   "wiki": "Centralia Power Plant Washington coal",
+   "n": 2
+  },
+  {
+   "wiki": "Cumberland Fossil Plant",
+   "n": 2
+  },
+  {
+   "wiki": "Sherburne County Generating Station",
+   "n": 2
+  },
+  {
+   "wiki": "Craig Station power plant Colorado",
+   "n": 2
+  }
+ ],
+ "court": [
+  {
+   "wiki": "E. Barrett Prettyman United States Courthouse",
+   "n": 3
+  }
+ ],
+ "camp": [
+  {
+   "og": "https://en.wikipedia.org/wiki/J._H._Campbell_Generating_Plant"
+  },
+  {
+   "og": "https://www.utilitydive.com/news/appeals-court-vacates-doe-emergency-order-michigan-power-plant/830189/"
+  },
+  {
+   "wiki": "J.H. Campbell plant Michigan",
+   "n": 2
+  }
+ ],
+ "grid": [
+  {
+   "wiki": "high voltage transmission towers sunset United States",
+   "n": 3
+  },
+  {
+   "wiki": "New York City night skyline lights",
+   "n": 2
+  }
+ ]
+}

@@ -18,6 +18,7 @@ import numpy as np
 NAME = sys.argv[1]
 D = Path(__file__).resolve().parent.parent / "studio" / "public" / NAME
 TAIL = 1.0
+EN = (D / "lang.txt").exists() and (D / "lang.txt").read_text().strip() == "en"  # US channel: English voice, dollars are right
 TOKEN = re.compile(r"\[([^\]|]+)\|([^\]]+)\](?:@(\w+))?|(\S+?)(?:@(\w+))?(?=\s|$)")
 
 
@@ -158,9 +159,9 @@ def align(heard):
 
 
 # Hindi decoding first; when it collapses (it sometimes loops on one syllable), try English decoding and keep the better match.
-heard = hear("hi"); times = align(heard)
-heard_en = None
-if sum(t is not None for t in times) < 0.6 * len(script_words):
+heard = hear("en" if EN else "hi"); times = align(heard)
+heard_en = heard if EN else None
+if not EN and sum(t is not None for t in times) < 0.6 * len(script_words):
     heard_en = hear("en"); times_en = align(heard_en)
     print(f"whisper hi matched {sum(t is not None for t in times)}, en matched {sum(t is not None for t in times_en)}")
     if sum(t is not None for t in times_en) > sum(t is not None for t in times):
@@ -262,7 +263,7 @@ if heard_en is None:
     heard_en = hear("en")
 FOREIGN = re.compile(r"\$|£|€|dollar|pound|euro|डॉलर|पाउंड|यूरो", re.I)
 script_text = " ".join(script_words)
-foreign = sorted({h[0] for h in heard + heard_en if FOREIGN.search(h[0]) and not FOREIGN.search(script_text)})
+foreign = [] if EN else sorted({h[0] for h in heard + heard_en if FOREIGN.search(h[0]) and not FOREIGN.search(script_text)})
 if foreign:
     print(f"  WRONG WORD: the voice seems to say {foreign}, which is not in the script (rupee amounts must never be read as dollars). LISTEN or re-record.")
     if os.environ.get("NUMCHECK_STRICT"):

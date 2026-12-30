@@ -100,7 +100,7 @@ const Melt: React.FC<{ c: Counter; from: number; to: number; tag?: string }> = (
   return (
     <div style={{ position: "absolute", top: 380, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 26, padding: `0 ${SAFE_X}px`, boxSizing: "border-box", textAlign: "center" }}>
       {tag && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(tag, 80, 22), lineHeight: 1.1, color: "#000", background: GOLD, borderRadius: 16, padding: "4px 30px", maxWidth: "100%", boxSizing: "border-box", transform: "rotate(-3deg)" }}>{tag}</div>}
-      <div style={{ fontFamily: DISPLAY, fontSize: 150, color: colour, transform: `translateX(${shake}px)`, ...stroke, textShadow: `0 10px 0 #000, 0 0 50px ${colour}88` }}>{c.prefix ?? "₹"}{inr(v)}{c.suffix ?? ""}</div>
+      <div style={{ fontFamily: DISPLAY, fontSize: 150, color: colour, transform: `translateX(${shake}px)`, ...stroke, textShadow: `0 10px 0 #000, 0 0 50px ${colour}88` }}>{c.prefix ?? "₹"}{c.prefix === "$" ? Math.round(v).toLocaleString("en-US") : inr(v)}{c.suffix ?? ""}</div>
       {c.label && done && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(c.label, 120, 14), lineHeight: 1, maxWidth: "100%", color: GOLD, transform: `scale(${1.25 - 0.25 * Math.min(1, p)})`, ...stroke }}>{c.label}</div>}
     </div>
   );

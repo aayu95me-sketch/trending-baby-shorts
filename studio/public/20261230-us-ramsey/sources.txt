@@ -1,0 +1,2 @@
+24/7 Wall St, Dec 29 2026 (Ramsey's $2.5M post; $1,391,434 real result): https://247wallst.com/investing/2026/12/29/a-65-year-old-invested-200-a-month-in-the-sp-500-for-40-years-starting-in-1987-dave-ramseys-math-says-2-5-million-the-market-averaged-12-and-he-still-came-up-1-1-million-short/
+Own calculation: $200 x 480 months at 1% a month = $2,352,955. Same deposits into monthly S&P 500 levels with dividends (github.com/datasets/s-and-p-500, Jan 1987 to Dec 2026) = $1,387,642; the last months' dividends are missing from that data. No fees or taxes.

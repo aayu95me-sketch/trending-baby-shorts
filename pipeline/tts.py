@@ -9,6 +9,11 @@ if os.path.exists(f"{d}/tts.txt"):
 ACCENT = ("Accent: a young Indian from Delhi speaking everyday Hinglish, with a natural Indian accent all the way through, including English words "
           "and numbers (say them the way Indians say them). Never an American or British accent. Read the transcript word for word: add, drop or change nothing. "
           "All money is Indian rupees.")
+# lang.txt = "en": US channel Settle The Debate (30 Dec), American English instead of Hinglish.
+EN = os.path.exists(f"{d}/lang.txt") and open(f"{d}/lang.txt").read().strip() == "en"
+if EN:
+    ACCENT = ("Accent: a young American, natural General American accent all the way through. "
+              "Read the transcript word for word: add, drop or change nothing. All money is US dollars.")
 # style.txt (optional, per reel): director's notes for this reel only, e.g. hyped cricket commentary (council, 26 Nov).
 STYLE_FILE = open(f"{d}/style.txt", encoding="utf-8").read().strip() if os.path.exists(f"{d}/style.txt") else ""
 style = ACCENT + " " + (os.environ.get("STYLE") or STYLE_FILE or ("Fast, young, witty Delhi explainer, Hinglish, real emotion, never a newsreader. Vary pace and pitch. "

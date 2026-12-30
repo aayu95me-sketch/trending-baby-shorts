@@ -63,6 +63,12 @@ FORMAT = """Answer in this exact shape:
 ## Viral chance after your fixes: Y%"""
 
 
+if (src / "lang.txt").exists() and (src / "lang.txt").read_text().strip() == "en":  # US channel (30 Dec)
+    GOAL = 'GOAL (restate it first): "Make the new YouTube Shorts channel Settle The Debate (US viewers, American English) go viral."'
+    PARTS = PARTS.replace("Indian accent", "American accent")
+    PACK = PACK.replace("Devanagari, Gemini TTS", "English, Gemini TTS")
+
+
 def safe(fn):
     """Run one member's call; a failure is logged and the other member still runs."""
     try:
