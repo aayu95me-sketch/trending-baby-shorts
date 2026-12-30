@@ -5,9 +5,9 @@
  "scenes": [
   {
    "at": 0,
-   "big": "DRAYMOND BACK TO THE DUBS?",
+   "big": "CAN DRAYMOND COME BACK?",
    "color": "red",
-   "tag": "TRADED TO WASHINGTON · 4 RINGS",
+   "tag": "WARRIORS TO WIZARDS · TRADE REPORTED",
    "img": "20261230-us-draymond/real/dray-2.jpg",
    "credit": "PHOTO: YAHOO SPORTS",
    "fit": "cover",
@@ -17,7 +17,7 @@
    "at": "answer",
    "big": "NOT THIS SEASON",
    "color": "red",
-   "tag": "EVEN IF THE WIZARDS WAIVE HIM",
+   "tag": "EVEN IF THE WIZARDS RELEASE HIM",
    "img": "20261230-us-draymond/real/dray-5.jpg",
    "credit": "PHOTO: WIKIMEDIA COMMONS",
    "fit": "cover",
@@ -25,7 +25,7 @@
   },
   {
    "at": "one",
-   "big": "RULE 1: NO TAKE-BACKS",
+   "big": "RULE 1: NO RETURNS",
    "color": "gold",
    "tag": "TRADED, THEN WAIVED = CAN'T RE-SIGN",
    "img": "20261230-us-draymond/real/dray-3.jpg",
@@ -65,9 +65,9 @@
   },
   {
    "at": "end",
-   "big": "DRAYMOND BACK TO THE DUBS?",
+   "big": "CAN DRAYMOND COME BACK?",
    "color": "red",
-   "tag": "TRADED TO WASHINGTON · 4 RINGS",
+   "tag": "WARRIORS TO WIZARDS · TRADE REPORTED",
    "img": "20261230-us-draymond/real/dray-2.jpg",
    "credit": "PHOTO: YAHOO SPORTS",
    "fit": "cover",

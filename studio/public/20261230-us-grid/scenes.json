@@ -1,6 +1,6 @@
 {
  "banner": "SETTLE THE DEBATE",
- "note": "SOURCE: U.S. ENERGY DEPT ORDERS · UTILITY DIVE · CONSUMERS ENERGY FILING",
+ "note": "SOURCE: U.S. ENERGY DEPT · UTILITY DIVE · CONSUMERS ENERGY",
  "loopTail": 0.5,
  "scenes": [
   {
@@ -25,7 +25,7 @@
   },
   {
    "at": "coal",
-   "big": "WA · TN · IN · CO · MN",
+   "big": "WA TN IN CO MN",
    "color": "gold",
    "tag": "OLD COAL PLANTS: BE READY",
    "img": "20261230-us-grid/real/plant-1.jpg",
