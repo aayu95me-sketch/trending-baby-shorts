@@ -1,0 +1,77 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: U.S. ENERGY DEPT ORDERS · UTILITY DIVE · CONSUMERS ENERGY FILING",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "BLACKOUT COMING?",
+   "color": "red",
+   "tag": "POWER GRID EMERGENCY · 5 STATES",
+   "img": "20261230-us-grid/real/trump-1.jpg",
+   "credit": "PHOTO: OFFICIAL PORTRAIT, WHITE HOUSE",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "answer",
+   "big": "NOT A BLACKOUT WARNING",
+   "color": "green",
+   "tag": "6 ENERGY DEPT ORDERS · DEC 11-18",
+   "img": "20261230-us-grid/real/trump-2.jpg",
+   "credit": "PHOTO: U.S. DEPT OF ENERGY",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "coal",
+   "big": "WA · TN · IN · CO · MN",
+   "color": "gold",
+   "tag": "OLD COAL PLANTS: BE READY",
+   "img": "20261230-us-grid/real/plant-1.jpg",
+   "credit": "PHOTO: HATCHETMAN86 / COMMONS",
+   "fit": "cover",
+   "focus": "88% 50%"
+  },
+  {
+   "at": "court",
+   "big": "ORDER THROWN OUT",
+   "color": "red",
+   "tag": "D.C. CIRCUIT · SEPT 11 · MICHIGAN PLANT",
+   "img": "20261230-us-grid/real/camp-0.jpg",
+   "credit": "PHOTO: UTILITY DIVE",
+   "fit": "cover",
+   "focus": "45% 50%"
+  },
+  {
+   "at": "cost",
+   "big": "$303 MILLION",
+   "color": "red",
+   "tag": "NET COST THROUGH SEPT 30 · 1 PLANT",
+   "img": "20261230-us-grid/real/camp-0.jpg",
+   "credit": "PHOTO: UTILITY DIVE",
+   "fit": "blur",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "twist",
+   "big": "WHO PAYS THE BILL?",
+   "color": "gold",
+   "tag": "THE REAL DEBATE",
+   "img": "20261230-us-grid/real/plant-3.jpg",
+   "credit": "PHOTO: TVA WEB TEAM / COMMONS",
+   "fit": "cover",
+   "focus": "55% 50%"
+  },
+  {
+   "at": "end",
+   "big": "BLACKOUT COMING?",
+   "color": "red",
+   "tag": "POWER GRID EMERGENCY · 5 STATES",
+   "img": "20261230-us-grid/real/trump-1.jpg",
+   "credit": "PHOTO: OFFICIAL PORTRAIT, WHITE HOUSE",
+   "fit": "cover",
+   "focus": "50% 25%"
+  }
+ ]
+}
