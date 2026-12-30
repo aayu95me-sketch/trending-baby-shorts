@@ -1,0 +1,586 @@
+{
+ "total": 32.023,
+ "voice": "20261230-us-ramsey/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Dave Ramsey says $200 a month can become $2.5M . Is his math wrong?",
+   "end": 6.205
+  },
+  {
+   "start": 6.567,
+   "text": "On paper, it's close: one percent a month for forty years. But real markets don't work like that.",
+   "end": 12.785
+  },
+  {
+   "start": 13.162,
+   "text": "So we ran the real S and P, starting in 1987 .",
+   "end": 16.337
+  },
+  {
+   "start": 16.637,
+   "text": "You'd have about $1.4M . That's a million short.",
+   "end": 20.06
+  },
+  {
+   "start": 20.06,
+   "text": "Because after you lose fifty percent, you need a hundred percent just to break even.",
+   "end": 25.13
+  },
+  {
+   "start": 25.468,
+   "text": "But you only put in $96K . So is Dave wrong, or is that still a win?",
+   "end": 31.023
+  }
+ ],
+ "words": [
+  {
+   "w": "Dave",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "Ramsey",
+   "start": 0.16,
+   "end": 0.64
+  },
+  {
+   "w": "says",
+   "start": 0.66,
+   "end": 0.905
+  },
+  {
+   "w": "$200",
+   "start": 0.925,
+   "end": 1.7
+  },
+  {
+   "w": "a",
+   "start": 1.72,
+   "end": 2.22
+  },
+  {
+   "w": "month",
+   "start": 2.24,
+   "end": 2.54
+  },
+  {
+   "w": "can",
+   "start": 2.56,
+   "end": 2.94
+  },
+  {
+   "w": "become",
+   "start": 2.96,
+   "end": 3.176
+  },
+  {
+   "w": "$2.5M",
+   "start": 3.196,
+   "end": 3.996
+  },
+  {
+   "w": ".",
+   "start": 4.715,
+   "end": 5.27
+  },
+  {
+   "w": "Is",
+   "start": 5.29,
+   "end": 5.38
+  },
+  {
+   "w": "his",
+   "start": 5.4,
+   "end": 5.52
+  },
+  {
+   "w": "math",
+   "start": 5.54,
+   "end": 5.82
+  },
+  {
+   "w": "wrong?",
+   "start": 5.84,
+   "end": 6.547
+  },
+  {
+   "w": "On",
+   "start": 6.567,
+   "end": 6.64
+  },
+  {
+   "w": "paper,",
+   "start": 6.66,
+   "end": 7.44
+  },
+  {
+   "w": "it's",
+   "start": 7.46,
+   "end": 7.76
+  },
+  {
+   "w": "close:",
+   "start": 7.78,
+   "end": 8.193
+  },
+  {
+   "w": "one",
+   "start": 8.213,
+   "end": 8.627
+  },
+  {
+   "w": "percent",
+   "start": 8.647,
+   "end": 9.06
+  },
+  {
+   "w": "a",
+   "start": 9.08,
+   "end": 9.22
+  },
+  {
+   "w": "month",
+   "start": 9.24,
+   "end": 9.4
+  },
+  {
+   "w": "for",
+   "start": 9.42,
+   "end": 9.72
+  },
+  {
+   "w": "forty",
+   "start": 9.74,
+   "end": 10.04
+  },
+  {
+   "w": "years.",
+   "start": 10.06,
+   "end": 10.833
+  },
+  {
+   "w": "But",
+   "start": 10.853,
+   "end": 11.028
+  },
+  {
+   "w": "real",
+   "start": 11.048,
+   "end": 11.34
+  },
+  {
+   "w": "markets",
+   "start": 11.36,
+   "end": 11.72
+  },
+  {
+   "w": "don't",
+   "start": 11.74,
+   "end": 12.04
+  },
+  {
+   "w": "work",
+   "start": 12.06,
+   "end": 12.26
+  },
+  {
+   "w": "like",
+   "start": 12.28,
+   "end": 12.5
+  },
+  {
+   "w": "that.",
+   "start": 12.52,
+   "end": 13.142
+  },
+  {
+   "w": "So",
+   "start": 13.162,
+   "end": 13.22
+  },
+  {
+   "w": "we",
+   "start": 13.24,
+   "end": 13.3
+  },
+  {
+   "w": "ran",
+   "start": 13.32,
+   "end": 13.54
+  },
+  {
+   "w": "the",
+   "start": 13.56,
+   "end": 13.68
+  },
+  {
+   "w": "real",
+   "start": 13.7,
+   "end": 14.04
+  },
+  {
+   "w": "S",
+   "start": 14.06,
+   "end": 14.18
+  },
+  {
+   "w": "and",
+   "start": 14.2,
+   "end": 14.32
+  },
+  {
+   "w": "P,",
+   "start": 14.34,
+   "end": 14.64
+  },
+  {
+   "w": "starting",
+   "start": 14.66,
+   "end": 15.12
+  },
+  {
+   "w": "in",
+   "start": 15.14,
+   "end": 15.419
+  },
+  {
+   "w": "1987",
+   "start": 15.439,
+   "end": 16.239
+  },
+  {
+   "w": ".",
+   "start": 16.337,
+   "end": 16.617
+  },
+  {
+   "w": "You'd",
+   "start": 16.637,
+   "end": 16.78
+  },
+  {
+   "w": "have",
+   "start": 16.8,
+   "end": 16.9
+  },
+  {
+   "w": "about",
+   "start": 16.92,
+   "end": 17.23
+  },
+  {
+   "w": "$1.4M",
+   "start": 17.25,
+   "end": 18.05
+  },
+  {
+   "w": ".",
+   "start": 18.579,
+   "end": 18.899
+  },
+  {
+   "w": "That's",
+   "start": 18.919,
+   "end": 19.02
+  },
+  {
+   "w": "a",
+   "start": 19.04,
+   "end": 19.08
+  },
+  {
+   "w": "million",
+   "start": 19.1,
+   "end": 19.54
+  },
+  {
+   "w": "short.",
+   "start": 19.56,
+   "end": 20.04
+  },
+  {
+   "w": "Because",
+   "start": 20.06,
+   "end": 20.62
+  },
+  {
+   "w": "after",
+   "start": 20.64,
+   "end": 20.98
+  },
+  {
+   "w": "you",
+   "start": 21.0,
+   "end": 21.14
+  },
+  {
+   "w": "lose",
+   "start": 21.16,
+   "end": 21.702
+  },
+  {
+   "w": "fifty",
+   "start": 21.722,
+   "end": 22.264
+  },
+  {
+   "w": "percent,",
+   "start": 22.284,
+   "end": 22.826
+  },
+  {
+   "w": "you",
+   "start": 22.846,
+   "end": 22.94
+  },
+  {
+   "w": "need",
+   "start": 22.96,
+   "end": 23.21
+  },
+  {
+   "w": "a",
+   "start": 23.23,
+   "end": 23.48
+  },
+  {
+   "w": "hundred",
+   "start": 23.5,
+   "end": 23.75
+  },
+  {
+   "w": "percent",
+   "start": 23.77,
+   "end": 24.02
+  },
+  {
+   "w": "just",
+   "start": 24.04,
+   "end": 24.32
+  },
+  {
+   "w": "to",
+   "start": 24.34,
+   "end": 24.5
+  },
+  {
+   "w": "break",
+   "start": 24.52,
+   "end": 24.66
+  },
+  {
+   "w": "even.",
+   "start": 24.68,
+   "end": 25.448
+  },
+  {
+   "w": "But",
+   "start": 25.468,
+   "end": 25.52
+  },
+  {
+   "w": "you",
+   "start": 25.54,
+   "end": 25.68
+  },
+  {
+   "w": "only",
+   "start": 25.7,
+   "end": 25.92
+  },
+  {
+   "w": "put",
+   "start": 25.94,
+   "end": 26.2
+  },
+  {
+   "w": "in",
+   "start": 26.22,
+   "end": 26.545
+  },
+  {
+   "w": "$96K",
+   "start": 26.565,
+   "end": 27.365
+  },
+  {
+   "w": ".",
+   "start": 27.599,
+   "end": 27.924
+  },
+  {
+   "w": "So",
+   "start": 27.944,
+   "end": 28.24
+  },
+  {
+   "w": "is",
+   "start": 28.26,
+   "end": 28.34
+  },
+  {
+   "w": "Dave",
+   "start": 28.36,
+   "end": 28.56
+  },
+  {
+   "w": "wrong,",
+   "start": 28.58,
+   "end": 29.36
+  },
+  {
+   "w": "or",
+   "start": 29.38,
+   "end": 29.58
+  },
+  {
+   "w": "is",
+   "start": 29.6,
+   "end": 30.26
+  },
+  {
+   "w": "that",
+   "start": 30.28,
+   "end": 30.4
+  },
+  {
+   "w": "still",
+   "start": 30.42,
+   "end": 30.62
+  },
+  {
+   "w": "a",
+   "start": 30.64,
+   "end": 30.76
+  },
+  {
+   "w": "win?",
+   "start": 30.78,
+   "end": 31.023
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 6.567,
+  "real": 13.162,
+  "short": 18.919,
+  "why": 21.16,
+  "paid": 25.94
+ },
+ "numbers": [
+  {
+   "show": "$200",
+   "spoken": "two hundred dollars",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "$2.5M",
+   "spoken": "two and a half million",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "1987",
+   "spoken": "nineteen eighty seven",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "$1.4M",
+   "spoken": "one point four million",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "$96K",
+   "spoken": "ninety six thousand",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "Dave",
+  "Ramsey",
+  "says",
+  "$200",
+  "a",
+  "month",
+  "can",
+  "become",
+  "$2",
+  ".5",
+  "million.",
+  "Is",
+  "his",
+  "math",
+  "wrong?",
+  "On",
+  "paper,",
+  "it's",
+  "cl",
+  "1",
+  "a",
+  "month",
+  "for",
+  "40",
+  "years.",
+  "But",
+  "real",
+  "markets",
+  "don't",
+  "work",
+  "like",
+  "that,",
+  "so",
+  "we",
+  "ran",
+  "the",
+  "real",
+  "S",
+  "&P.",
+  "starting",
+  "in",
+  "1987.",
+  "You'd",
+  "have",
+  "about",
+  "1",
+  ".4",
+  "million.",
+  "That's",
+  "a",
+  "million",
+  "short",
+  "because",
+  "after",
+  "you",
+  "lose",
+  "50",
+  "You",
+  "need",
+  "100",
+  "just",
+  "to",
+  "break",
+  "even,",
+  "but",
+  "you",
+  "only",
+  "put",
+  "in",
+  "96",
+  ",000.",
+  "Oh,",
+  "is",
+  "Dave",
+  "wrong?",
+  "or",
+  "is",
+  "that",
+  "still",
+  "a",
+  "win?"
+ ]
+}

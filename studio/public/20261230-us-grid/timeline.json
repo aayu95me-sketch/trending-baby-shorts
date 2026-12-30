@@ -1,0 +1,566 @@
+{
+ "total": 32.402,
+ "voice": "20261230-us-grid/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Trump's team declared a power grid emergency in 5 states. Is yours about to go dark?",
+   "end": 5.294
+  },
+  {
+   "start": 5.646,
+   "text": "No. It's not a blackout warning. But look what these orders really do.",
+   "end": 10.115
+  },
+  {
+   "start": 10.31,
+   "text": "They tell old coal plants in Washington, Tennessee, Indiana, Colorado and Minnesota: be ready this winter.",
+   "end": 17.333
+  },
+  {
+   "start": 17.44,
+   "text": "In September, a federal court threw out an order like this in Michigan. Not a legal emergency.",
+   "end": 22.741
+  },
+  {
+   "start": 22.86,
+   "text": "That plant's net cost so far? $303M .",
+   "end": 27.02
+  },
+  {
+   "start": 27.02,
+   "text": "So the lights are probably fine. The real fight is who pays the bill.",
+   "end": 31.402
+  }
+ ],
+ "words": [
+  {
+   "w": "Trump's",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "team",
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "w": "declared",
+   "start": 0.62,
+   "end": 1.0
+  },
+  {
+   "w": "a",
+   "start": 1.02,
+   "end": 1.22
+  },
+  {
+   "w": "power",
+   "start": 1.24,
+   "end": 1.6
+  },
+  {
+   "w": "grid",
+   "start": 1.62,
+   "end": 1.86
+  },
+  {
+   "w": "emergency",
+   "start": 1.88,
+   "end": 2.42
+  },
+  {
+   "w": "in",
+   "start": 2.44,
+   "end": 2.64
+  },
+  {
+   "w": "5",
+   "start": 2.66,
+   "end": 3.06
+  },
+  {
+   "w": "states.",
+   "start": 3.08,
+   "end": 3.88
+  },
+  {
+   "w": "Is",
+   "start": 4.042,
+   "end": 4.12
+  },
+  {
+   "w": "yours",
+   "start": 4.14,
+   "end": 4.34
+  },
+  {
+   "w": "about",
+   "start": 4.36,
+   "end": 4.58
+  },
+  {
+   "w": "to",
+   "start": 4.6,
+   "end": 4.76
+  },
+  {
+   "w": "go",
+   "start": 4.78,
+   "end": 4.88
+  },
+  {
+   "w": "dark?",
+   "start": 4.9,
+   "end": 5.626
+  },
+  {
+   "w": "No.",
+   "start": 5.646,
+   "end": 6.292
+  },
+  {
+   "w": "It's",
+   "start": 6.312,
+   "end": 6.52
+  },
+  {
+   "w": "not",
+   "start": 6.54,
+   "end": 6.7
+  },
+  {
+   "w": "a",
+   "start": 6.72,
+   "end": 6.84
+  },
+  {
+   "w": "blackout",
+   "start": 6.86,
+   "end": 7.18
+  },
+  {
+   "w": "warning.",
+   "start": 7.2,
+   "end": 7.94
+  },
+  {
+   "w": "But",
+   "start": 7.96,
+   "end": 8.08
+  },
+  {
+   "w": "look",
+   "start": 8.1,
+   "end": 8.4
+  },
+  {
+   "w": "what",
+   "start": 8.42,
+   "end": 8.56
+  },
+  {
+   "w": "these",
+   "start": 8.58,
+   "end": 8.74
+  },
+  {
+   "w": "orders",
+   "start": 8.76,
+   "end": 9.02
+  },
+  {
+   "w": "really",
+   "start": 9.04,
+   "end": 9.5
+  },
+  {
+   "w": "do.",
+   "start": 9.52,
+   "end": 10.29
+  },
+  {
+   "w": "They",
+   "start": 10.31,
+   "end": 10.38
+  },
+  {
+   "w": "tell",
+   "start": 10.4,
+   "end": 10.68
+  },
+  {
+   "w": "old",
+   "start": 10.7,
+   "end": 10.96
+  },
+  {
+   "w": "coal",
+   "start": 10.98,
+   "end": 11.24
+  },
+  {
+   "w": "plants",
+   "start": 11.26,
+   "end": 11.62
+  },
+  {
+   "w": "in",
+   "start": 11.64,
+   "end": 11.82
+  },
+  {
+   "w": "Washington,",
+   "start": 11.84,
+   "end": 12.56
+  },
+  {
+   "w": "Tennessee,",
+   "start": 12.58,
+   "end": 13.32
+  },
+  {
+   "w": "Indiana,",
+   "start": 13.34,
+   "end": 14.06
+  },
+  {
+   "w": "Colorado",
+   "start": 14.08,
+   "end": 14.72
+  },
+  {
+   "w": "and",
+   "start": 14.74,
+   "end": 14.84
+  },
+  {
+   "w": "Minnesota:",
+   "start": 14.86,
+   "end": 15.34
+  },
+  {
+   "w": "be",
+   "start": 15.36,
+   "end": 16.04
+  },
+  {
+   "w": "ready",
+   "start": 16.06,
+   "end": 16.38
+  },
+  {
+   "w": "this",
+   "start": 16.4,
+   "end": 16.66
+  },
+  {
+   "w": "winter.",
+   "start": 16.68,
+   "end": 17.42
+  },
+  {
+   "w": "In",
+   "start": 17.44,
+   "end": 17.5
+  },
+  {
+   "w": "September,",
+   "start": 17.52,
+   "end": 18.32
+  },
+  {
+   "w": "a",
+   "start": 18.44,
+   "end": 18.56
+  },
+  {
+   "w": "federal",
+   "start": 18.58,
+   "end": 18.82
+  },
+  {
+   "w": "court",
+   "start": 18.84,
+   "end": 19.24
+  },
+  {
+   "w": "threw",
+   "start": 19.26,
+   "end": 19.54
+  },
+  {
+   "w": "out",
+   "start": 19.56,
+   "end": 19.74
+  },
+  {
+   "w": "an",
+   "start": 19.76,
+   "end": 19.88
+  },
+  {
+   "w": "order",
+   "start": 19.9,
+   "end": 20.06
+  },
+  {
+   "w": "like",
+   "start": 20.08,
+   "end": 20.28
+  },
+  {
+   "w": "this",
+   "start": 20.3,
+   "end": 20.5
+  },
+  {
+   "w": "in",
+   "start": 20.52,
+   "end": 20.62
+  },
+  {
+   "w": "Michigan.",
+   "start": 20.64,
+   "end": 21.416
+  },
+  {
+   "w": "Not",
+   "start": 21.436,
+   "end": 21.548
+  },
+  {
+   "w": "a",
+   "start": 21.568,
+   "end": 21.68
+  },
+  {
+   "w": "legal",
+   "start": 21.7,
+   "end": 21.86
+  },
+  {
+   "w": "emergency.",
+   "start": 21.88,
+   "end": 22.68
+  },
+  {
+   "w": "That",
+   "start": 22.86,
+   "end": 23.0
+  },
+  {
+   "w": "plant's",
+   "start": 23.02,
+   "end": 23.44
+  },
+  {
+   "w": "net",
+   "start": 23.46,
+   "end": 23.62
+  },
+  {
+   "w": "cost",
+   "start": 23.64,
+   "end": 23.86
+  },
+  {
+   "w": "so",
+   "start": 23.88,
+   "end": 24.14
+  },
+  {
+   "w": "far?",
+   "start": 24.16,
+   "end": 24.58
+  },
+  {
+   "w": "$303M",
+   "start": 24.6,
+   "end": 25.4
+  },
+  {
+   "w": ".",
+   "start": 26.653,
+   "end": 27.0
+  },
+  {
+   "w": "So",
+   "start": 27.02,
+   "end": 27.54
+  },
+  {
+   "w": "the",
+   "start": 27.56,
+   "end": 27.68
+  },
+  {
+   "w": "lights",
+   "start": 27.7,
+   "end": 27.9
+  },
+  {
+   "w": "are",
+   "start": 27.92,
+   "end": 28.06
+  },
+  {
+   "w": "probably",
+   "start": 28.08,
+   "end": 28.48
+  },
+  {
+   "w": "fine.",
+   "start": 28.5,
+   "end": 29.3
+  },
+  {
+   "w": "The",
+   "start": 29.32,
+   "end": 29.4
+  },
+  {
+   "w": "real",
+   "start": 29.42,
+   "end": 29.64
+  },
+  {
+   "w": "fight",
+   "start": 29.66,
+   "end": 29.92
+  },
+  {
+   "w": "is",
+   "start": 29.94,
+   "end": 30.5
+  },
+  {
+   "w": "who",
+   "start": 30.52,
+   "end": 30.68
+  },
+  {
+   "w": "pays",
+   "start": 30.7,
+   "end": 30.88
+  },
+  {
+   "w": "the",
+   "start": 30.9,
+   "end": 31.08
+  },
+  {
+   "w": "bill.",
+   "start": 31.1,
+   "end": 31.402
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 6.312,
+  "coal": 10.98,
+  "court": 17.44,
+  "cost": 22.86,
+  "twist": 29.66
+ },
+ "numbers": [
+  {
+   "show": "5",
+   "spoken": "five",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "$303M",
+   "spoken": "Three hundred three million dollars",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "Trump's",
+  "team",
+  "declared",
+  "a",
+  "power",
+  "grade",
+  "emergency",
+  "in",
+  "five",
+  "states.",
+  "Is",
+  "yours",
+  "about",
+  "to",
+  "go",
+  "dark?",
+  "No,",
+  "it's",
+  "not",
+  "a",
+  "blackout",
+  "warning.",
+  "But",
+  "look",
+  "what",
+  "these",
+  "orders",
+  "really",
+  "do.",
+  "They",
+  "tell",
+  "old",
+  "coal",
+  "plants",
+  "in",
+  "Washington,",
+  "Tennessee,",
+  "Indiana,",
+  "Colorado,",
+  "and",
+  "Minnesota.",
+  "be",
+  "ready",
+  "this",
+  "winter.",
+  "In",
+  "September,",
+  "a",
+  "federal",
+  "court",
+  "threw",
+  "out",
+  "an",
+  "order",
+  "like",
+  "this",
+  "in",
+  "Michigan.",
+  "Not",
+  "illegally.",
+  "legal",
+  "emergency.",
+  "That",
+  "plant's",
+  "net",
+  "cost",
+  "so",
+  "far",
+  "$303",
+  "million,",
+  "so",
+  "the",
+  "lights",
+  "are",
+  "probably",
+  "fine.",
+  "The",
+  "real",
+  "fight",
+  "is",
+  "who",
+  "pays",
+  "the",
+  "bill."
+ ]
+}
