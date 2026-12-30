@@ -25,13 +25,13 @@
   },
   {
    "at": "coal",
-   "big": "WA TN IN CO MN",
+   "big": "ONLY THESE 5 STATES",
    "color": "gold",
-   "tag": "OLD COAL PLANTS: BE READY",
-   "img": "20261230-us-grid/real/plant-1.jpg",
-   "credit": "PHOTO: HATCHETMAN86 / COMMONS",
+   "tag": "DECEMBER ORDERS · WA TN IN CO MN",
+   "img": "20261230-us-grid/real/map-0.jpg",
+   "credit": "MAP: US-ATLAS / U.S. CENSUS BUREAU",
    "fit": "cover",
-   "focus": "88% 50%"
+   "focus": "50% 50%"
   },
   {
    "at": "court",
