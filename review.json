@@ -1,0 +1,23 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified claim: Trump’s team declared a power‑grid emergency in five states (no source)",
+    "Unverified claim: Orders tell old coal plants in WA, TN, IN, CO, MN to be ready this winter (no source)",
+    "Unverified claim: A federal court in September threw out a similar order in Michigan (no source)",
+    "Unverified claim: Plant’s net cost so far is $303 M (no source)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "No number mismatches, but the script contains multiple unverified factual claims without sources and provides no hook options."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
