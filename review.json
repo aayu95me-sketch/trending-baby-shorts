@@ -1,0 +1,29 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Virat Kohli ke athaasi shatak – claim of 80 centuries without any source",
+    "Aakash Chopra ke hisaab se, lagbhag tees – claim about ~30 ODIs remaining, no attribution",
+    "Kohli har teen‑chaar pari mein ek shatak laga rahe hain – rate claim without source",
+    "Lagbhag aath‑nou… sattaanve ke aas‑paas – projected total centuries claim without verification",
+    "Pehla mauka? Teen January, Zimbabwe ke khilaaf – specific match date claim without evidence"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "baarah aur shatak (unnatural phrasing, would say ‘aur 12 shatak’)",
+    "teen‑chaar pari (unnatural, would say ‘teen‑chaar matches’)",
+    "sattaanve (odd spelling/pronunciation)",
+    "Teen January (should be ‘3 January’)"
+   ],
+   "one_line_verdict": "Script contains multiple unverified numeric claims and several awkward Hinglish expressions; it needs source attribution and language polishing before use."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

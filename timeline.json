@@ -1,0 +1,488 @@
+{
+ "total": 26.705,
+ "voice": "20261230-kohli-100/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Virat Kohli ke athaasi shatak. Kya wo Sachin ke sau tak pahunchenge?",
+   "end": 3.947
+  },
+  {
+   "start": 4.32,
+   "text": "Mumkin hai. Lekin ab sirf ODI bache hain. Aakash Chopra ke hisaab se, lagbhag tees.",
+   "end": 9.015
+  },
+  {
+   "start": 9.254,
+   "text": "Chahiye baarah aur shatak. Yaani har dhaai match mein ek.",
+   "end": 12.43
+  },
+  {
+   "start": 12.676,
+   "text": "Champions Trophy ke baad, Kohli har teen-chaar pari mein ek shatak laga rahe hain.",
+   "end": 16.63
+  },
+  {
+   "start": 16.935,
+   "text": "Isi raftaar se? Lagbhag aath-nau. Yaani sau nahi, sattaanve ke aas-paas.",
+   "end": 21.296
+  },
+  {
+   "start": 21.533,
+   "text": "Aur teen shatak kam. Pehla mauka? Teen January, Zimbabwe ke khilaaf.",
+   "end": 25.705
+  }
+ ],
+ "words": [
+  {
+   "w": "Virat",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "w": "Kohli",
+   "start": 0.44,
+   "end": 0.8
+  },
+  {
+   "w": "ke",
+   "start": 0.82,
+   "end": 1.241
+  },
+  {
+   "w": "athaasi",
+   "start": 1.261,
+   "end": 1.66
+  },
+  {
+   "w": "shatak.",
+   "start": 1.68,
+   "end": 2.401
+  },
+  {
+   "w": "Kya",
+   "start": 2.421,
+   "end": 2.52
+  },
+  {
+   "w": "wo",
+   "start": 2.54,
+   "end": 2.64
+  },
+  {
+   "w": "Sachin",
+   "start": 2.66,
+   "end": 2.94
+  },
+  {
+   "w": "ke",
+   "start": 2.96,
+   "end": 3.03
+  },
+  {
+   "w": "sau",
+   "start": 3.05,
+   "end": 3.12
+  },
+  {
+   "w": "tak",
+   "start": 3.14,
+   "end": 3.42
+  },
+  {
+   "w": "pahunchenge?",
+   "start": 3.44,
+   "end": 4.24
+  },
+  {
+   "w": "Mumkin",
+   "start": 4.32,
+   "end": 4.68
+  },
+  {
+   "w": "hai.",
+   "start": 4.7,
+   "end": 5.11
+  },
+  {
+   "w": "Lekin",
+   "start": 5.13,
+   "end": 5.325
+  },
+  {
+   "w": "ab",
+   "start": 5.345,
+   "end": 5.54
+  },
+  {
+   "w": "sirf",
+   "start": 5.56,
+   "end": 5.82
+  },
+  {
+   "w": "ODI",
+   "start": 5.84,
+   "end": 6.16
+  },
+  {
+   "w": "bache",
+   "start": 6.18,
+   "end": 6.4
+  },
+  {
+   "w": "hain.",
+   "start": 6.42,
+   "end": 6.764
+  },
+  {
+   "w": "Aakash",
+   "start": 6.784,
+   "end": 7.28
+  },
+  {
+   "w": "Chopra",
+   "start": 7.3,
+   "end": 7.6
+  },
+  {
+   "w": "ke",
+   "start": 7.62,
+   "end": 7.74
+  },
+  {
+   "w": "hisaab",
+   "start": 7.76,
+   "end": 8.08
+  },
+  {
+   "w": "se,",
+   "start": 8.1,
+   "end": 8.26
+  },
+  {
+   "w": "lagbhag",
+   "start": 8.28,
+   "end": 8.747
+  },
+  {
+   "w": "tees.",
+   "start": 8.767,
+   "end": 9.234
+  },
+  {
+   "w": "Chahiye",
+   "start": 9.254,
+   "end": 9.64
+  },
+  {
+   "w": "baarah",
+   "start": 9.66,
+   "end": 10.02
+  },
+  {
+   "w": "aur",
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "w": "shatak.",
+   "start": 10.22,
+   "end": 10.786
+  },
+  {
+   "w": "Yaani",
+   "start": 10.806,
+   "end": 11.12
+  },
+  {
+   "w": "har",
+   "start": 11.14,
+   "end": 11.34
+  },
+  {
+   "w": "dhaai",
+   "start": 11.36,
+   "end": 11.66
+  },
+  {
+   "w": "match",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "w": "mein",
+   "start": 11.94,
+   "end": 12.08
+  },
+  {
+   "w": "ek.",
+   "start": 12.1,
+   "end": 12.656
+  },
+  {
+   "w": "Champions",
+   "start": 12.676,
+   "end": 13.12
+  },
+  {
+   "w": "Trophy",
+   "start": 13.14,
+   "end": 13.46
+  },
+  {
+   "w": "ke",
+   "start": 13.48,
+   "end": 13.64
+  },
+  {
+   "w": "baad,",
+   "start": 13.66,
+   "end": 14.163
+  },
+  {
+   "w": "Kohli",
+   "start": 14.183,
+   "end": 14.44
+  },
+  {
+   "w": "har",
+   "start": 14.46,
+   "end": 14.66
+  },
+  {
+   "w": "teen-chaar",
+   "start": 14.68,
+   "end": 15.12
+  },
+  {
+   "w": "pari",
+   "start": 15.14,
+   "end": 15.38
+  },
+  {
+   "w": "mein",
+   "start": 15.4,
+   "end": 15.6
+  },
+  {
+   "w": "ek",
+   "start": 15.62,
+   "end": 15.72
+  },
+  {
+   "w": "shatak",
+   "start": 15.74,
+   "end": 16.02
+  },
+  {
+   "w": "laga",
+   "start": 16.04,
+   "end": 16.24
+  },
+  {
+   "w": "rahe",
+   "start": 16.26,
+   "end": 16.44
+  },
+  {
+   "w": "hain.",
+   "start": 16.46,
+   "end": 16.915
+  },
+  {
+   "w": "Isi",
+   "start": 16.935,
+   "end": 17.14
+  },
+  {
+   "w": "raftaar",
+   "start": 17.16,
+   "end": 17.52
+  },
+  {
+   "w": "se?",
+   "start": 17.54,
+   "end": 17.976
+  },
+  {
+   "w": "Lagbhag",
+   "start": 17.996,
+   "end": 18.4
+  },
+  {
+   "w": "aath-nau.",
+   "start": 18.42,
+   "end": 19.18
+  },
+  {
+   "w": "Yaani",
+   "start": 19.2,
+   "end": 19.46
+  },
+  {
+   "w": "sau",
+   "start": 19.48,
+   "end": 19.74
+  },
+  {
+   "w": "nahi,",
+   "start": 19.76,
+   "end": 20.08
+  },
+  {
+   "w": "sattaanve",
+   "start": 20.1,
+   "end": 20.58
+  },
+  {
+   "w": "ke",
+   "start": 20.6,
+   "end": 20.72
+  },
+  {
+   "w": "aas-paas.",
+   "start": 20.74,
+   "end": 21.513
+  },
+  {
+   "w": "Aur",
+   "start": 21.533,
+   "end": 21.7
+  },
+  {
+   "w": "teen",
+   "start": 21.72,
+   "end": 22.1
+  },
+  {
+   "w": "shatak",
+   "start": 22.12,
+   "end": 22.26
+  },
+  {
+   "w": "kam.",
+   "start": 22.28,
+   "end": 22.46
+  },
+  {
+   "w": "Pehla",
+   "start": 22.48,
+   "end": 23.18
+  },
+  {
+   "w": "mauka?",
+   "start": 23.2,
+   "end": 23.8
+  },
+  {
+   "w": "Teen",
+   "start": 23.82,
+   "end": 24.06
+  },
+  {
+   "w": "January,",
+   "start": 24.08,
+   "end": 24.691
+  },
+  {
+   "w": "Zimbabwe",
+   "start": 24.711,
+   "end": 25.2
+  },
+  {
+   "w": "ke",
+   "start": 25.22,
+   "end": 25.32
+  },
+  {
+   "w": "khilaaf.",
+   "start": 25.34,
+   "end": 25.705
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 4.32,
+  "lekin": 5.13,
+  "need": 9.254,
+  "ct": 12.676,
+  "rate": 16.935,
+  "twist": 21.533
+ },
+ "numbers": [],
+ "heard": [
+  "विराद",
+  "कोली",
+  "के",
+  "अथासी",
+  "शतक",
+  "क्या",
+  "वो",
+  "सचिन",
+  "के",
+  "सोतक",
+  "पहचेंगे?",
+  "मुमकिन",
+  "है",
+  "लिकिन",
+  "अप",
+  "सरफ",
+  "वन्दे",
+  "बचे",
+  "है",
+  "आखाश",
+  "चोप्डा",
+  "के",
+  "हिसाथ",
+  "विराद",
+  "से",
+  "लगबख्दीस",
+  "चाहिये",
+  "बारा",
+  "और",
+  "शतक",
+  "यानी",
+  "हर",
+  "दही",
+  "मच",
+  "मे",
+  "एक",
+  "चंपींट",
+  "श्ट्रोफी",
+  "के",
+  "बाद",
+  "खोली",
+  "हर",
+  "टींच़ा",
+  "पारी",
+  "में",
+  "एक",
+  "शतक",
+  "लगा",
+  "रहे",
+  "है.",
+  "इसी",
+  "रफ्तार",
+  "से",
+  "लगबबग",
+  "आप्टनो,",
+  "यहनी",
+  "सो",
+  "नहीं",
+  "सतान्मे",
+  "के",
+  "आसपास.",
+  "और",
+  "तींचार",
+  "पारी",
+  "तक",
+  "कम",
+  "पहला",
+  "मोगका",
+  "तीन",
+  "जन्वरी",
+  "जिम्बाभवे",
+  "के",
+  "खिलाफ"
+ ]
+}
