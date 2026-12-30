@@ -1,6 +1,6 @@
 {
  "banner": "SETTLE THE DEBATE",
- "note": "SOURCE: 24/7 WALL ST · OWN S&P 500 CALCULATION · HISTORY, NOT ADVICE",
+ "note": "SOURCE: 24/7 WALL ST · OWN S&P 500 CALCULATION",
  "loopTail": 0.5,
  "scenes": [
   {
@@ -25,7 +25,7 @@
   },
   {
    "at": "real",
-   "big": "REAL S&P, 1987-2026",
+   "big": "REAL S&P SINCE 1987",
    "color": "gold",
    "tag": "WE RAN THE ACTUAL MARKET",
    "img": "20261230-us-ramsey/real/dave-7.jpg",
@@ -34,13 +34,13 @@
    "focus": "72% 40%"
   },
   {
-   "at": "short",
+   "at": 16.6,
    "color": "gold",
    "tag": "40 YEARS, $200 A MONTH",
-   "img": "20261230-us-ramsey/real/dave-6.jpg",
-   "credit": "PHOTO: GAGE SKIDMORE / COMMONS",
+   "img": "20261230-us-ramsey/real/dave-2.jpg",
+   "credit": "PHOTO: 24/7 WALL ST",
    "fit": "cover",
-   "focus": "50% 25%",
+   "focus": "40% 50%",
    "bars": [
     [
      "PAID",
@@ -62,10 +62,10 @@
    "big": "-50% NEEDS +100%",
    "color": "red",
    "tag": "WHY THE AVERAGE LIES",
-   "img": "20261230-us-ramsey/real/dave-2.jpg",
-   "credit": "PHOTO: 24/7 WALL ST",
+   "img": "20261230-us-ramsey/real/dave-6.jpg",
+   "credit": "PHOTO: GAGE SKIDMORE / COMMONS",
    "fit": "cover",
-   "focus": "40% 50%"
+   "focus": "50% 25%"
   },
   {
    "at": "paid",
