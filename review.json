@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified claim that Draymond Green is being traded to Washington.",
+    "Statement that NBA rules prohibit a team that traded a player from re-signing him after a buyout may be inaccurate.",
+    "Claim that Warriors would spend too much to sign a released player over $15M is opinionated and lacks source.",
+    "Salary figure $27.7M for Draymond Green presented without citation."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "\"Draymond@hook\" phrasing is awkward.",
+    "\"Not@answer\" unnatural.",
+    "\"Rule@one one:\" and \"Rule@two two:\" contain redundant wording.",
+    "\"But next@july summer\" is clunky."
+   ],
+   "one_line_verdict": "The script contains unverified rumors and questionable rule claims, uses subjective language without sources, and includes several awkward, non‑American phrasing that need revision."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
