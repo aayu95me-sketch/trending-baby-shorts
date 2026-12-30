@@ -1,0 +1,85 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: CRICINFO VIA NEWSBYTES · ADDA247 · MCGOO",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "1 SAAL · 50 WICKET",
+   "color": "gold",
+   "tag": "SHREE CHARANI · T20I 2026",
+   "img": "20261230-charani-50/real/news-0.jpg",
+   "credit": "PHOTO: ADDA247",
+   "fit": "cover",
+   "focus": "45% 25%"
+  },
+  {
+   "at": "answer",
+   "big": "PEHLI BAAR",
+   "color": "green",
+   "tag": "FULL MEMBER DESH SE PEHLI PLAYER",
+   "img": "20261230-charani-50/real/news-1.jpg",
+   "credit": "PHOTO: REVSPORTZ",
+   "fit": "cover",
+   "focus": "50% 20%"
+  },
+  {
+   "at": "lekin",
+   "big": "ARSHDEEP 43 · AXAR 40",
+   "color": "red",
+   "tag": "2026 MEIN T20I WICKET",
+   "img": "20261230-charani-50/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIPEDIA (PMO)",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "matches",
+   "big": "27 MATCH · AVG 12",
+   "color": "gold",
+   "tag": "AVERAGE 11.98 · ECONOMY 5.91",
+   "img": "20261230-charani-50/real/news-0.jpg",
+   "credit": "PHOTO: ADDA247",
+   "fit": "blur"
+  },
+  {
+   "at": "wc",
+   "big": "WORLD CUP: 14 WICKET",
+   "color": "gold",
+   "tag": "5 MATCH · TOURNAMENT MEIN SABSE ZYADA",
+   "img": "20261230-charani-50/real/news-1.jpg",
+   "credit": "PHOTO: REVSPORTZ",
+   "fit": "blur"
+  },
+  {
+   "at": "loss",
+   "big": "50va WICKET, HAAR MEIN",
+   "color": "red",
+   "tag": "SA 179/6 · INDIA 150/9 · SERIES 1-1",
+   "img": "20261230-charani-50/real/news-2.jpg",
+   "credit": "PHOTO: MCGOO",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "twist",
+   "big": "DECIDER AAJ 9:30 PM",
+   "color": "gold",
+   "tag": "3rd T20I · POTCHEFSTROOM · RECORD 51?",
+   "img": "20261230-charani-50/real/news-0.jpg",
+   "credit": "PHOTO: ADDA247",
+   "fit": "cover",
+   "focus": "45% 25%"
+  },
+  {
+   "at": "end",
+   "big": "1 SAAL · 50 WICKET",
+   "color": "gold",
+   "tag": "SHREE CHARANI · T20I 2026",
+   "img": "20261230-charani-50/real/news-0.jpg",
+   "credit": "PHOTO: ADDA247",
+   "fit": "cover",
+   "focus": "45% 25%"
+  }
+ ]
+}
