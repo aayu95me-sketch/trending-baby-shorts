@@ -1,0 +1,484 @@
+{
+ "total": 28.793,
+ "voice": "20261230-charani-50/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Shree Charani: ek saal, pachaas T-twenty wicket. Aisa pehle kisi ne kiya?",
+   "end": 4.423
+  },
+  {
+   "start": 4.78,
+   "text": "Kisi bade cricket desh ke player ne nahi. Lekin is saal Arshdeep bhi taintalis pe ruk gaye, Axar chaalis pe.",
+   "end": 10.573
+  },
+  {
+   "start": 10.974,
+   "text": "Sattais match, aur average? Sirf baarah.",
+   "end": 14.361
+  },
+  {
+   "start": 14.665,
+   "text": "World Cup mein bhi sabse zyada wicket: paanch match, chaudah.",
+   "end": 17.744
+  },
+  {
+   "start": 18.08,
+   "text": "Lekin pachaasva wicket aaya haar mein. South Africa jeeta, series ab ek-ek.",
+   "end": 22.652
+  },
+  {
+   "start": 22.993,
+   "text": "Aur decider? Aaj raat saadhe nau baje. Ek wicket aur, aur record ikyaavan.",
+   "end": 27.793
+  }
+ ],
+ "words": [
+  {
+   "w": "Shree",
+   "start": 0.0,
+   "end": -0.02
+  },
+  {
+   "w": "Charani:",
+   "start": 0.0,
+   "end": -0.02
+  },
+  {
+   "w": "ek",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "w": "saal,",
+   "start": 0.28,
+   "end": 0.94
+  },
+  {
+   "w": "pachaas",
+   "start": 0.96,
+   "end": 1.76
+  },
+  {
+   "w": "T-twenty",
+   "start": 1.86,
+   "end": 2.36
+  },
+  {
+   "w": "wicket.",
+   "start": 2.38,
+   "end": 3.09
+  },
+  {
+   "w": "Aisa",
+   "start": 3.11,
+   "end": 3.36
+  },
+  {
+   "w": "pehle",
+   "start": 3.38,
+   "end": 3.68
+  },
+  {
+   "w": "kisi",
+   "start": 3.7,
+   "end": 3.92
+  },
+  {
+   "w": "ne",
+   "start": 3.94,
+   "end": 4.06
+  },
+  {
+   "w": "kiya?",
+   "start": 4.08,
+   "end": 4.76
+  },
+  {
+   "w": "Kisi",
+   "start": 4.78,
+   "end": 5.0
+  },
+  {
+   "w": "bade",
+   "start": 5.02,
+   "end": 5.3
+  },
+  {
+   "w": "cricket",
+   "start": 5.32,
+   "end": 5.64
+  },
+  {
+   "w": "desh",
+   "start": 5.66,
+   "end": 5.82
+  },
+  {
+   "w": "ke",
+   "start": 5.84,
+   "end": 6.0
+  },
+  {
+   "w": "player",
+   "start": 6.02,
+   "end": 6.2
+  },
+  {
+   "w": "ne",
+   "start": 6.22,
+   "end": 6.4
+  },
+  {
+   "w": "nahi.",
+   "start": 6.42,
+   "end": 7.02
+  },
+  {
+   "w": "Lekin",
+   "start": 7.04,
+   "end": 7.36
+  },
+  {
+   "w": "is",
+   "start": 7.38,
+   "end": 7.58
+  },
+  {
+   "w": "saal",
+   "start": 7.6,
+   "end": 7.78
+  },
+  {
+   "w": "Arshdeep",
+   "start": 7.8,
+   "end": 8.26
+  },
+  {
+   "w": "bhi",
+   "start": 8.28,
+   "end": 8.4
+  },
+  {
+   "w": "taintalis",
+   "start": 8.42,
+   "end": 8.82
+  },
+  {
+   "w": "pe",
+   "start": 8.84,
+   "end": 9.035
+  },
+  {
+   "w": "ruk",
+   "start": 9.055,
+   "end": 9.25
+  },
+  {
+   "w": "gaye,",
+   "start": 9.27,
+   "end": 9.465
+  },
+  {
+   "w": "Axar",
+   "start": 9.485,
+   "end": 9.92
+  },
+  {
+   "w": "chaalis",
+   "start": 9.94,
+   "end": 10.34
+  },
+  {
+   "w": "pe.",
+   "start": 10.36,
+   "end": 10.954
+  },
+  {
+   "w": "Sattais",
+   "start": 10.974,
+   "end": 11.66
+  },
+  {
+   "w": "match,",
+   "start": 11.68,
+   "end": 12.16
+  },
+  {
+   "w": "aur",
+   "start": 12.18,
+   "end": 12.72
+  },
+  {
+   "w": "average?",
+   "start": 12.74,
+   "end": 13.507
+  },
+  {
+   "w": "Sirf",
+   "start": 13.527,
+   "end": 13.88
+  },
+  {
+   "w": "baarah.",
+   "start": 13.9,
+   "end": 14.645
+  },
+  {
+   "w": "World",
+   "start": 14.665,
+   "end": 15.04
+  },
+  {
+   "w": "Cup",
+   "start": 15.06,
+   "end": 15.16
+  },
+  {
+   "w": "mein",
+   "start": 15.18,
+   "end": 15.34
+  },
+  {
+   "w": "bhi",
+   "start": 15.36,
+   "end": 15.56
+  },
+  {
+   "w": "sabse",
+   "start": 15.58,
+   "end": 15.68
+  },
+  {
+   "w": "zyada",
+   "start": 15.7,
+   "end": 15.94
+  },
+  {
+   "w": "wicket:",
+   "start": 15.96,
+   "end": 16.49
+  },
+  {
+   "w": "paanch",
+   "start": 16.51,
+   "end": 16.74
+  },
+  {
+   "w": "match,",
+   "start": 16.76,
+   "end": 17.06
+  },
+  {
+   "w": "chaudah.",
+   "start": 17.08,
+   "end": 17.88
+  },
+  {
+   "w": "Lekin",
+   "start": 18.08,
+   "end": 18.42
+  },
+  {
+   "w": "pachaasva",
+   "start": 18.44,
+   "end": 18.98
+  },
+  {
+   "w": "wicket",
+   "start": 19.0,
+   "end": 19.26
+  },
+  {
+   "w": "aaya",
+   "start": 19.28,
+   "end": 19.5
+  },
+  {
+   "w": "haar",
+   "start": 19.52,
+   "end": 19.8
+  },
+  {
+   "w": "mein.",
+   "start": 19.82,
+   "end": 20.247
+  },
+  {
+   "w": "South",
+   "start": 20.267,
+   "end": 20.693
+  },
+  {
+   "w": "Africa",
+   "start": 20.713,
+   "end": 21.14
+  },
+  {
+   "w": "jeeta,",
+   "start": 21.16,
+   "end": 21.68
+  },
+  {
+   "w": "series",
+   "start": 21.7,
+   "end": 22.1
+  },
+  {
+   "w": "ab",
+   "start": 22.12,
+   "end": 22.2
+  },
+  {
+   "w": "ek-ek.",
+   "start": 22.22,
+   "end": 22.973
+  },
+  {
+   "w": "Aur",
+   "start": 22.993,
+   "end": 23.1
+  },
+  {
+   "w": "decider?",
+   "start": 23.12,
+   "end": 23.834
+  },
+  {
+   "w": "Aaj",
+   "start": 23.854,
+   "end": 24.18
+  },
+  {
+   "w": "raat",
+   "start": 24.2,
+   "end": 24.42
+  },
+  {
+   "w": "saadhe",
+   "start": 24.44,
+   "end": 24.58
+  },
+  {
+   "w": "nau",
+   "start": 24.6,
+   "end": 24.74
+  },
+  {
+   "w": "baje.",
+   "start": 24.76,
+   "end": 25.14
+  },
+  {
+   "w": "Ek",
+   "start": 25.16,
+   "end": 25.78
+  },
+  {
+   "w": "wicket",
+   "start": 25.8,
+   "end": 26.06
+  },
+  {
+   "w": "aur,",
+   "start": 26.08,
+   "end": 26.478
+  },
+  {
+   "w": "aur",
+   "start": 26.498,
+   "end": 26.72
+  },
+  {
+   "w": "record",
+   "start": 26.74,
+   "end": 27.38
+  },
+  {
+   "w": "ikyaavan.",
+   "start": 27.4,
+   "end": 27.793
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 4.78,
+  "lekin": 7.04,
+  "matches": 10.974,
+  "wc": 14.665,
+  "loss": 18.08,
+  "twist": 22.993
+ },
+ "numbers": [],
+ "heard": [
+  "एक",
+  "साल",
+  "पच्छास",
+  "टीचवंटी",
+  "विखेत,",
+  "एसा",
+  "पहले",
+  "किसी",
+  "ने",
+  "किया?",
+  "किसी",
+  "बडए",
+  "क्योट",
+  "ड़ेशके",
+  "प्लेरने",
+  "नहीं.",
+  "लेकिन",
+  "इस",
+  "यस",
+  "वरष़े",
+  "किया",
+  "भी",
+  "तेंटालिस",
+  "पे",
+  "रुगगगें",
+  "अक्षर",
+  "चालिस",
+  "पे",
+  "सत्टाएस",
+  "मैज",
+  "और",
+  "अवरिज",
+  "च्छर्फ",
+  "भारा",
+  "वोल्ट",
+  "कप",
+  "में",
+  "बी",
+  "से",
+  "ज़ादा",
+  "विकेत,",
+  "पाच",
+  "मैज",
+  "चोडा,",
+  "लएकिं",
+  "पच्छास्वा",
+  "विकेत",
+  "आया",
+  "हार",
+  "में,",
+  "साच्वरी",
+  "का",
+  "जीदा",
+  "सीरी...",
+  "अ",
+  "बेखेक",
+  "और",
+  "दिसाइडर",
+  "आज",
+  "राज",
+  "साडे",
+  "नोबजे",
+  "एक",
+  "विके",
+  "तोर",
+  "और",
+  "लिकोड",
+  "एक",
+  "यावन"
+ ]
+}

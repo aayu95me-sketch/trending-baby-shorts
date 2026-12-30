@@ -1,0 +1,28 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified statistical claim: \"ek saal, pachaas T‑twenty wicket\" presented as fact without source",
+    "Unverified claim: \"Arshdeep bhi taintalis pe ruk gaye, Axar chaalis pe\" lacks citation",
+    "Unverified claim: \"World Cup mein sabse zyada wicket: paanch match, chaudah\" lacks source"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "T‑twenty",
+    "taintalis",
+    "Sattais@matches",
+    "ikyaavan",
+    "pachaas T‑twenty"
+   ],
+   "one_line_verdict": "The script contains several unverified cricket statistics and a few unnatural Hinglish terms, with no hook options provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
