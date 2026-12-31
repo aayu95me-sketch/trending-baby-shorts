@@ -1,3 +1,2 @@
-# Dec 31 r2: KEEP_PAUSES 0.7, new voice takes
+# Dec 31 r3: decider shorter (36 s -> ~32)
 20261231-indw-decider
-20261231-whatsapp-1jan
