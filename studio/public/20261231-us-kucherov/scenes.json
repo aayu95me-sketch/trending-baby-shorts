@@ -65,31 +65,35 @@
   },
   {
    "at": "home",
-   "big": "NO PAY",
    "color": "red",
-   "tag": "SUSPENDED UNTIL TRADED",
    "fit": "cover",
    "focus": "50% 30%",
    "credit": "PHOTO: DT8605 (CC0)",
-   "videos": [
-    "20261231-us-kucherov/real/kuch-7.jpg"
-   ]
+   "img": "20261231-us-kucherov/real/kuch-6.jpg",
+   "headline": {
+    "source": "NHL.com",
+    "date": "Dec 30, 2026",
+    "title": "Kucherov suspended without pay by Lightning, will be traded"
+   }
   },
   {
-   "at": "payoff",
-   "big": "\"DOESN'T COME DOWN TO ONE EVENT\"",
-   "color": "gold",
-   "tag": "GM JULIEN BRISEBOIS",
+   "at": "take",
+   "big": "MORE LIKE A BREAKUP",
+   "color": "red",
+   "tag": "OUR TAKE",
+   "videos": [
+    "20261231-us-kucherov/real/news-2.jpg",
+    "20261231-us-kucherov/real/kuch-7.jpg"
+   ],
    "fit": "cover",
-   "focus": "45% 30%",
-   "credit": "PHOTO: YAHOO SPORTS",
-   "img": "20261231-us-kucherov/real/news-2.jpg"
+   "focus": "48% 30%",
+   "credit": "PHOTO: YAHOO SPORTS \u00b7 DT8605 (CC0)"
   },
   {
    "at": "verdict",
-   "big": "IT'S A BREAKUP",
-   "color": "red",
-   "tag": "THE ANSWER: NOT ONE MISTAKE",
+   "big": "HOME UNTIL TRADED",
+   "color": "gold",
+   "tag": "TEAM: IT WASN'T ONE THING",
    "fit": "cover",
    "focus": "50% 35%",
    "credit": "PHOTO: RESOLUTE (CC BY-SA 3.0) \u00b7 DT8605 (CC0)",
@@ -97,7 +101,8 @@
    "videos": [
     "20261231-us-kucherov/real/kuch-4.jpg",
     "20261231-us-kucherov/real/kuch-8.jpg"
-   ]
+   ],
+   "note": "WHOSE SIDE ARE YOU ON? \u00b7 FOLLOW FOR THE NEXT DEBATE"
   }
  ]
 }

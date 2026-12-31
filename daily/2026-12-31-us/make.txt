@@ -1,7 +1,3 @@
+# round 6: council fixes
 20261231-us-kucherov
 20261231-us-pascal
-20261231-us-virus
-# round 2: 3.8 voice fix
-# round 3: more cuts
-# round 4: more emotion
-# round 5: verdict endings

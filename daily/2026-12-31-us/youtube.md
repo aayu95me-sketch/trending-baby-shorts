@@ -5,7 +5,7 @@ Not made for kids. Language English (US). AI voice disclosed in the description 
 Title: So what did Kucherov actually do? #Kucherov #NHL
 Description:
 The Tampa Bay Lightning suspended Nikita Kucherov without pay and told him to stay away until a trade is arranged. The team gave no specifics. Here is the story behind it, from the October trade request to the reported $120M vs $90M contract gap.
-Contract figures are as reported by The Athletic. "It's a breakup" is our opinion.
+Contract figures are as reported by The Athletic. "More like a breakup" is our opinion, not something the team said.
 Sources: AP via ABC News, NHL.com, Yahoo Sports / Athlon.
 Photos: TSN, Bleacher Report / Getty, Yahoo Sports, NHL.com, DT8605 (CC0), Resolute (CC BY-SA 3.0).
 Tags: nikita kucherov, kucherov suspension, what did kucherov do, kucherov trade, tampa bay lightning, lightning, nhl, nhl trade rumors

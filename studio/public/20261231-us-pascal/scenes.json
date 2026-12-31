@@ -105,7 +105,7 @@
    "at": "verdict",
    "big": "MOVIE FLOPPED. HE DIDN'T.",
    "color": "green",
-   "tag": "THE ANSWER",
+   "tag": "OUR TAKE",
    "fit": "cover",
    "focus": "45% 35%",
    "credit": "PHOTO: COMMONS",
@@ -113,7 +113,8 @@
    "videos": [
     "20261231-us-pascal/real/pedro-3.jpg",
     "20261231-us-pascal/real/fans-3.jpg"
-   ]
+   ],
+   "note": "FLOP OR UNDERRATED? \u00b7 FOLLOW FOR THE NEXT DEBATE"
   }
  ]
 }
