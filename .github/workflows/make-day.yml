@@ -125,7 +125,7 @@ jobs:
         if: steps.reuse.outputs.reuse != '1'
         env:
           NUMCHECK_STRICT: "1"
-          KEEP_PAUSES: "0.2"
+          KEEP_PAUSES: "0.7" # 31 Dec: 0.2 cut every dramatic pause, so voices sounded read out
           ALIGN_MODEL: small
         # Whisper small sometimes loops on a window and loses words (10 Nov), so a failed check gets one more listen with medium.
         run: |

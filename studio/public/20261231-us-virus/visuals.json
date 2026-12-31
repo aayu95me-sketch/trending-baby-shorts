@@ -1,6 +1,6 @@
-{"sick":[{"og":"https://www.nbcchicago.com/news/health/health-wellness-science-news/claims-of-a-mystery-illness-flood-social-media-what-doctors-say-is-happening/4032294/"},{"og":"https://rollingout.com/2026/12/30/mystery-virus-alert-hand-sanitizer"},{"og":"https://health.yahoo.com/conditions/infectious/coronavirus/articles/mystery-virus-probably-isn-t-160355738.html"},{"wiki":"woman blowing nose tissue flu","n":3}],
-"gel":[{"wiki":"hand sanitizer pump hands","n":4}],
-"adeno":[{"wiki":"adenovirus electron micrograph","n":3},{"og":"https://en.wikipedia.org/wiki/Adenoviridae"}],
-"soap":[{"wiki":"washing hands with soap","n":4}],
-"flu":[{"wiki":"influenza virus electron micrograph colorized","n":2}],
-"test":[{"wiki":"rapid antigen test kit negative","n":4}]}
+{"gel":[{"wiki":"hand sanitizer","n":5}],"soap":[{"wiki":"hand washing soap","n":5}],
+"test":[{"wiki":"COVID-19 rapid antigen test negative","n":4},{"wiki":"antigen self test kit","n":4}],
+"flu":[{"wiki":"influenza virus particles CDC","n":3}],
+"doc":[{"wiki":"doctor laboratory swab sample PCR","n":3}],
+"post":[{"og":"https://nbcnews.com/video/experts-say-mystery-virus-going-around-may-be-adenovirus-276113989680"}],
+"trash":[{"wiki":"used COVID-19 test waste","n":3}]}
