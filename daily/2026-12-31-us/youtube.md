@@ -7,7 +7,7 @@ Description:
 The Tampa Bay Lightning suspended Nikita Kucherov without pay and told him to stay away until a trade is arranged. The team says his recent behavior "has fallen short" of its standards. The GM says it does not come down to one event, and that there is no animosity with coach Jon Cooper. Here is the story behind it, from the October trade request to the reported $120M vs $90M contract gap.
 Contract figures are as reported by The Athletic. "More like a breakup" is our opinion, not something the team said.
 Sources: AP via ABC News, NHL.com, ESPN, ClutchPoints, Yahoo Sports / Athlon.
-Photos: TSN, Bleacher Report / Getty, Yahoo Sports, NHL.com, DT8605 (CC0), Resolute (CC BY-SA 3.0).
+Photos: TSN, Bleacher Report / Getty, Yahoo Sports, NHL.com, DT8605 (CC0), Resolute (CC BY-SA 3.0), Wikimedia Commons (Jon Cooper).
 Tags: nikita kucherov, kucherov suspension, what did kucherov do, kucherov trade, tampa bay lightning, lightning, nhl, nhl trade rumors
 Pin: $30M apart on a six-year deal. Would you have paid him?
 

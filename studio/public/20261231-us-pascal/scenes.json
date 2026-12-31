@@ -57,7 +57,8 @@
    "videos": [
     "20261231-us-pascal/real/seats-2.jpg",
     "20261231-us-pascal/real/seats-1.jpg"
-   ]
+   ],
+   "barGap": 3.3
   },
   {
    "at": "flop",
@@ -66,7 +67,8 @@
    "fit": "cover",
    "focus": "45% 35%",
    "credit": "PHOTO: COMMONS",
-   "img": "20261231-us-pascal/real/fans-2.jpg"
+   "img": "20261231-us-pascal/real/fans-2.jpg",
+   "drop": true
   },
   {
    "at": "fans",
@@ -114,7 +116,8 @@
     "20261231-us-pascal/real/pedro-3.jpg",
     "20261231-us-pascal/real/fans-3.jpg"
    ],
-   "note": "FLOP OR UNDERRATED? \u00b7 FOLLOW FOR THE NEXT DEBATE"
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "ask": "FLOP OR UNDERRATED?"
   }
  ]
 }

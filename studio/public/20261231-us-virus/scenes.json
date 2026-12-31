@@ -69,7 +69,8 @@
      19
     ]
    ],
-   "barUnit": "%"
+   "barUnit": "%",
+   "barGap": 2.9
   },
   {
    "at": "test",
@@ -94,7 +95,8 @@
     "20261231-us-virus/real/sick-2.jpg",
     "20261231-us-virus/real/sick-0.jpg"
    ],
-   "note": "WHAT DID YOUR TEST SAY? \u00b7 NOT MEDICAL ADVICE \u00b7 FOLLOW US"
+   "note": "NOT MEDICAL ADVICE \u00b7 FOLLOW: WE CHECK THE NEXT SCARE TOO",
+   "ask": "WHAT DID YOUR TEST SAY?"
   }
  ]
 }
