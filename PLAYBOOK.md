@@ -230,6 +230,20 @@ number lists Musheer 50%, Gold 53%, note gaddi 52%. These rules sit on top of 6c
    music fades. Gate 4: mute and watch the last 2 s; the answer must be readable there.
 7. **Gate 1 check:** read the script aloud as if to a friend. If it sounds like a list of facts, rewrite before voicing.
 
+## 6e. Handmade feel (31 Dec 2026, Ayush: "be the best human, manual way possible... a signal that there is a human behind and
+nothing automated. That builds the trust, brand and retention.")
+
+The AI VOICE label and description footer stay exactly as they are. Never claim or imply that no AI is used. This is about craft and a
+point of view. What made reels look automated: the same rhythm on every reel (impact at 0, a whoosh on every cut, one music bed), the same
+"Haan, lekin" line 2, "Sach kya hai" title formula, and a narrator with no opinion.
+1. One true "we did the work" line ("Humne chaaron din ke aankde khud jode"). Only if true.
+2. One honest point of view line before the verdict, backed by the facts on screen.
+3. One proof shot per reel: a real screenshot of the source with the key number boxed.
+4. Vary phrasing: line 2, titles and pins are written fresh, never from a template.
+5. Comment replies answer the commenter's actual point and name what they said. No copy-paste replies.
+6. Sound: whoosh only on cuts marked `"whoosh": true` (1-2 per reel); pick the bed per mood with `"music"` in scenes.json. Build a
+   music library (more moods than music/tension1.mp3 and bed1.mp3).
+
 ## 7. Audience segments (guesses to re-test)
 
 Topics pick the segment here, so tag each reel with one segment and its default feeling, then compare stop rates:
