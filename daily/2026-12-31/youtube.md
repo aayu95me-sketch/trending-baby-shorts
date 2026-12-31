@@ -1,7 +1,7 @@
 # YouTube, Doubt Clear, 31 Dec 2026 (MH CSV 13:54 IST)
 AI voice disclosure goes in every description footer: "Voice: AI-generated (Charon)." Schedule, never instant publish. Check Studio is on Doubt Clear (UCnr4ef3wsderFvW-CKri3ZQ), not Settle The Debate.
 
-## 1. IND-W decider haar (planned 31 Dec 17:30 IST)
+## 1. IND-W decider haar, SCHEDULED -Zdim4zCgus 31 Dec 17:30 IST (Ayush card, Chrome a41e)
 File: render-20261231-indw-decider; project files trending-baby/2026-12-31/indw-decider.mp4
 Title: 7 ball, 3 wicket: India series kaise haari? Charani ka record ruka 💔 #shorts
 Description:
@@ -17,7 +17,7 @@ Tags: india women vs south africa women, ind w vs sa w 3rd t20i, india women los
 Pinned comment: Haar kiski wajah se? Batting collapse ya bowling? 👇
 Related video: Charani 50 (-N0-J7xlQnM).
 
-## 2. 1 Jan WhatsApp + bank SMS (planned 31 Dec 19:30 IST, must be live before midnight)
+## 2. 1 Jan WhatsApp + bank SMS, SCHEDULED MrGsk9at7fI 31 Dec 19:30 IST (Ayush card, Chrome a41e)
 File: render-20261231-whatsapp-1jan; project files trending-baby/2026-12-31/whatsapp-1jan.mp4
 Title: Aaj raat 12 baje WhatsApp band? Asli badlaav bank SMS mein 😳 #shorts
 Description:
