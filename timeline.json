@@ -1,0 +1,616 @@
+{
+ "total": 34.281,
+ "voice": "20261231-us-pascal/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Someone told Pedro Pascal his new movie was an absolute bomb. So he wrote back.",
+   "end": 5.036
+  },
+  {
+   "start": 5.479,
+   "text": "I haven't heard anything about you, and I don't think I ever will. Ouch.",
+   "end": 10.208
+  },
+  {
+   "start": 10.208,
+   "text": "But was the troll right?",
+   "end": 11.074
+  },
+  {
+   "start": 11.5,
+   "text": "It reportedly cost $36M . It's made about $9M .",
+   "end": 15.614
+  },
+  {
+   "start": 16.12,
+   "text": "So yeah. It flopped.",
+   "end": 17.804
+  },
+  {
+   "start": 18.015,
+   "text": "But the people who actually went? They liked it.",
+   "end": 20.152
+  },
+  {
+   "start": 20.569,
+   "text": "And that same month, he's also in Avengers Doomsday. Over $1.5B .",
+   "end": 27.36
+  },
+  {
+   "start": 27.36,
+   "text": "Our take? The troll was right about the movie, and wrong about the man. Pedro Pascal is doing just fine.",
+   "end": 33.281
+  }
+ ],
+ "words": [
+  {
+   "w": "Someone",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "told",
+   "start": 0.32,
+   "end": 0.56
+  },
+  {
+   "w": "Pedro",
+   "start": 0.58,
+   "end": 0.9
+  },
+  {
+   "w": "Pascal",
+   "start": 0.92,
+   "end": 1.24
+  },
+  {
+   "w": "his",
+   "start": 1.26,
+   "end": 1.6
+  },
+  {
+   "w": "new",
+   "start": 1.62,
+   "end": 1.76
+  },
+  {
+   "w": "movie",
+   "start": 1.78,
+   "end": 2.04
+  },
+  {
+   "w": "was",
+   "start": 2.06,
+   "end": 2.28
+  },
+  {
+   "w": "an",
+   "start": 2.3,
+   "end": 2.583
+  },
+  {
+   "w": "absolute",
+   "start": 2.603,
+   "end": 3.02
+  },
+  {
+   "w": "bomb.",
+   "start": 3.04,
+   "end": 3.84
+  },
+  {
+   "w": "So",
+   "start": 4.151,
+   "end": 4.32
+  },
+  {
+   "w": "he",
+   "start": 4.34,
+   "end": 4.44
+  },
+  {
+   "w": "wrote",
+   "start": 4.46,
+   "end": 4.58
+  },
+  {
+   "w": "back.",
+   "start": 4.6,
+   "end": 5.4
+  },
+  {
+   "w": "I",
+   "start": 5.479,
+   "end": 5.58
+  },
+  {
+   "w": "haven't",
+   "start": 5.6,
+   "end": 5.86
+  },
+  {
+   "w": "heard",
+   "start": 5.88,
+   "end": 5.94
+  },
+  {
+   "w": "anything",
+   "start": 5.96,
+   "end": 6.26
+  },
+  {
+   "w": "about",
+   "start": 6.28,
+   "end": 6.52
+  },
+  {
+   "w": "you,",
+   "start": 6.54,
+   "end": 6.88
+  },
+  {
+   "w": "and",
+   "start": 6.9,
+   "end": 7.24
+  },
+  {
+   "w": "I",
+   "start": 7.26,
+   "end": 7.36
+  },
+  {
+   "w": "don't",
+   "start": 7.38,
+   "end": 7.62
+  },
+  {
+   "w": "think",
+   "start": 7.64,
+   "end": 7.72
+  },
+  {
+   "w": "I",
+   "start": 7.74,
+   "end": 7.88
+  },
+  {
+   "w": "ever",
+   "start": 7.9,
+   "end": 8.06
+  },
+  {
+   "w": "will.",
+   "start": 8.08,
+   "end": 8.88
+  },
+  {
+   "w": "Ouch.",
+   "start": 9.119,
+   "end": 9.919
+  },
+  {
+   "w": "But",
+   "start": 10.208,
+   "end": 10.26
+  },
+  {
+   "w": "was",
+   "start": 10.28,
+   "end": 10.42
+  },
+  {
+   "w": "the",
+   "start": 10.44,
+   "end": 10.58
+  },
+  {
+   "w": "troll",
+   "start": 10.6,
+   "end": 10.74
+  },
+  {
+   "w": "right?",
+   "start": 10.76,
+   "end": 11.48
+  },
+  {
+   "w": "It",
+   "start": 11.5,
+   "end": 11.58
+  },
+  {
+   "w": "reportedly",
+   "start": 11.6,
+   "end": 12.0
+  },
+  {
+   "w": "cost",
+   "start": 12.02,
+   "end": 12.327
+  },
+  {
+   "w": "$36M",
+   "start": 12.347,
+   "end": 13.147
+  },
+  {
+   "w": ".",
+   "start": 13.447,
+   "end": 13.874
+  },
+  {
+   "w": "It's",
+   "start": 13.894,
+   "end": 14.02
+  },
+  {
+   "w": "made",
+   "start": 14.04,
+   "end": 14.26
+  },
+  {
+   "w": "about",
+   "start": 14.28,
+   "end": 15.08
+  },
+  {
+   "w": "$9M",
+   "start": 15.14,
+   "end": 15.61
+  },
+  {
+   "w": ".",
+   "start": 15.63,
+   "end": 16.1
+  },
+  {
+   "w": "So",
+   "start": 16.12,
+   "end": 16.58
+  },
+  {
+   "w": "yeah.",
+   "start": 16.6,
+   "end": 17.037
+  },
+  {
+   "w": "It",
+   "start": 17.057,
+   "end": 17.1
+  },
+  {
+   "w": "flopped.",
+   "start": 17.12,
+   "end": 17.92
+  },
+  {
+   "w": "But",
+   "start": 18.015,
+   "end": 18.06
+  },
+  {
+   "w": "the",
+   "start": 18.08,
+   "end": 18.16
+  },
+  {
+   "w": "people",
+   "start": 18.18,
+   "end": 18.34
+  },
+  {
+   "w": "who",
+   "start": 18.36,
+   "end": 18.48
+  },
+  {
+   "w": "actually",
+   "start": 18.5,
+   "end": 18.74
+  },
+  {
+   "w": "went?",
+   "start": 18.76,
+   "end": 19.56
+  },
+  {
+   "w": "They",
+   "start": 19.622,
+   "end": 19.7
+  },
+  {
+   "w": "liked",
+   "start": 19.72,
+   "end": 19.94
+  },
+  {
+   "w": "it.",
+   "start": 19.96,
+   "end": 20.549
+  },
+  {
+   "w": "And",
+   "start": 20.569,
+   "end": 20.7
+  },
+  {
+   "w": "that",
+   "start": 20.72,
+   "end": 20.84
+  },
+  {
+   "w": "same",
+   "start": 20.86,
+   "end": 21.1
+  },
+  {
+   "w": "month,",
+   "start": 21.12,
+   "end": 21.44
+  },
+  {
+   "w": "he's",
+   "start": 21.46,
+   "end": 21.68
+  },
+  {
+   "w": "also",
+   "start": 21.7,
+   "end": 21.88
+  },
+  {
+   "w": "in",
+   "start": 21.9,
+   "end": 22.16
+  },
+  {
+   "w": "Avengers",
+   "start": 22.18,
+   "end": 22.98
+  },
+  {
+   "w": "Doomsday.",
+   "start": 23.26,
+   "end": 24.06
+  },
+  {
+   "w": "Over",
+   "start": 24.722,
+   "end": 24.906
+  },
+  {
+   "w": "$1.5B",
+   "start": 24.926,
+   "end": 25.726
+  },
+  {
+   "w": ".",
+   "start": 26.63,
+   "end": 27.34
+  },
+  {
+   "w": "Our",
+   "start": 27.36,
+   "end": 27.56
+  },
+  {
+   "w": "take?",
+   "start": 27.58,
+   "end": 28.38
+  },
+  {
+   "w": "The",
+   "start": 28.41,
+   "end": 28.46
+  },
+  {
+   "w": "troll",
+   "start": 28.48,
+   "end": 28.64
+  },
+  {
+   "w": "was",
+   "start": 28.66,
+   "end": 28.82
+  },
+  {
+   "w": "right",
+   "start": 28.84,
+   "end": 28.98
+  },
+  {
+   "w": "about",
+   "start": 29.0,
+   "end": 29.14
+  },
+  {
+   "w": "the",
+   "start": 29.16,
+   "end": 29.26
+  },
+  {
+   "w": "movie,",
+   "start": 29.28,
+   "end": 29.5
+  },
+  {
+   "w": "and",
+   "start": 29.52,
+   "end": 30.08
+  },
+  {
+   "w": "wrong",
+   "start": 30.1,
+   "end": 30.26
+  },
+  {
+   "w": "about",
+   "start": 30.28,
+   "end": 30.42
+  },
+  {
+   "w": "the",
+   "start": 30.44,
+   "end": 30.56
+  },
+  {
+   "w": "man.",
+   "start": 30.58,
+   "end": 30.8
+  },
+  {
+   "w": "Pedro",
+   "start": 30.82,
+   "end": 31.5
+  },
+  {
+   "w": "Pascal",
+   "start": 31.52,
+   "end": 31.76
+  },
+  {
+   "w": "is",
+   "start": 31.78,
+   "end": 32.16
+  },
+  {
+   "w": "doing",
+   "start": 32.18,
+   "end": 32.4
+  },
+  {
+   "w": "just",
+   "start": 32.42,
+   "end": 32.9
+  },
+  {
+   "w": "fine.",
+   "start": 32.92,
+   "end": 33.281
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "quote": 5.479,
+  "question": 10.208,
+  "budget": 11.5,
+  "flop": 16.12,
+  "fans": 18.015,
+  "doom": 20.569,
+  "avengers": 22.18,
+  "verdict": 27.36
+ },
+ "numbers": [
+  {
+   "show": "$36M",
+   "spoken": "thirty six million",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "$9M",
+   "spoken": "nine",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "$1.5B",
+   "spoken": "one point five billion dollars",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "Someone",
+  "told",
+  "Pedro",
+  "Pascal",
+  "his",
+  "new",
+  "movie",
+  "was",
+  "an",
+  "absolute",
+  "bomb.",
+  "So",
+  "he",
+  "wrote",
+  "back,",
+  "I",
+  "haven't",
+  "heard",
+  "anything",
+  "about",
+  "you",
+  "and",
+  "I",
+  "don't",
+  "think",
+  "I",
+  "have.",
+  "will.",
+  "Ouch!",
+  "But",
+  "was",
+  "the",
+  "troll",
+  "right?",
+  "It",
+  "reportedly",
+  "cost",
+  "36",
+  "million.",
+  "It's",
+  "made...",
+  "about",
+  "nine.",
+  "So",
+  "yeah,",
+  "it",
+  "flopped.",
+  "But",
+  "the",
+  "people",
+  "who",
+  "actually",
+  "went,",
+  "they",
+  "liked",
+  "it.",
+  "And",
+  "that",
+  "same",
+  "month",
+  "he's",
+  "also",
+  "in",
+  "Avengers",
+  "Doomsday,",
+  "over",
+  "$1",
+  ".5",
+  "billion",
+  "dollars.",
+  "Our",
+  "take?",
+  "The",
+  "troll",
+  "was",
+  "right.",
+  "about",
+  "the",
+  "movie",
+  "and",
+  "wrong",
+  "about",
+  "the",
+  "man",
+  "Petro",
+  "Pascal",
+  "is",
+  "doing",
+  "just",
+  "fine"
+ ]
+}

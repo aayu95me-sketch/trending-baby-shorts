@@ -1,0 +1,24 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [
+    "$9M shown but spoken as \"nine\" instead of \"nine million\""
+   ],
+   "compliance_flags": [
+    "Budget figures ($36M and $9M) presented without source",
+    "Avengers revenue $1.5B presented without source",
+    "Claim that a troll called the movie \"an absolute bomb\" is unverified"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Minor spoken/visual number mismatch and several unsourced financial claims; otherwise the script is acceptable."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
