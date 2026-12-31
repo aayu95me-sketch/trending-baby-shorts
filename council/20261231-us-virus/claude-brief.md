@@ -5,3 +5,4 @@ Owner's feedback today: no emotion, no storyline, no visible ending, not enough 
 Facts (after your training, already checked, Dec 2026 dates are correct): adenovirus 3.3% of tests, flu 19.4% (week ending Dec 19); combined home tests catch flu only about 30-50% of the time per a UChicago doctor; alcohol gel works less well on adenovirus.
 Rules: no spoken "comment below"; under 36 s; max 3 money or percent figures.
 Please name the exact second where you would swipe away, and one fix for it. Also list any word the voice says wrongly or cuts off.
+New cut: last frame now says 'Negative test? Could still be flu', asks about the viewer's own test, and has a follow line. No invented personal anecdotes allowed. Score all growth factors from this reel only.
