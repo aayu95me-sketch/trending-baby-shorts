@@ -39,11 +39,10 @@
   {
    "at": "budget",
    "color": "gold",
-   "tag": "REPORTED, WORLDWIDE",
+   "tag": "IN DOLLARS, WORLDWIDE",
    "fit": "cover",
    "focus": "50% 50%",
    "credit": "PHOTO: COMMONS",
-   "img": "20261231-us-pascal/real/seats-2.jpg",
    "bars": [
     [
      "COST",
@@ -54,7 +53,11 @@
      9
     ]
    ],
-   "barUnit": "M"
+   "barUnit": "M",
+   "videos": [
+    "20261231-us-pascal/real/seats-2.jpg",
+    "20261231-us-pascal/real/seats-1.jpg"
+   ]
   },
   {
    "at": "flop",

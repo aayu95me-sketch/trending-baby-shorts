@@ -11,7 +11,10 @@
    "fit": "cover",
    "focus": "45% 30%",
    "credit": "PHOTO: TSN",
-   "img": "20261231-us-kucherov/real/news-0.jpg"
+   "videos": [
+    "20261231-us-kucherov/real/news-0.jpg",
+    "20261231-us-kucherov/real/kuch-7.jpg"
+   ]
   },
   {
    "at": "answer",
@@ -43,7 +46,7 @@
   {
    "at": "offer",
    "color": "gold",
-   "tag": "6-YEAR DEAL, REPORTED",
+   "tag": "$ OVER 6 YEARS, REPORTED",
    "fit": "cover",
    "focus": "50% 70%",
    "credit": "PHOTO: DT8605 / COMMONS",

@@ -1,6 +1,6 @@
 {
  "banner": "SETTLE THE DEBATE",
- "note": "SOURCE: CDC FLUVIEW \u00b7 NBC NEWS \u00b7 UCHICAGO DOCTOR. NOT MEDICAL ADVICE",
+ "note": "CDC FLUVIEW \u00b7 NBC \u00b7 UCHICAGO MEDICINE \u00b7 NOT MEDICAL ADVICE",
  "loopTail": 0.5,
  "scenes": [
   {
@@ -11,7 +11,10 @@
    "fit": "cover",
    "focus": "45% 40%",
    "credit": "PHOTO: NBC CHICAGO",
-   "img": "20261231-us-virus/real/sick-0.jpg"
+   "videos": [
+    "20261231-us-virus/real/sick-0.jpg",
+    "20261231-us-virus/real/post-0.jpg"
+   ]
   },
   {
    "at": "answer",
@@ -36,7 +39,6 @@
    "credit": "PHOTO: COMMONS",
    "videos": [
     "20261231-us-virus/real/soap-0.jpg",
-    "20261231-us-virus/real/adeno-0.jpg",
     "20261231-us-virus/real/soap-3.jpg"
    ]
   },
@@ -45,9 +47,9 @@
    "big": "WAIT...",
    "color": "white",
    "fit": "cover",
-   "focus": "50% 40%",
-   "credit": "PHOTO: ROLLING OUT",
-   "img": "20261231-us-virus/real/sick-1.jpg"
+   "focus": "8% 50%",
+   "credit": "PHOTO: COMMONS",
+   "img": "20261231-us-virus/real/adeno-0.jpg"
   },
   {
    "at": "flu",
@@ -75,9 +77,9 @@
    "color": "red",
    "tag": "HOME FLU TESTS",
    "fit": "cover",
-   "focus": "25% 80%",
+   "focus": "85% 50%",
    "credit": "PHOTO: COMMONS",
-   "img": "20261231-us-virus/real/test-1.jpg"
+   "img": "20261231-us-virus/real/swab-0.jpg"
   },
   {
    "at": "twist",
@@ -85,9 +87,9 @@
    "color": "gold",
    "tag": "CHECK YOUR TRASH",
    "fit": "cover",
-   "focus": "70% 50%",
-   "credit": "PHOTO: NBC NEWS",
-   "img": "20261231-us-virus/real/post-0.jpg"
+   "focus": "55% 40%",
+   "credit": "PHOTO: ROLLING OUT",
+   "img": "20261231-us-virus/real/sick-1.jpg"
   },
   {
    "at": "lied",
