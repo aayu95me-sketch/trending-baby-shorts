@@ -18,7 +18,7 @@ import { DISPLAY, FPS, GOLD, GREEN, RED, useT } from "./Kit";
 type W = { w: string; start: number; end: number };
 type Counter = { from: number; to: number; label?: string; prefix?: string; suffix?: string };
 type Headline = { source: string; title: string; date?: string };
-type Scene = { at: string | number; video?: string; videos?: string[]; img?: string; big?: string; color?: string; tag?: string; counter?: Counter; shake?: boolean; note?: string; fit?: "blur" | "cover"; focus?: string; low?: boolean; credit?: string; headline?: Headline; bars?: [string, number][]; barUnit?: string };
+type Scene = { at: string | number; video?: string; videos?: string[]; img?: string; big?: string; color?: string; tag?: string; counter?: Counter; shake?: boolean; drop?: boolean; note?: string; fit?: "blur" | "cover"; focus?: string; low?: boolean; credit?: string; headline?: Headline; bars?: [string, number][]; barUnit?: string };
 type Save = { title: string; lines: string[][]; footer?: string };
 type Spec = { mascot?: boolean; note?: string; banner?: string; loopTail?: number; save?: Save; scenes: Scene[] };
 type TL = { total: number; cues: Record<string, number>; words: W[]; caps?: string[][] | null; saveAt?: number };
@@ -225,6 +225,7 @@ const TrendShort: React.FC<Props> = ({ dir, tl, spec }) => {
   const end = tl.total + (spec.save ? SAVE : 0) + (spec.loopTail ?? 0.6);
   const at = (x: string | number) => (typeof x === "number" ? x : tl.cues[x] ?? 0);
   const starts = spec.scenes.map((s, i) => (i === 0 ? 0 : at(s.at)));
+  const drops = starts.filter((x, i) => i > 0 && spec.scenes[i].drop);
   // the last scene is the loop tail: it starts right after the voice ends and repeats frame 1's shot
   const idx = Math.max(0, starts.filter((s) => s <= t).length - 1);
   const s = spec.scenes[idx]; const from = starts[idx]; const to = starts[idx + 1] ?? end;
@@ -268,7 +269,12 @@ const TrendShort: React.FC<Props> = ({ dir, tl, spec }) => {
       <div style={{ position: "absolute", top: 70, right: 50, fontFamily: DISPLAY, letterSpacing: 2, fontSize: 28, color: "#fffc", background: "#0008", borderRadius: 8, padding: "2px 12px" }}>AI VOICE</div>
       {note && !(tl.saveAt !== undefined && t >= tl.saveAt) && <div style={{ position: "absolute", top: 1560, left: 60, right: 60, textAlign: "center", fontFamily: DISPLAY, fontSize: 34, letterSpacing: 1, color: "#fffd", textShadow: "0 2px 6px #000" }}>{note}</div>}
       <Audio src={staticFile(`${dir}/voice.wav`)} />
-      <Audio src={staticFile("music/tension1.mp3")} volume={(fr) => interpolate(fr, [0, 4, Math.max(5, tl.total * FPS - 10), end * FPS], [0.15, 0.15, 0.15, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
+      {/* drop: true on a scene (the payoff, 31 Dec "no emotion" fix) = music dips to 0 for ~0.6 s before it, then comes back with an impact hit */}
+      <Audio src={staticFile("music/tension1.mp3")} volume={(fr) => {
+        const base = interpolate(fr, [0, 4, Math.max(5, tl.total * FPS - 10), end * FPS], [0.15, 0.15, 0.15, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        const dips = drops.map((x) => interpolate(fr, [x * FPS - 24, x * FPS - 18, x * FPS, x * FPS + 6], [1, 0, 0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+        return base * Math.min(1, ...dips); }} />
+      {drops.map((x, i) => <Sequence key={`d${i}`} from={Math.round(x * FPS)} durationInFrames={30}><Audio src={staticFile("sfx/impact.wav")} volume={0.35} /></Sequence>)}
       <Sequence from={0} durationInFrames={30}><Audio src={staticFile("sfx/impact.wav")} volume={0.3} /></Sequence>
       {/* no whoosh on the loop-tail scene (it sounded like a glitch at the very end, Ayush 15 Dec); music fades to 0 */}
       {starts.map((x, i) => i === 0 || (i === starts.length - 1 && x >= tl.total - 0.05) ? null : (
