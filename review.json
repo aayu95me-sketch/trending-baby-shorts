@@ -1,0 +1,25 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Percentage claims (3% and 19%) are presented without any source or attribution",
+    "Statement that adenovirus can shrug off hand sanitizer is presented as fact without citation"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "hook",
+    "gel",
+    "adeno"
+   ],
+   "one_line_verdict": "Script is generally clear but includes unsupported percentage figures and several awkward, non‑American phrasing."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
