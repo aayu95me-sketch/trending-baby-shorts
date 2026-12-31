@@ -9,6 +9,11 @@ if os.path.exists(f"{d}/tts.txt"):
 ACCENT = ("Accent: a young Indian from Delhi speaking everyday Hinglish, with a natural Indian accent all the way through, including English words "
           "and numbers (say them the way Indians say them). Never an American or British accent. Read the transcript word for word: add, drop or change nothing. "
           "All money is Indian rupees.")
+# lang.txt = "en": US channel Settle The Debate (30 Dec), American English instead of Hinglish.
+EN = os.path.exists(f"{d}/lang.txt") and open(f"{d}/lang.txt").read().strip() == "en"
+if EN:
+    ACCENT = ("Accent: a young American, natural General American accent all the way through. "
+              "Read the transcript word for word: add, drop or change nothing. All money is US dollars.")
 # style.txt (optional, per reel): director's notes for this reel only, e.g. hyped cricket commentary (council, 26 Nov).
 STYLE_FILE = open(f"{d}/style.txt", encoding="utf-8").read().strip() if os.path.exists(f"{d}/style.txt") else ""
 style = ACCENT + " " + (os.environ.get("STYLE") or STYLE_FILE or ("Fast, young, witty Delhi explainer, Hinglish, real emotion, never a newsreader. Vary pace and pitch. "
@@ -17,6 +22,12 @@ prompt = f"### DIRECTOR'S NOTES\n{style}\n\n### TRANSCRIPT (speak only this, do 
 body = {"contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseModalities": ["AUDIO"],
                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": os.environ.get("TTS_VOICE") or "Charon"}}}}}
+# Gemini 3.8 TTS speaks everything in the prompt text, so the notes were read aloud (every 3.8 take ran ~30 s long and was thrown away).
+# It wants the style as speech_metadata on the Interactions API, and the text as the bare transcript (31 Dec, ai.google.dev speech-generation).
+STYLE38 = ("young American, natural General American accent. " if EN else "young Indian from Delhi, everyday Hinglish, natural Indian accent, also on English words. ") + (os.environ.get("STYLE") or STYLE_FILE or "Real emotion, telling a friend, never a newsreader.")
+body38 = {"input": [{"type": "user_input", "content": [{"type": "text", "text": text, "annotations": [{"type": "speech_metadata", "style": STYLE38}]}]}],
+          "response_format": {"type": "audio", "mime_type": "audio/wav"},
+          "generation_config": {"speech_config": [{"voice": os.environ.get("TTS_VOICE") or "Charon"}]}}
 # Each free Gemini TTS model has its own daily quota, so when the first one is used up try the other TTS models (all speak Puck).
 key = os.environ["GEMINI_API_KEY"]
 first = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
@@ -39,11 +50,20 @@ for model in models:
         if tries >= 8:
             break
         tries += 1
-        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=180)
+        if "-3.8-" in model:
+            r = requests.post("https://generativelanguage.googleapis.com/v1beta/interactions", headers={"x-goog-api-key": key}, json=body38 | {"model": model}, timeout=180)
+        else:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, json=body, timeout=180)
         print(model, r.status_code)
         if r.status_code != 200:
             print(r.text[:300]); break
-        pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        if "-3.8-" in model:
+            audio = [c for s in r.json().get("steps", []) for c in s.get("content", []) if c.get("type") == "audio"]
+            if not audio:
+                print("no audio in reply:", r.text[:300]); break
+            pcm = subprocess.run(["ffmpeg", "-v", "error", "-f", "wav", "-i", "-", "-f", "s16le", "-ar", "24000", "-ac", "1", "-"], input=base64.b64decode(audio[0]["data"]), capture_output=True, check=True).stdout
+        else:
+            pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
         secs = len(pcm) / 48000
         print(f"take {tries} ({model}): {secs:.1f} s for {words} words (limit {limit:.1f} s)")
         if best is None or len(pcm) < len(best):
