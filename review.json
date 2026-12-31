@@ -1,0 +1,34 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [
+    "[$120M|a hundred twenty million]",
+    "[$90M|ninety]"
+   ],
+   "compliance_flags": [
+    "Kucherov is hockey's MVP (unverified claim)",
+    "He reportedly wanted $120M (unsourced number)",
+    "They said $90M (unsourced number)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Nikita@hook",
+    "What@answer",
+    "Fans@coach",
+    "So@rewind",
+    "He@offer",
+    "Our@take",
+    "The@verdict",
+    "rewind rewind"
+   ],
+   "one_line_verdict": "The script has number mismatches, unverified claims and unsourced figures, plus several awkward placeholder tokens that sound unnatural for a US audience."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
