@@ -3,11 +3,65 @@
  "note": "SOURCE: OUTLOOK INDIA · THE HAWK · INDIA.COM",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "1-1 · AAKHRI MATCH", "color": "gold", "tag": "SMRITI KI INDIA · 2026 KA LAST MATCH", "img": "20261231-indw-decider/real/wk-0.jpg", "credit": "PHOTO: WIKIPEDIA", "fit": "cover", "focus": "50% 25%"},
-  {"at": "lekin", "big": "SIRF 7 BALL", "color": "red", "tag": "53/2 SE 58/4", "img": "20261231-indw-decider/real/news-1.jpg", "credit": "PHOTO: INDIA.COM", "fit": "cover", "focus": "60% 30%"},
-  {"at": "tumi", "big": "JEMIMAH 6 · HARMAN 1", "color": "red", "tag": "TUMI SEKHUKHUNE: 3 BALL, 2 WICKET", "img": "20261231-indw-decider/real/news-0.jpg", "credit": "PHOTO: OUTLOOK INDIA", "fit": "cover", "focus": "55% 30%"},
-  {"at": "smriti", "big": "CAPTAIN SMRITI OUT", "color": "red", "tag": "37 (28) · LBW, CHLOE TRYON", "img": "20261231-indw-decider/real/wk-0.jpg", "credit": "PHOTO: WIKIPEDIA", "fit": "blur"},
-  {"at": "answer", "drop": true, "big": "SERIES 2-1 SOUTH AFRICA", "color": "red", "tag": "INDIA 134/7 · SA 136/3 (17.2 OV)", "img": "20261231-indw-decider/real/news-2.jpg", "credit": "PHOTO: GSPORT", "fit": "cover", "focus": "50% 30%"},
-  {"at": "twist", "big": "CHARANI: ABHI BHI 50", "color": "gold", "tag": "SA KE 3 WICKET: DEEPTI 2, RENUKA 1", "img": "20261230-charani-50/real/news-0.jpg", "credit": "PHOTO: ADDA247", "fit": "cover", "focus": "45% 25%"}
+  {
+   "at": 0,
+   "big": "1-1 · AAKHRI MATCH",
+   "color": "gold",
+   "tag": "SMRITI KI INDIA · 2026 KA LAST MATCH",
+   "img": "20261231-indw-decider/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIPEDIA",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "lekin",
+   "big": "SIRF 7 BALL",
+   "color": "red",
+   "tag": "53/2 SE 58/4",
+   "img": "20261231-indw-decider/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "cover",
+   "focus": "55% 30%"
+  },
+  {
+   "at": "tumi",
+   "big": "JEMIMAH 6 · HARMAN 1",
+   "color": "red",
+   "tag": "TUMI SEKHUKHUNE: 3 BALL, 2 WICKET",
+   "img": "20261231-indw-decider/real/news-1.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "cover",
+   "focus": "60% 30%"
+  },
+  {
+   "at": "smriti",
+   "big": "CAPTAIN SMRITI OUT",
+   "color": "red",
+   "tag": "37 (28) · LBW, CHLOE TRYON",
+   "img": "20261231-indw-decider/real/news-1.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "blur"
+  },
+  {
+   "at": "answer",
+   "drop": true,
+   "big": "SERIES 2-1 SOUTH AFRICA",
+   "color": "red",
+   "tag": "INDIA 134/7 · SA 136/3 (17.2 OV)",
+   "img": "20261231-indw-decider/real/news-2.jpg",
+   "credit": "PHOTO: GSPORT",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "twist",
+   "big": "CHARANI: ABHI BHI 50",
+   "color": "gold",
+   "tag": "SA KE 3 WICKET: DEEPTI 2, RENUKA 1",
+   "img": "20261230-charani-50/real/news-0.jpg",
+   "credit": "PHOTO: ADDA247",
+   "fit": "cover",
+   "focus": "45% 25%"
+  }
  ]
 }

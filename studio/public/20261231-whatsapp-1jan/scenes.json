@@ -3,12 +3,72 @@
  "note": "SOURCE: DoT VIA BUSINESS TODAY · TECHPORTAL · HANS INDIA",
  "loopTail": 0.5,
  "scenes": [
-  {"at": 0, "big": "12 BAJE · WHATSAPP BAND?", "color": "red", "tag": "1 JANUARY 2027 KA NAYA RULE", "img": "20261231-whatsapp-1jan/real/news-0.jpg", "credit": "IMAGE: BUSINESS TODAY", "fit": "cover", "focus": "70% 50%"},
-  {"at": "answer", "big": "PURANA ACCOUNT CHALEGA", "color": "green", "tag": "31 DEC 2026 TAK KE USERS · DoT", "img": "20261208-whatsapp-sim/real/wk-0.jpg", "credit": "LOGO: WHATSAPP (WIKIMEDIA)", "fit": "blur"},
-  {"at": "lekin", "big": "KAL SE KUCH AUR BAND", "color": "red", "tag": "KYA?", "img": "20261208-whatsapp-sim/real/news-1.jpg", "credit": "IMAGE: DIGIT", "fit": "blur"},
-  {"at": "new", "big": "NAYA ACCOUNT = SIM ZAROORI", "color": "gold", "tag": "WHATSAPP · TELEGRAM · SIGNAL + 5 APPS", "img": "20261208-whatsapp-sim/real/wk-1.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "cover"},
-  {"at": "old", "big": "TABLET PE? CHALEGA", "color": "green", "tag": "BAS ALERT AAYEGA · BAAD MEIN FEATURES KAM HO SAKTE", "img": "20261208-whatsapp-sim/real/wk-4.jpg", "credit": "PHOTO: WIKIMEDIA COMMONS", "fit": "cover"},
-  {"at": "sms", "drop": true, "big": "₹500 TAK: SMS BAND", "color": "red", "tag": "HDFC 1 JAN (UPI) · ICICI 7 JAN", "img": "20261231-whatsapp-1jan/real/news-1.jpg", "credit": "IMAGE: HANS INDIA", "fit": "cover", "focus": "50% 50%"},
-  {"at": "twist", "big": "CHHOTA FRAUD, PATA KAISE?", "color": "gold", "tag": "EMAIL ALERT CHALU · ₹500 SE UPAR SMS AAYEGA", "img": "20261231-whatsapp-1jan/real/news-4.jpg", "credit": "IMAGE: TRAK.IN", "fit": "cover", "focus": "40% 50%"}
+  {
+   "at": 0,
+   "big": "12 BAJE · WHATSAPP BAND?",
+   "color": "red",
+   "tag": "1 JANUARY 2027 KA NAYA RULE",
+   "img": "20261231-whatsapp-1jan/real/news-0.jpg",
+   "credit": "IMAGE: BUSINESS TODAY",
+   "fit": "cover",
+   "focus": "70% 50%"
+  },
+  {
+   "at": "answer",
+   "big": "PURANA ACCOUNT CHALEGA",
+   "color": "green",
+   "tag": "31 DEC 2026 TAK KE USERS · DoT",
+   "img": "20261208-whatsapp-sim/real/wk-0.jpg",
+   "credit": "LOGO: WHATSAPP (WIKIMEDIA)",
+   "fit": "cover"
+  },
+  {
+   "at": "lekin",
+   "big": "KAL SE KUCH AUR BAND",
+   "color": "red",
+   "tag": "KYA?",
+   "img": "20261208-whatsapp-sim/real/news-1.jpg",
+   "credit": "IMAGE: DIGIT",
+   "fit": "cover"
+  },
+  {
+   "at": "new",
+   "big": "NAYA ACCOUNT = SIM ZAROORI",
+   "color": "gold",
+   "tag": "WHATSAPP · TELEGRAM · SIGNAL + 5 APPS",
+   "img": "20261208-whatsapp-sim/real/wk-1.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover"
+  },
+  {
+   "at": "old",
+   "big": "TABLET PE? CHALEGA",
+   "color": "green",
+   "tag": "BAS ALERT AAYEGA · BAAD MEIN FEATURES KAM HO SAKTE",
+   "img": "20261208-whatsapp-sim/real/wk-4.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover"
+  },
+  {
+   "at": "sms",
+   "drop": true,
+   "big": "₹500 TAK: SMS BAND",
+   "color": "red",
+   "tag": "HDFC 1 JAN · ICICI 7 JAN",
+   "img": "20261231-whatsapp-1jan/real/news-1.jpg",
+   "credit": "IMAGE: HANS INDIA",
+   "fit": "cover",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "twist",
+   "big": "CHHOTA FRAUD, PATA KAISE?",
+   "color": "gold",
+   "tag": "EMAIL ALERT CHALU · ₹500 SE UPAR SMS AAYEGA",
+   "img": "20261231-whatsapp-1jan/real/news-4.jpg",
+   "credit": "IMAGE: TRAK.IN",
+   "fit": "cover",
+   "focus": "40% 50%"
+  }
  ]
 }
