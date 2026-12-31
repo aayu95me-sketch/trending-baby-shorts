@@ -194,8 +194,8 @@ Where we lose viewers: (1) the swipe at second 0 (channel 47% swiped; hits keep 
 2. **Line 2 answers AND opens a new number fight:** "Haan, lekin ...", "Nahi, asli number X hai, lekin ...". Never start line 2 with
    background ("X ne bataya...", "Kal bank ne..."), and never a flat "Haan pakka" that closes the doubt with nothing left open.
 3. **Line 3 lands the surprising number** (the reason to stay).
-4. **No spoken "Comment karo" ending.** The last line is a twist or a loop line that runs into line 1. The comment question moves to
-   the pinned comment and a small on-screen tag in the last beat.
+4. **No spoken "Comment karo" ending.** The comment question goes in the pinned comment. (The old "twist or loop line into line 1"
+   ending is REPLACED by 6d rule 8, 31 Dec: Ayush "I don't see the ending in the reels".)
 5. **27-32 s.** Cut to fit.
 6. **Gate 4 bar:** Gemini first-second stop score 8+ AND it must name the face/name it sees in frame 1.
 7. **After 48 h:** read Studio "Stayed to watch". Under 45% = log the frame-1 reason in LESSONS.md; that lane/frame type is on notice.
@@ -216,13 +216,18 @@ number lists Musheer 50%, Gold 53%, note gaddi 52%. These rules sit on top of 6c
 
 1. **Beats:** HOOK (a person + a moment + what is at stake, told as a scene: "Raat saadhe nau. Charani ke haath mein ball...") ->
    TURN (line 2: answer + "lekin" that opens ONE question) -> BUILD (2-3 lines joined by cause words: isliye / tabhi / phir; one human
-   detail: what someone said or did) -> PAYOFF (answers the line-2 question at the emotional peak) -> STING (1 line that loops to line 1).
+   detail: what someone said or did) -> PAYOFF (answers the line-2 question at the emotional peak) -> VERDICT (rule 8).
 2. **Max 3 numbers per Short.** Extra numbers go on screen as tags, not in the voice.
 3. **~58-64 spoken words** for 28-32 s (Hinglish). English (US channel) ~70-78.
 4. **Talk to the viewer:** "socho", "yaad hai?"; at most one "yaar".
 5. **Voice:** style.txt = ONE short line (Google: long director-notes blocks are the top cause of voice drift). Put Gemini inline tags in
    tts.txt, in English angle brackets: `<long pause>` right before the payoff, `<sigh>` before a loss, `<gasp>`/`<breath>` sparingly.
 6. **Sound:** `"drop": true` on the payoff scene in scenes.json = music dips to 0 for ~0.6 s, then an impact hit on the payoff.
+8. **Clear ending (31 Dec, Ayush: "I don't see the ending in the reels"):** the last spoken line is the VERDICT, one complete
+   sentence that answers the title's doubt, falling tone ("Toh jawab saaf hai: ..."), `<short pause>` before it. Teasers (future
+   dates, "pehla mauka") go before it or in the pin, never last. The last scenes.json scene (`"at": "end"`) is a verdict card, NOT
+   frame 1 again: payoff photo, big = the answer in 4 words max, tag = 1 line of proof, `"loopTail": 1.5` so it holds while the
+   music fades. Gate 4: mute and watch the last 2 s; the answer must be readable there.
 7. **Gate 1 check:** read the script aloud as if to a friend. If it sounds like a list of facts, rewrite before voicing.
 
 ## 7. Audience segments (guesses to re-test)
