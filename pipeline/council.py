@@ -72,12 +72,17 @@ PARTS = """Judge 4 parts, each 0-10 (10 = best possible for going viral) with th
   h SUBSCRIBE: why would a stranger follow after this one? series/playlist, related video, promise of the next doubt
   i BRAND + TRUST: sounds like this channel every time, facts sourced, allegations stay allegations, AI voice labelled,
     no reused or mass-produced feel (YouTube inauthentic-content risk)
+  j HUMAN TOUCH (Ayush 31 Dec: "be the best human, manual way possible... a signal that there is a human behind"): does it feel
+    handmade by a person who cares, or automated? Look for a personal take or opinion, talking to the viewer, real pauses and
+    reactions, visuals picked for THIS line (not template filler), small specific details only a person who followed the story
+    would add. Fail: template feel, robotic flow, generic stock. Auto-FAIL if the reel claims or implies no AI was used
+    (the AI-voice label stays on every upload)
   PASS BARS (playbook gates): script 7+ with zero fact issues and viewer card 8+; visuals 7+; stop score 8+;
-  growth: HOOK, STORY, EMOTION and ENDING 8+, every other growth factor 7+, none below 6. Say PASS or FAIL per gate and per growth factor."""
+  growth: HOOK, STORY, EMOTION, ENDING and HUMAN TOUCH 8+, every other growth factor 7+, none below 6. Say PASS or FAIL per gate and per growth factor."""
 FORMAT = """Answer in this exact shape:
 ## Goal (restated)
 ## Scores (table: part | score /10 | viral-help % | one-line reason), then viewer card /10 and first-second stop /10, PASS/FAIL per gate
-## Growth scorecard (table: factor a-i | score /10 | the second/line it is about | one fix), PASS/FAIL each
+## Growth scorecard (table: factor a-j | score /10 | the second/line it is about | one fix), PASS/FAIL each
 ## Weakest growth factor and why it caps the reel
 ## Viral chance of the whole reel as it is: X% (rough guess, say why)
 ## Fixes (ranked, max 6, each doable tonight for free; say exactly what to change: line, word, scene, timing)
@@ -157,7 +162,7 @@ if not f.exists():
 g1, o1, c0 = read(d / "round1-gemini.md"), read(d / "round1-gptoss.md"), read(d / "claude-brief.md")
 R2 = (f"{GOAL}\n{CONCEPT}\n{RULES}\n\n{PACK}\n\n{PARTS}\n\nRound 2 (rebuttal). Below are the other member's round 1 and Claude's brief (written before seeing any reply). "
       "Under 500 words: ## Where they are right ## Where they are wrong (cite the reel) ## Your FINAL scores (table: part | score | viral-help %; say what you changed) "
-      "## Your FINAL growth scorecard (factor a-i | score; say what you changed) "
+      "## Your FINAL growth scorecard (factor a-j | score; say what you changed) "
       "## The ONE version you back: the ranked fixes (max 5, the weakest growth factor first) ## Final viral chance after fixes: Y%\n\nCLAUDE'S BRIEF:\n" + c0)
 f = d / "round2-gemini.md"
 if not f.exists():
@@ -170,7 +175,7 @@ fin = d / "claude-final.md"
 if fin.exists():
     both = "GEMINI ROUND 2:\n" + read(d / "round2-gemini.md") + "\n\nGPT-OSS ROUND 2:\n" + read(d / "round2-gptoss.md")
     q = (f"{GOAL}\n{CONCEPT}\n{RULES}\n\n{PARTS}\n\nRound 3 (agreement). Claude, the leader, read both round-2 replies and proposes the ONE final version below. "
-         f"Under 300 words: AGREE or DISAGREE per point with why, anything critical still missing, then FINAL score /10 for each of the 4 parts and each growth factor a-i (PASS/FAIL) "
+         f"Under 300 words: AGREE or DISAGREE per point with why, anything critical still missing, then FINAL score /10 for each of the 4 parts and each growth factor a-j (PASS/FAIL) "
          f"and the final viral chance %.\n\n{both}\n\nCLAUDE'S PROPOSED FINAL VERSION:\n" + read(fin))
     for name, fn in (("round3-gemini.md", lambda: gemini([{"text": q}])), ("round3-gptoss.md", lambda: groq(q))):
         if not (d / name).exists():

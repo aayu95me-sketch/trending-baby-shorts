@@ -78,11 +78,12 @@ in YouTube Studio through Chrome (files under 10 MB, so the Mac makes ~9 MB copi
 - **Log** each round's decision in `claude-final.md`.
 - **Growth scorecard (31 Dec 2026, Ayush: "we're a brand now... retention, emotions, story, ending, acquisition... can't overlook").**
   Why it was missed: the council prompt only judged script/voice/visuals/whole reel for "viral chance"; rules 6c/6d lived here but
-  were never sent to the members, and rounds 2-3 dropped the criteria. Now every round (Claude's brief too) scores 9 factors 0-10:
+  were never sent to the members, and rounds 2-3 dropped the criteria. Now every round (Claude's brief too) scores 10 factors 0-10:
   a acquisition (would the feed push it to strangers), b hook 0-3 s, c story arc (6d beats), d emotion (voice acts, not reads),
   e retention (s 3-9, flat middle, 3 numbers, 27-32 s), f ending (verdict line + 4-word card, 6d rule 8), g engagement (comment +
-  share reason), h subscribe (why follow: series, related video), i brand + trust (same voice, sourced, AI label, not mass-produced).
-  **Pass:** hook, story, emotion, ending 8+; the rest 7+; none below 6. A fail on any factor = fix and re-render before Ayush sees it.
+  share reason), h subscribe (why follow: series, related video), i brand + trust (same voice, sourced, AI label, not mass-produced), j human touch (Ayush 31 Dec: feels handmade by a
+  person, not automated: personal take, real reactions, line-picked visuals, specific details; auto-fail if it claims or implies no AI).
+  **Pass:** hook, story, emotion, ending, human touch 8+; the rest 7+; none below 6. A fail on any factor = fix and re-render before Ayush sees it.
   Works for both channels (`council.py` switches the goal to Settle The Debate when labels.json says so or the folder starts `us-`).
   After 48 h, compare each factor's score with the real stayed-to-watch / % viewed / subs; drop or re-weight factors that don't predict.
 
