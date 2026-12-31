@@ -1,5 +1,5 @@
 """Voice one script with Gemini TTS (free tier), voice Charon (Ayush 27 Nov: Charon for all content; was Orus). Usage: STYLE="..." python pipeline/tts.py <name>  (needs GEMINI_API_KEY in the environment; writes studio/public/<name>/voice_raw.wav)."""
-import base64, json, os, re, subprocess, sys, requests
+import base64, json, os, subprocess, sys, requests
 PY = ".venv/bin/python" if os.path.exists(".venv/bin/python") else sys.executable
 name = sys.argv[1]; d = f"studio/public/{name}"
 text = subprocess.run([PY, "pipeline/align.py", name, "tts-text"], capture_output=True, text=True).stdout.strip()
@@ -33,7 +33,7 @@ models = [first] + [m for m in sorted(listed, reverse=True) if m != first]
 # Length guard (18 Dec): gemini-3.8-flash-tts started reading the director's notes aloud before the script (15 Dec King, every take on 18 Dec),
 # which shows up as a take far longer than the words need. A normal take runs ~2.7 words/s; reject takes over 1.3x that + 2 s.
 # A too-long take gets one more try on the same model, then the next TTS model (2.5-flash-preview-tts gave a clean take on 18 Dec). Keep the shortest.
-words = len(re.sub(r"<[^>]*>", "", text).split()); limit = words / 2.0 + 3  # 31 Dec: room for slow, emotional takes with pauses (Ayush: "someone is reading the script")
+words = len(text.split()); limit = words / 2.7 * 1.1 + 1  # tightened 20 Dec: a 13 s accent-notes preamble passed at 1.3x+2
 best = None; tries = 0
 for model in models:
     for attempt in range(2):
