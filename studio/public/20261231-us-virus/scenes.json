@@ -1,0 +1,113 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: CDC FLUVIEW \u00b7 NBC NEWS \u00b7 UCHICAGO DOCTOR. NOT MEDICAL ADVICE",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "SICK. NEGATIVE?",
+   "color": "red",
+   "tag": "THE MYSTERY VIRUS",
+   "fit": "cover",
+   "focus": "45% 40%",
+   "credit": "PHOTO: NBC CHICAGO",
+   "img": "20261231-us-virus/real/sick-0.jpg"
+  },
+  {
+   "at": "answer",
+   "big": "NOT A NEW VIRUS",
+   "color": "green",
+   "tag": "DOCTORS SAY",
+   "fit": "cover",
+   "focus": "50% 40%",
+   "credit": "PHOTO: YAHOO HEALTH \u00b7 NBC NEWS",
+   "videos": [
+    "20261231-us-virus/real/sick-2.jpg",
+    "20261231-us-virus/real/post-0.jpg"
+   ]
+  },
+  {
+   "at": "gel",
+   "big": "USE SOAP",
+   "color": "gold",
+   "tag": "ADENOVIRUS SHRUGS OFF GEL",
+   "fit": "cover",
+   "focus": "50% 50%",
+   "credit": "PHOTO: COMMONS",
+   "videos": [
+    "20261231-us-virus/real/soap-0.jpg",
+    "20261231-us-virus/real/adeno-0.jpg",
+    "20261231-us-virus/real/soap-3.jpg"
+   ]
+  },
+  {
+   "at": "adeno",
+   "big": "WAIT...",
+   "color": "white",
+   "fit": "cover",
+   "focus": "50% 40%",
+   "credit": "PHOTO: ROLLING OUT",
+   "img": "20261231-us-virus/real/sick-1.jpg"
+  },
+  {
+   "at": "flu",
+   "color": "gold",
+   "tag": "POSITIVE LAB TESTS, MID-DEC",
+   "fit": "cover",
+   "focus": "50% 50%",
+   "credit": "PHOTO: CDC / COMMONS",
+   "img": "20261231-us-virus/real/flu-0.jpg",
+   "bars": [
+    [
+     "ADENO",
+     3
+    ],
+    [
+     "FLU",
+     19
+    ]
+   ],
+   "barUnit": "%"
+  },
+  {
+   "at": "test",
+   "big": "TESTS MISS IT",
+   "color": "red",
+   "tag": "HOME FLU TESTS",
+   "fit": "cover",
+   "focus": "25% 80%",
+   "credit": "PHOTO: COMMONS",
+   "img": "20261231-us-virus/real/test-1.jpg"
+  },
+  {
+   "at": "twist",
+   "big": "THAT NEGATIVE?",
+   "color": "gold",
+   "tag": "CHECK YOUR TRASH",
+   "fit": "cover",
+   "focus": "70% 50%",
+   "credit": "PHOTO: NBC NEWS",
+   "img": "20261231-us-virus/real/post-0.jpg"
+  },
+  {
+   "at": "lied",
+   "big": "IT MAY HAVE LIED",
+   "color": "red",
+   "fit": "cover",
+   "focus": "50% 40%",
+   "credit": "PHOTO: YAHOO HEALTH",
+   "img": "20261231-us-virus/real/sick-2.jpg",
+   "drop": true
+  },
+  {
+   "at": "end",
+   "big": "SICK. NEGATIVE?",
+   "color": "red",
+   "tag": "THE MYSTERY VIRUS",
+   "fit": "cover",
+   "focus": "45% 40%",
+   "credit": "PHOTO: NBC CHICAGO",
+   "img": "20261231-us-virus/real/sick-0.jpg"
+  }
+ ]
+}

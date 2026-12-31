@@ -1,0 +1,116 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: AP \u00b7 NHL.COM \u00b7 THE ATHLETIC (REPORTED)",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "SENT HOME",
+   "color": "red",
+   "tag": "NHL MVP \u00b7 NIKITA KUCHEROV",
+   "fit": "cover",
+   "focus": "45% 30%",
+   "credit": "PHOTO: TSN",
+   "img": "20261231-us-kucherov/real/news-0.jpg"
+  },
+  {
+   "at": "answer",
+   "big": "WHAT DID HE DO?",
+   "color": "gold",
+   "tag": "TEAM GAVE NO DETAILS",
+   "fit": "cover",
+   "focus": "45% 30%",
+   "credit": "PHOTO: BLEACHER REPORT / GETTY \u00b7 YAHOO SPORTS",
+   "videos": [
+    "20261231-us-kucherov/real/kuch-3.jpg",
+    "20261231-us-kucherov/real/news-2.jpg"
+   ]
+  },
+  {
+   "at": "rewind",
+   "big": "OCTOBER",
+   "color": "white",
+   "tag": "1 DAY AFTER THE RECORD",
+   "fit": "cover",
+   "focus": "50% 40%",
+   "credit": "PHOTO: NHL.COM \u00b7 DT8605 (CC0)",
+   "videos": [
+    "20261231-us-kucherov/real/kuch-1.jpg",
+    "20261231-us-kucherov/real/kuch-8.jpg"
+   ]
+  },
+  {
+   "at": "offer",
+   "color": "gold",
+   "tag": "6-YEAR DEAL, REPORTED",
+   "fit": "cover",
+   "focus": "50% 20%",
+   "credit": "PHOTO: DT8605 / COMMONS",
+   "img": "20261231-us-kucherov/real/kuch-0.jpg",
+   "bars": [
+    [
+     "ASKED",
+     120
+    ],
+    [
+     "OFFER",
+     90
+    ]
+   ],
+   "barUnit": "M"
+  },
+  {
+   "at": "home",
+   "big": "NO PAY. NO GAMES.",
+   "color": "red",
+   "tag": "SUSPENDED UNTIL TRADED",
+   "fit": "cover",
+   "focus": "50% 30%",
+   "credit": "PHOTO: DT8605 (CC0)",
+   "videos": [
+    "20261231-us-kucherov/real/kuch-6.jpg",
+    "20261231-us-kucherov/real/kuch-7.jpg"
+   ]
+  },
+  {
+   "at": "payoff",
+   "big": "\"NOT ONE EVENT\"",
+   "color": "gold",
+   "tag": "GM JULIEN BRISEBOIS",
+   "fit": "cover",
+   "focus": "45% 30%",
+   "credit": "PHOTO: YAHOO SPORTS",
+   "img": "20261231-us-kucherov/real/news-2.jpg"
+  },
+  {
+   "at": "breakup",
+   "big": "IT'S A BREAKUP",
+   "color": "red",
+   "fit": "cover",
+   "focus": "50% 35%",
+   "credit": "PHOTO: DT8605 (CC0)",
+   "img": "20261231-us-kucherov/real/kuch-8.jpg",
+   "drop": true
+  },
+  {
+   "at": "twist",
+   "big": "2 CUPS. THEN THIS.",
+   "color": "gold",
+   "tag": "2020 \u00b7 2021",
+   "fit": "cover",
+   "focus": "50% 25%",
+   "credit": "PHOTO: RESOLUTE (CC BY-SA 3.0)",
+   "img": "20261231-us-kucherov/real/kuch-4.jpg"
+  },
+  {
+   "at": "end",
+   "big": "SENT HOME",
+   "color": "red",
+   "tag": "NHL MVP \u00b7 NIKITA KUCHEROV",
+   "fit": "cover",
+   "focus": "45% 30%",
+   "credit": "PHOTO: TSN",
+   "img": "20261231-us-kucherov/real/news-0.jpg"
+  }
+ ]
+}
