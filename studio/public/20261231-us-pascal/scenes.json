@@ -1,7 +1,7 @@
 {
  "banner": "SETTLE THE DEBATE",
  "note": "SOURCE: VARIETY \u00b7 YAHOO \u00b7 THEWRAP",
- "loopTail": 0.5,
+ "loopTail": 1.5,
  "scenes": [
   {
    "at": 0,
@@ -102,24 +102,15 @@
    "drop": true
   },
   {
-   "at": "twist",
-   "big": "NOBODY WATCHES?",
-   "color": "gold",
-   "tag": "SEND THIS TO A HATER",
+   "at": "verdict",
+   "big": "MOVIE FLOPPED. HE DIDN'T.",
+   "color": "green",
+   "tag": "THE ANSWER",
+   "img": "20261231-us-pascal/real/fans-3.jpg",
    "fit": "cover",
    "focus": "45% 35%",
    "credit": "PHOTO: COMMONS",
-   "img": "20261231-us-pascal/real/fans-3.jpg"
-  },
-  {
-   "at": "end",
-   "big": "\"A BOMB\"",
-   "color": "red",
-   "tag": "A TROLL TO PEDRO PASCAL",
-   "fit": "cover",
-   "focus": "50% 60%",
-   "credit": "PHOTO: YAHOO",
-   "img": "20261231-us-pascal/real/pedro-1.jpg"
+   "drop": true
   }
  ]
 }

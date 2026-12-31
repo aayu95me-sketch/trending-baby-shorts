@@ -4,3 +4,4 @@
 # round 2: 3.8 voice fix
 # round 3: more cuts
 # round 4: more emotion
+# round 5: verdict endings

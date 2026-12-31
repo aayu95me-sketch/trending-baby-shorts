@@ -1,7 +1,7 @@
 {
  "banner": "SETTLE THE DEBATE",
  "note": "CDC FLUVIEW \u00b7 NBC \u00b7 UCHICAGO MEDICINE \u00b7 NOT MEDICAL ADVICE",
- "loopTail": 0.5,
+ "loopTail": 1.5,
  "scenes": [
   {
    "at": 0,
@@ -82,34 +82,15 @@
    "img": "20261231-us-virus/real/swab-0.jpg"
   },
   {
-   "at": "twist",
-   "big": "THAT NEGATIVE?",
-   "color": "gold",
-   "tag": "CHECK YOUR TRASH",
-   "fit": "cover",
-   "focus": "55% 40%",
-   "credit": "PHOTO: ROLLING OUT",
-   "img": "20261231-us-virus/real/sick-1.jpg"
-  },
-  {
-   "at": "lied",
-   "big": "IT MAY HAVE LIED",
-   "color": "red",
-   "fit": "cover",
-   "focus": "50% 40%",
-   "credit": "PHOTO: YAHOO HEALTH",
-   "img": "20261231-us-virus/real/sick-2.jpg",
-   "drop": true
-  },
-  {
-   "at": "end",
-   "big": "SICK. NEGATIVE?",
-   "color": "red",
-   "tag": "THE MYSTERY VIRUS",
+   "at": "verdict",
+   "big": "NO MYSTERY VIRUS",
+   "color": "green",
+   "tag": "THE ANSWER: ONE WE KNOW",
+   "img": "20261231-us-virus/real/sick-0.jpg",
    "fit": "cover",
    "focus": "45% 40%",
    "credit": "PHOTO: NBC CHICAGO",
-   "img": "20261231-us-virus/real/sick-0.jpg"
+   "drop": true
   }
  ]
 }
