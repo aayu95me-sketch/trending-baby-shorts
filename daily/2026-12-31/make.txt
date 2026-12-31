@@ -1,3 +1,3 @@
-# Dec 31 r4: Gemini 3.8 voice via speech_metadata (tts.py from ai356i 0144220)
+# Dec 31 r5: council scene fixes (voice reused)
 20261231-indw-decider
 20261231-whatsapp-1jan

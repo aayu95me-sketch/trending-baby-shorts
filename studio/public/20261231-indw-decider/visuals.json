@@ -1,6 +1,17 @@
 {
- "bat": [
-  {"wiki": "Smriti Mandhana batting", "n": 4},
-  {"wiki": "Smriti Mandhana India women cricket", "n": 3}
+ "news": [
+  {"og": "https://www.outlookindia.com/sports/cricket/india-women-vs-south-africa-women-3rd-t20i-match-report-tumi-sekhukhune-laura-wolvaardt-smriti-mandhana"},
+  {"og": "https://www.thehawk.in/news/sports/cricket/south-africa-clinch-t20i-series-2-1-after-seven-wicket-rout-of-india-in-decider"},
+  {"og": "https://www.india.com/sports/cricket/smriti-mandhanas-team-india-end-2026-with-heartbreak-south-africa-women-bounce-back-from-0-1-to-seal-t20i-series-2-1-8558338/"},
+  {"og": "https://gsport.co.za/proteas-women-clinch-home-t20i-series-against-india"},
+  {"og": "https://www.indiasportshub.com/articles/tumi-sekhukhune-s-four-wicket-haul-powers-south-africa-to-t20i-series-victory-over-india"},
+  {"og": "https://www.outlookindia.com/sports/cricket/india-women-vs-south-africa-women-3rd-t20i-live-score-ind-w-vs-sa-w-liveblog-latest-commentary-runs-pitch-wicket-scorecard-december-30"}
+ ],
+ "wk": [
+  {"og": "https://en.wikipedia.org/wiki/Smriti_Mandhana"},
+  {"og": "https://en.wikipedia.org/wiki/Jemimah_Rodrigues"},
+  {"og": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur"},
+  {"og": "https://en.wikipedia.org/wiki/Sune_Luus"},
+  {"og": "https://en.wikipedia.org/wiki/Tumi_Sekhukhune"}
  ]
 }
