@@ -1,0 +1,408 @@
+{
+ "total": 32.027,
+ "voice": "20261231-indw-decider/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Saal ka aakhri match. Smriti ki India, series se bas ek match door.",
+   "end": 4.84
+  },
+  {
+   "start": 4.84,
+   "text": "Lekin phir aaye woh saat ball, jinhone sab cheen liya.",
+   "end": 9.804
+  },
+  {
+   "start": 9.804,
+   "text": "Tumi Sekhukhune aayi. Jemimah stump. Phir Harmanpreet bhi.",
+   "end": 14.416
+  },
+  {
+   "start": 14.416,
+   "text": "Teen wicket, sirf paanch run. Captain Smriti bhi. Aur series gayi, South Africa ki.",
+   "end": 22.901
+  },
+  {
+   "start": 23.135,
+   "text": "Aur Charani ka record, pachaas pe ruka. Toh jawaab saaf: series un saat ball ne chheeni.",
+   "end": 31.027
+  }
+ ],
+ "words": [
+  {
+   "w": "Saal",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "ka",
+   "start": 0.34,
+   "end": 0.58
+  },
+  {
+   "w": "aakhri",
+   "start": 0.6,
+   "end": 0.96
+  },
+  {
+   "w": "match.",
+   "start": 0.98,
+   "end": 1.78
+  },
+  {
+   "w": "Smriti",
+   "start": 1.92,
+   "end": 2.24
+  },
+  {
+   "w": "ki",
+   "start": 2.26,
+   "end": 2.4
+  },
+  {
+   "w": "India,",
+   "start": 2.42,
+   "end": 2.82
+  },
+  {
+   "w": "series",
+   "start": 2.84,
+   "end": 3.22
+  },
+  {
+   "w": "se",
+   "start": 3.24,
+   "end": 3.42
+  },
+  {
+   "w": "bas",
+   "start": 3.44,
+   "end": 3.78
+  },
+  {
+   "w": "ek",
+   "start": 3.8,
+   "end": 4.08
+  },
+  {
+   "w": "match",
+   "start": 4.1,
+   "end": 4.46
+  },
+  {
+   "w": "door.",
+   "start": 4.48,
+   "end": 4.82
+  },
+  {
+   "w": "Lekin",
+   "start": 4.84,
+   "end": 5.64
+  },
+  {
+   "w": "phir",
+   "start": 5.8,
+   "end": 6.0
+  },
+  {
+   "w": "aaye",
+   "start": 6.02,
+   "end": 6.14
+  },
+  {
+   "w": "woh",
+   "start": 6.16,
+   "end": 6.3
+  },
+  {
+   "w": "saat",
+   "start": 6.32,
+   "end": 6.78
+  },
+  {
+   "w": "ball,",
+   "start": 6.8,
+   "end": 6.98
+  },
+  {
+   "w": "jinhone",
+   "start": 7.0,
+   "end": 7.8
+  },
+  {
+   "w": "sab",
+   "start": 8.12,
+   "end": 8.46
+  },
+  {
+   "w": "cheen",
+   "start": 8.48,
+   "end": 8.74
+  },
+  {
+   "w": "liya.",
+   "start": 8.76,
+   "end": 9.56
+  },
+  {
+   "w": "Tumi",
+   "start": 9.804,
+   "end": 10.2
+  },
+  {
+   "w": "Sekhukhune",
+   "start": 10.22,
+   "end": 10.72
+  },
+  {
+   "w": "aayi.",
+   "start": 10.74,
+   "end": 10.92
+  },
+  {
+   "w": "Jemimah",
+   "start": 10.94,
+   "end": 11.53
+  },
+  {
+   "w": "stump.",
+   "start": 11.55,
+   "end": 12.14
+  },
+  {
+   "w": "Phir",
+   "start": 12.16,
+   "end": 12.86
+  },
+  {
+   "w": "Harmanpreet",
+   "start": 12.88,
+   "end": 13.54
+  },
+  {
+   "w": "bhi.",
+   "start": 13.56,
+   "end": 14.36
+  },
+  {
+   "w": "Teen",
+   "start": 14.416,
+   "end": 15.216
+  },
+  {
+   "w": "wicket,",
+   "start": 15.42,
+   "end": 16.18
+  },
+  {
+   "w": "sirf",
+   "start": 16.2,
+   "end": 16.404
+  },
+  {
+   "w": "paanch",
+   "start": 16.424,
+   "end": 16.628
+  },
+  {
+   "w": "run.",
+   "start": 16.648,
+   "end": 17.284
+  },
+  {
+   "w": "Captain",
+   "start": 17.304,
+   "end": 17.94
+  },
+  {
+   "w": "Smriti",
+   "start": 17.96,
+   "end": 18.76
+  },
+  {
+   "w": "bhi.",
+   "start": 18.78,
+   "end": 19.58
+  },
+  {
+   "w": "Aur",
+   "start": 20.144,
+   "end": 20.84
+  },
+  {
+   "w": "series",
+   "start": 20.86,
+   "end": 21.398
+  },
+  {
+   "w": "gayi,",
+   "start": 21.418,
+   "end": 21.956
+  },
+  {
+   "w": "South",
+   "start": 21.976,
+   "end": 22.26
+  },
+  {
+   "w": "Africa",
+   "start": 22.28,
+   "end": 22.68
+  },
+  {
+   "w": "ki.",
+   "start": 22.7,
+   "end": 23.115
+  },
+  {
+   "w": "Aur",
+   "start": 23.135,
+   "end": 23.935
+  },
+  {
+   "w": "Charani",
+   "start": 23.96,
+   "end": 24.32
+  },
+  {
+   "w": "ka",
+   "start": 24.34,
+   "end": 24.916
+  },
+  {
+   "w": "record,",
+   "start": 24.936,
+   "end": 25.513
+  },
+  {
+   "w": "pachaas",
+   "start": 25.533,
+   "end": 25.701
+  },
+  {
+   "w": "pe",
+   "start": 25.721,
+   "end": 25.89
+  },
+  {
+   "w": "ruka.",
+   "start": 25.91,
+   "end": 26.71
+  },
+  {
+   "w": "Toh",
+   "start": 27.369,
+   "end": 27.49
+  },
+  {
+   "w": "jawaab",
+   "start": 27.51,
+   "end": 27.89
+  },
+  {
+   "w": "saaf:",
+   "start": 27.91,
+   "end": 27.98
+  },
+  {
+   "w": "series",
+   "start": 28.0,
+   "end": 28.8
+  },
+  {
+   "w": "un",
+   "start": 29.64,
+   "end": 29.76
+  },
+  {
+   "w": "saat",
+   "start": 29.78,
+   "end": 30.2
+  },
+  {
+   "w": "ball",
+   "start": 30.22,
+   "end": 30.47
+  },
+  {
+   "w": "ne",
+   "start": 30.49,
+   "end": 30.74
+  },
+  {
+   "w": "chheeni.",
+   "start": 30.76,
+   "end": 31.027
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "lekin": 4.84,
+  "tumi": 9.804,
+  "answer": 14.416,
+  "charani": 23.135,
+  "twist": 27.369
+ },
+ "numbers": [],
+ "heard": [
+  "साल",
+  "का",
+  "अखरी",
+  "मैच",
+  "सम्रिती",
+  "की",
+  "अंद्या",
+  "सीरी",
+  "से",
+  "बस",
+  "एक",
+  "मैच",
+  "दूर",
+  "लेकिन",
+  "फिर",
+  "आए",
+  "वो",
+  "सात",
+  "बाल",
+  "जिनुने",
+  "सब",
+  "चीन",
+  "लिया,",
+  "तूमी",
+  "से",
+  "खुखूने",
+  "आई",
+  "जेमेमास",
+  "टंप",
+  "फिर",
+  "हरमन",
+  "प्रीद",
+  "पी.",
+  "तीन",
+  "विक्ट,",
+  "सिर्फ",
+  "पाच्रान,",
+  "काप्टन्स्म्रिती",
+  "भी,",
+  "और",
+  "सीरीज",
+  "काई.",
+  "सुव्द",
+  "आप्रिका",
+  "की",
+  "और",
+  "चरनी",
+  "का",
+  "लेक्वाड",
+  "बचाचास",
+  "पेरुका",
+  "तो",
+  "चवाब",
+  "साव",
+  "सीरीज",
+  "उन",
+  "साथ",
+  "बालने",
+  "चीनी"
+ ]
+}

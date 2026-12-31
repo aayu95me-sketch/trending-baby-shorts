@@ -1,0 +1,24 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Saal@hook",
+    "Tumi@tumi",
+    "Sekhukhune",
+    "Jemimah",
+    "Charani"
+   ],
+   "one_line_verdict": "The script has no clear hook, contains several unnatural Hinglish terms, but no factual compliance issues or number mismatches."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
