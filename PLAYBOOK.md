@@ -76,6 +76,15 @@ in YouTube Studio through Chrome (files under 10 MB, so the Mac makes ~9 MB copi
 - **Decides by** average score and evidence. Claude may overrule a member and writes one line why.
 - **Members invent facts.** Every number they quote goes back through gate 1. Never repeat a figure Claude can't trace.
 - **Log** each round's decision in `claude-final.md`.
+- **Growth scorecard (31 Dec 2026, Ayush: "we're a brand now... retention, emotions, story, ending, acquisition... can't overlook").**
+  Why it was missed: the council prompt only judged script/voice/visuals/whole reel for "viral chance"; rules 6c/6d lived here but
+  were never sent to the members, and rounds 2-3 dropped the criteria. Now every round (Claude's brief too) scores 9 factors 0-10:
+  a acquisition (would the feed push it to strangers), b hook 0-3 s, c story arc (6d beats), d emotion (voice acts, not reads),
+  e retention (s 3-9, flat middle, 3 numbers, 27-32 s), f ending (verdict line + 4-word card, 6d rule 8), g engagement (comment +
+  share reason), h subscribe (why follow: series, related video), i brand + trust (same voice, sourced, AI label, not mass-produced).
+  **Pass:** hook, story, emotion, ending 8+; the rest 7+; none below 6. A fail on any factor = fix and re-render before Ayush sees it.
+  Works for both channels (`council.py` switches the goal to Settle The Debate when labels.json says so or the folder starts `us-`).
+  After 48 h, compare each factor's score with the real stayed-to-watch / % viewed / subs; drop or re-weight factors that don't predict.
 
 ---
 
@@ -83,7 +92,7 @@ in YouTube Studio through Chrome (files under 10 MB, so the Mac makes ~9 MB copi
 
 | Gate | Checks | Pass bar |
 |---|---|---|
-| **1 Script** | Facts checked on an original or official source; the doubt is answered with the truth; hook; drop-off rules in 6c (face/name in frame 1, line 2 = answer + lekin, twist ending, 27-32 s); viewer-moment card (`viewer.md`); line-to-visual sheet (`visuals.json` / `scenes.json`) | Council average 7+/10, zero fact issues, viewer card 8+ |
+| **1 Script** | Facts checked on an original or official source; the doubt is answered with the truth; hook; drop-off rules in 6c (face/name in frame 1, line 2 = answer + lekin, twist ending, 27-32 s); viewer-moment card (`viewer.md`); line-to-visual sheet (`visuals.json` / `scenes.json`) | Council average 7+/10, zero fact issues, viewer card 8+, growth scorecard passes (section 3) |
 | **2 Voice** | Indian accent; every spoken number and name matches the screen; no foreign currency words; no click at the end | Pass/fail (automatic checks in `align.py`) |
 | **3 Visuals** | Contact sheet: each shot shows the real subject of its line, effects calm, faces not covered by text, no captions | Average 7+ |
 | **4 Whole reel** | Gemini watches the reel: first-second stop score; viewer card re-scored ("Would I stop? Would I do the action?") | Stop 8+, viewer card 8+, then Claude signs off and Ayush approves the batch |
