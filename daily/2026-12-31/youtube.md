@@ -5,7 +5,7 @@ AI voice disclosure goes in every description footer: "Voice: AI-generated (Char
 File: render-20261231-indw-decider; project files trending-baby/2026-12-31/indw-decider.mp4
 Title: 7 ball, 3 wicket: India series kaise haari? Charani ka record ruka 💔 #shorts
 Description:
-Saal ka aakhri match, series 1-1, aur India ke paas decider. 9 over mein India 53/2 thi, phir 7 ball mein 3 wicket, sirf 5 run: Jemimah (6) stump, teen ball baad Harmanpreet (1), agle over mein captain Smriti Mandhana (37) LBW.
+Saal ka aakhri match, series 1-1, aur India ke paas decider. 9 over mein India 53/2 thi, phir 7 ball mein 3 wicket, sirf 5 run: Jemimah (6) stump, teen ball baad Harmanpreet (1), agle over mein captain Smriti Mandhana (37) LBW. Jawaab saaf: series un 7 ball ne chheeni.
 Tumi Sekhukhune 4/20 (Player of the Match). India 134/7, South Africa 136/3 (17.2 over), 7 wicket aur 16 ball baaki. Series 2-1 South Africa. Sune Luus 66*, Laura Wolvaardt 54.
 Shree Charani ko is match mein wicket nahi mila (SA ke 3 wicket: Deepti Sharma 2, Renuka Singh 1), isliye 2026 mein unka record 50 T20I wicket pe ruka.
 3rd T20I, Potchefstroom, 30 Dec 2026.
