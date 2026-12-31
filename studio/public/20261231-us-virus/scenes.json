@@ -86,11 +86,14 @@
    "big": "NO MYSTERY VIRUS",
    "color": "green",
    "tag": "THE ANSWER: ONE WE KNOW",
-   "img": "20261231-us-virus/real/sick-0.jpg",
    "fit": "cover",
    "focus": "45% 40%",
-   "credit": "PHOTO: NBC CHICAGO",
-   "drop": true
+   "credit": "PHOTO: YAHOO HEALTH \u00b7 NBC CHICAGO",
+   "drop": true,
+   "videos": [
+    "20261231-us-virus/real/sick-2.jpg",
+    "20261231-us-virus/real/sick-0.jpg"
+   ]
   }
  ]
 }
