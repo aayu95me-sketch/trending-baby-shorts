@@ -34,20 +34,11 @@
    "focus": "60% 30%"
   },
   {
-   "at": "smriti",
-   "big": "CAPTAIN SMRITI OUT",
-   "color": "red",
-   "tag": "37 (28) · LBW, CHLOE TRYON",
-   "img": "20261231-indw-decider/real/news-1.jpg",
-   "credit": "PHOTO: INDIA.COM",
-   "fit": "blur"
-  },
-  {
    "at": "answer",
    "drop": true,
    "big": "SERIES 2-1 SOUTH AFRICA",
    "color": "red",
-   "tag": "INDIA 134/7 · SA 136/3 (17.2 OV)",
+   "tag": "JEMIMAH 6 · HARMAN 1 · SMRITI 37 · SERIES 2-1",
    "img": "20261231-indw-decider/real/news-2.jpg",
    "credit": "PHOTO: GSPORT",
    "fit": "cover",

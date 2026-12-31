@@ -1,3 +1,2 @@
-# Dec 31 r8: verdict endings + verdict card
+# Dec 31 r9: decider trimmed (37.5 s)
 20261231-indw-decider
-20261231-whatsapp-1jan
