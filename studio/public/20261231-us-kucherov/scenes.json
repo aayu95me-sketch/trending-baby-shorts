@@ -90,11 +90,14 @@
    "big": "IT'S A BREAKUP",
    "color": "red",
    "tag": "THE ANSWER: NOT ONE MISTAKE",
-   "img": "20261231-us-kucherov/real/kuch-8.jpg",
    "fit": "cover",
    "focus": "50% 35%",
-   "credit": "PHOTO: DT8605 (CC0)",
-   "drop": true
+   "credit": "PHOTO: RESOLUTE (CC BY-SA 3.0) \u00b7 DT8605 (CC0)",
+   "drop": true,
+   "videos": [
+    "20261231-us-kucherov/real/kuch-4.jpg",
+    "20261231-us-kucherov/real/kuch-8.jpg"
+   ]
   }
  ]
 }

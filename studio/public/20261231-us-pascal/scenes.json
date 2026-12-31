@@ -106,11 +106,14 @@
    "big": "MOVIE FLOPPED. HE DIDN'T.",
    "color": "green",
    "tag": "THE ANSWER",
-   "img": "20261231-us-pascal/real/fans-3.jpg",
    "fit": "cover",
    "focus": "45% 35%",
    "credit": "PHOTO: COMMONS",
-   "drop": true
+   "drop": true,
+   "videos": [
+    "20261231-us-pascal/real/pedro-3.jpg",
+    "20261231-us-pascal/real/fans-3.jpg"
+   ]
   }
  ]
 }
