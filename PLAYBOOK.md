@@ -207,6 +207,24 @@ Where we lose viewers: (1) the swipe at second 0 (channel 47% swiped; hits keep 
 
 ---
 
+## 6d. Story + emotion rules (31 Dec 2026, Ayush: "no emotions, no storyline, feels like someone is reading the script")
+
+Why reels felt read: (1) tts.py's old length guard (words/2.7*1.1+1) forced ~2.45+ words/s and threw away slow, emotional takes
+(28 Dec: words were added to a script just to pass it). (2) Scripts were number chains (Kohli-100: ~10 numbers in 26 s). Story-shaped
+Shorts beat lists: Punch monkey 77% viewed, 12.4K views, 32 subs with 1 number; Khan Sir 77%; Kohli-Rohit "2 shatak phir bhi haar" 88%;
+number lists Musheer 50%, Gold 53%, note gaddi 52%. These rules sit on top of 6c (frame 1 face + number, line 2 "lekin", 27-32 s):
+
+1. **Beats:** HOOK (a person + a moment + what is at stake, told as a scene: "Raat saadhe nau. Charani ke haath mein ball...") ->
+   TURN (line 2: answer + "lekin" that opens ONE question) -> BUILD (2-3 lines joined by cause words: isliye / tabhi / phir; one human
+   detail: what someone said or did) -> PAYOFF (answers the line-2 question at the emotional peak) -> STING (1 line that loops to line 1).
+2. **Max 3 numbers per Short.** Extra numbers go on screen as tags, not in the voice.
+3. **~58-64 spoken words** for 28-32 s (Hinglish). English (US channel) ~70-78.
+4. **Talk to the viewer:** "socho", "yaad hai?"; at most one "yaar".
+5. **Voice:** style.txt = ONE short line (Google: long director-notes blocks are the top cause of voice drift). Put Gemini inline tags in
+   tts.txt, in English angle brackets: `<long pause>` right before the payoff, `<sigh>` before a loss, `<gasp>`/`<breath>` sparingly.
+6. **Sound:** `"drop": true` on the payoff scene in scenes.json = music dips to 0 for ~0.6 s, then an impact hit on the payoff.
+7. **Gate 1 check:** read the script aloud as if to a friend. If it sounds like a list of facts, rewrite before voicing.
+
 ## 7. Audience segments (guesses to re-test)
 
 Topics pick the segment here, so tag each reel with one segment and its default feeling, then compare stop rates:
