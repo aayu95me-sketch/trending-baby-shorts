@@ -1,7 +1,7 @@
 {
  "banner": "DOUBT CLEAR",
  "note": "SOURCE: OUTLOOK INDIA · THE HAWK · INDIA.COM",
- "loopTail": 0.5,
+ "loopTail": 1.2,
  "scenes": [
   {
    "at": 0,
@@ -55,7 +55,16 @@
   },
   {
    "at": "twist",
-   "big": "CHARANI: ABHI BHI 50",
+   "big": "7 BALL NE SERIES CHHEENI",
+   "color": "red",
+   "tag": "INDIA 134/7 · SA 136/3 · SERIES 2-1",
+   "img": "20261231-indw-decider/real/news-1.jpg",
+   "credit": "PHOTO: INDIA.COM",
+   "fit": "blur"
+  },
+  {
+   "at": "charani",
+   "big": "CHARANI: 50 PE RUKA",
    "color": "gold",
    "tag": "SA KE 3 WICKET: DEEPTI 2, RENUKA 1",
    "img": "20261230-charani-50/real/news-0.jpg",

@@ -1,7 +1,7 @@
 {
  "banner": "DOUBT CLEAR",
  "note": "SOURCE: DoT VIA BUSINESS TODAY · TECHPORTAL · HANS INDIA",
- "loopTail": 0.5,
+ "loopTail": 1.2,
  "scenes": [
   {
    "at": 0,
@@ -62,9 +62,9 @@
   },
   {
    "at": "twist",
-   "big": "CHHOTA FRAUD, PATA KAISE?",
-   "color": "gold",
-   "tag": "EMAIL ALERT CHALU · ₹500 SE UPAR SMS AAYEGA",
+   "big": "WHATSAPP CHALEGA · EMAIL ALERT ON",
+   "color": "green",
+   "tag": "₹500 SE UPAR SMS AAYEGA",
    "img": "20261231-whatsapp-1jan/real/news-4.jpg",
    "credit": "IMAGE: TRAK.IN",
    "fit": "cover",
