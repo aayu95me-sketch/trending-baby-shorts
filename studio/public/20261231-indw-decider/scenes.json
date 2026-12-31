@@ -1,7 +1,7 @@
 {
  "banner": "DOUBT CLEAR",
  "note": "SOURCE: OUTLOOK INDIA · THE HAWK · INDIA.COM",
- "loopTail": 1.2,
+ "loopTail": 1.5,
  "scenes": [
   {
    "at": 0,
@@ -54,15 +54,6 @@
    "focus": "50% 30%"
   },
   {
-   "at": "twist",
-   "big": "7 BALL NE SERIES CHHEENI",
-   "color": "red",
-   "tag": "INDIA 134/7 · SA 136/3 · SERIES 2-1",
-   "img": "20261231-indw-decider/real/news-1.jpg",
-   "credit": "PHOTO: INDIA.COM",
-   "fit": "blur"
-  },
-  {
    "at": "charani",
    "big": "CHARANI: 50 PE RUKA",
    "color": "gold",
@@ -71,6 +62,16 @@
    "credit": "PHOTO: ADDA247",
    "fit": "cover",
    "focus": "45% 25%"
+  },
+  {
+   "at": "twist",
+   "big": "7 BALL NE SERIES CHHEENI",
+   "color": "gold",
+   "tag": "3 WICKET · 5 RUN · SERIES 2-1 SA",
+   "img": "20261231-indw-decider/real/news-2.jpg",
+   "credit": "PHOTO: GSPORT",
+   "fit": "cover",
+   "focus": "50% 30%"
   }
  ]
 }
