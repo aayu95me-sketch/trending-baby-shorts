@@ -20,14 +20,23 @@
    "at": "answer",
    "big": "WHAT DID HE DO?",
    "color": "gold",
-   "tag": "NO REASON GIVEN",
+   "tag": "NHL MVP SUSPENDED",
    "fit": "cover",
    "focus": "45% 30%",
-   "credit": "PHOTO: BLEACHER REPORT / GETTY \u00b7 YAHOO SPORTS",
+   "credit": "PHOTO: BLEACHER REPORT / GETTY",
    "videos": [
-    "20261231-us-kucherov/real/kuch-3.jpg",
-    "20261231-us-kucherov/real/news-2.jpg"
+    "20261231-us-kucherov/real/kuch-3.jpg"
    ]
+  },
+  {
+   "at": "coach",
+   "big": "THE COACH?",
+   "color": "white",
+   "tag": "GM: \"NOTHING TO DO WITH THIS\"",
+   "fit": "cover",
+   "focus": "50% 30%",
+   "credit": "PHOTO: SEE CREDITS",
+   "img": "20261231-us-kucherov/real/cooper-0.jpg"
   },
   {
    "at": "rewind",
@@ -64,19 +73,6 @@
    "barUnit": "M"
   },
   {
-   "at": "home",
-   "color": "red",
-   "fit": "cover",
-   "focus": "50% 30%",
-   "credit": "PHOTO: DT8605 (CC0)",
-   "img": "20261231-us-kucherov/real/kuch-6.jpg",
-   "headline": {
-    "source": "NHL.com",
-    "date": "Dec 30, 2026",
-    "title": "Kucherov suspended without pay by Lightning, will be traded"
-   }
-  },
-  {
    "at": "take",
    "big": "MORE LIKE A BREAKUP",
    "color": "red",
@@ -93,7 +89,7 @@
    "at": "verdict",
    "big": "HOME UNTIL TRADED",
    "color": "gold",
-   "tag": "TEAM: IT WASN'T ONE THING",
+   "tag": "TEAM: \"BEHAVIOR\" FELL SHORT",
    "fit": "cover",
    "focus": "50% 35%",
    "credit": "PHOTO: RESOLUTE (CC BY-SA 3.0) \u00b7 DT8605 (CC0)",

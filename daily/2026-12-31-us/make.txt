@@ -1,3 +1,2 @@
-# round 6: council fixes
+# round 7: coach moment + behavior added
 20261231-us-kucherov
-20261231-us-pascal
