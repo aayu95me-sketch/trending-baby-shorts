@@ -36,6 +36,7 @@
    "credit": "PHOTO: NHL.COM \u00b7 DT8605 (CC0)",
    "videos": [
     "20261231-us-kucherov/real/kuch-1.jpg",
+    "20261231-us-kucherov/real/kuch-6.jpg",
     "20261231-us-kucherov/real/kuch-8.jpg"
    ]
   },
@@ -44,7 +45,7 @@
    "color": "gold",
    "tag": "6-YEAR DEAL, REPORTED",
    "fit": "cover",
-   "focus": "50% 20%",
+   "focus": "50% 70%",
    "credit": "PHOTO: DT8605 / COMMONS",
    "img": "20261231-us-kucherov/real/kuch-0.jpg",
    "bars": [
@@ -61,14 +62,13 @@
   },
   {
    "at": "home",
-   "big": "NO PAY. NO GAMES.",
+   "big": "NO PAY",
    "color": "red",
    "tag": "SUSPENDED UNTIL TRADED",
    "fit": "cover",
    "focus": "50% 30%",
    "credit": "PHOTO: DT8605 (CC0)",
    "videos": [
-    "20261231-us-kucherov/real/kuch-6.jpg",
     "20261231-us-kucherov/real/kuch-7.jpg"
    ]
   },

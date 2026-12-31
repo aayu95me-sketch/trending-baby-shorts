@@ -5,11 +5,11 @@
  "scenes": [
   {
    "at": 0,
-   "big": "\"ABSOLUTE BOMB\"",
+   "big": "\"A BOMB\"",
    "color": "red",
    "tag": "A TROLL TO PEDRO PASCAL",
    "fit": "cover",
-   "focus": "50% 30%",
+   "focus": "50% 60%",
    "credit": "PHOTO: YAHOO",
    "img": "20261231-us-pascal/real/pedro-1.jpg"
   },
@@ -55,16 +55,6 @@
     ]
    ],
    "barUnit": "M"
-  },
-  {
-   "at": "weeks",
-   "big": "2,160 TO 350",
-   "color": "red",
-   "tag": "THEATERS BY WEEK 3",
-   "fit": "cover",
-   "focus": "50% 50%",
-   "credit": "PHOTO: COMMONS",
-   "img": "20261231-us-pascal/real/seats-1.jpg"
   },
   {
    "at": "flop",
@@ -120,11 +110,11 @@
   },
   {
    "at": "end",
-   "big": "\"ABSOLUTE BOMB\"",
+   "big": "\"A BOMB\"",
    "color": "red",
    "tag": "A TROLL TO PEDRO PASCAL",
    "fit": "cover",
-   "focus": "50% 30%",
+   "focus": "50% 60%",
    "credit": "PHOTO: YAHOO",
    "img": "20261231-us-pascal/real/pedro-1.jpg"
   }
