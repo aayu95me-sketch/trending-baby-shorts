@@ -1,0 +1,516 @@
+{
+ "total": 30.913,
+ "voice": "20261231-whatsapp-1jan/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Aaj raat baarah baje. Socho, aapka WhatsApp band ho gaya.",
+   "end": 4.655
+  },
+  {
+   "start": 5.01,
+   "text": "Ghabrao mat, purana chalega. Lekin kal se kuch aur band ho raha hai.",
+   "end": 8.561
+  },
+  {
+   "start": 9.0,
+   "text": "Naya account ab bina SIM nahi banega. Wajah, digital arrest wale thug.",
+   "end": 14.019
+  },
+  {
+   "start": 14.212,
+   "text": "Mummy ka WhatsApp tablet pe? Chalega, bas alert ignore mat karna.",
+   "end": 18.745
+  },
+  {
+   "start": 18.745,
+   "text": "Aur woh cheez? Bank SMS. HDFC kal se, paanch sau tak ke UPI pe SMS band.",
+   "end": 25.111
+  },
+  {
+   "start": 25.111,
+   "text": "Toh yaad rakho: WhatsApp chalega. Aur chhota fraud pakadna hai, toh email alert on rakho.",
+   "end": 29.422
+  }
+ ],
+ "words": [
+  {
+   "w": "Aaj",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "raat",
+   "start": 0.26,
+   "end": 0.46
+  },
+  {
+   "w": "baarah",
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "w": "baje.",
+   "start": 0.88,
+   "end": 1.68
+  },
+  {
+   "w": "Socho,",
+   "start": 1.8,
+   "end": 2.578
+  },
+  {
+   "w": "aapka",
+   "start": 2.598,
+   "end": 2.82
+  },
+  {
+   "w": "WhatsApp",
+   "start": 2.84,
+   "end": 3.24
+  },
+  {
+   "w": "band",
+   "start": 3.26,
+   "end": 4.0
+  },
+  {
+   "w": "ho",
+   "start": 4.02,
+   "end": 4.76
+  },
+  {
+   "w": "gaya.",
+   "start": 4.78,
+   "end": 4.99
+  },
+  {
+   "w": "Ghabrao",
+   "start": 5.01,
+   "end": 5.22
+  },
+  {
+   "w": "mat,",
+   "start": 5.24,
+   "end": 5.46
+  },
+  {
+   "w": "purana",
+   "start": 5.48,
+   "end": 6.22
+  },
+  {
+   "w": "chalega.",
+   "start": 6.24,
+   "end": 7.04
+  },
+  {
+   "w": "Lekin",
+   "start": 7.2,
+   "end": 7.46
+  },
+  {
+   "w": "kal",
+   "start": 7.48,
+   "end": 7.6
+  },
+  {
+   "w": "se",
+   "start": 7.62,
+   "end": 7.74
+  },
+  {
+   "w": "kuch",
+   "start": 7.76,
+   "end": 7.9
+  },
+  {
+   "w": "aur",
+   "start": 7.92,
+   "end": 8.06
+  },
+  {
+   "w": "band",
+   "start": 8.08,
+   "end": 8.13
+  },
+  {
+   "w": "ho",
+   "start": 8.15,
+   "end": 8.2
+  },
+  {
+   "w": "raha",
+   "start": 8.22,
+   "end": 8.36
+  },
+  {
+   "w": "hai.",
+   "start": 8.38,
+   "end": 8.98
+  },
+  {
+   "w": "Naya",
+   "start": 9.0,
+   "end": 9.26
+  },
+  {
+   "w": "account",
+   "start": 9.28,
+   "end": 9.46
+  },
+  {
+   "w": "ab",
+   "start": 9.48,
+   "end": 9.66
+  },
+  {
+   "w": "bina",
+   "start": 9.68,
+   "end": 10.06
+  },
+  {
+   "w": "SIM",
+   "start": 10.08,
+   "end": 10.2
+  },
+  {
+   "w": "nahi",
+   "start": 10.22,
+   "end": 10.36
+  },
+  {
+   "w": "banega.",
+   "start": 10.38,
+   "end": 11.18
+  },
+  {
+   "w": "Wajah,",
+   "start": 11.263,
+   "end": 12.063
+  },
+  {
+   "w": "digital",
+   "start": 12.168,
+   "end": 12.364
+  },
+  {
+   "w": "arrest",
+   "start": 12.384,
+   "end": 12.58
+  },
+  {
+   "w": "wale",
+   "start": 12.6,
+   "end": 13.0
+  },
+  {
+   "w": "thug.",
+   "start": 13.02,
+   "end": 13.82
+  },
+  {
+   "w": "Mummy",
+   "start": 14.212,
+   "end": 14.46
+  },
+  {
+   "w": "ka",
+   "start": 14.48,
+   "end": 14.71
+  },
+  {
+   "w": "WhatsApp",
+   "start": 14.73,
+   "end": 14.96
+  },
+  {
+   "w": "tablet",
+   "start": 14.98,
+   "end": 15.3
+  },
+  {
+   "w": "pe?",
+   "start": 15.32,
+   "end": 15.865
+  },
+  {
+   "w": "Chalega,",
+   "start": 15.885,
+   "end": 16.685
+  },
+  {
+   "w": "bas",
+   "start": 16.72,
+   "end": 16.88
+  },
+  {
+   "w": "alert",
+   "start": 16.9,
+   "end": 17.28
+  },
+  {
+   "w": "ignore",
+   "start": 17.3,
+   "end": 17.56
+  },
+  {
+   "w": "mat",
+   "start": 17.58,
+   "end": 17.66
+  },
+  {
+   "w": "karna.",
+   "start": 17.68,
+   "end": 18.48
+  },
+  {
+   "w": "Aur",
+   "start": 18.745,
+   "end": 18.88
+  },
+  {
+   "w": "woh",
+   "start": 18.9,
+   "end": 19.0
+  },
+  {
+   "w": "cheez?",
+   "start": 19.02,
+   "end": 19.36
+  },
+  {
+   "w": "Bank",
+   "start": 19.38,
+   "end": 20.18
+  },
+  {
+   "w": "SMS.",
+   "start": 20.68,
+   "end": 21.093
+  },
+  {
+   "w": "HDFC",
+   "start": 21.113,
+   "end": 21.527
+  },
+  {
+   "w": "kal",
+   "start": 21.547,
+   "end": 21.96
+  },
+  {
+   "w": "se,",
+   "start": 21.98,
+   "end": 22.17
+  },
+  {
+   "w": "paanch",
+   "start": 22.19,
+   "end": 22.38
+  },
+  {
+   "w": "sau",
+   "start": 22.4,
+   "end": 22.84
+  },
+  {
+   "w": "tak",
+   "start": 22.86,
+   "end": 23.1
+  },
+  {
+   "w": "ke",
+   "start": 23.12,
+   "end": 23.2
+  },
+  {
+   "w": "UPI",
+   "start": 23.22,
+   "end": 23.58
+  },
+  {
+   "w": "pe",
+   "start": 23.6,
+   "end": 23.72
+  },
+  {
+   "w": "SMS",
+   "start": 23.74,
+   "end": 23.94
+  },
+  {
+   "w": "band.",
+   "start": 23.96,
+   "end": 24.76
+  },
+  {
+   "w": "Toh",
+   "start": 25.111,
+   "end": 25.24
+  },
+  {
+   "w": "yaad",
+   "start": 25.26,
+   "end": 25.5
+  },
+  {
+   "w": "rakho:",
+   "start": 25.52,
+   "end": 25.76
+  },
+  {
+   "w": "WhatsApp",
+   "start": 25.78,
+   "end": 26.58
+  },
+  {
+   "w": "chalega.",
+   "start": 26.64,
+   "end": 27.44
+  },
+  {
+   "w": "Aur",
+   "start": 27.484,
+   "end": 27.6
+  },
+  {
+   "w": "chhota",
+   "start": 27.62,
+   "end": 27.98
+  },
+  {
+   "w": "fraud",
+   "start": 28.0,
+   "end": 28.16
+  },
+  {
+   "w": "pakadna",
+   "start": 28.18,
+   "end": 28.58
+  },
+  {
+   "w": "hai,",
+   "start": 28.6,
+   "end": 28.64
+  },
+  {
+   "w": "toh",
+   "start": 28.66,
+   "end": 28.8
+  },
+  {
+   "w": "email",
+   "start": 28.82,
+   "end": 29.16
+  },
+  {
+   "w": "alert",
+   "start": 29.18,
+   "end": 29.493
+  },
+  {
+   "w": "on",
+   "start": 29.513,
+   "end": 29.68
+  },
+  {
+   "w": "rakho.",
+   "start": 29.7,
+   "end": 29.913
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 5.01,
+  "lekin": 7.2,
+  "new": 9.0,
+  "old": 14.212,
+  "sms": 18.745,
+  "twist": 25.111
+ },
+ "numbers": [],
+ "heard": [
+  "आज",
+  "राद",
+  "बारा",
+  "बचे",
+  "सुचो",
+  "आपका",
+  "वाट्सेप",
+  "बन",
+  "दोगया",
+  "गब",
+  "राव",
+  "मत",
+  "पुराना",
+  "चलेगा",
+  "लेकिन",
+  "कल",
+  "से",
+  "कुछ",
+  "अच",
+  "बन",
+  "दोर",
+  "है",
+  "नया",
+  "आकाऊंट",
+  "भीना",
+  "से",
+  "नी",
+  "बनेगा",
+  "वाज़,",
+  "जिटल",
+  "आरेस्वाल",
+  "इट्ख,",
+  "ममी",
+  "का",
+  "वाजव",
+  "अप",
+  "तेद,",
+  "पे",
+  "चलेगा,",
+  "बस",
+  "अलर्ट",
+  "इंवोर",
+  "मत",
+  "करना",
+  "और",
+  "वो",
+  "चीज",
+  "बांक,",
+  "S",
+  ".M",
+  ".S.,",
+  "H",
+  ".T",
+  ".F",
+  ".S.",
+  "कल",
+  "से",
+  "500",
+  "तक",
+  "के",
+  "UPI",
+  "पे",
+  "SMS",
+  "बन्द",
+  "तो",
+  "याद",
+  "रख",
+  "हो",
+  "वाट्साप",
+  "चलेगा",
+  "और",
+  "चोटा",
+  "फ्रोट",
+  "पख़ना",
+  "है",
+  "तो",
+  "याद",
+  "वाट्साप",
+  "अलर्ट",
+  "अन",
+  "रखूँ"
+ ]
+}

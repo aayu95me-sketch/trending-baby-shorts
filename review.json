@@ -1,0 +1,36 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "HDFC kal se paanch sau tak ke UPI pe SMS band: number and policy change stated without a source or attribution.",
+    "Naya WhatsApp account bina SIM nahi banega: stated as a definitive rule starting tonight without naming the DoT/TRAI mandate or news source."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Pacing and flow are punchy, but policy claims about WhatsApp SIM binding and HDFC SMS limits need clear sourcing/attribution to avoid misinformation flags."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Claim that new accounts will no longer be creatable without a SIM card (digital‑arrest rationale) is unverified and presented as fact",
+    "Statement that HDFC will stop SMS alerts for UPI transactions up to ₹500 from tomorrow is presented without source",
+    "Reference to “digital arrest wale thug” is vague and could be seen as defamatory"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Ghabrao (should be “Ghabra”)",
+    "digital arrest wale thug (awkward phrasing)",
+    "paanch sau tak ke UPI pe SMS band (unnatural construction)"
+   ],
+   "one_line_verdict": "The script contains unverified claims and a few unnatural Hinglish expressions, but no number mismatches or explicit hook options."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
