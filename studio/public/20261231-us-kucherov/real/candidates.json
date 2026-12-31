@@ -68,5 +68,20 @@
   "page": "https://en.wikipedia.org/wiki/Dylan_Larkin",
   "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Larkin_USA1.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+ },
+ "news-0.jpg": {
+  "page": "https://www.tsn.ca/nhl/article/lightning-suspend-kucherov-indefinitely-will-look-for-trade/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://www.tsn.ca/resizer/v2/QTDIRAPABFHXDAJELUOFIXL27A.jpg?smart=true&auth=6dab7698acc8a75b124269ea6209a1fbd04ff34229934f6d8e8fb3e336c2cb77&width=1200&height=630"
+ },
+ "news-1.jpg": {
+  "page": "https://www.thescore.com/nhl/news/3696530/lightning-suspending-kucherov-until-trade-citing-behavior",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://assets-cms.thescore.com/uploads/image/file/865384/w1280xh720_GettyImages-2311330508.jpg?ts=1798663461"
+ },
+ "news-2.jpg": {
+  "page": "https://sports.yahoo.com/nhl/articles/lightning-gm-reveals-where-things-011500002.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/460f9248884f4e5553cde9177982f5011daf92fd23ad4178e01368bcf2329987/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fathlon_sports_articles_610%2Fbbcb238a841f0a94c12258c921283399.jpg"
  }
 }
