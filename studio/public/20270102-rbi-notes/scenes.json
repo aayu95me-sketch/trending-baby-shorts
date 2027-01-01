@@ -40,7 +40,7 @@
    "big": "NAKLI PAKADNA AASAAN",
    "color": "gold",
    "tag": "NAYA ₹10 AUR ₹20 · WATERMARK BHI SAAF",
-   "credit": "IMAGE: NEWS FILE",
+   "credit": "IMAGE: GOODRETURNS",
    "fit": "cover",
    "img": "20261207-note-gaddi/real/news-5.jpg",
    "focus": "35% 50%"
@@ -50,7 +50,7 @@
    "big": "UV MEIN 3 RANG",
    "color": "green",
    "tag": "NAKLI NOTE PAKADNE KE LIYE · PEHLE 2 RANG",
-   "credit": "IMAGE: NEWS FILE",
+   "credit": "IMAGE: RASHTRIYA UJALA",
    "fit": "cover",
    "img": "20261207-note-gaddi/real/news-1.jpg",
    "focus": "75% 50%"
@@ -64,6 +64,16 @@
    "fit": "cover",
    "img": "20270102-rbi-notes/real/new100.jpg",
    "focus": "60% 50%"
+  },
+  {
+   "at": "q",
+   "big": "PURANE NOTE BAND?",
+   "color": "red",
+   "tag": "₹10 · ₹20 · ₹100",
+   "credit": "PHOTO: ASIANET NEWSABLE",
+   "fit": "cover",
+   "img": "20270102-rbi-notes/real/hund-0.jpg",
+   "focus": "75% 50%"
   },
   {
    "at": "payoff",
@@ -86,7 +96,8 @@
     "20270102-rbi-notes/real/shop2-0.jpg",
     "20270102-rbi-notes/real/hund-0.jpg"
    ],
-   "focus": "70% 50%"
+   "focus": "70% 50%",
+   "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
   }
  ]
 }

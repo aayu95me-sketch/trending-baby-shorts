@@ -37,7 +37,7 @@
    "big": "SEEDHA BRANCH BHAAGE",
    "color": "white",
    "tag": "KAARAN KISI KO NAHI PATA",
-   "credit": "PHOTO: NEWS FILE",
+   "credit": "PHOTO: PUNE PULSE",
    "fit": "cover",
    "img": "20261220-bom-cyber/real/news-2.jpg",
    "focus": "45% 50%"
@@ -57,9 +57,18 @@
    "big": "₹92 CRORE KA FRAUD",
    "color": "red",
    "tag": "14 SE 17 DECEMBER · POLICE JAANCH JAARI",
-   "credit": "IMAGE: NEWS FILE",
+   "credit": "IMAGE: INC42",
    "fit": "cover",
    "img": "20261220-bom-cyber/real/news-1.jpg"
+  },
+  {
+   "at": "reply",
+   "big": "BANK NE KYA KAHA?",
+   "color": "gold",
+   "tag": "DOPAHAR TAK",
+   "credit": "PHOTO: ONEINDIA",
+   "fit": "cover",
+   "img": "20270102-bom-zero/real/news-6.jpg"
   },
   {
    "at": "payoff",
@@ -72,7 +81,7 @@
    "drop": true
   },
   {
-   "at": 21.98,
+   "at": 22.65,
    "big": "",
    "color": "gold",
    "tag": "BANK KA JAWAB",
@@ -96,7 +105,8 @@
     "20270102-bom-zero/real/news-0.jpg",
     "20270102-bom-zero/real/news-6.jpg"
    ],
-   "focus": "72% 50%"
+   "focus": "72% 50%",
+   "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
   }
  ]
 }

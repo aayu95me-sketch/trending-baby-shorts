@@ -27,10 +27,10 @@
    "at": "lekin",
    "big": "YEH NAYA HAI HI NAHI",
    "color": "red",
-   "tag": "KAUNSI CHEEZ?",
-   "credit": "IMAGE: AAJ TAK",
-   "fit": "blur",
-   "img": "20270102-kcc-6saal/real/bull.jpg"
+   "tag": "SAB ISE NAYA BATA RAHE HAIN",
+   "credit": "PHOTO: PHADKE09 CC BY-SA 4.0",
+   "fit": "cover",
+   "img": "20270102-kcc-6saal/real/far1c.jpg"
   },
   {
    "at": "six",
@@ -50,6 +50,15 @@
    "fit": "cover",
    "img": "20270102-kcc-6saal/real/gb-2.jpg",
    "focus": "40% 50%"
+  },
+  {
+   "at": "q",
+   "big": "JO NAYI NAHI HAI",
+   "color": "red",
+   "tag": "KAUNSI CHEEZ?",
+   "credit": "IMAGE: AAJ TAK",
+   "fit": "blur",
+   "img": "20270102-kcc-6saal/real/bull.jpg"
   },
   {
    "at": "guarantee",
@@ -73,7 +82,8 @@
     "20270102-kcc-6saal/real/far-0.jpg",
     "20270102-kcc-6saal/real/news-3.jpg"
    ],
-   "focus": "33% 50%"
+   "focus": "33% 50%",
+   "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
   }
  ]
 }
