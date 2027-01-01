@@ -1,0 +1,30 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Claims Andy Cohen proposed to and is engaged to Kevin Sobieski as confirmed fact, which appears to be unverified or fabricated celebrity news."
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "The script asserts an unverified or fabricated celebrity engagement as confirmed fact without reliable attribution."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Potentially defamatory or unverified claim about real person Andy Cohen planning and messing up a proposal",
+    "Unverified claim of appearing live on CNN with Anderson Cooper"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Script contains unverified, possibly defamatory statements about Andy Cohen and a false CNN appearance, violating compliance."
+  }
+ },
+ "blocked_on": [
+  "compliance_flags"
+ ],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

@@ -1,0 +1,649 @@
+{
+ "total": 35.674,
+ "voice": "20270101-us-cohen/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Andy Cohen planned the perfect proposal. In his words, he completely messed it up.",
+   "end": 5.184
+  },
+  {
+   "start": 5.74,
+   "text": "What went wrong? He was a wreck all day. The gift in his pocket felt like a bomb.",
+   "end": 10.915
+  },
+  {
+   "start": 11.12,
+   "text": "And it wasn't a ring. It was a watch.",
+   "end": 13.079
+  },
+  {
+   "start": 13.671,
+   "text": "Who is he marrying? Kevin Sobieski, a businessman he met at a Hamptons party.",
+   "end": 17.977
+  },
+  {
+   "start": 18.36,
+   "text": "Hours later, live on CNN beside Anderson Cooper: this man is kind and strong and smart.",
+   "end": 25.312
+  },
+  {
+   "start": 25.419,
+   "text": "Our take? The messy proposals are the real ones.",
+   "end": 29.425
+  },
+  {
+   "start": 29.425,
+   "text": "The answer? He fumbled the words, but he got the yes. A lot of tears, and one happy Andy.",
+   "end": 34.674
+  }
+ ],
+ "words": [
+  {
+   "w": "Andy",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "Cohen",
+   "start": 0.2,
+   "end": 0.52
+  },
+  {
+   "w": "planned",
+   "start": 0.54,
+   "end": 0.94
+  },
+  {
+   "w": "the",
+   "start": 0.96,
+   "end": 1.358
+  },
+  {
+   "w": "perfect",
+   "start": 1.378,
+   "end": 1.7
+  },
+  {
+   "w": "proposal.",
+   "start": 1.72,
+   "end": 2.52
+  },
+  {
+   "w": "In",
+   "start": 3.042,
+   "end": 3.16
+  },
+  {
+   "w": "his",
+   "start": 3.18,
+   "end": 3.4
+  },
+  {
+   "w": "words,",
+   "start": 3.42,
+   "end": 3.82
+  },
+  {
+   "w": "he",
+   "start": 3.84,
+   "end": 3.98
+  },
+  {
+   "w": "completely",
+   "start": 4.0,
+   "end": 4.44
+  },
+  {
+   "w": "messed",
+   "start": 4.46,
+   "end": 4.76
+  },
+  {
+   "w": "it",
+   "start": 4.78,
+   "end": 4.92
+  },
+  {
+   "w": "up.",
+   "start": 4.94,
+   "end": 5.72
+  },
+  {
+   "w": "What",
+   "start": 5.74,
+   "end": 6.2
+  },
+  {
+   "w": "went",
+   "start": 6.22,
+   "end": 6.36
+  },
+  {
+   "w": "wrong?",
+   "start": 6.38,
+   "end": 7.14
+  },
+  {
+   "w": "He",
+   "start": 7.16,
+   "end": 7.26
+  },
+  {
+   "w": "was",
+   "start": 7.28,
+   "end": 7.46
+  },
+  {
+   "w": "a",
+   "start": 7.48,
+   "end": 7.66
+  },
+  {
+   "w": "wreck",
+   "start": 7.68,
+   "end": 8.0
+  },
+  {
+   "w": "all",
+   "start": 8.02,
+   "end": 8.22
+  },
+  {
+   "w": "day.",
+   "start": 8.24,
+   "end": 8.84
+  },
+  {
+   "w": "The",
+   "start": 8.86,
+   "end": 8.9
+  },
+  {
+   "w": "gift",
+   "start": 8.92,
+   "end": 9.12
+  },
+  {
+   "w": "in",
+   "start": 9.14,
+   "end": 9.28
+  },
+  {
+   "w": "his",
+   "start": 9.3,
+   "end": 9.38
+  },
+  {
+   "w": "pocket",
+   "start": 9.4,
+   "end": 9.7
+  },
+  {
+   "w": "felt",
+   "start": 9.72,
+   "end": 9.94
+  },
+  {
+   "w": "like",
+   "start": 9.96,
+   "end": 10.14
+  },
+  {
+   "w": "a",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "w": "bomb.",
+   "start": 10.26,
+   "end": 11.06
+  },
+  {
+   "w": "And",
+   "start": 11.12,
+   "end": 11.26
+  },
+  {
+   "w": "it",
+   "start": 11.28,
+   "end": 11.5
+  },
+  {
+   "w": "wasn't",
+   "start": 11.52,
+   "end": 11.84
+  },
+  {
+   "w": "a",
+   "start": 11.86,
+   "end": 11.92
+  },
+  {
+   "w": "ring.",
+   "start": 11.94,
+   "end": 12.38
+  },
+  {
+   "w": "It",
+   "start": 12.4,
+   "end": 12.45
+  },
+  {
+   "w": "was",
+   "start": 12.47,
+   "end": 12.52
+  },
+  {
+   "w": "a",
+   "start": 12.54,
+   "end": 12.6
+  },
+  {
+   "w": "watch.",
+   "start": 12.62,
+   "end": 13.42
+  },
+  {
+   "w": "Who",
+   "start": 13.671,
+   "end": 13.78
+  },
+  {
+   "w": "is",
+   "start": 13.8,
+   "end": 13.9
+  },
+  {
+   "w": "he",
+   "start": 13.92,
+   "end": 13.98
+  },
+  {
+   "w": "marrying?",
+   "start": 14.0,
+   "end": 14.8
+  },
+  {
+   "w": "Kevin",
+   "start": 14.82,
+   "end": 14.94
+  },
+  {
+   "w": "Sobieski,",
+   "start": 14.96,
+   "end": 15.76
+  },
+  {
+   "w": "a",
+   "start": 15.96,
+   "end": 16.0
+  },
+  {
+   "w": "businessman",
+   "start": 16.02,
+   "end": 16.34
+  },
+  {
+   "w": "he",
+   "start": 16.36,
+   "end": 16.58
+  },
+  {
+   "w": "met",
+   "start": 16.6,
+   "end": 16.74
+  },
+  {
+   "w": "at",
+   "start": 16.76,
+   "end": 16.9
+  },
+  {
+   "w": "a",
+   "start": 16.92,
+   "end": 16.98
+  },
+  {
+   "w": "Hamptons",
+   "start": 17.0,
+   "end": 17.34
+  },
+  {
+   "w": "party.",
+   "start": 17.36,
+   "end": 18.16
+  },
+  {
+   "w": "Hours",
+   "start": 18.36,
+   "end": 18.72
+  },
+  {
+   "w": "later,",
+   "start": 18.74,
+   "end": 19.24
+  },
+  {
+   "w": "live",
+   "start": 19.26,
+   "end": 19.44
+  },
+  {
+   "w": "on",
+   "start": 19.46,
+   "end": 19.64
+  },
+  {
+   "w": "CNN",
+   "start": 19.66,
+   "end": 19.98
+  },
+  {
+   "w": "beside",
+   "start": 20.0,
+   "end": 20.3
+  },
+  {
+   "w": "Anderson",
+   "start": 20.32,
+   "end": 20.7
+  },
+  {
+   "w": "Cooper:",
+   "start": 20.72,
+   "end": 21.52
+  },
+  {
+   "w": "this",
+   "start": 21.625,
+   "end": 21.7
+  },
+  {
+   "w": "man",
+   "start": 21.72,
+   "end": 21.94
+  },
+  {
+   "w": "is",
+   "start": 21.96,
+   "end": 22.1
+  },
+  {
+   "w": "kind",
+   "start": 22.12,
+   "end": 22.858
+  },
+  {
+   "w": "and",
+   "start": 22.878,
+   "end": 23.02
+  },
+  {
+   "w": "strong",
+   "start": 23.04,
+   "end": 23.84
+  },
+  {
+   "w": "and",
+   "start": 23.92,
+   "end": 24.649
+  },
+  {
+   "w": "smart.",
+   "start": 24.669,
+   "end": 25.399
+  },
+  {
+   "w": "Our",
+   "start": 25.419,
+   "end": 25.56
+  },
+  {
+   "w": "take?",
+   "start": 25.58,
+   "end": 26.38
+  },
+  {
+   "w": "The",
+   "start": 26.6,
+   "end": 26.96
+  },
+  {
+   "w": "messy",
+   "start": 26.98,
+   "end": 27.2
+  },
+  {
+   "w": "proposals",
+   "start": 27.22,
+   "end": 27.64
+  },
+  {
+   "w": "are",
+   "start": 27.66,
+   "end": 27.88
+  },
+  {
+   "w": "the",
+   "start": 27.9,
+   "end": 28.0
+  },
+  {
+   "w": "real",
+   "start": 28.02,
+   "end": 28.26
+  },
+  {
+   "w": "ones.",
+   "start": 28.28,
+   "end": 29.08
+  },
+  {
+   "w": "The",
+   "start": 29.425,
+   "end": 29.5
+  },
+  {
+   "w": "answer?",
+   "start": 29.52,
+   "end": 30.32
+  },
+  {
+   "w": "He",
+   "start": 30.342,
+   "end": 30.42
+  },
+  {
+   "w": "fumbled",
+   "start": 30.44,
+   "end": 30.66
+  },
+  {
+   "w": "the",
+   "start": 30.68,
+   "end": 30.82
+  },
+  {
+   "w": "words,",
+   "start": 30.84,
+   "end": 31.296
+  },
+  {
+   "w": "but",
+   "start": 31.316,
+   "end": 31.4
+  },
+  {
+   "w": "he",
+   "start": 31.42,
+   "end": 31.48
+  },
+  {
+   "w": "got",
+   "start": 31.5,
+   "end": 31.62
+  },
+  {
+   "w": "the",
+   "start": 31.64,
+   "end": 31.76
+  },
+  {
+   "w": "yes.",
+   "start": 31.78,
+   "end": 32.5
+  },
+  {
+   "w": "A",
+   "start": 32.52,
+   "end": 32.62
+  },
+  {
+   "w": "lot",
+   "start": 32.64,
+   "end": 32.8
+  },
+  {
+   "w": "of",
+   "start": 32.82,
+   "end": 32.94
+  },
+  {
+   "w": "tears,",
+   "start": 32.96,
+   "end": 33.14
+  },
+  {
+   "w": "and",
+   "start": 33.16,
+   "end": 33.56
+  },
+  {
+   "w": "one",
+   "start": 33.58,
+   "end": 33.8
+  },
+  {
+   "w": "happy",
+   "start": 33.82,
+   "end": 34.22
+  },
+  {
+   "w": "Andy.",
+   "start": 34.24,
+   "end": 34.674
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 5.74,
+  "wreck": 7.16,
+  "bomb": 8.86,
+  "watch": 11.12,
+  "who": 13.671,
+  "cnn": 18.36,
+  "take": 25.419,
+  "verdict": 29.425
+ },
+ "numbers": [],
+ "heard": [
+  "Andy",
+  "Cohen",
+  "planned",
+  "the",
+  "perfect",
+  "proposal.",
+  "In",
+  "his",
+  "words,",
+  "he",
+  "completely",
+  "messed",
+  "it",
+  "up.",
+  "What",
+  "went",
+  "wrong?",
+  "He",
+  "was",
+  "a",
+  "wreck.",
+  "all",
+  "day.",
+  "The",
+  "gift",
+  "in",
+  "his",
+  "pocket",
+  "felt",
+  "like",
+  "a",
+  "bomb.",
+  "And",
+  "it",
+  "wasn't",
+  "a",
+  "ring.",
+  "It",
+  "a",
+  "watch.",
+  "Who",
+  "was",
+  "he",
+  "marrying?",
+  "Kevin?",
+  "Sobieski,",
+  "a",
+  "businessman",
+  "he",
+  "met",
+  "at",
+  "a",
+  "Hamptons",
+  "party.",
+  "Hours",
+  "later,",
+  "live",
+  "on",
+  "CNN",
+  "beside",
+  "Anderson",
+  "Cooper,",
+  "this",
+  "man",
+  "is",
+  "kind,",
+  "and",
+  "strong,",
+  "and",
+  "Our",
+  "take?",
+  "The",
+  "messy",
+  "proposals",
+  "are",
+  "the",
+  "real",
+  "ones.",
+  "The",
+  "answer?",
+  "He",
+  "fumbled",
+  "the",
+  "words,",
+  "but",
+  "he",
+  "got",
+  "the",
+  "yes.",
+  "A",
+  "lot",
+  "of",
+  "tears",
+  "and",
+  "one",
+  "happy",
+  "Andy."
+ ]
+}
