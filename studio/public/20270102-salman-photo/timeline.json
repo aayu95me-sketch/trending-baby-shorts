@@ -1,0 +1,580 @@
+{
+ "total": 38.118,
+ "voice": "20270102-salman-photo/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Salman ne saal ki pehli photo daali. Kisi ko gale lagaya, par naam nahi bataya!",
+   "end": 6.801
+  },
+  {
+   "start": 6.801,
+   "text": "Fans bole, is saal bhai ki shaadi!",
+   "end": 9.231
+  },
+  {
+   "start": 9.784,
+   "text": "Media ke mutabik, yeh Iulia Vantur hain. Lekin Salman chup hain.",
+   "end": 15.02
+  },
+  {
+   "start": 15.315,
+   "text": "October mein Salman bole the, shaadi se mujhe kisi ne nahi roka. Maine khud ko roka.",
+   "end": 22.14
+  },
+  {
+   "start": 22.14,
+   "text": "Iulia ne maa-baap se poochha tha, main khush rahoon, ya bas shaadi kar loon?",
+   "end": 27.207
+  },
+  {
+   "start": 27.207,
+   "text": "Toh shaadi pakki? Arre bhai, photo gale lagne ki hai, shaadi ka card nahi!",
+   "end": 33.969
+  },
+  {
+   "start": 33.968,
+   "text": "Dono ne kuch confirm nahi kiya. Family group mein bata dena.",
+   "end": 37.118
+  }
+ ],
+ "words": [
+  {
+   "w": "Salman",
+   "start": 0.0,
+   "end": 0.56
+  },
+  {
+   "w": "ne",
+   "start": 0.58,
+   "end": 0.68
+  },
+  {
+   "w": "saal",
+   "start": 0.7,
+   "end": 0.98
+  },
+  {
+   "w": "ki",
+   "start": 1.0,
+   "end": 1.16
+  },
+  {
+   "w": "pehli",
+   "start": 1.18,
+   "end": 1.52
+  },
+  {
+   "w": "photo",
+   "start": 1.54,
+   "end": 1.84
+  },
+  {
+   "w": "daali.",
+   "start": 1.86,
+   "end": 2.66
+  },
+  {
+   "w": "Kisi",
+   "start": 2.933,
+   "end": 3.16
+  },
+  {
+   "w": "ko",
+   "start": 3.18,
+   "end": 3.32
+  },
+  {
+   "w": "gale",
+   "start": 3.34,
+   "end": 3.56
+  },
+  {
+   "w": "lagaya,",
+   "start": 3.58,
+   "end": 4.38
+  },
+  {
+   "w": "par",
+   "start": 4.627,
+   "end": 4.76
+  },
+  {
+   "w": "naam",
+   "start": 4.78,
+   "end": 5.12
+  },
+  {
+   "w": "nahi",
+   "start": 5.14,
+   "end": 5.42
+  },
+  {
+   "w": "bataya!",
+   "start": 5.44,
+   "end": 6.24
+  },
+  {
+   "w": "Fans",
+   "start": 6.801,
+   "end": 7.2
+  },
+  {
+   "w": "bole,",
+   "start": 7.22,
+   "end": 7.58
+  },
+  {
+   "w": "is",
+   "start": 7.6,
+   "end": 7.88
+  },
+  {
+   "w": "saal",
+   "start": 7.9,
+   "end": 8.351
+  },
+  {
+   "w": "bhai",
+   "start": 8.371,
+   "end": 8.822
+  },
+  {
+   "w": "ki",
+   "start": 8.842,
+   "end": 9.293
+  },
+  {
+   "w": "shaadi!",
+   "start": 9.313,
+   "end": 9.764
+  },
+  {
+   "w": "Media",
+   "start": 9.784,
+   "end": 10.584
+  },
+  {
+   "w": "ke",
+   "start": 10.62,
+   "end": 10.74
+  },
+  {
+   "w": "mutabik,",
+   "start": 10.76,
+   "end": 11.22
+  },
+  {
+   "w": "yeh",
+   "start": 11.24,
+   "end": 11.58
+  },
+  {
+   "w": "Iulia",
+   "start": 11.6,
+   "end": 12.0
+  },
+  {
+   "w": "Vantur",
+   "start": 12.02,
+   "end": 12.36
+  },
+  {
+   "w": "hain.",
+   "start": 12.38,
+   "end": 13.022
+  },
+  {
+   "w": "Lekin",
+   "start": 13.042,
+   "end": 13.36
+  },
+  {
+   "w": "Salman",
+   "start": 13.38,
+   "end": 13.8
+  },
+  {
+   "w": "chup",
+   "start": 13.82,
+   "end": 14.12
+  },
+  {
+   "w": "hain.",
+   "start": 14.14,
+   "end": 14.94
+  },
+  {
+   "w": "October",
+   "start": 15.315,
+   "end": 15.72
+  },
+  {
+   "w": "mein",
+   "start": 15.74,
+   "end": 15.88
+  },
+  {
+   "w": "Salman",
+   "start": 15.9,
+   "end": 16.22
+  },
+  {
+   "w": "bole",
+   "start": 16.24,
+   "end": 16.46
+  },
+  {
+   "w": "the,",
+   "start": 16.48,
+   "end": 16.62
+  },
+  {
+   "w": "shaadi",
+   "start": 16.64,
+   "end": 17.44
+  },
+  {
+   "w": "se",
+   "start": 17.5,
+   "end": 17.64
+  },
+  {
+   "w": "mujhe",
+   "start": 17.66,
+   "end": 17.88
+  },
+  {
+   "w": "kisi",
+   "start": 17.9,
+   "end": 18.24
+  },
+  {
+   "w": "ne",
+   "start": 18.26,
+   "end": 18.29
+  },
+  {
+   "w": "nahi",
+   "start": 18.31,
+   "end": 18.34
+  },
+  {
+   "w": "roka.",
+   "start": 18.36,
+   "end": 19.16
+  },
+  {
+   "w": "Maine",
+   "start": 20.489,
+   "end": 20.72
+  },
+  {
+   "w": "khud",
+   "start": 20.74,
+   "end": 20.94
+  },
+  {
+   "w": "ko",
+   "start": 20.96,
+   "end": 21.12
+  },
+  {
+   "w": "roka.",
+   "start": 21.14,
+   "end": 21.94
+  },
+  {
+   "w": "Iulia",
+   "start": 22.14,
+   "end": 22.42
+  },
+  {
+   "w": "ne",
+   "start": 22.44,
+   "end": 22.72
+  },
+  {
+   "w": "maa-baap",
+   "start": 22.74,
+   "end": 23.08
+  },
+  {
+   "w": "se",
+   "start": 23.1,
+   "end": 23.24
+  },
+  {
+   "w": "poochha",
+   "start": 23.26,
+   "end": 23.52
+  },
+  {
+   "w": "tha,",
+   "start": 23.54,
+   "end": 24.24
+  },
+  {
+   "w": "main",
+   "start": 24.26,
+   "end": 24.36
+  },
+  {
+   "w": "khush",
+   "start": 24.38,
+   "end": 24.68
+  },
+  {
+   "w": "rahoon,",
+   "start": 24.7,
+   "end": 25.12
+  },
+  {
+   "w": "ya",
+   "start": 25.14,
+   "end": 25.31
+  },
+  {
+   "w": "bas",
+   "start": 25.33,
+   "end": 25.5
+  },
+  {
+   "w": "shaadi",
+   "start": 25.52,
+   "end": 25.94
+  },
+  {
+   "w": "kar",
+   "start": 25.96,
+   "end": 26.16
+  },
+  {
+   "w": "loon?",
+   "start": 26.18,
+   "end": 26.98
+  },
+  {
+   "w": "Toh",
+   "start": 27.207,
+   "end": 27.42
+  },
+  {
+   "w": "shaadi",
+   "start": 27.44,
+   "end": 28.24
+  },
+  {
+   "w": "pakki?",
+   "start": 28.66,
+   "end": 29.46
+  },
+  {
+   "w": "Arre",
+   "start": 29.996,
+   "end": 30.46
+  },
+  {
+   "w": "bhai,",
+   "start": 30.48,
+   "end": 30.94
+  },
+  {
+   "w": "photo",
+   "start": 30.96,
+   "end": 31.2
+  },
+  {
+   "w": "gale",
+   "start": 31.22,
+   "end": 31.48
+  },
+  {
+   "w": "lagne",
+   "start": 31.5,
+   "end": 31.78
+  },
+  {
+   "w": "ki",
+   "start": 31.8,
+   "end": 31.92
+  },
+  {
+   "w": "hai,",
+   "start": 31.94,
+   "end": 32.3
+  },
+  {
+   "w": "shaadi",
+   "start": 32.32,
+   "end": 32.7
+  },
+  {
+   "w": "ka",
+   "start": 32.72,
+   "end": 32.86
+  },
+  {
+   "w": "card",
+   "start": 32.88,
+   "end": 33.08
+  },
+  {
+   "w": "nahi!",
+   "start": 33.1,
+   "end": 33.9
+  },
+  {
+   "w": "Dono",
+   "start": 33.968,
+   "end": 34.38
+  },
+  {
+   "w": "ne",
+   "start": 34.4,
+   "end": 34.52
+  },
+  {
+   "w": "kuch",
+   "start": 34.54,
+   "end": 34.68
+  },
+  {
+   "w": "confirm",
+   "start": 34.7,
+   "end": 35.06
+  },
+  {
+   "w": "nahi",
+   "start": 35.08,
+   "end": 35.18
+  },
+  {
+   "w": "kiya.",
+   "start": 35.2,
+   "end": 36.0
+  },
+  {
+   "w": "Family",
+   "start": 36.133,
+   "end": 36.4
+  },
+  {
+   "w": "group",
+   "start": 36.42,
+   "end": 36.58
+  },
+  {
+   "w": "mein",
+   "start": 36.6,
+   "end": 36.64
+  },
+  {
+   "w": "bata",
+   "start": 36.66,
+   "end": 36.7
+  },
+  {
+   "w": "dena.",
+   "start": 36.72,
+   "end": 37.118
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "naam": 4.627,
+  "fans": 6.801,
+  "media": 9.784,
+  "chup": 13.042,
+  "koffee": 15.315,
+  "khud": 20.489,
+  "iulia": 22.14,
+  "q": 27.207,
+  "payoff": 29.996,
+  "verdict": 33.968
+ },
+ "numbers": [],
+ "heard": [
+  "सलमान",
+  "ने",
+  "साल",
+  "की",
+  "पहली",
+  "फोट़ा",
+  "डाली",
+  "किसी",
+  "को",
+  "गले",
+  "लगाया",
+  "पर",
+  "नाव",
+  "नहीं",
+  "बताया",
+  "फैंज",
+  "बोले",
+  "इस",
+  "सालग",
+  "मेंज्या",
+  "के",
+  "मुताबिक",
+  "ये",
+  "योलिया",
+  "वन्तूर",
+  "है।",
+  "लेकिन",
+  "सल्मान",
+  "चुप",
+  "है।",
+  "अक्तूबर",
+  "में",
+  "सल्मान",
+  "बोले",
+  "दे",
+  "शादी",
+  "से",
+  "मुझे",
+  "किसीने",
+  "नी",
+  "रोका",
+  "मैंने",
+  "खुत",
+  "को",
+  "रोका",
+  "यूलियाने",
+  "माबाव",
+  "से",
+  "पुचा",
+  "था,",
+  "मैं",
+  "हूँश",
+  "रहूँ",
+  "याब",
+  "शादी",
+  "कर",
+  "लूँ,",
+  "तो",
+  "शादी",
+  "पक्कि...",
+  "और",
+  "भाई,",
+  "फोटो",
+  "गाले",
+  "लगने",
+  "की",
+  "है,",
+  "शादी",
+  "का",
+  "काड",
+  "नहीं",
+  "दोनो",
+  "ने",
+  "कुछ",
+  "कनफरम",
+  "नी",
+  "किया",
+  "फाम्नी",
+  "क्रुप",
+  "में",
+  "बतादेना।"
+ ]
+}

@@ -5,3 +5,5 @@ Rules: no spoken "comment karo", no CTA overlays; about 32 s; max 3 figures. Sco
 Gemini: write out word for word what the voice says, and list any word said wrongly, skipped or cut off.
 Facts (checked): Salman Khan posted an uncaptioned hug photo on Instagram on 1 Jan 2027 and did not name the woman; most media say she is Iulia Vantur; neither has confirmed a relationship or a wedding. Koffee With Karan, 14 Oct 2026: "Nobody stopped me from getting married; I stopped myself." Iulia, May 2020 interview: she asked her parents whether they want her happy or just married. Do not suggest any claim beyond this: no relationship, engagement or wedding claims.
 Weak spots I see: the answer is "nothing confirmed", so the two quotes must carry the story.
+
+Update, r2: the voice was redone with more feeling and the script changed after round 1. Score this new reel AS IT IS.

@@ -5,3 +5,5 @@ Rules: no spoken "comment karo", no CTA overlays; about 32 s; max 3 figures. Sco
 Gemini: write out word for word what the voice says, and list any word said wrongly, skipped or cut off.
 Facts (checked): Roman year traditionally began in March, so September (septem = seven) was the seventh month; from 153 BC Rome's consuls took office on 1 January; Caesar's Julian calendar took effect 1 January 45 BC; England's legal year began 25 March until 1752 (Calendar Act 1750). The owner asked for a "wh" history of how the new year began. It posts on 2 January, so "kal" is right.
 Weak spots I see: four history facts in a row can feel like a class; the payoff "Rome ki kursi" is half shown at 10 s.
+
+Update, r2: the voice was redone with more feeling and the script changed after round 1. Score this new reel AS IT IS.
