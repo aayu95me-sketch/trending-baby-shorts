@@ -10,7 +10,7 @@ Purane Rome mein saal March se shuru hota tha. Isliye September (Latin septem = 
 153 BC se Rome ke consul, yaani bade neta, 1 January se pad sambhalne lage. Julius Caesar ka calendar 1 January, 45 BC se chala.
 England mein kaanooni naya saal 25 March ko hota tha. 1752 se woh 1 January hua.
 Sources: History, National Geographic, WION, Calendar (New Style) Act 1750.
-Photos: PHOTOS_NY
+Photos: TIME, Mental Floss, Wolfgang Moroder (CC BY 2.5), Bauglir (CC BY-SA 4.0), Cesare Maccari (painting), Ángel M. Felicísimo, Sodacan (CC BY-SA 3.0), WION.
 Voice: AI-generated (Charon).
 #newyear #newyear2027 #history #1january #shorts
 Tags: new year history, 1 january new year kyun, naya saal kab shuru hua, new year 2027, julius caesar calendar, september seventh month, new year day history hindi
@@ -42,7 +42,7 @@ Media reports ke mutabik photo mein Iulia Vantur hain. Salman ne naam nahi batay
 October 2026 mein Koffee With Karan par Salman ne kaha tha ki shaadi se unhe kisi ne nahi roka, unhone khud ko roka.
 2020 ke ek interview mein Iulia ne bataya tha ki unhone maa-baap se poochha, aap mujhe khush dekhna chahte hain ya bas shaadi-shuda.
 Sources: Gulf News, DESIblitz, Filmibeat.
-Photos: Salman Khan Instagram (via Navbharat, Gulf News), Pinkvilla, Filmibeat, Republic, PHOTOS_SK
+Photos: Salman Khan Instagram (via Navbharat, Gulf News), Bollywood Hungama (CC BY 3.0), Pinkvilla, Filmibeat, Republic.
 Voice: AI-generated (Charon).
 #salmankhan #iuliavantur #bollywood #newyear2027 #shorts
 Tags: salman khan new year photo, iulia vantur, salman khan iulia vantur, salman khan shaadi, salman khan girlfriend, salman khan 2027, koffee with karan salman khan
