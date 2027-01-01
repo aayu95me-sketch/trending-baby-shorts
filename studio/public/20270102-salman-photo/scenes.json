@@ -5,9 +5,9 @@
  "scenes": [
   {
    "at": 0,
-   "big": "SAAL KI PEHLI PHOTO",
-   "color": "gold",
-   "tag": "SALMAN KHAN · 1 JANUARY 2027",
+   "big": "SALMAN KE SAATH KAUN?",
+   "color": "red",
+   "tag": "SAAL KI PEHLI PHOTO · 1 JANUARY 2027",
    "credit": "PHOTO: SALMAN KHAN INSTAGRAM VIA NAVBHARAT",
    "fit": "cover",
    "img": "20270102-salman-photo/real/photo-6.jpg",
@@ -21,7 +21,7 @@
    "credit": "PHOTO: SALMAN KHAN INSTAGRAM VIA GULF NEWS",
    "fit": "cover",
    "img": "20270102-salman-photo/real/photo-0.jpg",
-   "focus": "45% 50%"
+   "focus": "56% 50%"
   },
   {
    "at": "fans",
@@ -81,7 +81,7 @@
    "credit": "PHOTO: REPUBLIC · IULIA VANTUR INSTAGRAM",
    "fit": "cover",
    "img": "20270102-salman-photo/real/iul-1.jpg",
-   "focus": "82% 50%"
+   "focus": "72% 50%"
   },
   {
    "at": "q",
@@ -101,15 +101,15 @@
    "credit": "PHOTO: SALMAN KHAN INSTAGRAM VIA GULF NEWS",
    "fit": "cover",
    "img": "20270102-salman-photo/real/photo-0.jpg",
-   "focus": "45% 50%",
+   "focus": "56% 50%",
    "drop": true
   },
   {
    "at": "verdict",
-   "big": "ABHI SIRF ANDAAZA",
+   "big": "CONFIRM KUCH NAHI",
    "color": "green",
-   "tag": "DONO NE CONFIRM NAHI KIYA",
-   "credit": "PHOTO: WIKIMEDIA COMMONS · PINKVILLA",
+   "tag": "SALMAN AUR IULIA, DONO CHUP",
+   "credit": "PHOTO: WIKIMEDIA COMMONS · GULF NEWS",
    "fit": "cover",
    "videos": [
     "20270102-salman-photo/real/sal-0.jpg",
