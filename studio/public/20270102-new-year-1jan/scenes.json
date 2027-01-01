@@ -1,0 +1,113 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: HISTORY · NAT GEO · UK CALENDAR ACT 1750",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "1 JANUARY HI KYUN?",
+   "color": "red",
+   "tag": "TAREEKH CHUNI KISNE?",
+   "credit": "PHOTO: TIME · MENTAL FLOSS",
+   "fit": "cover",
+   "videos": [
+    "20270102-new-year-1jan/real/art-1.jpg",
+    "20270102-new-year-1jan/real/art-0.jpg"
+   ],
+   "focus": "48% 50%"
+  },
+  {
+   "at": "rome",
+   "big": "SAAL MARCH SE SHURU",
+   "color": "gold",
+   "tag": "PURANA ROME",
+   "credit": "PHOTO: ROMAN FORUM · WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "img": "20270102-new-year-1jan/real/foru-0.jpg",
+   "focus": "55% 50%"
+  },
+  {
+   "at": "sept",
+   "big": "SEPTEMBER = 7VA",
+   "color": "green",
+   "tag": "LATIN MEIN SEPTEM = SAAT",
+   "credit": "PHOTO: ROMAN CALENDAR · WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "img": "20270102-new-year-1jan/real/fasti-1.jpg",
+   "focus": "70% 50%"
+  },
+  {
+   "at": "consul",
+   "big": "NETA KI NAYI KURSI",
+   "color": "gold",
+   "tag": "1 JANUARY SE · 153 BC",
+   "credit": "PAINTING: CESARE MACCARI",
+   "fit": "cover",
+   "img": "20270102-new-year-1jan/real/senate-0.jpg",
+   "focus": "95% 50%"
+  },
+  {
+   "at": "caesar",
+   "big": "CAESAR KA CALENDAR",
+   "color": "gold",
+   "tag": "1 JANUARY, 45 BC SE",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "img": "20270102-new-year-1jan/real/caes-0.jpg"
+  },
+  {
+   "at": "brit",
+   "big": "25 MARCH KO NAYA SAAL",
+   "color": "red",
+   "tag": "ENGLAND · 1752 TAK",
+   "credit": "IMAGE: GREAT BRITAIN ARMS 1714-1801 · WIKIMEDIA COMMONS",
+   "fit": "blur",
+   "img": "20270102-new-year-1jan/real/act-0.jpg"
+  },
+  {
+   "at": "q",
+   "big": "KISNE CHUNI?",
+   "color": "red",
+   "tag": "1 JANUARY",
+   "credit": "PHOTO: MENTAL FLOSS",
+   "fit": "cover",
+   "img": "20270102-new-year-1jan/real/art-0.jpg",
+   "focus": "45% 50%"
+  },
+  {
+   "at": "payoff",
+   "big": "NA CHAAND, NA SURAJ",
+   "color": "gold",
+   "tag": "TOH KISNE?",
+   "credit": "PHOTO: WION",
+   "fit": "cover",
+   "img": "20270102-new-year-1jan/real/news-2.jpg",
+   "focus": "40% 50%"
+  },
+  {
+   "at": "kursi",
+   "big": "ROME KI KURSI NE",
+   "color": "green",
+   "tag": "NETA KA PEHLA DIN = 1 JANUARY",
+   "credit": "PAINTING: CESARE MACCARI",
+   "fit": "cover",
+   "img": "20270102-new-year-1jan/real/senate-0.jpg",
+   "focus": "20% 50%",
+   "drop": true
+  },
+  {
+   "at": "verdict",
+   "big": "1 JANUARY: ROME KI DEN",
+   "color": "green",
+   "tag": "AB AAPKE PAAS JAWAB HAI",
+   "credit": "PHOTO: WIKIMEDIA COMMONS · TIME",
+   "fit": "cover",
+   "videos": [
+    "20270102-new-year-1jan/real/foru-0.jpg",
+    "20270102-new-year-1jan/real/art-1.jpg"
+   ],
+   "focus": "55% 50%",
+   "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: GULF NEWS · DESIBLITZ · FILMIBEAT",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "SAAL KI PEHLI PHOTO",
+   "color": "gold",
+   "tag": "SALMAN KHAN · 1 JANUARY 2027",
+   "credit": "PHOTO: SALMAN KHAN INSTAGRAM VIA NAVBHARAT",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/photo-6.jpg",
+   "focus": "100% 50%"
+  },
+  {
+   "at": "naam",
+   "big": "NAAM NAHI BATAYA",
+   "color": "red",
+   "tag": "CAPTION: KUCH NAHI",
+   "credit": "PHOTO: SALMAN KHAN INSTAGRAM VIA GULF NEWS",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/photo-0.jpg",
+   "focus": "45% 50%"
+  },
+  {
+   "at": "fans",
+   "big": "IS SAAL SHAADI?",
+   "color": "red",
+   "tag": "FANS KA SHOR",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/sal-0.jpg",
+   "focus": "55% 50%"
+  },
+  {
+   "at": "media",
+   "big": "IULIA VANTUR?",
+   "color": "gold",
+   "tag": "MEDIA KE MUTABIK",
+   "credit": "PHOTO: PINKVILLA",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/iul-2.jpg",
+   "focus": "8% 50%"
+  },
+  {
+   "at": "chup",
+   "big": "SALMAN CHUP HAIN",
+   "color": "red",
+   "tag": "NAAM PE KOI JAWAB NAHI",
+   "credit": "PHOTO: NAVBHARAT",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/photo-6.jpg",
+   "focus": "4% 50%"
+  },
+  {
+   "at": "koffee",
+   "big": "KISI NE NAHI ROKA",
+   "color": "gold",
+   "tag": "SALMAN · KOFFEE WITH KARAN · OCT 2026",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/kwk-3.jpg",
+   "focus": "15% 50%"
+  },
+  {
+   "at": "khud",
+   "big": "KHUD KO ROKA",
+   "color": "green",
+   "tag": "SHAADI PE SALMAN KA JAWAB",
+   "credit": "PHOTO: GULF NEWS",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/kwk-0.jpg",
+   "focus": "70% 50%"
+  },
+  {
+   "at": "iulia",
+   "big": "KHUSH, YA SHAADI?",
+   "color": "gold",
+   "tag": "IULIA · MAA-BAAP SE · 2020",
+   "credit": "PHOTO: REPUBLIC · IULIA VANTUR INSTAGRAM",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/iul-1.jpg",
+   "focus": "82% 50%"
+  },
+  {
+   "at": "q",
+   "big": "SHAADI PAKKI?",
+   "color": "red",
+   "tag": "ASLI DOUBT",
+   "credit": "PHOTO: SALMAN KHAN INSTAGRAM VIA NAVBHARAT",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/photo-6.jpg",
+   "focus": "100% 50%"
+  },
+  {
+   "at": "payoff",
+   "big": "SHAADI KA CARD NAHI",
+   "color": "green",
+   "tag": "SIRF EK PHOTO HAI",
+   "credit": "PHOTO: SALMAN KHAN INSTAGRAM VIA GULF NEWS",
+   "fit": "cover",
+   "img": "20270102-salman-photo/real/photo-0.jpg",
+   "focus": "45% 50%",
+   "drop": true
+  },
+  {
+   "at": "verdict",
+   "big": "ABHI SIRF ANDAAZA",
+   "color": "green",
+   "tag": "DONO NE CONFIRM NAHI KIYA",
+   "credit": "PHOTO: WIKIMEDIA COMMONS · PINKVILLA",
+   "fit": "cover",
+   "videos": [
+    "20270102-salman-photo/real/sal-0.jpg",
+    "20270102-salman-photo/real/photo-0.jpg"
+   ],
+   "focus": "50% 50%",
+   "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
+  }
+ ]
+}
