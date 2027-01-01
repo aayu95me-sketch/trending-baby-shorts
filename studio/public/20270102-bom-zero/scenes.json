@@ -1,16 +1,84 @@
 {
  "banner": "DOUBT CLEAR",
- "note": "x",
+ "note": "SOURCE: FREE PRESS JOURNAL · BUSINESS STANDARD",
  "loopTail": 1.5,
  "scenes": [
   {
    "at": 0,
-   "big": "DOUBT",
+   "big": "SALARY AAYI. BALANCE ₹0",
    "color": "red",
-   "tag": "x",
-   "credit": "x",
+   "tag": "1 JANUARY KI SUBAH",
+   "credit": "PHOTO: FREE PRESS JOURNAL",
    "fit": "cover",
-   "img": "20261220-bom-cyber/real/news-2.jpg"
+   "img": "20270102-bom-zero/real/news-0.jpg",
+   "focus": "72% 50%"
+  },
+  {
+   "at": "answer",
+   "big": "MANTRALAYA, MUMBAI",
+   "color": "gold",
+   "tag": "KAI KARMCHAARIYON KE SAATH",
+   "credit": "PHOTO: SARKARNAMA",
+   "fit": "cover",
+   "img": "20270102-bom-zero/real/news-1.jpg",
+   "focus": "60% 50%"
+  },
+  {
+   "at": "lekin",
+   "big": "PAISA GAYA KAHAN?",
+   "color": "red",
+   "tag": "BANK OF MAHARASHTRA",
+   "credit": "IMAGE: SAAM TV",
+   "fit": "blur",
+   "img": "20270102-bom-zero/real/zero.jpg"
+  },
+  {
+   "at": "branch",
+   "big": "SEEDHA BRANCH BHAAGE",
+   "color": "white",
+   "tag": "KAARAN KISI KO NAHI PATA",
+   "credit": "PHOTO: NEWS FILE",
+   "fit": "cover",
+   "img": "20261220-bom-cyber/real/news-2.jpg",
+   "focus": "45% 50%"
+  },
+  {
+   "at": "emi",
+   "big": "EMI BOUNCE KA DARR",
+   "color": "red",
+   "tag": "MAHINE KI PEHLI TAREEKH",
+   "credit": "PHOTO: FREE PRESS JOURNAL",
+   "fit": "cover",
+   "img": "20270102-bom-zero/real/news-0.jpg",
+   "focus": "35% 50%"
+  },
+  {
+   "at": "heist",
+   "big": "₹92 CRORE KA FRAUD",
+   "color": "red",
+   "tag": "14 SE 17 DECEMBER · POLICE JAANCH JAARI",
+   "credit": "IMAGE: NEWS FILE",
+   "fit": "cover",
+   "img": "20261220-bom-cyber/real/news-1.jpg"
+  },
+  {
+   "at": "payoff",
+   "big": "HACK NAHI HUA",
+   "color": "green",
+   "tag": "31 DEC KA END-OF-DAY PROCESS LAMBA CHALA",
+   "credit": "PHOTO: TV9 MARATHI",
+   "fit": "cover",
+   "img": "20270102-bom-zero/real/news-3.jpg",
+   "drop": true
+  },
+  {
+   "at": "verdict",
+   "big": "BANK: PAISA SAFE",
+   "color": "green",
+   "tag": "ZERO SIRF SCREEN PE THA",
+   "credit": "PHOTO: ONEINDIA",
+   "fit": "cover",
+   "img": "20270102-bom-zero/real/news-6.jpg"
   }
  ]
 }

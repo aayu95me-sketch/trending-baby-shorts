@@ -1,16 +1,79 @@
 {
  "banner": "DOUBT CLEAR",
- "note": "x",
+ "note": "SOURCE: RBI KCC DIRECTIONS (VIA AAJ TAK · UPSTOX)",
  "loopTail": 1.5,
  "scenes": [
   {
    "at": 0,
-   "big": "DOUBT",
+   "big": "PURANA CARD BAND?",
    "color": "red",
-   "tag": "x",
-   "credit": "x",
+   "tag": "KISAN CREDIT CARD · 1 JANUARY 2027",
+   "credit": "IMAGE: KISAN INDIA",
    "fit": "cover",
-   "img": "20261207-note-gaddi/real/news-1.jpg"
+   "img": "20270102-kcc-6saal/real/news-1.jpg",
+   "focus": "3% 50%"
+  },
+  {
+   "at": "answer",
+   "big": "PURANA CARD CHALEGA",
+   "color": "green",
+   "tag": "RENEWAL TAK PURANE NIYAM",
+   "credit": "IMAGE: UPUKLIVE",
+   "fit": "cover",
+   "img": "20270102-kcc-6saal/real/news-3.jpg",
+   "focus": "33% 50%"
+  },
+  {
+   "at": "lekin",
+   "big": "YEH NAYA HAI HI NAHI",
+   "color": "red",
+   "tag": "KAUNSI CHEEZ?",
+   "credit": "IMAGE: AAJ TAK",
+   "fit": "blur",
+   "img": "20270102-kcc-6saal/real/bull.jpg"
+  },
+  {
+   "at": "six",
+   "big": "5 NAHI, 6 SAAL",
+   "color": "gold",
+   "tag": "NAYE CARD KI AVADHI",
+   "credit": "IMAGE: INDIA NEWS",
+   "fit": "blur",
+   "img": "20270102-kcc-6saal/real/news-2.jpg"
+  },
+  {
+   "at": "renew",
+   "big": "RENEWAL PE LAGEGA",
+   "color": "white",
+   "tag": "PURANE CARD WALON KE LIYE",
+   "credit": "PHOTO: VINAYARAJ CC BY-SA 3.0",
+   "fit": "cover",
+   "img": "20270102-kcc-6saal/real/gb-2.jpg",
+   "focus": "40% 50%"
+  },
+  {
+   "at": "guarantee",
+   "big": "₹2 LAKH BINA GUARANTEE",
+   "color": "gold",
+   "tag": "1 JAN 2025 SE LAGU",
+   "credit": "PHOTO: PHADKE09 CC BY-SA 4.0",
+   "fit": "cover",
+   "img": "20270102-kcc-6saal/real/far-0.jpg",
+   "focus": "25% 50%",
+   "drop": true
+  },
+  {
+   "at": "verdict",
+   "big": "PURANA CARD BAND NAHI",
+   "color": "green",
+   "tag": "₹2 LAKH TAK GUARANTEE NAHI LAGTI",
+   "credit": "IMAGE: UPUKLIVE · PHADKE09 CC BY-SA 4.0",
+   "fit": "cover",
+   "videos": [
+    "20270102-kcc-6saal/real/news-3.jpg",
+    "20270102-kcc-6saal/real/far-0.jpg"
+   ],
+   "focus": "30% 50%"
   }
  ]
 }

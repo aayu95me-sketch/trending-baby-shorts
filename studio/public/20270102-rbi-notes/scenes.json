@@ -1,16 +1,92 @@
 {
  "banner": "DOUBT CLEAR",
- "note": "x",
+ "note": "SOURCE: RBI, 1 JAN 2027 (VIA AMAR UJALA · AAJ TAK)",
  "loopTail": 1.5,
  "scenes": [
   {
    "at": 0,
-   "big": "DOUBT",
+   "big": "PURANA ₹100 NAHI CHALEGA?",
    "color": "red",
-   "tag": "x",
-   "credit": "x",
+   "tag": "CHAI WALA BOLE TOH?",
+   "credit": "PHOTO: ASIANET NEWSABLE · BILLJONES94 CC BY-SA 4.0",
    "fit": "cover",
-   "img": "20261207-note-gaddi/real/news-5.jpg"
+   "videos": [
+    "20270102-rbi-notes/real/hund-0.jpg",
+    "20270102-rbi-notes/real/shop2-1.jpg"
+   ],
+   "focus": "75% 50%"
+  },
+  {
+   "at": "answer",
+   "big": "RBI NE NOTE BADLE",
+   "color": "gold",
+   "tag": "₹10 · ₹20 · ₹100",
+   "credit": "PHOTO: AAJ TAK",
+   "fit": "cover",
+   "img": "20270102-rbi-notes/real/news-2.jpg"
+  },
+  {
+   "at": "lekin",
+   "big": "PURANE KA KYA?",
+   "color": "red",
+   "tag": "JO AAPKI JEB MEIN HAI",
+   "credit": "PHOTO: ANGEL ONE",
+   "fit": "cover",
+   "img": "20270102-rbi-notes/real/torn-0.jpg",
+   "focus": "55% 50%"
+  },
+  {
+   "at": "ten",
+   "big": "WATERMARK ZYADA SAAF",
+   "color": "gold",
+   "tag": "NAYA ₹10 AUR ₹20",
+   "credit": "PHOTO: TIMES NOW HINDI",
+   "fit": "cover",
+   "img": "20270102-rbi-notes/real/news-3.jpg",
+   "focus": "85% 50%"
+  },
+  {
+   "at": "uv",
+   "big": "UV MEIN 3 RANG",
+   "color": "green",
+   "tag": "NAKLI NOTE PAKADNE KE LIYE · PEHLE 2 RANG",
+   "credit": "IMAGE: NEWS FILE",
+   "fit": "cover",
+   "img": "20261207-note-gaddi/real/news-1.jpg",
+   "focus": "75% 50%"
+  },
+  {
+   "at": "hundred",
+   "big": "₹100 PE VARNISH",
+   "color": "gold",
+   "tag": "DHOOL AUR NAMI SE BACHAV",
+   "credit": "PHOTO: ASIANET NEWSABLE",
+   "fit": "cover",
+   "img": "20270102-rbi-notes/real/new100.jpg",
+   "focus": "60% 50%"
+  },
+  {
+   "at": "payoff",
+   "big": "EK BHI BAND NAHI",
+   "color": "green",
+   "tag": "BADALNE KI ZAROORAT NAHI · RBI",
+   "credit": "IMAGE: AMAR UJALA",
+   "fit": "blur",
+   "img": "20270102-rbi-notes/real/notes3.jpg",
+   "drop": true
+  },
+  {
+   "at": "verdict",
+   "big": "PURANA NOTE CHALEGA",
+   "color": "green",
+   "tag": "₹10 · ₹20 · ₹100: SAB LEGAL TENDER",
+   "credit": "PHOTO: BILLJONES94 CC BY-SA 4.0 · ASIANET NEWSABLE",
+   "fit": "cover",
+   "videos": [
+    "20270102-rbi-notes/real/shop2-0.jpg",
+    "20270102-rbi-notes/real/hund-0.jpg"
+   ],
+   "focus": "70% 50%"
   }
  ]
 }
