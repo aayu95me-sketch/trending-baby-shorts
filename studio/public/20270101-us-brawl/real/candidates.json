@@ -1,0 +1,31 @@
+{
+ "news-0.jpg": {
+  "page": "https://sports.yahoo.com/college-football/articles/missouri-baylor-texas-bowl-erupts-042310052.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/a1403998a763d4747a79df75b0a6446264f604fa643bf217ffb2be15c9d8d5c9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F459ffb38cfc2cc086f8fed9cbbd2b26b.jpg"
+ },
+ "news-1.jpg": {
+  "page": "https://bleacherreport.com/articles/25551136-watch-shocking-brawl-ejections-missouri-vs-baylor-bowl-game-matchup-trending-video",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2311812595_large_cropped.jpg?w=1119&h=630"
+ },
+ "news-2.jpg": {
+  "page": "https://www.cbssports.com/college-football/news/missouri-holds-off-baylor-in-texas-bowl-marred-by-late-brawl/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://sportsfly.cbsistatic.com/fly-943/bundles/sportsmediacss/images/fantasy/default-article-image-large.png"
+ },
+ "coach-0.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:2019-0722-EliahDrinkwitz.PNG",
+  "title": "File:2019-0722-EliahDrinkwitz.PNG",
+  "lic": "CC BY 3.0",
+  "author": "Bobak Ha'Eri",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/2019-0722-EliahDrinkwitz.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "stadium-0.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Missouri_Tigers_Football_Unif_23.png",
+  "title": "File:Missouri Tigers Football Unif 23.png",
+  "lic": "CC BY-SA 4.0",
+  "author": "Semonative",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Missouri_Tigers_Football_Unif_23.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ }
+}
