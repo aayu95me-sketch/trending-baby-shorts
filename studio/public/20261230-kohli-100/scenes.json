@@ -1,0 +1,86 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: INDIA TV (AAKASH CHOPRA) · OUTLOOK · ICC",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "88 SHATAK... 100?",
+   "color": "gold",
+   "tag": "VIRAT KOHLI · SACHIN KE 100 KA RECORD",
+   "img": "20261230-kohli-100/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "cover",
+   "focus": "30% 20%"
+  },
+  {
+   "at": "answer",
+   "big": "MUMKIN HAI",
+   "color": "green",
+   "tag": "2 SHATAK vs SRI LANKA · 136 & 107*",
+   "img": "20261230-kohli-100/real/news-1.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "cover",
+   "focus": "40% 25%"
+  },
+  {
+   "at": "lekin",
+   "big": "LEKIN SIRF ~30 ODI",
+   "color": "red",
+   "tag": "TEST & T20I SE RETIRE · AAKASH CHOPRA KA ANDAAZA",
+   "img": "20261230-kohli-100/real/news-3.jpg",
+   "credit": "PHOTO: INDIA TV",
+   "fit": "cover",
+   "focus": "60% 25%"
+  },
+  {
+   "at": "need",
+   "big": "12 AUR CHAHIYE",
+   "color": "gold",
+   "tag": "HAR 2.5 MATCH MEIN 1 SHATAK",
+   "img": "20261230-kohli-100/real/news-2.jpg",
+   "credit": "PHOTO: NEWS24",
+   "fit": "cover",
+   "focus": "50% 20%"
+  },
+  {
+   "at": "ct",
+   "big": "CT 2025 KE BAAD: 6-7 SHATAK",
+   "color": "gold",
+   "tag": "22-23 PAARIYON MEIN · HAR 3-4 MEIN EK",
+   "img": "20261230-kohli-100/real/sachin-0.jpg",
+   "credit": "PHOTO: AFP / KHALEEJ TIMES",
+   "fit": "cover",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "rate",
+   "big": "~97, 100 NAHI?",
+   "color": "red",
+   "tag": "ISI RAFTAAR SE 30 MATCH = 8-9 SHATAK (HAMARA HISAAB)",
+   "img": "20261230-kohli-100/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "blur"
+  },
+  {
+   "at": "twist",
+   "big": "3 JAN · EDEN GARDENS",
+   "color": "gold",
+   "tag": "IND vs ZIM 1st ODI · KOLKATA · 2 PM",
+   "img": "20261230-kohli-100/real/wk-0.jpg",
+   "credit": "PHOTO: WIKIPEDIA",
+   "fit": "cover",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "end",
+   "big": "88 SHATAK... 100?",
+   "color": "gold",
+   "tag": "VIRAT KOHLI · SACHIN KE 100 KA RECORD",
+   "img": "20261230-kohli-100/real/news-0.jpg",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "cover",
+   "focus": "30% 20%"
+  }
+ ]
+}
