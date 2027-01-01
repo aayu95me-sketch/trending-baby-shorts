@@ -1,6 +1,6 @@
 # Doubt Clear scorecard
 
-Updated 01 Jan 2027 22:41 IST from the YouTube Data API (public counts). Median latest views: 965. A hit is about 5x the median (playbook rule; re-test).
+Updated 02 Jan 2027 00:03 IST from the YouTube Data API (public counts). Median latest views: 965. A hit is about 5x the median (playbook rule; re-test).
 
 | Posted (IST) | Video | 1 h | 4 h | 24 h | 72 h | Latest views | Likes | Comments | Hit? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Updated 01 Jan 2027 22:41 IST from the YouTube Data API (public counts). Median 
 | 2026-11-18 12:00 | [Mexico pterodactyl real or AI](https://youtube.com/shorts/QQ5mUOKvQY0) | - | - | - | - | 12830 | 133 | 4 | yes |
 | 2026-11-18 19:00 | [Dhoni retires CSK mentor](https://youtube.com/shorts/2a2L7hBvLVU) | - | - | - | - | 118 | 2 | 0 |  |
 | 2026-11-19 12:00 | [Vande Bharat 36000 fine](https://youtube.com/shorts/54XFyTdPbrI) | - | - | - | - | 1262 | 17 | 1 |  |
-| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 13333 | 189 | 3 | yes |
+| 2026-11-19 15:00 | [GTA 6 India price](https://youtube.com/shorts/5yPFfXIUo28) | - | - | - | - | 13336 | 189 | 3 | yes |
 | 2026-11-20 08:00 | [Phone loans warning](https://youtube.com/shorts/kDSXPNq8IUs) | - | - | - | - | 192 | 0 | 1 |  |
 | 2026-11-20 12:00 | [Ananya Birla kaun hai](https://youtube.com/shorts/Z-sDvDlHaTY) | - | - | - | - | 1375 | 12 | 3 |  |
 | 2026-11-20 15:00 | [PS5 + GTA 6](https://youtube.com/shorts/argEAZpmXY8) | - | - | - | - | 1479 | 26 | 1 |  |
@@ -86,11 +86,12 @@ Updated 01 Jan 2027 22:41 IST from the YouTube Data API (public counts). Median 
 | 2026-12-28 17:30 | [King 4 din mein 167 crore hit ya flop](https://youtube.com/shorts/5gfY1tjtKFY) | - | 1035 | 21889 | - | 25388 | 276 | 0 | yes |
 | 2026-12-29 08:00 | [TEST Trump bole Cuba pe 32 bomb kya jung shuru](https://youtube.com/shorts/EATAx9_JdC8) | - | - | - | 2845 | 2849 | 21 | 0 |  |
 | 2026-12-28 23:15 | [TEST Trump ne Taiwan ko China bola China ka jawaab](https://youtube.com/shorts/MgADMw2DaSY) | - | - | 158 | 164 | 164 | 0 | 0 |  |
-| 2026-12-29 22:30 | [Red Chillies website hack King Monday 38 se 15 crore](https://youtube.com/shorts/rcq9wQLnBqs) | - | - | 1668 | 2254 | 2254 | 37 | 0 |  |
-| 2026-12-30 09:30 | [8th Pay Commission purani pension badhegi Lok Sabha jawaab](https://youtube.com/shorts/2CSaphO6hMs) | - | - | - | 31901 | 31901 | 129 | 0 | yes |
+| 2026-12-29 22:30 | [Red Chillies website hack King Monday 38 se 15 crore](https://youtube.com/shorts/rcq9wQLnBqs) | - | - | 1668 | 2254 | 2258 | 37 | 0 |  |
+| 2026-12-30 09:30 | [8th Pay Commission purani pension badhegi Lok Sabha jawaab](https://youtube.com/shorts/2CSaphO6hMs) | - | - | - | 32166 | 32166 | 129 | 0 | yes |
 | 2026-12-30 19:30 | [Shree Charani 1 saal mein 50 T20 wicket pehle kisi ne kiya](https://youtube.com/shorts/-N0-J7xlQnM) | - | - | - | - | 24 | 0 | 0 |  |
-| 2026-12-30 22:30 | [Kohli 88 shatak Sachin ke 100 tak pahunchenge](https://youtube.com/shorts/rfpXX3W61VE) | - | - | - | - | 1932 | 29 | 0 |  |
-| 2026-12-31 17:30 | [7 ball 3 wicket India series kaise haari Charani ka record ruka](https://youtube.com/shorts/-Zdim4zCgus) | - | - | 1933 | - | 1933 | 33 | 0 |  |
-| 2026-12-31 19:30 | [Aaj raat 12 baje WhatsApp band Asli badlaav bank SMS mein](https://youtube.com/shorts/MrGsk9at7fI) | - | - | 320 | - | 320 | 2 | 0 |  |
+| 2026-12-30 22:30 | [Kohli 88 shatak Sachin ke 100 tak pahunchenge](https://youtube.com/shorts/rfpXX3W61VE) | - | - | - | - | 1936 | 29 | 0 |  |
+| 2026-12-31 17:30 | [7 ball 3 wicket India series kaise haari Charani ka record ruka](https://youtube.com/shorts/-Zdim4zCgus) | - | - | 1933 | - | 1957 | 33 | 0 |  |
+| 2026-12-31 19:30 | [Aaj raat 12 baje WhatsApp band Asli badlaav bank SMS mein](https://youtube.com/shorts/MrGsk9at7fI) | - | - | 320 | - | 323 | 2 | 0 |  |
+| 2027-01-02 12:30 | [Purana Rs 100 ka note band RBI ne kya badla](https://youtube.com/shorts/Y-f8_hC1yhc) | - | - | - | - | - | - | - |  |
 
 Viewed-vs-swiped, retention and traffic source are only in YouTube Studio; the Mac session reads those at 72 h.

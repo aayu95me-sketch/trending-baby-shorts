@@ -1,15 +1,15 @@
 # Doubt Clear comments and engagement
 
-Updated 01 Jan 2027 22:41 IST from the YouTube Data API. 97 public uploads, 197,613 views, 2,264 likes, 85 comments.
+Updated 02 Jan 2027 00:04 IST from the YouTube Data API. 97 public uploads, 197,916 views, 2,264 likes, 85 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-31 19:30 | [Aaj raat 12 baje WhatsApp band? Asli badlaav bank SMS mein 😳 #shorts](https://youtu.be/MrGsk9at7fI) | 320 | 2 | 0 | 0.6 |
-| 2026-12-31 17:30 | [7 ball, 3 wicket: India series kaise haari? Charani ka record ruka 💔 #shorts](https://youtu.be/-Zdim4zCgus) | 1933 | 33 | 0 | 1.7 |
-| 2026-12-30 22:30 | [Kohli 88 shatak: Sachin ke 100 tak pahunchenge? Poora hisaab 🏏 #shorts](https://youtu.be/rfpXX3W61VE) | 1932 | 29 | 0 | 1.5 |
+| 2026-12-31 19:30 | [Aaj raat 12 baje WhatsApp band? Asli badlaav bank SMS mein 😳 #shorts](https://youtu.be/MrGsk9at7fI) | 323 | 2 | 0 | 0.6 |
+| 2026-12-31 17:30 | [7 ball, 3 wicket: India series kaise haari? Charani ka record ruka 💔 #shorts](https://youtu.be/-Zdim4zCgus) | 1957 | 33 | 0 | 1.7 |
+| 2026-12-30 22:30 | [Kohli 88 shatak: Sachin ke 100 tak pahunchenge? Poora hisaab 🏏 #shorts](https://youtu.be/rfpXX3W61VE) | 1936 | 29 | 0 | 1.5 |
 | 2026-12-30 19:30 | [Shree Charani: 1 saal mein 50 T20 wicket! Pehle kisi ne kiya? 🏏 #shorts](https://youtu.be/-N0-J7xlQnM) | 24 | 0 | 0 | 0.0 |
-| 2026-12-30 09:30 | [8th Pay Commission: purani pension badhegi? Sarkar ka Lok Sabha jawaab 🧓 #shorts](https://youtu.be/2CSaphO6hMs) | 31901 | 129 | 0 | 0.4 |
-| 2026-12-29 22:30 | [Red Chillies website hack? King Monday ₹38 se ₹15 crore 😱 Sach kya hai #shorts](https://youtu.be/rcq9wQLnBqs) | 2254 | 37 | 0 | 1.6 |
+| 2026-12-30 09:30 | [8th Pay Commission: purani pension badhegi? Sarkar ka Lok Sabha jawaab 🧓 #shorts](https://youtu.be/2CSaphO6hMs) | 32166 | 129 | 0 | 0.4 |
+| 2026-12-29 22:30 | [Red Chillies website hack? King Monday ₹38 se ₹15 crore 😱 Sach kya hai #shorts](https://youtu.be/rcq9wQLnBqs) | 2258 | 37 | 0 | 1.6 |
 | 2026-12-29 08:00 | [Trump bole: Cuba pe 32 bomb giraaye! Kya jung shuru ho gayi? #shorts](https://youtu.be/EATAx9_JdC8) | 2849 | 21 | 0 | 0.7 |
 | 2026-12-28 23:15 | [Trump ne Taiwan ko China bola? China ka jawaab aaya! #shorts](https://youtu.be/MgADMw2DaSY) | 164 | 0 | 0 | 0.0 |
 | 2026-12-28 17:30 | [King 4 din mein ₹167 crore! Hit ya flop? Pathaan, Jawan, Ramayana se kitna peeche 👑 #shorts](https://youtu.be/5gfY1tjtKFY) | 25388 | 276 | 0 | 1.1 |
@@ -70,10 +70,10 @@ Updated 01 Jan 2027 22:41 IST from the YouTube Data API. 97 public uploads, 197,
 | 2026-11-20 12:00 | [Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts](https://youtu.be/Z-sDvDlHaTY) | 1375 | 12 | 3 | 0.9 |
 | 2026-11-20 08:00 | [Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts](https://youtu.be/kDSXPNq8IUs) | 192 | 0 | 1 | 0.0 |
 | 2026-11-19 20:00 | [Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab](https://youtu.be/fnR6xSH7lSo) | 12 | 0 | 2 | 0.0 |
-| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13334 | 189 | 3 | 1.4 |
+| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13336 | 189 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1262 | 17 | 1 | 1.3 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 118 | 2 | 0 | 1.7 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12829 | 133 | 4 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12830 | 133 | 4 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1207 | 28 | 0 | 2.3 |
 | 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 104 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 141 | 0 | 0 | 0.0 |
