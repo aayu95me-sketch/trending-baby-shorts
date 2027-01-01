@@ -1,0 +1,91 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: 24/7 WALL ST · OWN S&P 500 CALCULATION",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "$200/MO = $2.5M?",
+   "color": "red",
+   "tag": "DAVE RAMSEY'S S&P 500 MATH",
+   "img": "20261230-us-ramsey/real/dave-0.jpg",
+   "credit": "PHOTO: GAGE SKIDMORE / COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "answer",
+   "big": "1% A MONTH, 40 YEARS",
+   "color": "gold",
+   "tag": "ON PAPER: $2.35 MILLION",
+   "img": "20261230-us-ramsey/real/dave-1.jpg",
+   "credit": "PHOTO: 24/7 WALL ST",
+   "fit": "cover",
+   "focus": "60% 25%"
+  },
+  {
+   "at": "real",
+   "big": "REAL S&P SINCE 1987",
+   "color": "gold",
+   "tag": "WE RAN THE ACTUAL MARKET",
+   "img": "20261230-us-ramsey/real/dave-7.jpg",
+   "credit": "PHOTO: GAGE SKIDMORE / COMMONS",
+   "fit": "cover",
+   "focus": "72% 40%"
+  },
+  {
+   "at": 16.6,
+   "color": "gold",
+   "tag": "40 YEARS, $200 A MONTH",
+   "img": "20261230-us-ramsey/real/dave-2.jpg",
+   "credit": "PHOTO: 24/7 WALL ST",
+   "fit": "cover",
+   "focus": "40% 50%",
+   "bars": [
+    [
+     "PAID",
+     0.1
+    ],
+    [
+     "REAL",
+     1.39
+    ],
+    [
+     "DAVE",
+     2.5
+    ]
+   ],
+   "barUnit": "M"
+  },
+  {
+   "at": "why",
+   "big": "-50% NEEDS +100%",
+   "color": "red",
+   "tag": "WHY THE AVERAGE LIES",
+   "img": "20261230-us-ramsey/real/dave-6.jpg",
+   "credit": "PHOTO: GAGE SKIDMORE / COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "paid",
+   "big": "PAID IN: $96K",
+   "color": "green",
+   "tag": "WRONG, OR STILL A WIN?",
+   "img": "20261230-us-ramsey/real/dave-5.jpg",
+   "credit": "PHOTO: CAM CORNELIUS / COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  },
+  {
+   "at": "end",
+   "big": "$200/MO = $2.5M?",
+   "color": "red",
+   "tag": "DAVE RAMSEY'S S&P 500 MATH",
+   "img": "20261230-us-ramsey/real/dave-0.jpg",
+   "credit": "PHOTO: GAGE SKIDMORE / COMMONS",
+   "fit": "cover",
+   "focus": "50% 25%"
+  }
+ ]
+}

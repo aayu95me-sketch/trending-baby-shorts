@@ -1,0 +1,5 @@
+NBC Chicago (Dr. Emily Landon, UChicago: no new virus; combined home test catches flu only ~30-50%): https://www.nbcchicago.com/news/health/health-wellness-science-news/claims-of-a-mystery-illness-flood-social-media-what-doctors-say-is-happening/4032294/
+Yahoo Health (adenovirus 3.3% positivity, bioMerieux via Dr. Geeta Sood): https://health.yahoo.com/conditions/infectious/coronavirus/articles/mystery-virus-probably-isn-t-160355738.html
+Nacionale citing CDC FluView (flu 19.4%, week ending Dec 19): https://www.nacionale.com/en/articles/what-is-adenovirus-symptoms-how-long-contagious-mystery-virus
+Rolling Out (sanitizer works less well on adenovirus, soap 20 s): https://rollingout.com/2026/12/30/mystery-virus-alert-hand-sanitizer
+PMC10076994 (alcohol gel worse than soap on a non-enveloped test virus)

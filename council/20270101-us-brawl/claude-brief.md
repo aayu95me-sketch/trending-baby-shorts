@@ -1,0 +1,6 @@
+# Claude round 0, US batch 1 Jan 2027: brawl (written before any reply)
+My scores: acquisition 8, hook 8, story 8, emotion 8, retention 7.5, ending 8, engagement 8, subscribe 6.5, brand/trust 7.5, human touch 7.
+Channel: Settle The Debate, US viewers, American English. No captions by the owner's choice. Story format (hook scene, one question, build, "Our take?", spoken verdict + held verdict card). Owner wants emotion, a storyline, a clear ending, human touch; AI voice is labelled.
+Rules: no spoken "comment below"; under 35 s; max 3 figures. Score all 9 growth factors AS IT IS NOW in both rounds, not after your fixes. Invented personal anecdotes or a made-up host are not allowed. Name the exact second you would swipe and one fix. List any word the voice says wrongly or cuts off.
+Facts (checked, ESPN + Yahoo Sports): Missouri 31, Baylor 28, Texas Bowl, Houston, 31 Dec 2026; after Missouri recovered an onside kick in the final minute, Baylor's Gavin Freeman made a late hit on the ball carrier (Cayden Lee); benches cleared; 7 ejected (3 Missouri, 4 Baylor) incl. Baylor's Micah Gifford, seen trying to stomp a player; Freeman NOT ejected; Drinkwitz at the trophy: "I apologize for the way that ended, that's not us"; Baylor AD apologized and will review for more discipline.
+Weak spot I see: only two game photos exist, so the same brawl photo repeats 4 times.

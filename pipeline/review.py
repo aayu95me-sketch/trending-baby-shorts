@@ -33,6 +33,9 @@ Check strictly:
 4. hinglish_issues: words that sound unnatural for a young Delhi speaker.
 Return only JSON: {{"number_mismatches": [], "compliance_flags": [], "hook_scores": [], "best_hook": -1, "hinglish_issues": [], "one_line_verdict": ""}}"""
 
+if (d / "lang.txt").exists() and (d / "lang.txt").read_text().strip() == "en":  # US channel (30 Dec)
+    PROMPT = PROMPT.replace('Hinglish YouTube Short script for "Doubt Clear", an Indian channel', 'American English YouTube Short script for "Settle The Debate", a US channel').replace("young Delhi speaker", "young American")
+
 results = {}
 for label, fn, key in (("gemini", gemini, "GEMINI_API_KEY"), ("groq", groq, "GROQ_API_KEY")):
     if not os.environ.get(key):

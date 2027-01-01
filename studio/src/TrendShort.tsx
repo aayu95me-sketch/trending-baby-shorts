@@ -18,7 +18,7 @@ import { DISPLAY, FPS, GOLD, GREEN, RED, useT } from "./Kit";
 type W = { w: string; start: number; end: number };
 type Counter = { from: number; to: number; label?: string; prefix?: string; suffix?: string };
 type Headline = { source: string; title: string; date?: string };
-type Scene = { at: string | number; video?: string; videos?: string[]; img?: string; big?: string; color?: string; tag?: string; counter?: Counter; shake?: boolean; drop?: boolean; note?: string; fit?: "blur" | "cover"; focus?: string; low?: boolean; credit?: string; headline?: Headline; bars?: [string, number][]; barUnit?: string };
+type Scene = { at: string | number; video?: string; videos?: string[]; img?: string; big?: string; color?: string; tag?: string; counter?: Counter; shake?: boolean; drop?: boolean; note?: string; fit?: "blur" | "cover"; focus?: string; low?: boolean; credit?: string; headline?: Headline; bars?: [string, number][]; barUnit?: string; barGap?: number; ask?: string };
 type Save = { title: string; lines: string[][]; footer?: string };
 type Spec = { mascot?: boolean; note?: string; banner?: string; loopTail?: number; save?: Save; scenes: Scene[] };
 type TL = { total: number; cues: Record<string, number>; words: W[]; caps?: string[][] | null; saveAt?: number };
@@ -81,6 +81,8 @@ const Big: React.FC<{ s: Scene; at: number }> = ({ s, at }) => {
     <div style={{ position: "absolute", top: 1020, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 20, padding: "0 50px", boxSizing: "border-box", textAlign: "center" }}>
       {s.tag && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(s.tag, 70, 26), lineHeight: 1.1, maxWidth: "100%", boxSizing: "border-box", color: "#000", background: GOLD, borderRadius: 16, padding: "4px 28px", opacity: Math.min(1, p * 1.5), transform: `translateY(${(1 - Math.min(1, p)) * 30}px)` }}>{s.tag}</div>}
       {big && <div style={{ fontFamily: DISPLAY, fontSize: size, color: c, lineHeight: 0.95, transform: `scale(${1.18 - 0.18 * Math.min(1, p)})`, opacity: Math.min(1, p * 1.6), ...stroke, textShadow: `0 10px 0 #000, 0 0 60px ${c}aa` }}>{big}</div>}
+      {/* the viewer's question, above YouTube's own title area; it comes in after the answer has been read */}
+      {s.ask && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(s.ask, 68, 26), lineHeight: 1.1, color: "#fff", opacity: interpolate(f / fps, [at + 2.5, at + 2.8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }), textShadow: "0 4px 0 #000, 0 0 24px #000" }}>{s.ask}</div>}
     </div>
   );
 };
@@ -100,7 +102,7 @@ const Melt: React.FC<{ c: Counter; from: number; to: number; tag?: string }> = (
   return (
     <div style={{ position: "absolute", top: 380, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 26, padding: `0 ${SAFE_X}px`, boxSizing: "border-box", textAlign: "center" }}>
       {tag && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(tag, 80, 22), lineHeight: 1.1, color: "#000", background: GOLD, borderRadius: 16, padding: "4px 30px", maxWidth: "100%", boxSizing: "border-box", transform: "rotate(-3deg)" }}>{tag}</div>}
-      <div style={{ fontFamily: DISPLAY, fontSize: 150, color: colour, transform: `translateX(${shake}px)`, ...stroke, textShadow: `0 10px 0 #000, 0 0 50px ${colour}88` }}>{c.prefix ?? "₹"}{inr(v)}{c.suffix ?? ""}</div>
+      <div style={{ fontFamily: DISPLAY, fontSize: 150, color: colour, transform: `translateX(${shake}px)`, ...stroke, textShadow: `0 10px 0 #000, 0 0 50px ${colour}88` }}>{c.prefix ?? "₹"}{c.prefix === "$" ? Math.round(v).toLocaleString("en-US") : inr(v)}{c.suffix ?? ""}</div>
       {c.label && done && <div style={{ fontFamily: DISPLAY, fontSize: fitSize(c.label, 120, 14), lineHeight: 1, maxWidth: "100%", color: GOLD, transform: `scale(${1.25 - 0.25 * Math.min(1, p)})`, ...stroke }}>{c.label}</div>}
     </div>
   );
@@ -122,7 +124,8 @@ const HeadlineCard: React.FC<{ h: Headline; at: number; tag?: string }> = ({ h, 
 };
 
 // Day-by-day bars that grow one after another (stat cards get saved).
-const Bars: React.FC<{ bars: [string, number][]; unit?: string; at: number; tag?: string }> = ({ bars, unit, at, tag }) => {
+// gap = seconds between bars, so each bar lands when the voice says its number.
+const Bars: React.FC<{ bars: [string, number][]; unit?: string; at: number; tag?: string; gap?: number }> = ({ bars, unit, at, tag, gap = 0.12 }) => {
   const t = useT();
   const max = Math.max(...bars.map((b) => b[1]));
   return (
@@ -130,7 +133,7 @@ const Bars: React.FC<{ bars: [string, number][]; unit?: string; at: number; tag?
       {tag && <div style={{ fontFamily: DISPLAY, fontSize: 64, color: "#000", background: GOLD, borderRadius: 14, padding: "2px 24px", display: "inline-block", marginBottom: 24 }}>{tag}</div>}
       <div style={{ background: "#000b", borderRadius: 28, padding: "26px 30px" }}>
         {bars.map(([label, v], i) => {
-          const k = interpolate(t, [at + 0.12 * i, at + 0.12 * i + 0.4], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          const k = interpolate(t, [at + gap * i, at + gap * i + 0.4], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
           const top = v === max;
           return (
             <div key={i} style={{ display: "flex", alignItems: "center", gap: 18, margin: "12px 0" }}>
@@ -261,7 +264,7 @@ const TrendShort: React.FC<Props> = ({ dir, tl, spec }) => {
           return <div key={i} style={{ flex: Math.max(0.5, b - a), height: 12, borderRadius: 6, background: "#ffffff40", overflow: "hidden", boxShadow: "0 2px 6px #0008" }}>
             <div style={{ width: `${k * 100}%`, height: "100%", background: GOLD }} /></div>; })}
       </div>}
-      {s.headline ? <HeadlineCard key={`h${idx}`} h={s.headline} at={from} tag={s.tag} /> : s.bars ? <Bars key={`r${idx}`} bars={s.bars} unit={s.barUnit} at={from} tag={s.tag} /> : s.counter ? <Melt key={`m${idx}`} c={s.counter} from={from} to={to} tag={s.tag} /> : <Big key={`b${idx}`} s={s} at={from} />}
+      {s.headline ? <HeadlineCard key={`h${idx}`} h={s.headline} at={from} tag={s.tag} /> : s.bars ? <Bars key={`r${idx}`} bars={s.bars} unit={s.barUnit} at={from} tag={s.tag} gap={s.barGap} /> : s.counter ? <Melt key={`m${idx}`} c={s.counter} from={from} to={to} tag={s.tag} /> : <Big key={`b${idx}`} s={s} at={from} />}
       {/* no word captions (Ayush 10 Nov): the big beat text sits low where captions were, so the photo above stays clean */}
       {spec.banner && <div style={{ position: "absolute", top: 64, left: 50, fontFamily: DISPLAY, fontSize: 40, letterSpacing: 2, color: "#000", background: GOLD, borderRadius: 10, padding: "2px 18px" }}>{spec.banner}</div>}
             {spec.save && tl.saveAt !== undefined && t >= tl.saveAt && t < tl.saveAt + SAVE && <SaveCard save={spec.save} at={tl.saveAt} />}

@@ -1,0 +1,77 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: ESPN (TRADE REPORTED) · REALGM · YAHOO SPORTS",
+ "loopTail": 0.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "CAN DRAYMOND COME BACK?",
+   "color": "red",
+   "tag": "WARRIORS TO WIZARDS · TRADE REPORTED",
+   "img": "20261230-us-draymond/real/dray-2.jpg",
+   "credit": "PHOTO: YAHOO SPORTS",
+   "fit": "cover",
+   "focus": "45% 20%"
+  },
+  {
+   "at": "answer",
+   "big": "NOT THIS SEASON",
+   "color": "red",
+   "tag": "EVEN IF THE WIZARDS RELEASE HIM",
+   "img": "20261230-us-draymond/real/dray-5.jpg",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "fit": "cover",
+   "focus": "55% 30%"
+  },
+  {
+   "at": "one",
+   "big": "RULE 1: NO RETURNS",
+   "color": "gold",
+   "tag": "TRADED, THEN WAIVED = CAN'T RE-SIGN",
+   "img": "20261230-us-draymond/real/dray-3.jpg",
+   "credit": "PHOTO: TMZ",
+   "fit": "cover",
+   "focus": "80% 30%"
+  },
+  {
+   "at": "two",
+   "big": "RULE 2: $15M LIMIT",
+   "color": "gold",
+   "tag": "FOR TEAMS OVER THE APRON",
+   "img": "20261230-us-draymond/real/dray-1.jpg",
+   "credit": "PHOTO: YAHOO SPORTS",
+   "fit": "cover",
+   "focus": "88% 30%"
+  },
+  {
+   "at": "money",
+   "big": "$27.7 MILLION",
+   "color": "red",
+   "tag": "DRAYMOND'S SALARY THIS SEASON",
+   "img": "20261230-us-draymond/real/dray-2.jpg",
+   "credit": "PHOTO: YAHOO SPORTS",
+   "fit": "cover",
+   "focus": "45% 15%"
+  },
+  {
+   "at": "july",
+   "big": "JULY 1: FREE AGENT",
+   "color": "green",
+   "tag": "WOULD YOU TAKE HIM BACK?",
+   "img": "20261230-us-draymond/real/dray-1.jpg",
+   "credit": "PHOTO: YAHOO SPORTS",
+   "fit": "cover",
+   "focus": "20% 30%"
+  },
+  {
+   "at": "end",
+   "big": "CAN DRAYMOND COME BACK?",
+   "color": "red",
+   "tag": "WARRIORS TO WIZARDS · TRADE REPORTED",
+   "img": "20261230-us-draymond/real/dray-2.jpg",
+   "credit": "PHOTO: YAHOO SPORTS",
+   "fit": "cover",
+   "focus": "45% 20%"
+  }
+ ]
+}

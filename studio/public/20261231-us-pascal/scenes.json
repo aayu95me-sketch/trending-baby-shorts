@@ -1,0 +1,123 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: VARIETY \u00b7 YAHOO \u00b7 THEWRAP",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "\"A BOMB\"",
+   "color": "red",
+   "tag": "A TROLL TO PEDRO PASCAL",
+   "fit": "cover",
+   "focus": "50% 60%",
+   "credit": "PHOTO: YAHOO",
+   "img": "20261231-us-pascal/real/pedro-1.jpg"
+  },
+  {
+   "at": "quote",
+   "big": "\"HAVEN'T HEARD ANYTHING ABOUT YOU\"",
+   "color": "gold",
+   "tag": "HIS REPLY ON INSTAGRAM",
+   "fit": "cover",
+   "focus": "52% 30%",
+   "credit": "PHOTO: COMMONS",
+   "videos": [
+    "20261231-us-pascal/real/pedro-0.jpg",
+    "20261231-us-pascal/real/fans-1.jpg"
+   ]
+  },
+  {
+   "at": "question",
+   "big": "WAS HE RIGHT?",
+   "color": "white",
+   "tag": "THE MOVIE: BEHEMOTH!",
+   "fit": "cover",
+   "focus": "50% 30%",
+   "credit": "PHOTO: SEARCHLIGHT VIA YAHOO",
+   "img": "20261231-us-pascal/real/pedro-3.jpg"
+  },
+  {
+   "at": "budget",
+   "color": "gold",
+   "tag": "IN DOLLARS, WORLDWIDE",
+   "fit": "cover",
+   "focus": "50% 50%",
+   "credit": "PHOTO: COMMONS",
+   "bars": [
+    [
+     "COST",
+     36
+    ],
+    [
+     "MADE",
+     9
+    ]
+   ],
+   "barUnit": "M",
+   "videos": [
+    "20261231-us-pascal/real/seats-2.jpg",
+    "20261231-us-pascal/real/seats-1.jpg"
+   ],
+   "barGap": 3.3
+  },
+  {
+   "at": "flop",
+   "big": "IT FLOPPED",
+   "color": "red",
+   "fit": "cover",
+   "focus": "45% 35%",
+   "credit": "PHOTO: COMMONS",
+   "img": "20261231-us-pascal/real/fans-2.jpg",
+   "drop": true
+  },
+  {
+   "at": "fans",
+   "big": "85% LIKED IT",
+   "color": "green",
+   "tag": "AUDIENCE SCORE \u00b7 ROTTEN TOMATOES",
+   "fit": "cover",
+   "focus": "50% 30%",
+   "credit": "PHOTO: SEARCHLIGHT VIA YAHOO",
+   "img": "20261231-us-pascal/real/pedro-3.jpg"
+  },
+  {
+   "at": "doom",
+   "big": "SAME MONTH...",
+   "color": "white",
+   "fit": "cover",
+   "focus": "45% 35%",
+   "credit": "PHOTO: COMMONS",
+   "img": "20261231-us-pascal/real/fans-0.jpg"
+  },
+  {
+   "at": "avengers",
+   "big": "$1.5 BILLION",
+   "color": "green",
+   "tag": "AVENGERS: DOOMSDAY",
+   "fit": "cover",
+   "focus": "50% 35%",
+   "credit": "IMAGE: MARVEL VIA THEWRAP \u00b7 JUST JARED",
+   "videos": [
+    "20261231-us-pascal/real/doom-1.jpg",
+    "20261231-us-pascal/real/doom-0.jpg"
+   ],
+   "drop": true
+  },
+  {
+   "at": "verdict",
+   "big": "MOVIE FLOPPED. HE DIDN'T.",
+   "color": "green",
+   "tag": "OUR TAKE",
+   "fit": "cover",
+   "focus": "45% 35%",
+   "credit": "PHOTO: COMMONS",
+   "drop": true,
+   "videos": [
+    "20261231-us-pascal/real/pedro-3.jpg",
+    "20261231-us-pascal/real/fans-3.jpg"
+   ],
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "ask": "FLOP OR UNDERRATED?"
+  }
+ ]
+}

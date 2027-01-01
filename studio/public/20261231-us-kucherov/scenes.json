@@ -1,0 +1,116 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: AP \u00b7 NHL.COM \u00b7 THE ATHLETIC (REPORTED)",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "SENT HOME",
+   "color": "red",
+   "tag": "NHL MVP \u00b7 NIKITA KUCHEROV",
+   "fit": "cover",
+   "focus": "45% 30%",
+   "credit": "PHOTO: TSN",
+   "videos": [
+    "20261231-us-kucherov/real/news-0.jpg",
+    "20261231-us-kucherov/real/kuch-7.jpg"
+   ]
+  },
+  {
+   "at": "answer",
+   "big": "WHAT DID HE DO?",
+   "color": "gold",
+   "tag": "NHL MVP SUSPENDED",
+   "fit": "cover",
+   "focus": "45% 30%",
+   "credit": "PHOTO: BLEACHER REPORT / GETTY",
+   "videos": [
+    "20261231-us-kucherov/real/kuch-3.jpg"
+   ]
+  },
+  {
+   "at": "coach",
+   "big": "THE COACH?",
+   "color": "white",
+   "tag": "GM: \"NO ANIMOSITY\"",
+   "fit": "cover",
+   "focus": "50% 30%",
+   "credit": "PHOTO: WIKIMEDIA COMMONS",
+   "img": "20261231-us-kucherov/real/cooper-0.jpg",
+   "note": "SOURCE: ESPN \u00b7 CLUTCHPOINTS"
+  },
+  {
+   "at": "rewind",
+   "big": "SCORING RECORD",
+   "color": "green",
+   "tag": "OCTOBER",
+   "fit": "cover",
+   "focus": "50% 40%",
+   "credit": "PHOTO: NHL.COM \u00b7 DT8605 (CC0)",
+   "videos": [
+    "20261231-us-kucherov/real/kuch-1.jpg",
+    "20261231-us-kucherov/real/kuch-6.jpg"
+   ]
+  },
+  {
+   "at": "leave",
+   "big": "HE ASKS TO LEAVE",
+   "color": "red",
+   "tag": "THE VERY NEXT DAY",
+   "fit": "cover",
+   "focus": "50% 40%",
+   "credit": "PHOTO: DT8605 (CC0)",
+   "img": "20261231-us-kucherov/real/kuch-8.jpg"
+  },
+  {
+   "at": "offer",
+   "color": "gold",
+   "tag": "$ OVER 6 YEARS, REPORTED",
+   "fit": "cover",
+   "focus": "50% 70%",
+   "credit": "PHOTO: DT8605 / COMMONS",
+   "img": "20261231-us-kucherov/real/kuch-0.jpg",
+   "bars": [
+    [
+     "ASKED",
+     120
+    ],
+    [
+     "OFFER",
+     90
+    ]
+   ],
+   "barUnit": "M",
+   "barGap": 2.83
+  },
+  {
+   "at": "take",
+   "big": "MORE LIKE A BREAKUP",
+   "color": "red",
+   "tag": "OUR TAKE",
+   "videos": [
+    "20261231-us-kucherov/real/news-2.jpg",
+    "20261231-us-kucherov/real/kuch-7.jpg"
+   ],
+   "fit": "cover",
+   "focus": "48% 30%",
+   "credit": "PHOTO: YAHOO SPORTS \u00b7 DT8605 (CC0)"
+  },
+  {
+   "at": "verdict",
+   "big": "HOME UNTIL TRADED",
+   "color": "gold",
+   "tag": "TEAM: \"BEHAVIOR\" FELL SHORT",
+   "fit": "cover",
+   "focus": "50% 35%",
+   "credit": "PHOTO: RESOLUTE (CC BY-SA 3.0) \u00b7 DT8605 (CC0)",
+   "drop": true,
+   "videos": [
+    "20261231-us-kucherov/real/kuch-4.jpg",
+    "20261231-us-kucherov/real/kuch-8.jpg"
+   ],
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "ask": "WHOSE SIDE ARE YOU ON?"
+  }
+ ]
+}
