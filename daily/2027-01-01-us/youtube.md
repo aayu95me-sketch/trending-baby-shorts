@@ -14,7 +14,7 @@ Pin: Dashcam footage: should it be released before court? Yes or no?
 ## 2. 20270101-us-brawl (Sports)
 Title: Who really started the Baylor-Missouri brawl? #TexasBowl
 Description:
-Missouri beat Baylor 31-28 in the Texas Bowl. After Missouri recovered an onside kick, Baylor's Gavin Freeman hit the ball carrier late and the benches emptied. Seven players were ejected (3 Missouri, 4 Baylor), including Baylor's Micah Gifford, who was seen trying to stomp a player. Freeman was not ejected. Both schools apologized; Baylor says it will review the video for more discipline.
+Missouri beat Baylor 31-28 in the Texas Bowl. Missouri's Cayden Lee recovered an onside kick in the final minute and took a knee; Baylor's Gavin Freeman knocked him down anyway and the benches emptied. At least seven players were ejected (reports say 7 to 8), including Baylor's Micah Gifford, who stepped on a Missouri player's helmet. Freeman was not ejected. Both schools apologized; Baylor says it is reviewing the video for more discipline.
 "Both benches brought gasoline" is our opinion.
 Sources: ESPN, Yahoo Sports, CBS Sports.
 Photos: Yahoo Sports, Bleacher Report (news use), Wikimedia Commons (CC BY 3.0).
