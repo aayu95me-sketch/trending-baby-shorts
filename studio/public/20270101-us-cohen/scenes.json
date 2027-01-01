@@ -7,7 +7,7 @@
    "at": 0,
    "big": "\"I MESSED IT UP\"",
    "color": "red",
-   "tag": "ANDY COHEN'S PROPOSAL",
+   "tag": "ANDY COHEN'S NYE PROPOSAL",
    "focus": "50% 30%",
    "credit": "PHOTO: VIA TV INSIDER",
    "videos": [
@@ -54,7 +54,8 @@
    "tag": "THE BEACH PROPOSAL",
    "credit": "PHOTO: INSTAGRAM VIA YAHOO",
    "img": "20270101-us-cohen/real/news-4.jpg",
-   "fit": "blur"
+   "fit": "blur",
+   "shake": true
   },
   {
    "at": "who",
