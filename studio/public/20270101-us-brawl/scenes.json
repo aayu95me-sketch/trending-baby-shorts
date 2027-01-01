@@ -1,0 +1,112 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: ESPN \u00b7 YAHOO SPORTS \u00b7 CBS SPORTS",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "BOWL GAME BRAWL",
+   "color": "red",
+   "tag": "TEXAS BOWL \u00b7 MIZZOU 31, BAYLOR 28",
+   "focus": "50% 40%",
+   "credit": "PHOTO: VIA YAHOO SPORTS",
+   "img": "20270101-us-brawl/real/news-0.jpg",
+   "shake": true,
+   "fit": "cover"
+  },
+  {
+   "at": "answer",
+   "big": "WHO STARTED IT?",
+   "color": "gold",
+   "tag": "FINAL MINUTE",
+   "focus": "50% 40%",
+   "credit": "PHOTO: VIA BLEACHER REPORT",
+   "img": "20270101-us-brawl/real/news-1.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "kick",
+   "big": "THE LATE HIT",
+   "color": "red",
+   "tag": "ONSIDE KICK RECOVERED",
+   "focus": "30% 50%",
+   "credit": "PHOTO: VIA YAHOO SPORTS",
+   "img": "20270101-us-brawl/real/news-0.jpg",
+   "headline": {
+    "source": "YAHOO SPORTS",
+    "title": "Missouri-Baylor Texas Bowl erupts into brawl at end of game after onside kick hit"
+   },
+   "fit": "cover"
+  },
+  {
+   "at": "stomp",
+   "big": "A STOMP",
+   "color": "red",
+   "tag": "BAYLOR'S MICAH GIFFORD, EJECTED",
+   "focus": "70% 60%",
+   "credit": "PHOTO: VIA YAHOO SPORTS",
+   "img": "20270101-us-brawl/real/news-0.jpg",
+   "shake": true,
+   "fit": "cover"
+  },
+  {
+   "at": "eject",
+   "big": "7 EJECTED",
+   "color": "gold",
+   "tag": "3 MIZZOU \u00b7 4 BAYLOR",
+   "focus": "50% 40%",
+   "credit": "PHOTO: VIA BLEACHER REPORT",
+   "img": "20270101-us-brawl/real/news-1.jpg",
+   "counter": {
+    "from": 0,
+    "to": 7,
+    "prefix": ""
+   },
+   "fit": "cover"
+  },
+  {
+   "at": "twist",
+   "big": "HIT-MAN? STILL IN",
+   "color": "white",
+   "tag": "GAVIN FREEMAN NOT EJECTED",
+   "focus": "50% 40%",
+   "credit": "PHOTO: VIA YAHOO SPORTS",
+   "img": "20270101-us-brawl/real/news-0.jpg",
+   "drop": true,
+   "fit": "cover"
+  },
+  {
+   "at": "coach",
+   "big": "\"THAT'S NOT US\"",
+   "color": "gold",
+   "tag": "ELI DRINKWITZ \u00b7 MIZZOU",
+   "focus": "50% 30%",
+   "credit": "PHOTO: COMMONS (CC BY 3.0)",
+   "img": "20270101-us-brawl/real/coach-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "take",
+   "big": "1 HIT. 2 BENCHES.",
+   "color": "white",
+   "tag": "OUR TAKE",
+   "focus": "50% 40%",
+   "credit": "PHOTO: VIA BLEACHER REPORT",
+   "img": "20270101-us-brawl/real/news-1.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "verdict",
+   "big": "BAYLOR'S LATE HIT",
+   "color": "green",
+   "tag": "STARTED IT \u00b7 BOTH APOLOGIZED",
+   "focus": "50% 40%",
+   "credit": "PHOTO: VIA YAHOO SPORTS",
+   "drop": true,
+   "img": "20270101-us-brawl/real/news-0.jpg",
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "ask": "SUSPEND FREEMAN OR NOT?",
+   "fit": "cover"
+  }
+ ]
+}

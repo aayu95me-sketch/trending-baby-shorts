@@ -1,0 +1,106 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: LA CITY ATTORNEY VIA AOL \u00b7 ABC7 \u00b7 TMZ (REPORTED)",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "CHARGED",
+   "color": "red",
+   "tag": "KIEFER SUTHERLAND \u00b7 \"24\"",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA HELLO! MAGAZINE",
+   "videos": [
+    "20270101-us-kiefer/real/news-1.jpg",
+    "20270101-us-kiefer/real/more-1.jpg"
+   ],
+   "fit": "cover"
+  },
+  {
+   "at": "answer",
+   "big": "WHAT DID HE DO?",
+   "color": "gold",
+   "tag": "3 MISDEMEANOR COUNTS",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA YAHOO",
+   "img": "20270101-us-kiefer/real/news-3.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "driver",
+   "big": "THE DRIVER'S CLAIM",
+   "color": "red",
+   "tag": "HOLLYWOOD \u00b7 JAN 2026",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA ABC7",
+   "img": "20270101-us-kiefer/real/more-0.jpg",
+   "headline": {
+    "source": "ABC7",
+    "title": "Kiefer Sutherland allegedly punched, tried to choke Uber driver before arrest"
+   },
+   "fit": "cover"
+  },
+  {
+   "at": "side",
+   "big": "\"SELF-DEFENSE\"",
+   "color": "white",
+   "tag": "HIS SIDE, IN COURT FILINGS",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA FOX NEWS",
+   "img": "20270101-us-kiefer/real/news-2.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "dashcam",
+   "big": "ON DASHCAM",
+   "color": "gold",
+   "tag": "PER THE DRIVER'S LAWSUIT",
+   "focus": "50% 30%",
+   "credit": "PHOTO: WIKIPEDIA",
+   "img": "20270101-us-kiefer/real/kiefer-0.jpg",
+   "shake": true,
+   "fit": "cover"
+  },
+  {
+   "at": "jail",
+   "big": "JAIL?",
+   "color": "red",
+   "tag": "FELONIES: DECLINED",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA COMPLEX",
+   "img": "20270101-us-kiefer/real/news-0.jpg",
+   "headline": {
+    "source": "NBC LOS ANGELES",
+    "title": "Kiefer Sutherland will not face felony charges in alleged assault of rideshare driver"
+   },
+   "fit": "cover"
+  },
+  {
+   "at": "take",
+   "big": "THE DASHCAM DECIDES",
+   "color": "white",
+   "tag": "OUR TAKE",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA MALAY MAIL",
+   "img": "20270101-us-kiefer/real/news-4.jpg",
+   "drop": true,
+   "fit": "cover"
+  },
+  {
+   "at": "verdict",
+   "big": "POSSIBLE. NOT DECIDED.",
+   "color": "green",
+   "tag": "COURT: JAN 27",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA NBC LA",
+   "drop": true,
+   "videos": [
+    "20270101-us-kiefer/real/more-2.jpg",
+    "20270101-us-kiefer/real/news-1.jpg"
+   ],
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "ask": "GUILTY OR SELF-DEFENSE?",
+   "fit": "cover"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: CNN NYE LIVE VIA YAHOO \u00b7 TV INSIDER \u00b7 BRAVO",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "\"I MESSED IT UP\"",
+   "color": "red",
+   "tag": "ANDY COHEN'S PROPOSAL",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA TV INSIDER",
+   "videos": [
+    "20270101-us-cohen/real/news-3.jpg",
+    "20270101-us-cohen/real/news-2.jpg"
+   ],
+   "fit": "cover"
+  },
+  {
+   "at": "answer",
+   "big": "WHAT WENT WRONG?",
+   "color": "gold",
+   "tag": "HIS OWN WORDS",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA THE DAILY BEAST",
+   "img": "20270101-us-cohen/real/news-2.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "wreck",
+   "big": "\"A WRECK\"",
+   "color": "white",
+   "tag": "ALL DAY",
+   "focus": "50% 30%",
+   "credit": "PHOTO: WIKIPEDIA",
+   "img": "20270101-us-cohen/real/andy-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "bomb",
+   "big": "\"LIKE A BOMB\"",
+   "color": "red",
+   "tag": "THE GIFT IN HIS POCKET",
+   "focus": "50% 30%",
+   "credit": "PHOTO: WIKIPEDIA",
+   "img": "20270101-us-cohen/real/andy-0.jpg",
+   "shake": true,
+   "fit": "cover"
+  },
+  {
+   "at": "watch",
+   "big": "A WATCH. NO RING.",
+   "color": "gold",
+   "tag": "THE BEACH PROPOSAL",
+   "focus": "75% 75%",
+   "credit": "PHOTO: INSTAGRAM VIA YAHOO",
+   "img": "20270101-us-cohen/real/news-4.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "who",
+   "big": "KEVIN SOBIESKI",
+   "color": "green",
+   "tag": "BUSINESSMAN \u00b7 MET IN THE HAMPTONS",
+   "focus": "30% 30%",
+   "credit": "PHOTO: VIA BRAVO",
+   "videos": [
+    "20270101-us-cohen/real/news-0.jpg",
+    "20270101-us-cohen/real/news-5.jpg"
+   ],
+   "fit": "cover"
+  },
+  {
+   "at": "cnn",
+   "big": "\"KIND, STRONG, SMART\"",
+   "color": "white",
+   "tag": "LIVE ON CNN \u00b7 NYE",
+   "focus": "50% 30%",
+   "credit": "PHOTO: COMMONS \u00b7 WIKIPEDIA",
+   "videos": [
+    "20270101-us-cohen/real/nye-0.jpg",
+    "20270101-us-cohen/real/andy-1.jpg"
+   ],
+   "fit": "cover"
+  },
+  {
+   "at": "take",
+   "big": "MESSY = REAL",
+   "color": "gold",
+   "tag": "OUR TAKE",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA JUST JARED",
+   "img": "20270101-us-cohen/real/news-3.jpg",
+   "drop": true,
+   "fit": "cover"
+  },
+  {
+   "at": "verdict",
+   "big": "HE GOT THE YES",
+   "color": "green",
+   "tag": "ENGAGED \u00b7 DEC 31",
+   "focus": "50% 30%",
+   "credit": "PHOTO: VIA TV INSIDER",
+   "drop": true,
+   "videos": [
+    "20270101-us-cohen/real/news-5.jpg",
+    "20270101-us-cohen/real/news-3.jpg"
+   ],
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "ask": "RING OR WATCH?",
+   "fit": "cover"
+  }
+ ]
+}
