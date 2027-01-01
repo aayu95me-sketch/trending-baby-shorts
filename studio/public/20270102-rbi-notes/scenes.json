@@ -7,7 +7,7 @@
    "at": 0,
    "big": "PURANA ₹100 NAHI CHALEGA?",
    "color": "red",
-   "tag": "CHAI WALA BOLE TOH?",
+   "tag": "DUKAANDAR BOLE TOH?",
    "credit": "PHOTO: ASIANET NEWSABLE · BILLJONES94 CC BY-SA 4.0",
    "fit": "cover",
    "videos": [
@@ -30,20 +30,20 @@
    "big": "PURANE KA KYA?",
    "color": "red",
    "tag": "JO AAPKI JEB MEIN HAI",
-   "credit": "PHOTO: ANGEL ONE",
-   "fit": "cover",
-   "img": "20270102-rbi-notes/real/torn-0.jpg",
-   "focus": "55% 50%"
-  },
-  {
-   "at": "ten",
-   "big": "WATERMARK ZYADA SAAF",
-   "color": "gold",
-   "tag": "NAYA ₹10 AUR ₹20",
    "credit": "PHOTO: TIMES NOW HINDI",
    "fit": "cover",
    "img": "20270102-rbi-notes/real/news-3.jpg",
-   "focus": "85% 50%"
+   "focus": "5% 50%"
+  },
+  {
+   "at": "ten",
+   "big": "NAKLI PAKADNA AASAAN",
+   "color": "gold",
+   "tag": "NAYA ₹10 AUR ₹20 · WATERMARK BHI SAAF",
+   "credit": "IMAGE: NEWS FILE",
+   "fit": "cover",
+   "img": "20261207-note-gaddi/real/news-5.jpg",
+   "focus": "35% 50%"
   },
   {
    "at": "uv",

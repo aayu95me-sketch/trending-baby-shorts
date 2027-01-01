@@ -30,7 +30,7 @@
    "tag": "BANK OF MAHARASHTRA",
    "credit": "IMAGE: SAAM TV",
    "fit": "blur",
-   "img": "20270102-bom-zero/real/zero.jpg"
+   "img": "20270102-bom-zero/real/phone0.jpg"
   },
   {
    "at": "branch",
@@ -72,13 +72,31 @@
    "drop": true
   },
   {
+   "at": 21.98,
+   "big": "",
+   "color": "gold",
+   "tag": "BANK KA JAWAB",
+   "credit": "IMAGE: DYNAMITE NEWS",
+   "fit": "cover",
+   "img": "20270102-bom-zero/real/news-7.jpg",
+   "headline": {
+    "source": "Bank of Maharashtra on X",
+    "title": "\"Systems are secure and functioning normally.\" Delay: extended end-of-day process on 31 December.",
+    "date": "1 Jan 2027"
+   }
+  },
+  {
    "at": "verdict",
    "big": "BANK: PAISA SAFE",
    "color": "green",
    "tag": "ZERO SIRF SCREEN PE THA",
-   "credit": "PHOTO: ONEINDIA",
+   "credit": "PHOTO: FREE PRESS JOURNAL · ONEINDIA",
    "fit": "cover",
-   "img": "20270102-bom-zero/real/news-6.jpg"
+   "videos": [
+    "20270102-bom-zero/real/news-0.jpg",
+    "20270102-bom-zero/real/news-6.jpg"
+   ],
+   "focus": "72% 50%"
   }
  ]
 }

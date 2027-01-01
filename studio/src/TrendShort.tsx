@@ -57,7 +57,7 @@ const Shot: React.FC<{ src?: string; from: number; to: number; i: number; fit?: 
     return (
       <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
         {media({ width: "100%", height: "100%", objectFit: "cover", filter: "blur(40px) brightness(0.55)", transform: "scale(1.2)" })}
-        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", transform: move }}>
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 860, boxSizing: "border-box", transform: move }}>{/* whole photo sits above the big text (top 1020) */}
           {media({ width: "100%", height: "auto", maxHeight: "62%", objectFit: "contain", borderRadius: 18, boxShadow: "0 20px 60px #000c" })}
         </AbsoluteFill>
       </AbsoluteFill>
