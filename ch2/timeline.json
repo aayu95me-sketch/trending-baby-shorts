@@ -1,0 +1,1025 @@
+{
+ "total": 59.211,
+ "voice": "long-8th-pay-hisaab/ch2/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Chapter ek. Ab tak kya hua?",
+   "end": 2.238
+  },
+  {
+   "start": 2.74,
+   "text": "Teen November do hazaar pacchees ko sarkar ne Aathva Pay Commission banaya. Finance Ministry ka resolution.",
+   "end": 8.752
+  },
+  {
+   "start": 8.752,
+   "text": "Pay Commission har das saal mein ek baar aata hai. Pichhla, yaani saatva, do hazaar solah mein laagu hua tha.",
+   "end": 15.853
+  },
+  {
+   "start": 16.2,
+   "text": "Chairperson hain Justice Ranjana Prakash Desai. Saath mein IIM Bangalore ke Professor Pulak Ghosh, aur Member Secretary Pankaj Jain.",
+   "end": 23.754
+  },
+  {
+   "start": 24.181,
+   "text": "Commission ko 18 mahine diye gaye. Yaani report lagbhag May do hazaar sattaais tak.",
+   "end": 28.746
+  },
+  {
+   "start": 28.746,
+   "text": "Is saal employees aur unions ne apni maangein bheji. Memoranda ki khidki pandrah June ko band hui. Phir Jaipur, Chandigarh, Bengaluru aur Mumbai mein baithakein hui.",
+   "end": 38.208
+  },
+  {
+   "start": 38.736,
+   "text": "Aur abhi tak? Na final report, na koi fitment factor, na naya minimum pay. Sab kuch abhi commission ke paas hai.",
+   "end": 45.7
+  },
+  {
+   "start": 45.802,
+   "text": "Ek cheez aur. Rajya Sabha mein sarkar ne bataya tha, commission apna tareeka khud tay karta hai. Use har mahine sarkar ko update dene ki zaroorat nahi.",
+   "end": 54.397
+  },
+  {
+   "start": 54.397,
+   "text": "Matlab jo bhi aaj \"pakki khabar\" bol raha hai, wo commission ke andar se nahi aa rahi.",
+   "end": 58.211
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "w": "ek.",
+   "start": 0.42,
+   "end": 0.93
+  },
+  {
+   "w": "Ab",
+   "start": 0.95,
+   "end": 1.46
+  },
+  {
+   "w": "tak",
+   "start": 1.48,
+   "end": 1.757
+  },
+  {
+   "w": "kya",
+   "start": 1.777,
+   "end": 1.94
+  },
+  {
+   "w": "hua?",
+   "start": 1.96,
+   "end": 2.72
+  },
+  {
+   "w": "Teen",
+   "start": 2.74,
+   "end": 3.14
+  },
+  {
+   "w": "November",
+   "start": 3.16,
+   "end": 3.54
+  },
+  {
+   "w": "do",
+   "start": 3.56,
+   "end": 3.72
+  },
+  {
+   "w": "hazaar",
+   "start": 3.74,
+   "end": 4.02
+  },
+  {
+   "w": "pacchees",
+   "start": 4.04,
+   "end": 4.48
+  },
+  {
+   "w": "ko",
+   "start": 4.5,
+   "end": 4.66
+  },
+  {
+   "w": "sarkar",
+   "start": 4.68,
+   "end": 5.16
+  },
+  {
+   "w": "ne",
+   "start": 5.18,
+   "end": 5.455
+  },
+  {
+   "w": "Aathva",
+   "start": 5.475,
+   "end": 5.727
+  },
+  {
+   "w": "Pay",
+   "start": 5.747,
+   "end": 6.0
+  },
+  {
+   "w": "Commission",
+   "start": 6.02,
+   "end": 6.42
+  },
+  {
+   "w": "banaya.",
+   "start": 6.44,
+   "end": 7.06
+  },
+  {
+   "w": "Finance",
+   "start": 7.08,
+   "end": 7.68
+  },
+  {
+   "w": "Ministry",
+   "start": 7.7,
+   "end": 8.031
+  },
+  {
+   "w": "ka",
+   "start": 8.051,
+   "end": 8.381
+  },
+  {
+   "w": "resolution.",
+   "start": 8.401,
+   "end": 8.732
+  },
+  {
+   "w": "Pay",
+   "start": 8.752,
+   "end": 9.082
+  },
+  {
+   "w": "Commission",
+   "start": 9.102,
+   "end": 9.433
+  },
+  {
+   "w": "har",
+   "start": 9.453,
+   "end": 9.784
+  },
+  {
+   "w": "das",
+   "start": 9.804,
+   "end": 10.134
+  },
+  {
+   "w": "saal",
+   "start": 10.154,
+   "end": 10.485
+  },
+  {
+   "w": "mein",
+   "start": 10.505,
+   "end": 10.835
+  },
+  {
+   "w": "ek",
+   "start": 10.855,
+   "end": 11.186
+  },
+  {
+   "w": "baar",
+   "start": 11.206,
+   "end": 11.537
+  },
+  {
+   "w": "aata",
+   "start": 11.557,
+   "end": 11.887
+  },
+  {
+   "w": "hai.",
+   "start": 11.907,
+   "end": 12.238
+  },
+  {
+   "w": "Pichhla,",
+   "start": 12.258,
+   "end": 12.769
+  },
+  {
+   "w": "yaani",
+   "start": 12.789,
+   "end": 13.02
+  },
+  {
+   "w": "saatva,",
+   "start": 13.04,
+   "end": 13.29
+  },
+  {
+   "w": "do",
+   "start": 13.31,
+   "end": 13.56
+  },
+  {
+   "w": "hazaar",
+   "start": 13.58,
+   "end": 13.83
+  },
+  {
+   "w": "solah",
+   "start": 13.85,
+   "end": 14.1
+  },
+  {
+   "w": "mein",
+   "start": 14.12,
+   "end": 14.7
+  },
+  {
+   "w": "laagu",
+   "start": 14.72,
+   "end": 15.193
+  },
+  {
+   "w": "hua",
+   "start": 15.213,
+   "end": 15.687
+  },
+  {
+   "w": "tha.",
+   "start": 15.707,
+   "end": 16.18
+  },
+  {
+   "w": "Chairperson",
+   "start": 16.2,
+   "end": 16.52
+  },
+  {
+   "w": "hain",
+   "start": 16.54,
+   "end": 16.72
+  },
+  {
+   "w": "Justice",
+   "start": 16.74,
+   "end": 17.16
+  },
+  {
+   "w": "Ranjana",
+   "start": 17.18,
+   "end": 17.64
+  },
+  {
+   "w": "Prakash",
+   "start": 17.66,
+   "end": 18.2
+  },
+  {
+   "w": "Desai.",
+   "start": 18.22,
+   "end": 18.794
+  },
+  {
+   "w": "Saath",
+   "start": 18.814,
+   "end": 19.08
+  },
+  {
+   "w": "mein",
+   "start": 19.1,
+   "end": 19.8
+  },
+  {
+   "w": "IIM",
+   "start": 19.82,
+   "end": 20.02
+  },
+  {
+   "w": "Bangalore",
+   "start": 20.04,
+   "end": 20.56
+  },
+  {
+   "w": "ke",
+   "start": 20.58,
+   "end": 20.72
+  },
+  {
+   "w": "Professor",
+   "start": 20.74,
+   "end": 21.236
+  },
+  {
+   "w": "Pulak",
+   "start": 21.256,
+   "end": 21.44
+  },
+  {
+   "w": "Ghosh,",
+   "start": 21.46,
+   "end": 21.8
+  },
+  {
+   "w": "aur",
+   "start": 21.82,
+   "end": 22.26
+  },
+  {
+   "w": "Member",
+   "start": 22.28,
+   "end": 22.62
+  },
+  {
+   "w": "Secretary",
+   "start": 22.64,
+   "end": 23.192
+  },
+  {
+   "w": "Pankaj",
+   "start": 23.212,
+   "end": 23.677
+  },
+  {
+   "w": "Jain.",
+   "start": 23.697,
+   "end": 24.161
+  },
+  {
+   "w": "Commission",
+   "start": 24.181,
+   "end": 24.72
+  },
+  {
+   "w": "ko",
+   "start": 24.74,
+   "end": 24.95
+  },
+  {
+   "w": "18",
+   "start": 24.97,
+   "end": 25.18
+  },
+  {
+   "w": "mahine",
+   "start": 25.2,
+   "end": 25.74
+  },
+  {
+   "w": "diye",
+   "start": 25.76,
+   "end": 25.92
+  },
+  {
+   "w": "gaye.",
+   "start": 25.94,
+   "end": 26.401
+  },
+  {
+   "w": "Yaani",
+   "start": 26.421,
+   "end": 26.64
+  },
+  {
+   "w": "report",
+   "start": 26.66,
+   "end": 27.02
+  },
+  {
+   "w": "lagbhag",
+   "start": 27.04,
+   "end": 27.44
+  },
+  {
+   "w": "May",
+   "start": 27.46,
+   "end": 27.6
+  },
+  {
+   "w": "do",
+   "start": 27.62,
+   "end": 27.76
+  },
+  {
+   "w": "hazaar",
+   "start": 27.78,
+   "end": 28.2
+  },
+  {
+   "w": "sattaais",
+   "start": 28.22,
+   "end": 28.68
+  },
+  {
+   "w": "tak.",
+   "start": 28.7,
+   "end": 28.726
+  },
+  {
+   "w": "Is",
+   "start": 28.746,
+   "end": 28.771
+  },
+  {
+   "w": "saal",
+   "start": 28.791,
+   "end": 28.817
+  },
+  {
+   "w": "employees",
+   "start": 28.837,
+   "end": 28.862
+  },
+  {
+   "w": "aur",
+   "start": 28.882,
+   "end": 29.671
+  },
+  {
+   "w": "unions",
+   "start": 29.691,
+   "end": 30.48
+  },
+  {
+   "w": "ne",
+   "start": 30.5,
+   "end": 30.92
+  },
+  {
+   "w": "apni",
+   "start": 30.94,
+   "end": 31.36
+  },
+  {
+   "w": "maangein",
+   "start": 31.38,
+   "end": 31.8
+  },
+  {
+   "w": "bheji.",
+   "start": 31.82,
+   "end": 32.486
+  },
+  {
+   "w": "Memoranda",
+   "start": 32.506,
+   "end": 32.683
+  },
+  {
+   "w": "ki",
+   "start": 32.703,
+   "end": 32.88
+  },
+  {
+   "w": "khidki",
+   "start": 32.9,
+   "end": 33.65
+  },
+  {
+   "w": "pandrah",
+   "start": 33.67,
+   "end": 34.42
+  },
+  {
+   "w": "June",
+   "start": 34.44,
+   "end": 35.19
+  },
+  {
+   "w": "ko",
+   "start": 35.21,
+   "end": 35.96
+  },
+  {
+   "w": "band",
+   "start": 35.98,
+   "end": 36.068
+  },
+  {
+   "w": "hui.",
+   "start": 36.088,
+   "end": 36.176
+  },
+  {
+   "w": "Phir",
+   "start": 36.196,
+   "end": 36.284
+  },
+  {
+   "w": "Jaipur,",
+   "start": 36.304,
+   "end": 36.392
+  },
+  {
+   "w": "Chandigarh,",
+   "start": 36.412,
+   "end": 36.5
+  },
+  {
+   "w": "Bengaluru",
+   "start": 36.52,
+   "end": 37.0
+  },
+  {
+   "w": "aur",
+   "start": 37.02,
+   "end": 37.16
+  },
+  {
+   "w": "Mumbai",
+   "start": 37.18,
+   "end": 37.5
+  },
+  {
+   "w": "mein",
+   "start": 37.52,
+   "end": 37.66
+  },
+  {
+   "w": "baithakein",
+   "start": 37.68,
+   "end": 38.02
+  },
+  {
+   "w": "hui.",
+   "start": 38.04,
+   "end": 38.716
+  },
+  {
+   "w": "Aur",
+   "start": 38.736,
+   "end": 38.86
+  },
+  {
+   "w": "abhi",
+   "start": 38.88,
+   "end": 39.02
+  },
+  {
+   "w": "tak?",
+   "start": 39.04,
+   "end": 39.62
+  },
+  {
+   "w": "Na",
+   "start": 39.64,
+   "end": 39.86
+  },
+  {
+   "w": "final",
+   "start": 39.88,
+   "end": 40.18
+  },
+  {
+   "w": "report,",
+   "start": 40.2,
+   "end": 40.74
+  },
+  {
+   "w": "na",
+   "start": 40.76,
+   "end": 40.98
+  },
+  {
+   "w": "koi",
+   "start": 41.0,
+   "end": 41.12
+  },
+  {
+   "w": "fitment",
+   "start": 41.14,
+   "end": 41.56
+  },
+  {
+   "w": "factor,",
+   "start": 41.58,
+   "end": 42.1
+  },
+  {
+   "w": "na",
+   "start": 42.12,
+   "end": 42.3
+  },
+  {
+   "w": "naya",
+   "start": 42.32,
+   "end": 42.54
+  },
+  {
+   "w": "minimum",
+   "start": 42.56,
+   "end": 43.06
+  },
+  {
+   "w": "pay.",
+   "start": 43.08,
+   "end": 43.58
+  },
+  {
+   "w": "Sab",
+   "start": 43.6,
+   "end": 43.86
+  },
+  {
+   "w": "kuch",
+   "start": 43.88,
+   "end": 44.0
+  },
+  {
+   "w": "abhi",
+   "start": 44.02,
+   "end": 44.26
+  },
+  {
+   "w": "commission",
+   "start": 44.28,
+   "end": 44.66
+  },
+  {
+   "w": "ke",
+   "start": 44.68,
+   "end": 44.78
+  },
+  {
+   "w": "paas",
+   "start": 44.8,
+   "end": 45.04
+  },
+  {
+   "w": "hai.",
+   "start": 45.06,
+   "end": 45.782
+  },
+  {
+   "w": "Ek",
+   "start": 45.802,
+   "end": 45.96
+  },
+  {
+   "w": "cheez",
+   "start": 45.98,
+   "end": 46.2
+  },
+  {
+   "w": "aur.",
+   "start": 46.22,
+   "end": 46.7
+  },
+  {
+   "w": "Rajya",
+   "start": 46.72,
+   "end": 47.06
+  },
+  {
+   "w": "Sabha",
+   "start": 47.08,
+   "end": 47.24
+  },
+  {
+   "w": "mein",
+   "start": 47.26,
+   "end": 47.52
+  },
+  {
+   "w": "sarkar",
+   "start": 47.54,
+   "end": 47.74
+  },
+  {
+   "w": "ne",
+   "start": 47.76,
+   "end": 47.96
+  },
+  {
+   "w": "bataya",
+   "start": 47.98,
+   "end": 48.34
+  },
+  {
+   "w": "tha,",
+   "start": 48.36,
+   "end": 48.789
+  },
+  {
+   "w": "commission",
+   "start": 48.809,
+   "end": 49.18
+  },
+  {
+   "w": "apna",
+   "start": 49.2,
+   "end": 49.42
+  },
+  {
+   "w": "tareeka",
+   "start": 49.44,
+   "end": 50.127
+  },
+  {
+   "w": "khud",
+   "start": 50.147,
+   "end": 50.833
+  },
+  {
+   "w": "tay",
+   "start": 50.853,
+   "end": 51.54
+  },
+  {
+   "w": "karta",
+   "start": 51.56,
+   "end": 51.563
+  },
+  {
+   "w": "hai.",
+   "start": 51.583,
+   "end": 51.586
+  },
+  {
+   "w": "Use",
+   "start": 51.606,
+   "end": 51.609
+  },
+  {
+   "w": "har",
+   "start": 51.629,
+   "end": 51.631
+  },
+  {
+   "w": "mahine",
+   "start": 51.651,
+   "end": 51.654
+  },
+  {
+   "w": "sarkar",
+   "start": 51.674,
+   "end": 51.677
+  },
+  {
+   "w": "ko",
+   "start": 51.697,
+   "end": 51.7
+  },
+  {
+   "w": "update",
+   "start": 51.72,
+   "end": 52.52
+  },
+  {
+   "w": "dene",
+   "start": 52.878,
+   "end": 53.678
+  },
+  {
+   "w": "ki",
+   "start": 54.036,
+   "end": 54.136
+  },
+  {
+   "w": "zaroorat",
+   "start": 54.156,
+   "end": 54.257
+  },
+  {
+   "w": "nahi.",
+   "start": 54.277,
+   "end": 54.377
+  },
+  {
+   "w": "Matlab",
+   "start": 54.397,
+   "end": 54.498
+  },
+  {
+   "w": "jo",
+   "start": 54.518,
+   "end": 54.618
+  },
+  {
+   "w": "bhi",
+   "start": 54.638,
+   "end": 54.739
+  },
+  {
+   "w": "aaj",
+   "start": 54.759,
+   "end": 54.859
+  },
+  {
+   "w": "\"pakki",
+   "start": 54.879,
+   "end": 54.98
+  },
+  {
+   "w": "khabar\"",
+   "start": 55.0,
+   "end": 55.333
+  },
+  {
+   "w": "bol",
+   "start": 55.353,
+   "end": 55.687
+  },
+  {
+   "w": "raha",
+   "start": 55.707,
+   "end": 56.04
+  },
+  {
+   "w": "hai,",
+   "start": 56.06,
+   "end": 56.393
+  },
+  {
+   "w": "wo",
+   "start": 56.413,
+   "end": 56.747
+  },
+  {
+   "w": "commission",
+   "start": 56.767,
+   "end": 57.1
+  },
+  {
+   "w": "ke",
+   "start": 57.12,
+   "end": 57.28
+  },
+  {
+   "w": "andar",
+   "start": 57.3,
+   "end": 57.6
+  },
+  {
+   "w": "se",
+   "start": 57.62,
+   "end": 57.72
+  },
+  {
+   "w": "nahi",
+   "start": 57.74,
+   "end": 57.82
+  },
+  {
+   "w": "aa",
+   "start": 57.84,
+   "end": 57.92
+  },
+  {
+   "w": "rahi.",
+   "start": 57.94,
+   "end": 58.211
+  }
+ ],
+ "cues": {
+  "c1": 0.0,
+  "made": 2.74,
+  "ten": 8.752,
+  "chair": 16.2,
+  "time": 24.181,
+  "memo": 28.746,
+  "nothing": 38.736,
+  "rule": 45.802,
+  "wait": 54.397
+ },
+ "numbers": [
+  {
+   "show": "18",
+   "spoken": "athaarah",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "चाप्तर",
+  "एक",
+  "अप",
+  "टक",
+  "ख्या",
+  "हूँः",
+  "तीन",
+  "नवंबर",
+  "दो",
+  "हजार",
+  "पच्छीस",
+  "को",
+  "सरकार",
+  "ने",
+  "अट्फांपे",
+  "कमिश्ष्न",
+  "बनाया",
+  "फिनाँँँन्स",
+  "मिनिस्ठ्वेश्विः",
+  "पिच्ला,",
+  "यहनी",
+  "सात्वा,",
+  "2016",
+  "में",
+  "लागु",
+  "लगु",
+  "चयर",
+  "पर्सन",
+  "है",
+  "ज़स्टिस",
+  "रंजना",
+  "प्रकाष",
+  "दे",
+  "साई",
+  "सात",
+  "मे",
+  "आया",
+  "आम",
+  "बंगलूरु",
+  "के",
+  "प्रफैसर",
+  "पुलग",
+  "गोष",
+  "और",
+  "मैंबर",
+  "सेक्रेट्री",
+  "पंकच्ज्ज्यन",
+  "कमीशन",
+  "को",
+  "18",
+  "महीने",
+  "दिये",
+  "देएगाए",
+  "यानी",
+  "रेपोट",
+  "लगबग",
+  "मैं",
+  "दोहाँजार",
+  "सत्ताइस",
+  "तक",
+  "अद़र",
+  "करुप्ताशम",
+  "तो",
+  "लगदे",
+  "बआजाच़ाने",
+  "बजादे",
+  "करूद",
+  "करूद",
+  "करूड़ाच़ाने",
+  "बबचाईद.",
+  "बंगलोरू",
+  "और",
+  "मुमभाई",
+  "में",
+  "बदखे",
+  "होई",
+  "और",
+  "अभी",
+  "दख,",
+  "ना",
+  "फाइनल",
+  "रिपोट,",
+  "ना",
+  "कोई",
+  "फिट्मेंट",
+  "फक्तर,",
+  "ना",
+  "नया",
+  "मिनिमम.",
+  "सप्ब",
+  "कुछ",
+  "अभी",
+  "कमिष्यन",
+  "के",
+  "पास",
+  "है.",
+  "एक",
+  "चीज",
+  "और,",
+  "राज्य",
+  "सब",
+  "हमें",
+  "सरकारने",
+  "बताया",
+  "था,",
+  "कमिष्यन",
+  "अपना",
+  "खुठीखन,",
+  "थारी",
+  "नाद्वार",
+  "दर्बजाःाए",
+  "लिएखाग़ा।",
+  "वोग्वोद",
+  "अगर",
+  "नाद्वारूएणादा।",
+  "आप",
+  "के",
+  "अंदर",
+  "से",
+  "नहीं",
+  "आरहें।"
+ ]
+}

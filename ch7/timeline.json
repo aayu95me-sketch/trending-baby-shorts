@@ -1,0 +1,1081 @@
+{
+ "total": 61.338,
+ "voice": "long-8th-pay-hisaab/ch7/voice.wav",
+ "lines": [
+  {
+   "start": 0.439,
+   "text": "Chapter chhe. Paisa kab aayega?",
+   "end": 2.245
+  },
+  {
+   "start": 2.682,
+   "text": "Pichhli baar ka calendar dekhiye. Saatve Pay Commission ki report unnees November do hazaar pandrah ko aayi. Cabinet ne manzoori di untees June do hazaar solah ko. Yaani report ke baad lagbhag saat mahine.",
+   "end": 14.0
+  },
+  {
+   "start": 14.0,
+   "text": "Is baar report lagbhag May do hazaar sattaais. Usi raftaar se, nayi tankhwah do hazaar sattaais ke aakhir tak. JP Morgan ka andaaza bhi lagbhag November do hazaar sattaais ka hai.",
+   "end": 24.565
+  },
+  {
+   "start": 25.15,
+   "text": "Lekin ek achhi baat. Pay Commission aam taur par das saal ke cycle par chalta hai. Agar pehli January do hazaar chhabbees ki taareekh rakhi gayi, to beech ke mahinon ka arrear milega.",
+   "end": 34.554
+  },
+  {
+   "start": 35.066,
+   "text": "Hamara hisaab. Level ek par ek point aath teen ke factor se har mahine lagbhag 3600 zyada. January do hazaar chhabbees se October do hazaar sattaais tak, 22 mahine. Yaani lagbhag 79200 rupaye ka arrear.",
+   "end": 47.917
+  },
+  {
+   "start": 48.51,
+   "text": "JP Morgan ka andaaza, har beneficiary ko average lagbhag 3.4 rupaye ka arrear.",
+   "end": 53.784
+  },
+  {
+   "start": 54.365,
+   "text": "Lekin yaad rakhiye. Ye taareekh abhi tak notify nahi hui hai. Arrear kitna milega, ye bhi sarkar tay karegi.",
+   "end": 60.338
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.439,
+   "end": 0.858
+  },
+  {
+   "w": "chhe.",
+   "start": 0.878,
+   "end": 1.297
+  },
+  {
+   "w": "Paisa",
+   "start": 1.317,
+   "end": 1.64
+  },
+  {
+   "w": "kab",
+   "start": 1.66,
+   "end": 1.9
+  },
+  {
+   "w": "aayega?",
+   "start": 1.92,
+   "end": 2.662
+  },
+  {
+   "w": "Pichhli",
+   "start": 2.682,
+   "end": 3.2
+  },
+  {
+   "w": "baar",
+   "start": 3.22,
+   "end": 3.38
+  },
+  {
+   "w": "ka",
+   "start": 3.4,
+   "end": 3.66
+  },
+  {
+   "w": "calendar",
+   "start": 3.68,
+   "end": 3.94
+  },
+  {
+   "w": "dekhiye.",
+   "start": 3.96,
+   "end": 4.24
+  },
+  {
+   "w": "Saatve",
+   "start": 4.26,
+   "end": 5.06
+  },
+  {
+   "w": "Pay",
+   "start": 5.18,
+   "end": 5.32
+  },
+  {
+   "w": "Commission",
+   "start": 5.34,
+   "end": 5.72
+  },
+  {
+   "w": "ki",
+   "start": 5.74,
+   "end": 5.88
+  },
+  {
+   "w": "report",
+   "start": 5.9,
+   "end": 6.384
+  },
+  {
+   "w": "unnees",
+   "start": 6.404,
+   "end": 6.76
+  },
+  {
+   "w": "November",
+   "start": 6.78,
+   "end": 7.041
+  },
+  {
+   "w": "do",
+   "start": 7.061,
+   "end": 7.322
+  },
+  {
+   "w": "hazaar",
+   "start": 7.342,
+   "end": 7.603
+  },
+  {
+   "w": "pandrah",
+   "start": 7.623,
+   "end": 7.883
+  },
+  {
+   "w": "ko",
+   "start": 7.903,
+   "end": 8.164
+  },
+  {
+   "w": "aayi.",
+   "start": 8.184,
+   "end": 8.445
+  },
+  {
+   "w": "Cabinet",
+   "start": 8.465,
+   "end": 9.14
+  },
+  {
+   "w": "ne",
+   "start": 9.16,
+   "end": 9.28
+  },
+  {
+   "w": "manzoori",
+   "start": 9.3,
+   "end": 9.7
+  },
+  {
+   "w": "di",
+   "start": 9.72,
+   "end": 10.055
+  },
+  {
+   "w": "untees",
+   "start": 10.075,
+   "end": 10.5
+  },
+  {
+   "w": "June",
+   "start": 10.52,
+   "end": 10.7
+  },
+  {
+   "w": "do",
+   "start": 10.72,
+   "end": 10.9
+  },
+  {
+   "w": "hazaar",
+   "start": 10.92,
+   "end": 11.1
+  },
+  {
+   "w": "solah",
+   "start": 11.12,
+   "end": 11.3
+  },
+  {
+   "w": "ko.",
+   "start": 11.32,
+   "end": 11.835
+  },
+  {
+   "w": "Yaani",
+   "start": 11.855,
+   "end": 12.3
+  },
+  {
+   "w": "report",
+   "start": 12.32,
+   "end": 12.68
+  },
+  {
+   "w": "ke",
+   "start": 12.7,
+   "end": 12.84
+  },
+  {
+   "w": "baad",
+   "start": 12.86,
+   "end": 13.06
+  },
+  {
+   "w": "lagbhag",
+   "start": 13.08,
+   "end": 13.4
+  },
+  {
+   "w": "saat",
+   "start": 13.42,
+   "end": 13.72
+  },
+  {
+   "w": "mahine.",
+   "start": 13.74,
+   "end": 13.98
+  },
+  {
+   "w": "Is",
+   "start": 14.0,
+   "end": 14.8
+  },
+  {
+   "w": "baar",
+   "start": 14.92,
+   "end": 15.12
+  },
+  {
+   "w": "report",
+   "start": 15.14,
+   "end": 15.5
+  },
+  {
+   "w": "lagbhag",
+   "start": 15.52,
+   "end": 15.92
+  },
+  {
+   "w": "May",
+   "start": 15.94,
+   "end": 16.17
+  },
+  {
+   "w": "do",
+   "start": 16.19,
+   "end": 16.42
+  },
+  {
+   "w": "hazaar",
+   "start": 16.44,
+   "end": 16.67
+  },
+  {
+   "w": "sattaais.",
+   "start": 16.69,
+   "end": 16.92
+  },
+  {
+   "w": "Usi",
+   "start": 16.94,
+   "end": 17.68
+  },
+  {
+   "w": "raftaar",
+   "start": 17.7,
+   "end": 18.06
+  },
+  {
+   "w": "se,",
+   "start": 18.08,
+   "end": 18.38
+  },
+  {
+   "w": "nayi",
+   "start": 18.4,
+   "end": 18.76
+  },
+  {
+   "w": "tankhwah",
+   "start": 18.78,
+   "end": 19.055
+  },
+  {
+   "w": "do",
+   "start": 19.075,
+   "end": 19.35
+  },
+  {
+   "w": "hazaar",
+   "start": 19.37,
+   "end": 19.645
+  },
+  {
+   "w": "sattaais",
+   "start": 19.665,
+   "end": 19.94
+  },
+  {
+   "w": "ke",
+   "start": 19.96,
+   "end": 20.24
+  },
+  {
+   "w": "aakhir",
+   "start": 20.26,
+   "end": 20.54
+  },
+  {
+   "w": "tak.",
+   "start": 20.56,
+   "end": 21.36
+  },
+  {
+   "w": "JP",
+   "start": 21.56,
+   "end": 21.7
+  },
+  {
+   "w": "Morgan",
+   "start": 21.72,
+   "end": 21.96
+  },
+  {
+   "w": "ka",
+   "start": 21.98,
+   "end": 22.12
+  },
+  {
+   "w": "andaaza",
+   "start": 22.14,
+   "end": 22.5
+  },
+  {
+   "w": "bhi",
+   "start": 22.52,
+   "end": 22.66
+  },
+  {
+   "w": "lagbhag",
+   "start": 22.68,
+   "end": 23.0
+  },
+  {
+   "w": "November",
+   "start": 23.02,
+   "end": 23.24
+  },
+  {
+   "w": "do",
+   "start": 23.26,
+   "end": 23.48
+  },
+  {
+   "w": "hazaar",
+   "start": 23.5,
+   "end": 23.9
+  },
+  {
+   "w": "sattaais",
+   "start": 23.92,
+   "end": 24.32
+  },
+  {
+   "w": "ka",
+   "start": 24.34,
+   "end": 24.46
+  },
+  {
+   "w": "hai.",
+   "start": 24.48,
+   "end": 25.13
+  },
+  {
+   "w": "Lekin",
+   "start": 25.15,
+   "end": 25.52
+  },
+  {
+   "w": "ek",
+   "start": 25.54,
+   "end": 25.62
+  },
+  {
+   "w": "achhi",
+   "start": 25.64,
+   "end": 25.9
+  },
+  {
+   "w": "baat.",
+   "start": 25.92,
+   "end": 26.44
+  },
+  {
+   "w": "Pay",
+   "start": 26.46,
+   "end": 26.8
+  },
+  {
+   "w": "Commission",
+   "start": 26.82,
+   "end": 27.16
+  },
+  {
+   "w": "aam",
+   "start": 27.18,
+   "end": 27.32
+  },
+  {
+   "w": "taur",
+   "start": 27.34,
+   "end": 27.48
+  },
+  {
+   "w": "par",
+   "start": 27.5,
+   "end": 27.86
+  },
+  {
+   "w": "das",
+   "start": 27.88,
+   "end": 28.14
+  },
+  {
+   "w": "saal",
+   "start": 28.16,
+   "end": 28.36
+  },
+  {
+   "w": "ke",
+   "start": 28.38,
+   "end": 28.57
+  },
+  {
+   "w": "cycle",
+   "start": 28.59,
+   "end": 28.78
+  },
+  {
+   "w": "par",
+   "start": 28.8,
+   "end": 28.94
+  },
+  {
+   "w": "chalta",
+   "start": 28.96,
+   "end": 29.22
+  },
+  {
+   "w": "hai.",
+   "start": 29.24,
+   "end": 29.78
+  },
+  {
+   "w": "Agar",
+   "start": 29.8,
+   "end": 30.106
+  },
+  {
+   "w": "pehli",
+   "start": 30.126,
+   "end": 30.38
+  },
+  {
+   "w": "January",
+   "start": 30.4,
+   "end": 30.59
+  },
+  {
+   "w": "do",
+   "start": 30.61,
+   "end": 30.8
+  },
+  {
+   "w": "hazaar",
+   "start": 30.82,
+   "end": 31.01
+  },
+  {
+   "w": "chhabbees",
+   "start": 31.03,
+   "end": 31.22
+  },
+  {
+   "w": "ki",
+   "start": 31.24,
+   "end": 31.68
+  },
+  {
+   "w": "taareekh",
+   "start": 31.7,
+   "end": 31.98
+  },
+  {
+   "w": "rakhi",
+   "start": 32.0,
+   "end": 32.26
+  },
+  {
+   "w": "gayi,",
+   "start": 32.28,
+   "end": 32.62
+  },
+  {
+   "w": "to",
+   "start": 32.64,
+   "end": 32.86
+  },
+  {
+   "w": "beech",
+   "start": 32.88,
+   "end": 33.12
+  },
+  {
+   "w": "ke",
+   "start": 33.14,
+   "end": 33.26
+  },
+  {
+   "w": "mahinon",
+   "start": 33.28,
+   "end": 33.58
+  },
+  {
+   "w": "ka",
+   "start": 33.6,
+   "end": 33.76
+  },
+  {
+   "w": "arrear",
+   "start": 33.78,
+   "end": 34.1
+  },
+  {
+   "w": "milega.",
+   "start": 34.12,
+   "end": 34.92
+  },
+  {
+   "w": "Hamara",
+   "start": 35.066,
+   "end": 35.4
+  },
+  {
+   "w": "hisaab.",
+   "start": 35.42,
+   "end": 36.08
+  },
+  {
+   "w": "Level",
+   "start": 36.1,
+   "end": 36.38
+  },
+  {
+   "w": "ek",
+   "start": 36.4,
+   "end": 36.68
+  },
+  {
+   "w": "par",
+   "start": 36.7,
+   "end": 36.92
+  },
+  {
+   "w": "ek",
+   "start": 36.94,
+   "end": 37.16
+  },
+  {
+   "w": "point",
+   "start": 37.18,
+   "end": 37.4
+  },
+  {
+   "w": "aath",
+   "start": 37.42,
+   "end": 37.64
+  },
+  {
+   "w": "teen",
+   "start": 37.66,
+   "end": 37.88
+  },
+  {
+   "w": "ke",
+   "start": 37.9,
+   "end": 38.24
+  },
+  {
+   "w": "factor",
+   "start": 38.26,
+   "end": 38.6
+  },
+  {
+   "w": "se",
+   "start": 38.62,
+   "end": 38.82
+  },
+  {
+   "w": "har",
+   "start": 38.84,
+   "end": 39.02
+  },
+  {
+   "w": "mahine",
+   "start": 39.04,
+   "end": 39.4
+  },
+  {
+   "w": "lagbhag",
+   "start": 39.42,
+   "end": 39.63
+  },
+  {
+   "w": "3600",
+   "start": 39.65,
+   "end": 40.09
+  },
+  {
+   "w": "zyada.",
+   "start": 40.11,
+   "end": 40.32
+  },
+  {
+   "w": "January",
+   "start": 40.34,
+   "end": 40.755
+  },
+  {
+   "w": "do",
+   "start": 40.775,
+   "end": 41.19
+  },
+  {
+   "w": "hazaar",
+   "start": 41.21,
+   "end": 41.625
+  },
+  {
+   "w": "chhabbees",
+   "start": 41.645,
+   "end": 42.06
+  },
+  {
+   "w": "se",
+   "start": 42.08,
+   "end": 42.52
+  },
+  {
+   "w": "October",
+   "start": 42.54,
+   "end": 42.78
+  },
+  {
+   "w": "do",
+   "start": 42.8,
+   "end": 43.04
+  },
+  {
+   "w": "hazaar",
+   "start": 43.06,
+   "end": 43.3
+  },
+  {
+   "w": "sattaais",
+   "start": 43.32,
+   "end": 43.733
+  },
+  {
+   "w": "tak,",
+   "start": 43.753,
+   "end": 44.167
+  },
+  {
+   "w": "22",
+   "start": 44.187,
+   "end": 44.6
+  },
+  {
+   "w": "mahine.",
+   "start": 44.62,
+   "end": 45.22
+  },
+  {
+   "w": "Yaani",
+   "start": 45.24,
+   "end": 45.6
+  },
+  {
+   "w": "lagbhag",
+   "start": 45.62,
+   "end": 45.78
+  },
+  {
+   "w": "79200",
+   "start": 45.8,
+   "end": 46.6
+  },
+  {
+   "w": "rupaye",
+   "start": 46.673,
+   "end": 47.087
+  },
+  {
+   "w": "ka",
+   "start": 47.107,
+   "end": 47.52
+  },
+  {
+   "w": "arrear.",
+   "start": 47.54,
+   "end": 48.34
+  },
+  {
+   "w": "JP",
+   "start": 48.51,
+   "end": 48.84
+  },
+  {
+   "w": "Morgan",
+   "start": 48.86,
+   "end": 49.16
+  },
+  {
+   "w": "ka",
+   "start": 49.18,
+   "end": 49.32
+  },
+  {
+   "w": "andaaza,",
+   "start": 49.34,
+   "end": 50.08
+  },
+  {
+   "w": "har",
+   "start": 50.1,
+   "end": 50.26
+  },
+  {
+   "w": "beneficiary",
+   "start": 50.28,
+   "end": 50.84
+  },
+  {
+   "w": "ko",
+   "start": 50.86,
+   "end": 51.02
+  },
+  {
+   "w": "average",
+   "start": 51.04,
+   "end": 51.38
+  },
+  {
+   "w": "lagbhag",
+   "start": 51.4,
+   "end": 51.71
+  },
+  {
+   "w": "3.4",
+   "start": 51.73,
+   "end": 52.53
+  },
+  {
+   "w": "rupaye",
+   "start": 53.02,
+   "end": 53.26
+  },
+  {
+   "w": "ka",
+   "start": 53.28,
+   "end": 53.42
+  },
+  {
+   "w": "arrear.",
+   "start": 53.44,
+   "end": 54.24
+  },
+  {
+   "w": "Lekin",
+   "start": 54.365,
+   "end": 54.66
+  },
+  {
+   "w": "yaad",
+   "start": 54.68,
+   "end": 54.88
+  },
+  {
+   "w": "rakhiye.",
+   "start": 54.9,
+   "end": 55.549
+  },
+  {
+   "w": "Ye",
+   "start": 55.569,
+   "end": 55.74
+  },
+  {
+   "w": "taareekh",
+   "start": 55.76,
+   "end": 56.1
+  },
+  {
+   "w": "abhi",
+   "start": 56.12,
+   "end": 56.38
+  },
+  {
+   "w": "tak",
+   "start": 56.4,
+   "end": 56.5
+  },
+  {
+   "w": "notify",
+   "start": 56.52,
+   "end": 56.96
+  },
+  {
+   "w": "nahi",
+   "start": 56.98,
+   "end": 57.19
+  },
+  {
+   "w": "hui",
+   "start": 57.21,
+   "end": 57.42
+  },
+  {
+   "w": "hai.",
+   "start": 57.44,
+   "end": 57.973
+  },
+  {
+   "w": "Arrear",
+   "start": 57.993,
+   "end": 58.26
+  },
+  {
+   "w": "kitna",
+   "start": 58.28,
+   "end": 58.66
+  },
+  {
+   "w": "milega,",
+   "start": 58.68,
+   "end": 59.22
+  },
+  {
+   "w": "ye",
+   "start": 59.24,
+   "end": 59.34
+  },
+  {
+   "w": "bhi",
+   "start": 59.36,
+   "end": 59.48
+  },
+  {
+   "w": "sarkar",
+   "start": 59.5,
+   "end": 59.67
+  },
+  {
+   "w": "tay",
+   "start": 59.69,
+   "end": 59.86
+  },
+  {
+   "w": "karegi.",
+   "start": 59.88,
+   "end": 60.338
+  }
+ ],
+ "cues": {
+  "c6": 0.439,
+  "hist": 2.682,
+  "now8": 14.0,
+  "arrear": 25.15,
+  "arrcalc": 35.066,
+  "jparr": 48.51,
+  "nodate": 54.365
+ },
+ "numbers": [
+  {
+   "show": "3600",
+   "spoken": "chhattees sau",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "22",
+   "spoken": "baais",
+   "heard": 0.0,
+   "digit_diff": null
+  },
+  {
+   "show": "79200",
+   "spoken": "unaasi hazaar, do sau",
+   "heard": 0.5,
+   "digit_diff": 2
+  },
+  {
+   "show": "3.4",
+   "spoken": "teen lakh, chaalis hazaar",
+   "heard": 0.75,
+   "digit_diff": null
+  }
+ ],
+ "heard": [
+  "6.",
+  "पैसा",
+  "कब",
+  "आएगा?",
+  "विछली",
+  "बार",
+  "का",
+  "कलंण़र",
+  "देखे",
+  "सात्वे",
+  "पे",
+  "कमीशन",
+  "की",
+  "रिएपोट",
+  "उन्नीस",
+  "नवमबर",
+  "2015",
+  "कबनेट",
+  "ने",
+  "मनजुरी",
+  "दी",
+  "उन्तीस",
+  "जुन",
+  "2016",
+  "को",
+  "यानी",
+  "रेपोट",
+  "के",
+  "बाद",
+  "लगभक",
+  "साथ",
+  "महीने",
+  "इस",
+  "भार",
+  "रिपोत",
+  "लक्भग",
+  "मैं",
+  "2027",
+  "उसी",
+  "रफ्तार",
+  "से",
+  "नई",
+  "तन्ख्वा",
+  "2027",
+  "के",
+  "अखिर",
+  "तक",
+  "J.",
+  "P.",
+  "Morgan",
+  "का",
+  "अंदाजा",
+  "भी",
+  "लगभग",
+  "नवमबर",
+  "दोहँजार",
+  "सताईस",
+  "का",
+  "है.",
+  "लेकिन",
+  "एक",
+  "अच्छी",
+  "बात,",
+  "पेख",
+  "कमिषन",
+  "आम",
+  "तोरपर",
+  "दस",
+  "साल",
+  "के",
+  "साइकल",
+  "पच्छा.",
+  "चलता",
+  "है.",
+  "अगर",
+  "पहली",
+  "जनवरी",
+  "2016",
+  "की",
+  "तारीक",
+  "रखी",
+  "गई,",
+  "तो",
+  "बीज",
+  "के",
+  "महीनो",
+  "का",
+  "एर्यर",
+  "मिलेगा.",
+  "हमारा",
+  "हिसाब.",
+  "level",
+  "1",
+  "पर",
+  "1",
+  ".83",
+  "के",
+  "factor",
+  "से",
+  "हर",
+  "महीने",
+  "लगभक",
+  "3600",
+  "जन्वरी",
+  "2016",
+  "से",
+  "oktober",
+  "2020",
+  "सक्विष",
+  "महीने",
+  "यानी",
+  "लगबख",
+  "एक",
+  "न्यासी",
+  "हज़ो्रॉएका",
+  "एर्यर",
+  "जेपी",
+  "मोरगन",
+  "का",
+  "अंदाजा",
+  "हर",
+  "बनीफीषेरी",
+  "को",
+  "अवरज",
+  "लगबभक",
+  "3",
+  "लाक",
+  "चाली",
+  "स",
+  "हजा",
+  "रोपै",
+  "का",
+  "एर्यर.",
+  "लिकिन",
+  "याद",
+  "रख",
+  "ही,",
+  "ये",
+  "तारीख",
+  "अभी",
+  "दक",
+  "नोटिट्टिपाईं।",
+  "नहीं",
+  "है,",
+  "ए़ीर",
+  "कितना",
+  "मिलेगा,",
+  "ये",
+  "भी",
+  "सरकार",
+  "तैखरीगी."
+ ]
+}

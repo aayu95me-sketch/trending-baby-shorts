@@ -1,0 +1,1210 @@
+{
+ "total": 67.108,
+ "voice": "long-8th-pay-hisaab/ch3/voice.wav",
+ "lines": [
+  {
+   "start": 2.479,
+   "text": "Chapter do. Pensioners ka dar.",
+   "end": 2.049
+  },
+  {
+   "start": 2.586,
+   "text": "Ab wapas Ramesh ji par aate hain. Unka dar ek line mein chhupa hai.",
+   "end": 6.5
+  },
+  {
+   "start": 6.5,
+   "text": "Aathve Pay Commission ke niyamon mein, yaani Terms of Reference mein, pension ka zikr hai. Lekin jo log pehli January do hazaar chhabbees se pehle retire hue, unka alag se naam hi nahi.",
+   "end": 15.934
+  },
+  {
+   "start": 15.934,
+   "text": "Isi liye terah December ko Railway Senior Citizens Welfare Society, Chandigarh, ne Finance Minister Nirmala Sitharaman ko chitthi likhi. Maang ek hi thi. Purane pensioners ko likhit mein shaamil karo.",
+   "end": 28.34
+  },
+  {
+   "start": 28.34,
+   "text": "Unhone yaad dilaya. Paanchve, chhathe aur saatve Pay Commission, teeno mein purane pensioners shaamil the.",
+   "end": 32.748
+  },
+  {
+   "start": 33.089,
+   "text": "Aur Supreme Court ka D S Nakara case bhi. Jisme kaha gaya tha, pension daya nahi hai. Ye kaam ke badle ka paisa hai, jo baad mein milta hai.",
+   "end": 41.057
+  },
+  {
+   "start": 41.396,
+   "text": "Phir athaais December ko Lok Sabha mein sawaal poocha gaya. Sarkar ne likhit jawab diya. Pension commission ke daayre mein hai.",
+   "end": 47.714
+  },
+  {
+   "start": 48.24,
+   "text": "Lekin dhyaan se suniye. Daayre mein hona, aur hike pakki hona, do alag baatein hain. Kitni badhegi, kab se, kis formula se, kisi ka jawab nahi aaya.",
+   "end": 59.197
+  },
+  {
+   "start": 59.713,
+   "text": "To Ramesh ji ke liye khabar aadhi achhi hai. Darwaza band nahi hua. Par kaagaz par likha bhi nahi gaya.",
+   "end": 66.108
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 2.479,
+   "end": 2.48
+  },
+  {
+   "w": "do.",
+   "start": 2.5,
+   "end": 2.502
+  },
+  {
+   "w": "Pensioners",
+   "start": 2.522,
+   "end": 2.523
+  },
+  {
+   "w": "ka",
+   "start": 2.543,
+   "end": 2.545
+  },
+  {
+   "w": "dar.",
+   "start": 2.565,
+   "end": 2.566
+  },
+  {
+   "w": "Ab",
+   "start": 2.586,
+   "end": 2.588
+  },
+  {
+   "w": "wapas",
+   "start": 2.608,
+   "end": 3.06
+  },
+  {
+   "w": "Ramesh",
+   "start": 3.08,
+   "end": 3.34
+  },
+  {
+   "w": "ji",
+   "start": 3.36,
+   "end": 3.48
+  },
+  {
+   "w": "par",
+   "start": 3.5,
+   "end": 3.64
+  },
+  {
+   "w": "aate",
+   "start": 3.66,
+   "end": 3.86
+  },
+  {
+   "w": "hain.",
+   "start": 3.88,
+   "end": 4.36
+  },
+  {
+   "w": "Unka",
+   "start": 4.38,
+   "end": 4.72
+  },
+  {
+   "w": "dar",
+   "start": 4.74,
+   "end": 4.94
+  },
+  {
+   "w": "ek",
+   "start": 4.96,
+   "end": 5.22
+  },
+  {
+   "w": "line",
+   "start": 5.24,
+   "end": 5.42
+  },
+  {
+   "w": "mein",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "w": "chhupa",
+   "start": 5.54,
+   "end": 5.78
+  },
+  {
+   "w": "hai.",
+   "start": 5.8,
+   "end": 6.48
+  },
+  {
+   "w": "Aathve",
+   "start": 6.5,
+   "end": 6.94
+  },
+  {
+   "w": "Pay",
+   "start": 6.96,
+   "end": 7.08
+  },
+  {
+   "w": "Commission",
+   "start": 7.1,
+   "end": 7.44
+  },
+  {
+   "w": "ke",
+   "start": 7.46,
+   "end": 7.56
+  },
+  {
+   "w": "niyamon",
+   "start": 7.58,
+   "end": 7.92
+  },
+  {
+   "w": "mein,",
+   "start": 7.94,
+   "end": 8.22
+  },
+  {
+   "w": "yaani",
+   "start": 8.24,
+   "end": 8.44
+  },
+  {
+   "w": "Terms",
+   "start": 8.46,
+   "end": 8.66
+  },
+  {
+   "w": "of",
+   "start": 8.68,
+   "end": 8.88
+  },
+  {
+   "w": "Reference",
+   "start": 8.9,
+   "end": 9.48
+  },
+  {
+   "w": "mein,",
+   "start": 9.5,
+   "end": 9.834
+  },
+  {
+   "w": "pension",
+   "start": 9.854,
+   "end": 10.1
+  },
+  {
+   "w": "ka",
+   "start": 10.12,
+   "end": 10.485
+  },
+  {
+   "w": "zikr",
+   "start": 10.505,
+   "end": 10.87
+  },
+  {
+   "w": "hai.",
+   "start": 10.89,
+   "end": 11.06
+  },
+  {
+   "w": "Lekin",
+   "start": 11.08,
+   "end": 11.32
+  },
+  {
+   "w": "jo",
+   "start": 11.34,
+   "end": 11.46
+  },
+  {
+   "w": "log",
+   "start": 11.48,
+   "end": 11.699
+  },
+  {
+   "w": "pehli",
+   "start": 11.719,
+   "end": 11.96
+  },
+  {
+   "w": "January",
+   "start": 11.98,
+   "end": 12.16
+  },
+  {
+   "w": "do",
+   "start": 12.18,
+   "end": 12.36
+  },
+  {
+   "w": "hazaar",
+   "start": 12.38,
+   "end": 12.56
+  },
+  {
+   "w": "chhabbees",
+   "start": 12.58,
+   "end": 12.76
+  },
+  {
+   "w": "se",
+   "start": 12.78,
+   "end": 13.18
+  },
+  {
+   "w": "pehle",
+   "start": 13.2,
+   "end": 13.48
+  },
+  {
+   "w": "retire",
+   "start": 13.5,
+   "end": 13.8
+  },
+  {
+   "w": "hue,",
+   "start": 13.82,
+   "end": 14.14
+  },
+  {
+   "w": "unka",
+   "start": 14.16,
+   "end": 14.28
+  },
+  {
+   "w": "alag",
+   "start": 14.3,
+   "end": 14.42
+  },
+  {
+   "w": "se",
+   "start": 14.44,
+   "end": 14.72
+  },
+  {
+   "w": "naam",
+   "start": 14.74,
+   "end": 14.88
+  },
+  {
+   "w": "hi",
+   "start": 14.9,
+   "end": 15.04
+  },
+  {
+   "w": "nahi.",
+   "start": 15.06,
+   "end": 15.86
+  },
+  {
+   "w": "Isi",
+   "start": 15.934,
+   "end": 16.14
+  },
+  {
+   "w": "liye",
+   "start": 16.16,
+   "end": 16.774
+  },
+  {
+   "w": "terah",
+   "start": 16.794,
+   "end": 17.02
+  },
+  {
+   "w": "December",
+   "start": 17.04,
+   "end": 17.4
+  },
+  {
+   "w": "ko",
+   "start": 17.42,
+   "end": 17.64
+  },
+  {
+   "w": "Railway",
+   "start": 17.66,
+   "end": 18.04
+  },
+  {
+   "w": "Senior",
+   "start": 18.06,
+   "end": 18.38
+  },
+  {
+   "w": "Citizens",
+   "start": 18.4,
+   "end": 18.8
+  },
+  {
+   "w": "Welfare",
+   "start": 18.82,
+   "end": 19.14
+  },
+  {
+   "w": "Society,",
+   "start": 19.16,
+   "end": 19.5
+  },
+  {
+   "w": "Chandigarh,",
+   "start": 19.52,
+   "end": 19.931
+  },
+  {
+   "w": "ne",
+   "start": 19.951,
+   "end": 20.363
+  },
+  {
+   "w": "Finance",
+   "start": 20.383,
+   "end": 20.8
+  },
+  {
+   "w": "Minister",
+   "start": 20.82,
+   "end": 21.2
+  },
+  {
+   "w": "Nirmala",
+   "start": 21.22,
+   "end": 21.52
+  },
+  {
+   "w": "Sitharaman",
+   "start": 21.54,
+   "end": 21.989
+  },
+  {
+   "w": "ko",
+   "start": 22.009,
+   "end": 22.457
+  },
+  {
+   "w": "chitthi",
+   "start": 22.477,
+   "end": 22.926
+  },
+  {
+   "w": "likhi.",
+   "start": 22.946,
+   "end": 23.394
+  },
+  {
+   "w": "Maang",
+   "start": 23.414,
+   "end": 23.863
+  },
+  {
+   "w": "ek",
+   "start": 23.883,
+   "end": 24.331
+  },
+  {
+   "w": "hi",
+   "start": 24.351,
+   "end": 24.8
+  },
+  {
+   "w": "thi.",
+   "start": 24.82,
+   "end": 25.24
+  },
+  {
+   "w": "Purane",
+   "start": 25.26,
+   "end": 25.68
+  },
+  {
+   "w": "pensioners",
+   "start": 25.7,
+   "end": 26.12
+  },
+  {
+   "w": "ko",
+   "start": 26.14,
+   "end": 26.56
+  },
+  {
+   "w": "likhit",
+   "start": 26.58,
+   "end": 27.0
+  },
+  {
+   "w": "mein",
+   "start": 27.02,
+   "end": 27.44
+  },
+  {
+   "w": "shaamil",
+   "start": 27.46,
+   "end": 27.88
+  },
+  {
+   "w": "karo.",
+   "start": 27.9,
+   "end": 28.32
+  },
+  {
+   "w": "Unhone",
+   "start": 28.34,
+   "end": 28.501
+  },
+  {
+   "w": "yaad",
+   "start": 28.521,
+   "end": 28.681
+  },
+  {
+   "w": "dilaya.",
+   "start": 28.701,
+   "end": 28.862
+  },
+  {
+   "w": "Paanchve,",
+   "start": 28.882,
+   "end": 29.191
+  },
+  {
+   "w": "chhathe",
+   "start": 29.211,
+   "end": 29.52
+  },
+  {
+   "w": "aur",
+   "start": 29.54,
+   "end": 29.64
+  },
+  {
+   "w": "saatve",
+   "start": 29.66,
+   "end": 29.92
+  },
+  {
+   "w": "Pay",
+   "start": 29.94,
+   "end": 30.2
+  },
+  {
+   "w": "Commission,",
+   "start": 30.22,
+   "end": 30.58
+  },
+  {
+   "w": "teeno",
+   "start": 30.6,
+   "end": 31.18
+  },
+  {
+   "w": "mein",
+   "start": 31.2,
+   "end": 31.44
+  },
+  {
+   "w": "purane",
+   "start": 31.46,
+   "end": 31.8
+  },
+  {
+   "w": "pensioners",
+   "start": 31.82,
+   "end": 32.24
+  },
+  {
+   "w": "shaamil",
+   "start": 32.26,
+   "end": 32.654
+  },
+  {
+   "w": "the.",
+   "start": 32.674,
+   "end": 33.069
+  },
+  {
+   "w": "Aur",
+   "start": 33.089,
+   "end": 33.42
+  },
+  {
+   "w": "Supreme",
+   "start": 33.44,
+   "end": 33.82
+  },
+  {
+   "w": "Court",
+   "start": 33.84,
+   "end": 34.04
+  },
+  {
+   "w": "ka",
+   "start": 34.06,
+   "end": 34.24
+  },
+  {
+   "w": "D",
+   "start": 34.26,
+   "end": 34.44
+  },
+  {
+   "w": "S",
+   "start": 34.46,
+   "end": 34.64
+  },
+  {
+   "w": "Nakara",
+   "start": 34.66,
+   "end": 35.0
+  },
+  {
+   "w": "case",
+   "start": 35.02,
+   "end": 35.22
+  },
+  {
+   "w": "bhi.",
+   "start": 35.24,
+   "end": 35.646
+  },
+  {
+   "w": "Jisme",
+   "start": 35.666,
+   "end": 36.1
+  },
+  {
+   "w": "kaha",
+   "start": 36.12,
+   "end": 36.32
+  },
+  {
+   "w": "gaya",
+   "start": 36.34,
+   "end": 36.52
+  },
+  {
+   "w": "tha,",
+   "start": 36.54,
+   "end": 37.009
+  },
+  {
+   "w": "pension",
+   "start": 37.029,
+   "end": 37.4
+  },
+  {
+   "w": "daya",
+   "start": 37.42,
+   "end": 37.7
+  },
+  {
+   "w": "nahi",
+   "start": 37.72,
+   "end": 37.98
+  },
+  {
+   "w": "hai.",
+   "start": 38.0,
+   "end": 38.51
+  },
+  {
+   "w": "Ye",
+   "start": 38.53,
+   "end": 38.62
+  },
+  {
+   "w": "kaam",
+   "start": 38.64,
+   "end": 38.92
+  },
+  {
+   "w": "ke",
+   "start": 38.94,
+   "end": 39.06
+  },
+  {
+   "w": "badle",
+   "start": 39.08,
+   "end": 39.34
+  },
+  {
+   "w": "ka",
+   "start": 39.36,
+   "end": 39.44
+  },
+  {
+   "w": "paisa",
+   "start": 39.46,
+   "end": 39.74
+  },
+  {
+   "w": "hai,",
+   "start": 39.76,
+   "end": 39.94
+  },
+  {
+   "w": "jo",
+   "start": 39.96,
+   "end": 40.02
+  },
+  {
+   "w": "baad",
+   "start": 40.04,
+   "end": 40.26
+  },
+  {
+   "w": "mein",
+   "start": 40.28,
+   "end": 40.4
+  },
+  {
+   "w": "milta",
+   "start": 40.42,
+   "end": 40.64
+  },
+  {
+   "w": "hai.",
+   "start": 40.66,
+   "end": 41.376
+  },
+  {
+   "w": "Phir",
+   "start": 41.396,
+   "end": 41.5
+  },
+  {
+   "w": "athaais",
+   "start": 41.52,
+   "end": 41.74
+  },
+  {
+   "w": "December",
+   "start": 41.76,
+   "end": 42.14
+  },
+  {
+   "w": "ko",
+   "start": 42.16,
+   "end": 42.28
+  },
+  {
+   "w": "Lok",
+   "start": 42.3,
+   "end": 42.42
+  },
+  {
+   "w": "Sabha",
+   "start": 42.44,
+   "end": 42.54
+  },
+  {
+   "w": "mein",
+   "start": 42.56,
+   "end": 42.78
+  },
+  {
+   "w": "sawaal",
+   "start": 42.8,
+   "end": 43.02
+  },
+  {
+   "w": "poocha",
+   "start": 43.04,
+   "end": 43.41
+  },
+  {
+   "w": "gaya.",
+   "start": 43.43,
+   "end": 43.8
+  },
+  {
+   "w": "Sarkar",
+   "start": 43.82,
+   "end": 44.03
+  },
+  {
+   "w": "ne",
+   "start": 44.05,
+   "end": 44.26
+  },
+  {
+   "w": "likhit",
+   "start": 44.28,
+   "end": 44.6
+  },
+  {
+   "w": "jawab",
+   "start": 44.62,
+   "end": 44.96
+  },
+  {
+   "w": "diya.",
+   "start": 44.98,
+   "end": 45.477
+  },
+  {
+   "w": "Pension",
+   "start": 45.497,
+   "end": 46.22
+  },
+  {
+   "w": "commission",
+   "start": 46.24,
+   "end": 46.68
+  },
+  {
+   "w": "ke",
+   "start": 46.7,
+   "end": 46.82
+  },
+  {
+   "w": "daayre",
+   "start": 46.84,
+   "end": 47.14
+  },
+  {
+   "w": "mein",
+   "start": 47.16,
+   "end": 47.42
+  },
+  {
+   "w": "hai.",
+   "start": 47.44,
+   "end": 48.22
+  },
+  {
+   "w": "Lekin",
+   "start": 48.24,
+   "end": 49.0
+  },
+  {
+   "w": "dhyaan",
+   "start": 49.02,
+   "end": 49.26
+  },
+  {
+   "w": "se",
+   "start": 49.28,
+   "end": 49.42
+  },
+  {
+   "w": "suniye.",
+   "start": 49.44,
+   "end": 50.22
+  },
+  {
+   "w": "Daayre",
+   "start": 50.24,
+   "end": 50.76
+  },
+  {
+   "w": "mein",
+   "start": 50.78,
+   "end": 50.94
+  },
+  {
+   "w": "hona,",
+   "start": 50.96,
+   "end": 51.3
+  },
+  {
+   "w": "aur",
+   "start": 51.32,
+   "end": 51.58
+  },
+  {
+   "w": "hike",
+   "start": 51.6,
+   "end": 51.974
+  },
+  {
+   "w": "pakki",
+   "start": 51.994,
+   "end": 52.24
+  },
+  {
+   "w": "hona,",
+   "start": 52.26,
+   "end": 53.026
+  },
+  {
+   "w": "do",
+   "start": 53.046,
+   "end": 53.18
+  },
+  {
+   "w": "alag",
+   "start": 53.2,
+   "end": 53.36
+  },
+  {
+   "w": "baatein",
+   "start": 53.38,
+   "end": 53.7
+  },
+  {
+   "w": "hain.",
+   "start": 53.72,
+   "end": 54.48
+  },
+  {
+   "w": "Kitni",
+   "start": 54.5,
+   "end": 54.84
+  },
+  {
+   "w": "badhegi,",
+   "start": 54.86,
+   "end": 55.36
+  },
+  {
+   "w": "kab",
+   "start": 55.38,
+   "end": 56.04
+  },
+  {
+   "w": "se,",
+   "start": 56.06,
+   "end": 56.803
+  },
+  {
+   "w": "kis",
+   "start": 56.823,
+   "end": 56.96
+  },
+  {
+   "w": "formula",
+   "start": 56.98,
+   "end": 57.4
+  },
+  {
+   "w": "se,",
+   "start": 57.42,
+   "end": 57.978
+  },
+  {
+   "w": "kisi",
+   "start": 57.998,
+   "end": 58.119
+  },
+  {
+   "w": "ka",
+   "start": 58.139,
+   "end": 58.26
+  },
+  {
+   "w": "jawab",
+   "start": 58.28,
+   "end": 58.62
+  },
+  {
+   "w": "nahi",
+   "start": 58.64,
+   "end": 58.8
+  },
+  {
+   "w": "aaya.",
+   "start": 58.82,
+   "end": 59.62
+  },
+  {
+   "w": "To",
+   "start": 59.713,
+   "end": 59.76
+  },
+  {
+   "w": "Ramesh",
+   "start": 59.78,
+   "end": 60.12
+  },
+  {
+   "w": "ji",
+   "start": 60.14,
+   "end": 60.28
+  },
+  {
+   "w": "ke",
+   "start": 60.3,
+   "end": 60.41
+  },
+  {
+   "w": "liye",
+   "start": 60.43,
+   "end": 60.54
+  },
+  {
+   "w": "khabar",
+   "start": 60.56,
+   "end": 61.117
+  },
+  {
+   "w": "aadhi",
+   "start": 61.137,
+   "end": 61.68
+  },
+  {
+   "w": "achhi",
+   "start": 61.7,
+   "end": 62.04
+  },
+  {
+   "w": "hai.",
+   "start": 62.06,
+   "end": 62.86
+  },
+  {
+   "w": "Darwaza",
+   "start": 62.98,
+   "end": 63.32
+  },
+  {
+   "w": "band",
+   "start": 63.34,
+   "end": 63.52
+  },
+  {
+   "w": "nahi",
+   "start": 63.54,
+   "end": 63.76
+  },
+  {
+   "w": "hua.",
+   "start": 63.78,
+   "end": 64.386
+  },
+  {
+   "w": "Par",
+   "start": 64.406,
+   "end": 64.66
+  },
+  {
+   "w": "kaagaz",
+   "start": 64.68,
+   "end": 65.02
+  },
+  {
+   "w": "par",
+   "start": 65.04,
+   "end": 65.16
+  },
+  {
+   "w": "likha",
+   "start": 65.18,
+   "end": 65.42
+  },
+  {
+   "w": "bhi",
+   "start": 65.44,
+   "end": 65.54
+  },
+  {
+   "w": "nahi",
+   "start": 65.56,
+   "end": 65.68
+  },
+  {
+   "w": "gaya.",
+   "start": 65.7,
+   "end": 66.108
+  }
+ ],
+ "cues": {
+  "c2": 2.479,
+  "fear": 2.586,
+  "tor": 6.5,
+  "letter": 15.934,
+  "past": 28.34,
+  "nakara": 33.089,
+  "ls": 41.396,
+  "but": 48.24,
+  "relief": 59.713
+ },
+ "numbers": [],
+ "heard": [
+  "आप",
+  "वापस",
+  "रमिज",
+  "जी",
+  "पर",
+  "आते",
+  "हैं",
+  "उनका",
+  "दर",
+  "एक",
+  "लाईन",
+  "में",
+  "च़ोपा",
+  "हैं",
+  "आधवे",
+  "पे",
+  "कमिशन",
+  "के",
+  "नियमो",
+  "में...",
+  "यानी",
+  "तरम्स",
+  "अफ्रेफ्रेंस",
+  "में",
+  "पन्चन",
+  "काजिक",
+  "रहा",
+  "है.",
+  "लेकिन",
+  "जो",
+  "लोग",
+  "पहली",
+  "जन्वरी",
+  "2016",
+  "से",
+  "पहले",
+  "रेटायर",
+  "हुए,",
+  "उनका",
+  "लक्से",
+  "नाम...",
+  "नहीं।",
+  "इसी",
+  "लिए,",
+  "तेरा",
+  "दिसमबर",
+  "को",
+  "रेलवे",
+  "सीनिया",
+  "सिटिजन्स",
+  "वेल्फेर",
+  "सुचाटी",
+  "चन्दिगन्ये",
+  "फनान्स",
+  "मनिस्टर",
+  "निरमला",
+  "सीटरा",
+  "मन्दुजन्जन।",
+  "तब",
+  "आद",
+  "बवाद",
+  "बवाद",
+  "बवाद",
+  "बवाद",
+  "बवाद",
+  "बवाद",
+  "बवाद",
+  "बवाद",
+  "और",
+  "सातवे",
+  "भे",
+  "करमिशन",
+  "तीनो",
+  "में",
+  "पुराने",
+  "पेंचनृस",
+  "शामिल",
+  "दें",
+  "और",
+  "सुप्रीम",
+  "कोट",
+  "का",
+  "दीएस",
+  "नकारा",
+  "केस",
+  "भी.",
+  "जिस",
+  "में",
+  "कहा",
+  "गया",
+  "था,",
+  "पेंषन",
+  "दया",
+  "नहीं",
+  "है,",
+  "ये",
+  "काम",
+  "के",
+  "बदले",
+  "का",
+  "पैसा",
+  "है,",
+  "जो",
+  "बाद",
+  "में",
+  "मिलता",
+  "है।",
+  "फिर",
+  "अट्टाई",
+  "तिसमपर",
+  "को",
+  "लोग",
+  "सब",
+  "हमें",
+  "सवाल",
+  "पूए।",
+  "पूचा",
+  "लिए,",
+  "सरकार",
+  "लिखे",
+  "जबाब",
+  "दिया",
+  "पैंशन",
+  "कमीशन",
+  "के",
+  "दाईरे",
+  "में",
+  "है,",
+  "लेकिन",
+  "दिहान",
+  "से",
+  "सूनीए.",
+  "दाईरे",
+  "में",
+  "होना",
+  "और",
+  "हाएक",
+  "पक्की",
+  "होना",
+  "तो",
+  "लोग",
+  "बाते",
+  "है",
+  "कितनी",
+  "बड़ेगी",
+  "कब",
+  "से",
+  "किस",
+  "फर्मूले",
+  "से",
+  "किसी",
+  "कजबाब",
+  "नहीं",
+  "आगा",
+  "तो",
+  "रमीज",
+  "जी",
+  "किलिए",
+  "खबर",
+  "आदि",
+  "अच्छी",
+  "है",
+  "दर्वाजा",
+  "बन",
+  "नहीं",
+  "वा",
+  "पर",
+  "कागस",
+  "पर",
+  "लिखा",
+  "भी",
+  "नहीं",
+  "किया"
+ ]
+}

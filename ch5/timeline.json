@@ -1,0 +1,1601 @@
+{
+ "total": 92.945,
+ "voice": "long-8th-pay-hisaab/ch5/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Chapter chaar. Mehangai bhatte ka jaal.",
+   "end": 3.324
+  },
+  {
+   "start": 3.324,
+   "text": "Ye wo baat hai jo zyaadatar log bhool jaate hain. Aur yahi is video ka sabse zaroori hissa hai.",
+   "end": 9.86
+  },
+  {
+   "start": 9.86,
+   "text": "Abhi central employees ko basic pay par 63 percent mehangai bhatta milta hai. Pehli July do hazaar chhabbees se.",
+   "end": 16.02
+  },
+  {
+   "start": 16.02,
+   "text": "Jab naya Pay Commission lagta hai, to ye DA basic mein jud jaata hai, aur phir se zero se shuru hota hai.",
+   "end": 22.284
+  },
+  {
+   "start": 22.284,
+   "text": "Ab hisaab dekhiye. Minimum basic 18000 . Us par tirsath percent DA. Aaj haath mein, basic plus DA, lagbhag 29340 .",
+   "end": 32.446
+  },
+  {
+   "start": 32.446,
+   "text": "Agar fitment factor 1.83 aaya. Nayi basic lagbhag 32940 . DA zero. Yaani farak sirf lagbhag 3600 rupaye. Baarah percent.",
+   "end": 44.157
+  },
+  {
+   "start": 44.683,
+   "text": "Isliye ek seedha niyam yaad rakhiye. Fitment factor ko ek point chhe teen se bhaag do. Jo aaye, wahi aapki asli badhat hai. Ek point aath teen bhaag ek point chhe teen, yaani lagbhag ek point ek do. Baarah percent.",
+   "end": 59.046
+  },
+  {
+   "start": 59.441,
+   "text": "Agar pichhli baar jaisa 2.57 aaya. Nayi basic 46260 . Tab farak lagbhag 58 percent.",
+   "end": 66.253
+  },
+  {
+   "start": 66.253,
+   "text": "Aur agar unions ki maang maan li gayi, 3.83 . To lagbhag 68940 . Dugne se zyada.",
+   "end": 73.973
+  },
+  {
+   "start": 74.427,
+   "text": "To asli sawaal ye nahi hai ki fitment factor kitna hoga. Asli sawaal ye hai ki wo 1.63 se kitna upar hoga. Kyunki aaj aapki tankhwah pehle hi basic ka ek point chhe teen guna hai.",
+   "end": 83.977
+  },
+  {
+   "start": 84.385,
+   "text": "Ek baat aur. HRA aur doosre bhatte bhi basic se jude hote hain, to wo bhi badlenge. Unka hisaab commission tay karega, hum andaaza nahi laga rahe.",
+   "end": 91.945
+  }
+ ],
+ "words": [
+  {
+   "w": "Chapter",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "w": "chaar.",
+   "start": 0.36,
+   "end": 0.7
+  },
+  {
+   "w": "Mehangai",
+   "start": 0.72,
+   "end": 1.52
+  },
+  {
+   "w": "bhatte",
+   "start": 1.8,
+   "end": 1.97
+  },
+  {
+   "w": "ka",
+   "start": 1.99,
+   "end": 2.16
+  },
+  {
+   "w": "jaal.",
+   "start": 2.18,
+   "end": 2.98
+  },
+  {
+   "w": "Ye",
+   "start": 3.324,
+   "end": 3.54
+  },
+  {
+   "w": "wo",
+   "start": 3.56,
+   "end": 3.84
+  },
+  {
+   "w": "baat",
+   "start": 3.86,
+   "end": 4.14
+  },
+  {
+   "w": "hai",
+   "start": 4.16,
+   "end": 4.26
+  },
+  {
+   "w": "jo",
+   "start": 4.28,
+   "end": 4.42
+  },
+  {
+   "w": "zyaadatar",
+   "start": 4.44,
+   "end": 4.92
+  },
+  {
+   "w": "log",
+   "start": 4.94,
+   "end": 5.16
+  },
+  {
+   "w": "bhool",
+   "start": 5.18,
+   "end": 5.5
+  },
+  {
+   "w": "jaate",
+   "start": 5.52,
+   "end": 6.007
+  },
+  {
+   "w": "hain.",
+   "start": 6.027,
+   "end": 6.514
+  },
+  {
+   "w": "Aur",
+   "start": 6.534,
+   "end": 6.66
+  },
+  {
+   "w": "yahi",
+   "start": 6.68,
+   "end": 6.88
+  },
+  {
+   "w": "is",
+   "start": 6.9,
+   "end": 7.1
+  },
+  {
+   "w": "video",
+   "start": 7.12,
+   "end": 7.56
+  },
+  {
+   "w": "ka",
+   "start": 7.58,
+   "end": 7.7
+  },
+  {
+   "w": "sabse",
+   "start": 7.72,
+   "end": 8.3
+  },
+  {
+   "w": "zaroori",
+   "start": 8.32,
+   "end": 8.7
+  },
+  {
+   "w": "hissa",
+   "start": 8.72,
+   "end": 9.0
+  },
+  {
+   "w": "hai.",
+   "start": 9.02,
+   "end": 9.82
+  },
+  {
+   "w": "Abhi",
+   "start": 9.86,
+   "end": 9.92
+  },
+  {
+   "w": "central",
+   "start": 9.94,
+   "end": 10.26
+  },
+  {
+   "w": "employees",
+   "start": 10.28,
+   "end": 10.68
+  },
+  {
+   "w": "ko",
+   "start": 10.7,
+   "end": 10.88
+  },
+  {
+   "w": "basic",
+   "start": 10.9,
+   "end": 11.349
+  },
+  {
+   "w": "pay",
+   "start": 11.369,
+   "end": 11.818
+  },
+  {
+   "w": "par",
+   "start": 11.838,
+   "end": 12.0
+  },
+  {
+   "w": "63",
+   "start": 12.02,
+   "end": 12.22
+  },
+  {
+   "w": "percent",
+   "start": 12.24,
+   "end": 12.6
+  },
+  {
+   "w": "mehangai",
+   "start": 12.62,
+   "end": 12.98
+  },
+  {
+   "w": "bhatta",
+   "start": 13.0,
+   "end": 13.24
+  },
+  {
+   "w": "milta",
+   "start": 13.26,
+   "end": 13.52
+  },
+  {
+   "w": "hai.",
+   "start": 13.54,
+   "end": 14.31
+  },
+  {
+   "w": "Pehli",
+   "start": 14.33,
+   "end": 14.58
+  },
+  {
+   "w": "July",
+   "start": 14.6,
+   "end": 14.86
+  },
+  {
+   "w": "do",
+   "start": 14.88,
+   "end": 15.047
+  },
+  {
+   "w": "hazaar",
+   "start": 15.067,
+   "end": 15.233
+  },
+  {
+   "w": "chhabbees",
+   "start": 15.253,
+   "end": 15.42
+  },
+  {
+   "w": "se.",
+   "start": 15.44,
+   "end": 16.0
+  },
+  {
+   "w": "Jab",
+   "start": 16.02,
+   "end": 16.46
+  },
+  {
+   "w": "naya",
+   "start": 16.48,
+   "end": 16.67
+  },
+  {
+   "w": "Pay",
+   "start": 16.69,
+   "end": 16.88
+  },
+  {
+   "w": "Commission",
+   "start": 16.9,
+   "end": 17.3
+  },
+  {
+   "w": "lagta",
+   "start": 17.32,
+   "end": 17.62
+  },
+  {
+   "w": "hai,",
+   "start": 17.64,
+   "end": 18.08
+  },
+  {
+   "w": "to",
+   "start": 18.1,
+   "end": 18.22
+  },
+  {
+   "w": "ye",
+   "start": 18.24,
+   "end": 18.36
+  },
+  {
+   "w": "DA",
+   "start": 18.38,
+   "end": 18.68
+  },
+  {
+   "w": "basic",
+   "start": 18.7,
+   "end": 19.1
+  },
+  {
+   "w": "mein",
+   "start": 19.12,
+   "end": 19.28
+  },
+  {
+   "w": "jud",
+   "start": 19.3,
+   "end": 19.52
+  },
+  {
+   "w": "jaata",
+   "start": 19.54,
+   "end": 19.76
+  },
+  {
+   "w": "hai,",
+   "start": 19.78,
+   "end": 20.02
+  },
+  {
+   "w": "aur",
+   "start": 20.04,
+   "end": 20.239
+  },
+  {
+   "w": "phir",
+   "start": 20.259,
+   "end": 20.4
+  },
+  {
+   "w": "se",
+   "start": 20.42,
+   "end": 20.58
+  },
+  {
+   "w": "zero",
+   "start": 20.6,
+   "end": 20.9
+  },
+  {
+   "w": "se",
+   "start": 20.92,
+   "end": 21.06
+  },
+  {
+   "w": "shuru",
+   "start": 21.08,
+   "end": 21.3
+  },
+  {
+   "w": "hota",
+   "start": 21.32,
+   "end": 21.48
+  },
+  {
+   "w": "hai.",
+   "start": 21.5,
+   "end": 22.264
+  },
+  {
+   "w": "Ab",
+   "start": 22.284,
+   "end": 22.5
+  },
+  {
+   "w": "hisaab",
+   "start": 22.52,
+   "end": 22.68
+  },
+  {
+   "w": "dekhiye.",
+   "start": 22.7,
+   "end": 23.5
+  },
+  {
+   "w": "Minimum",
+   "start": 23.721,
+   "end": 24.04
+  },
+  {
+   "w": "basic",
+   "start": 24.06,
+   "end": 24.615
+  },
+  {
+   "w": "18000",
+   "start": 24.635,
+   "end": 25.351
+  },
+  {
+   "w": ".",
+   "start": 25.371,
+   "end": 25.741
+  },
+  {
+   "w": "Us",
+   "start": 25.761,
+   "end": 25.98
+  },
+  {
+   "w": "par",
+   "start": 26.0,
+   "end": 26.43
+  },
+  {
+   "w": "tirsath",
+   "start": 26.45,
+   "end": 26.88
+  },
+  {
+   "w": "percent",
+   "start": 26.9,
+   "end": 27.33
+  },
+  {
+   "w": "DA.",
+   "start": 27.35,
+   "end": 27.78
+  },
+  {
+   "w": "Aaj",
+   "start": 27.8,
+   "end": 28.02
+  },
+  {
+   "w": "haath",
+   "start": 28.04,
+   "end": 28.26
+  },
+  {
+   "w": "mein,",
+   "start": 28.28,
+   "end": 28.54
+  },
+  {
+   "w": "basic",
+   "start": 28.56,
+   "end": 28.89
+  },
+  {
+   "w": "plus",
+   "start": 28.91,
+   "end": 29.24
+  },
+  {
+   "w": "DA,",
+   "start": 29.26,
+   "end": 29.6
+  },
+  {
+   "w": "lagbhag",
+   "start": 29.62,
+   "end": 30.244
+  },
+  {
+   "w": "29340",
+   "start": 30.264,
+   "end": 31.064
+  },
+  {
+   "w": ".",
+   "start": 31.863,
+   "end": 32.426
+  },
+  {
+   "w": "Agar",
+   "start": 32.446,
+   "end": 32.64
+  },
+  {
+   "w": "fitment",
+   "start": 32.66,
+   "end": 33.04
+  },
+  {
+   "w": "factor",
+   "start": 33.06,
+   "end": 33.514
+  },
+  {
+   "w": "1.83",
+   "start": 33.534,
+   "end": 34.334
+  },
+  {
+   "w": "aaya.",
+   "start": 34.58,
+   "end": 35.22
+  },
+  {
+   "w": "Nayi",
+   "start": 35.24,
+   "end": 35.68
+  },
+  {
+   "w": "basic",
+   "start": 35.7,
+   "end": 36.04
+  },
+  {
+   "w": "lagbhag",
+   "start": 36.06,
+   "end": 36.4
+  },
+  {
+   "w": "32940",
+   "start": 36.42,
+   "end": 37.22
+  },
+  {
+   "w": ".",
+   "start": 38.031,
+   "end": 38.503
+  },
+  {
+   "w": "DA",
+   "start": 38.523,
+   "end": 39.289
+  },
+  {
+   "w": "zero.",
+   "start": 39.309,
+   "end": 39.896
+  },
+  {
+   "w": "Yaani",
+   "start": 39.916,
+   "end": 40.48
+  },
+  {
+   "w": "farak",
+   "start": 40.5,
+   "end": 40.94
+  },
+  {
+   "w": "sirf",
+   "start": 40.96,
+   "end": 41.26
+  },
+  {
+   "w": "lagbhag",
+   "start": 41.28,
+   "end": 41.958
+  },
+  {
+   "w": "3600",
+   "start": 41.978,
+   "end": 42.5
+  },
+  {
+   "w": "rupaye.",
+   "start": 42.52,
+   "end": 43.32
+  },
+  {
+   "w": "Baarah",
+   "start": 43.438,
+   "end": 43.72
+  },
+  {
+   "w": "percent.",
+   "start": 43.74,
+   "end": 44.54
+  },
+  {
+   "w": "Isliye",
+   "start": 44.683,
+   "end": 44.96
+  },
+  {
+   "w": "ek",
+   "start": 44.98,
+   "end": 45.14
+  },
+  {
+   "w": "seedha",
+   "start": 45.16,
+   "end": 45.5
+  },
+  {
+   "w": "niyam",
+   "start": 45.52,
+   "end": 45.74
+  },
+  {
+   "w": "yaad",
+   "start": 45.76,
+   "end": 45.96
+  },
+  {
+   "w": "rakhiye.",
+   "start": 45.98,
+   "end": 46.78
+  },
+  {
+   "w": "Fitment",
+   "start": 46.852,
+   "end": 47.38
+  },
+  {
+   "w": "factor",
+   "start": 47.4,
+   "end": 47.72
+  },
+  {
+   "w": "ko",
+   "start": 47.74,
+   "end": 48.055
+  },
+  {
+   "w": "ek",
+   "start": 48.075,
+   "end": 48.26
+  },
+  {
+   "w": "point",
+   "start": 48.28,
+   "end": 48.46
+  },
+  {
+   "w": "chhe",
+   "start": 48.48,
+   "end": 48.8
+  },
+  {
+   "w": "teen",
+   "start": 48.82,
+   "end": 49.04
+  },
+  {
+   "w": "se",
+   "start": 49.06,
+   "end": 49.2
+  },
+  {
+   "w": "bhaag",
+   "start": 49.22,
+   "end": 49.64
+  },
+  {
+   "w": "do.",
+   "start": 49.66,
+   "end": 50.127
+  },
+  {
+   "w": "Jo",
+   "start": 50.147,
+   "end": 50.613
+  },
+  {
+   "w": "aaye,",
+   "start": 50.633,
+   "end": 51.1
+  },
+  {
+   "w": "wahi",
+   "start": 51.12,
+   "end": 51.74
+  },
+  {
+   "w": "aapki",
+   "start": 51.76,
+   "end": 52.151
+  },
+  {
+   "w": "asli",
+   "start": 52.171,
+   "end": 52.563
+  },
+  {
+   "w": "badhat",
+   "start": 52.583,
+   "end": 52.974
+  },
+  {
+   "w": "hai.",
+   "start": 52.994,
+   "end": 53.386
+  },
+  {
+   "w": "Ek",
+   "start": 53.406,
+   "end": 53.444
+  },
+  {
+   "w": "point",
+   "start": 53.464,
+   "end": 53.503
+  },
+  {
+   "w": "aath",
+   "start": 53.523,
+   "end": 53.562
+  },
+  {
+   "w": "teen",
+   "start": 53.582,
+   "end": 53.621
+  },
+  {
+   "w": "bhaag",
+   "start": 53.641,
+   "end": 53.68
+  },
+  {
+   "w": "ek",
+   "start": 53.7,
+   "end": 54.13
+  },
+  {
+   "w": "point",
+   "start": 54.15,
+   "end": 54.58
+  },
+  {
+   "w": "chhe",
+   "start": 54.6,
+   "end": 55.03
+  },
+  {
+   "w": "teen,",
+   "start": 55.05,
+   "end": 55.48
+  },
+  {
+   "w": "yaani",
+   "start": 55.5,
+   "end": 55.93
+  },
+  {
+   "w": "lagbhag",
+   "start": 55.95,
+   "end": 56.38
+  },
+  {
+   "w": "ek",
+   "start": 56.4,
+   "end": 56.67
+  },
+  {
+   "w": "point",
+   "start": 56.69,
+   "end": 56.96
+  },
+  {
+   "w": "ek",
+   "start": 56.98,
+   "end": 57.575
+  },
+  {
+   "w": "do.",
+   "start": 57.595,
+   "end": 58.191
+  },
+  {
+   "w": "Baarah",
+   "start": 58.211,
+   "end": 58.806
+  },
+  {
+   "w": "percent.",
+   "start": 58.826,
+   "end": 59.421
+  },
+  {
+   "w": "Agar",
+   "start": 59.441,
+   "end": 59.68
+  },
+  {
+   "w": "pichhli",
+   "start": 59.7,
+   "end": 60.0
+  },
+  {
+   "w": "baar",
+   "start": 60.02,
+   "end": 60.16
+  },
+  {
+   "w": "jaisa",
+   "start": 60.18,
+   "end": 60.356
+  },
+  {
+   "w": "2.57",
+   "start": 60.376,
+   "end": 61.14
+  },
+  {
+   "w": "aaya.",
+   "start": 61.16,
+   "end": 61.96
+  },
+  {
+   "w": "Nayi",
+   "start": 62.008,
+   "end": 62.28
+  },
+  {
+   "w": "basic",
+   "start": 62.3,
+   "end": 62.609
+  },
+  {
+   "w": "46260",
+   "start": 62.629,
+   "end": 63.429
+  },
+  {
+   "w": ".",
+   "start": 64.271,
+   "end": 64.58
+  },
+  {
+   "w": "Tab",
+   "start": 64.6,
+   "end": 65.34
+  },
+  {
+   "w": "farak",
+   "start": 65.36,
+   "end": 65.62
+  },
+  {
+   "w": "lagbhag",
+   "start": 65.64,
+   "end": 65.98
+  },
+  {
+   "w": "58",
+   "start": 66.0,
+   "end": 66.107
+  },
+  {
+   "w": "percent.",
+   "start": 66.127,
+   "end": 66.233
+  },
+  {
+   "w": "Aur",
+   "start": 66.253,
+   "end": 66.36
+  },
+  {
+   "w": "agar",
+   "start": 66.38,
+   "end": 66.455
+  },
+  {
+   "w": "unions",
+   "start": 66.475,
+   "end": 66.549
+  },
+  {
+   "w": "ki",
+   "start": 66.569,
+   "end": 66.644
+  },
+  {
+   "w": "maang",
+   "start": 66.664,
+   "end": 66.739
+  },
+  {
+   "w": "maan",
+   "start": 66.759,
+   "end": 66.834
+  },
+  {
+   "w": "li",
+   "start": 66.854,
+   "end": 66.928
+  },
+  {
+   "w": "gayi,",
+   "start": 66.948,
+   "end": 67.023
+  },
+  {
+   "w": "3.83",
+   "start": 67.043,
+   "end": 67.843
+  },
+  {
+   "w": ".",
+   "start": 69.611,
+   "end": 70.411
+  },
+  {
+   "w": "To",
+   "start": 70.8,
+   "end": 71.008
+  },
+  {
+   "w": "lagbhag",
+   "start": 71.028,
+   "end": 71.16
+  },
+  {
+   "w": "68940",
+   "start": 71.18,
+   "end": 71.98
+  },
+  {
+   "w": ".",
+   "start": 72.66,
+   "end": 73.0
+  },
+  {
+   "w": "Dugne",
+   "start": 73.02,
+   "end": 73.42
+  },
+  {
+   "w": "se",
+   "start": 73.44,
+   "end": 73.56
+  },
+  {
+   "w": "zyada.",
+   "start": 73.58,
+   "end": 74.38
+  },
+  {
+   "w": "To",
+   "start": 74.427,
+   "end": 74.5
+  },
+  {
+   "w": "asli",
+   "start": 74.52,
+   "end": 74.74
+  },
+  {
+   "w": "sawaal",
+   "start": 74.76,
+   "end": 75.08
+  },
+  {
+   "w": "ye",
+   "start": 75.1,
+   "end": 75.26
+  },
+  {
+   "w": "nahi",
+   "start": 75.28,
+   "end": 75.54
+  },
+  {
+   "w": "hai",
+   "start": 75.56,
+   "end": 75.62
+  },
+  {
+   "w": "ki",
+   "start": 75.64,
+   "end": 75.78
+  },
+  {
+   "w": "fitment",
+   "start": 75.8,
+   "end": 76.06
+  },
+  {
+   "w": "factor",
+   "start": 76.08,
+   "end": 76.36
+  },
+  {
+   "w": "kitna",
+   "start": 76.38,
+   "end": 76.66
+  },
+  {
+   "w": "hoga.",
+   "start": 76.68,
+   "end": 77.332
+  },
+  {
+   "w": "Asli",
+   "start": 77.352,
+   "end": 77.64
+  },
+  {
+   "w": "sawaal",
+   "start": 77.66,
+   "end": 77.96
+  },
+  {
+   "w": "ye",
+   "start": 77.98,
+   "end": 78.16
+  },
+  {
+   "w": "hai",
+   "start": 78.18,
+   "end": 78.32
+  },
+  {
+   "w": "ki",
+   "start": 78.34,
+   "end": 78.46
+  },
+  {
+   "w": "wo",
+   "start": 78.48,
+   "end": 78.664
+  },
+  {
+   "w": "1.63",
+   "start": 78.684,
+   "end": 79.48
+  },
+  {
+   "w": "se",
+   "start": 79.5,
+   "end": 79.78
+  },
+  {
+   "w": "kitna",
+   "start": 79.8,
+   "end": 79.93
+  },
+  {
+   "w": "upar",
+   "start": 79.95,
+   "end": 80.08
+  },
+  {
+   "w": "hoga.",
+   "start": 80.1,
+   "end": 80.9
+  },
+  {
+   "w": "Kyunki",
+   "start": 80.992,
+   "end": 81.2
+  },
+  {
+   "w": "aaj",
+   "start": 81.22,
+   "end": 81.42
+  },
+  {
+   "w": "aapki",
+   "start": 81.44,
+   "end": 81.68
+  },
+  {
+   "w": "tankhwah",
+   "start": 81.7,
+   "end": 81.96
+  },
+  {
+   "w": "pehle",
+   "start": 81.98,
+   "end": 82.32
+  },
+  {
+   "w": "hi",
+   "start": 82.34,
+   "end": 82.38
+  },
+  {
+   "w": "basic",
+   "start": 82.4,
+   "end": 82.7
+  },
+  {
+   "w": "ka",
+   "start": 82.72,
+   "end": 82.852
+  },
+  {
+   "w": "ek",
+   "start": 82.872,
+   "end": 83.004
+  },
+  {
+   "w": "point",
+   "start": 83.024,
+   "end": 83.156
+  },
+  {
+   "w": "chhe",
+   "start": 83.176,
+   "end": 83.308
+  },
+  {
+   "w": "teen",
+   "start": 83.328,
+   "end": 83.46
+  },
+  {
+   "w": "guna",
+   "start": 83.48,
+   "end": 83.8
+  },
+  {
+   "w": "hai.",
+   "start": 83.82,
+   "end": 84.365
+  },
+  {
+   "w": "Ek",
+   "start": 84.385,
+   "end": 84.52
+  },
+  {
+   "w": "baat",
+   "start": 84.54,
+   "end": 84.72
+  },
+  {
+   "w": "aur.",
+   "start": 84.74,
+   "end": 85.432
+  },
+  {
+   "w": "HRA",
+   "start": 85.452,
+   "end": 85.606
+  },
+  {
+   "w": "aur",
+   "start": 85.626,
+   "end": 85.78
+  },
+  {
+   "w": "doosre",
+   "start": 85.8,
+   "end": 86.26
+  },
+  {
+   "w": "bhatte",
+   "start": 86.28,
+   "end": 86.52
+  },
+  {
+   "w": "bhi",
+   "start": 86.54,
+   "end": 86.64
+  },
+  {
+   "w": "basic",
+   "start": 86.66,
+   "end": 86.92
+  },
+  {
+   "w": "se",
+   "start": 86.94,
+   "end": 87.04
+  },
+  {
+   "w": "jude",
+   "start": 87.06,
+   "end": 87.24
+  },
+  {
+   "w": "hote",
+   "start": 87.26,
+   "end": 87.48
+  },
+  {
+   "w": "hain,",
+   "start": 87.5,
+   "end": 87.8
+  },
+  {
+   "w": "to",
+   "start": 87.82,
+   "end": 87.86
+  },
+  {
+   "w": "wo",
+   "start": 87.88,
+   "end": 88.02
+  },
+  {
+   "w": "bhi",
+   "start": 88.04,
+   "end": 88.14
+  },
+  {
+   "w": "badlenge.",
+   "start": 88.16,
+   "end": 88.96
+  },
+  {
+   "w": "Unka",
+   "start": 89.057,
+   "end": 89.3
+  },
+  {
+   "w": "hisaab",
+   "start": 89.32,
+   "end": 89.62
+  },
+  {
+   "w": "commission",
+   "start": 89.64,
+   "end": 89.98
+  },
+  {
+   "w": "tay",
+   "start": 90.0,
+   "end": 90.14
+  },
+  {
+   "w": "karega,",
+   "start": 90.16,
+   "end": 90.68
+  },
+  {
+   "w": "hum",
+   "start": 90.7,
+   "end": 90.86
+  },
+  {
+   "w": "andaaza",
+   "start": 90.88,
+   "end": 91.2
+  },
+  {
+   "w": "nahi",
+   "start": 91.22,
+   "end": 91.38
+  },
+  {
+   "w": "laga",
+   "start": 91.4,
+   "end": 91.58
+  },
+  {
+   "w": "rahe.",
+   "start": 91.6,
+   "end": 91.945
+  }
+ ],
+ "cues": {
+  "c4": 0.0,
+  "trap": 3.324,
+  "now": 9.86,
+  "reset": 16.02,
+  "ex": 22.284,
+  "x183": 32.446,
+  "rule2": 44.683,
+  "x257": 59.441,
+  "x383": 66.253,
+  "real": 74.427,
+  "hra": 84.385
+ },
+ "numbers": [
+  {
+   "show": "63",
+   "spoken": "tirsath",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "18000",
+   "spoken": "athaarah hazaar",
+   "heard": 1.0,
+   "digit_diff": 2
+  },
+  {
+   "show": "29340",
+   "spoken": "untees hazaar, teen sau chaalis",
+   "heard": 0.8,
+   "digit_diff": 3
+  },
+  {
+   "show": "1.83",
+   "spoken": "ek point aath teen",
+   "heard": 0.75,
+   "digit_diff": null
+  },
+  {
+   "show": "32940",
+   "spoken": "battees hazaar, nau sau chaalis",
+   "heard": 0.8,
+   "digit_diff": 4
+  },
+  {
+   "show": "3600",
+   "spoken": "chhattees sau",
+   "heard": 0.5,
+   "digit_diff": null
+  },
+  {
+   "show": "2.57",
+   "spoken": "do point paanch saat",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "46260",
+   "spoken": "chhiyaalis hazaar, do sau saath",
+   "heard": 0.0,
+   "digit_diff": 2
+  },
+  {
+   "show": "58",
+   "spoken": "atthaavan",
+   "heard": 1.0,
+   "digit_diff": null
+  },
+  {
+   "show": "3.83",
+   "spoken": "teen point aath teen",
+   "heard": 0.25,
+   "digit_diff": null
+  },
+  {
+   "show": "68940",
+   "spoken": "adsath hazaar, nau sau chaalis",
+   "heard": 0.8,
+   "digit_diff": 3
+  },
+  {
+   "show": "1.63",
+   "spoken": "ek point chhe teen",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "जाब्टर",
+  "4",
+  "महंगाई",
+  "भते",
+  "कजाल",
+  "ये",
+  "वो",
+  "बात",
+  "है",
+  "जो",
+  "ज़ादतर",
+  "लोग",
+  "भूल",
+  "जातें",
+  "और",
+  "यही",
+  "विडियो",
+  "का",
+  "सथ",
+  "विडियो",
+  "ज़रूरी",
+  "एसा",
+  "है.",
+  "आभी",
+  "अभी",
+  "सेंटरल",
+  "इंप्लोयस",
+  "को",
+  "भीसिक",
+  "पेपर",
+  "तरे",
+  "सथ",
+  "परसें",
+  "बहंगाई",
+  "बहँता",
+  "मिलता",
+  "है.",
+  "तहली",
+  "जुलाई",
+  "दोज़,",
+  "से",
+  "जब",
+  "नयापे",
+  "कमिशन",
+  "लकता",
+  "है,",
+  "तो",
+  "ये",
+  "दीए",
+  "बेसिक",
+  "में",
+  "जोड़",
+  "जाता",
+  "है,",
+  "और",
+  "फिर",
+  "से",
+  "जीरो",
+  "से",
+  "शुरो",
+  "होता",
+  "है.",
+  "अब",
+  "बही",
+  "साब",
+  "देखाए.",
+  "मिनिमम",
+  "बेसेख",
+  "अट्फारा",
+  "हाँजर.",
+  "उस",
+  "पर",
+  "त्रे",
+  "सथ",
+  "बसंदिये,",
+  "आज",
+  "हाच",
+  "में",
+  "बेसेख",
+  "तुछ",
+  "दिये",
+  "लग",
+  "भग",
+  "उन्ती",
+  "सदार",
+  "तींसो",
+  "चालिस",
+  "अगर",
+  "फित्मेंट",
+  "खाक्तर",
+  "एक",
+  "प्वाँईट",
+  "आप",
+  "फीन",
+  "आया,",
+  "नहीं",
+  "बेसिक",
+  "प्वाँईट",
+  "बती",
+  "सदार",
+  "नोसो",
+  "चालीस",
+  "दिया",
+  "जीरो",
+  "यानी",
+  "फर्क",
+  "सर्फ",
+  "लगबख",
+  "चत्तिसरोपे",
+  "अच्छतिस",
+  "सरोपे,",
+  "बारा",
+  "परसेंट,",
+  "इसली",
+  "एक",
+  "सीथा",
+  "नियम",
+  "याद",
+  "रख",
+  "हीए,",
+  "फित्मेंट",
+  "फाक्टर",
+  "को",
+  "एक",
+  "point",
+  "शे",
+  "तीन",
+  "से",
+  "बाग",
+  "दो.",
+  "वही",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "आपकी",
+  "1,",
+  "2,",
+  "12%.",
+  "अगर",
+  "पिषली",
+  "बार",
+  "जैसा",
+  "2",
+  ".57",
+  "आया",
+  "नहीं",
+  "बेसेख",
+  "46",
+  ",000",
+  "तब",
+  "फरक",
+  "लगबख",
+  "अट्वाग",
+  "अट्वाग",
+  "अट्वाग",
+  "अट्वाग",
+  "अट्वाग",
+  "अट्वाग",
+  "अट्वाग",
+  "सथ",
+  "हाजार",
+  "नोसो",
+  "चालिस,",
+  "दुगने",
+  "से",
+  "जादा.",
+  "तो",
+  "अस्ली",
+  "सवाल",
+  "ये",
+  "नहीं",
+  "है",
+  "के",
+  "फिट्में",
+  "खाक्तर",
+  "कितना",
+  "होगा?",
+  "अस्ली",
+  "सवाल",
+  "ये",
+  "है",
+  "कि",
+  "वो",
+  "1",
+  ".63",
+  "से",
+  "कितना",
+  "उबरोगा?",
+  "क्युति",
+  "आज",
+  "आपकी",
+  "तंखा",
+  "पहले",
+  "ही",
+  "बेसिख",
+  "का",
+  "1",
+  ".63",
+  "उना",
+  "है?",
+  "एक",
+  "बात",
+  "और",
+  "HRA",
+  "औुस्रे",
+  "बद्ते",
+  "भी",
+  "बेसिक",
+  "से",
+  "जोडे",
+  "होते",
+  "होते",
+  "तो",
+  "वो",
+  "भी",
+  "बदलेंगे,",
+  "उनका",
+  "हिसाब",
+  "कमिषन",
+  "ताए",
+  "करेगा,",
+  "हम",
+  "अंदाजा",
+  "नहीं",
+  "लगा",
+  "रहे",
+  "है."
+ ]
+}
