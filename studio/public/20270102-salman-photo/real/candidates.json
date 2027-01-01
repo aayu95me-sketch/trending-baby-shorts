@@ -83,5 +83,12 @@
   "page": "https://en.wikipedia.org/wiki/Salman_Khan",
   "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Salman_Khan_in_2023_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+ },
+ "crs-0.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Salman_Khan_in_2023_(1)_(cropped).jpg",
+  "title": "File:Salman Khan in 2023 (1) (cropped).jpg",
+  "lic": "CC BY 3.0",
+  "author": "Bollywood Hungama",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Salman_Khan_in_2023_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  }
 }
