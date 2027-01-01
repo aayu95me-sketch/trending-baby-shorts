@@ -1,0 +1,16 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "x",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "DOUBT",
+   "color": "red",
+   "tag": "x",
+   "credit": "x",
+   "fit": "cover",
+   "img": "20261207-note-gaddi/real/news-5.jpg"
+  }
+ ]
+}
