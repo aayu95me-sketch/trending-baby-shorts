@@ -1,8 +1,7 @@
-{"fire":[{"wiki":"new year fireworks Mumbai","n":3},{"wiki":"new year celebration India crowd","n":3}],
-"forum":[{"wiki":"Roman Forum ruins Rome","n":3}],
-"cal":[{"wiki":"Fasti Antiates Maiores calendar","n":3},{"wiki":"Roman calendar fresco museum","n":2}],
-"senate":[{"wiki":"Cicero denounces Catiline Maccari","n":2},{"wiki":"curule seat Roman consul","n":3}],
-"caesar":[{"wiki":"Julius Caesar bust","n":3},{"wiki":"Julius Caesar statue Rome","n":2}],
-"janus":[{"wiki":"Janus bust Vatican","n":3}],
-"brit":[{"wiki":"Hogarth An Election Entertainment eleven days","n":2},{"wiki":"East India Company India painting 18th century","n":3}],
-"news":[{"og":"https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why"},{"og":"https://www.history.com/articles/new-year-march-ancient-rome"},{"og":"https://www.wionews.com/world/new-year-2027-why-does-the-year-begin-on-january-1-check-the-history-behind-it-1798367304938/amp"}]}
+{"caes":[{"og":"https://en.wikipedia.org/wiki/Julius_Caesar"},{"og":"https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"}],
+"foru":[{"og":"https://en.wikipedia.org/wiki/Roman_Forum"}],
+"chair":[{"og":"https://en.wikipedia.org/wiki/Curule_seat"},{"og":"https://en.wikipedia.org/wiki/Roman_consul"}],
+"fasti":[{"og":"https://en.wikipedia.org/wiki/Fasti_Antiates_Maiores"},{"og":"https://en.wikipedia.org/wiki/Roman_calendar"}],
+"act":[{"og":"https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"},{"og":"https://en.wikipedia.org/wiki/An_Election_Entertainment"}],
+"art":[{"og":"https://www.mentalfloss.com/history/why-does-new-year-start-january-1"},{"og":"https://time.com/4161658/new-year-eve-day-january-history-celebrate"},{"og":"https://npr.org/2025/12/29/nx-s1-5624238/new-year-calendar-january-history"},{"og":"https://www.livescience.com/32913-why-does-the-new-year-start-on-january-1st.html"},{"og":"https://www.discovermagazine.com/why-is-january-1-the-beginning-of-a-new-year-42133"}],
+"mum":[{"wiki":"fireworks Mumbai","n":3}],"big":[{"wiki":"Palace of Westminster painting","n":2}]}
