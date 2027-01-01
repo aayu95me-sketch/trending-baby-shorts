@@ -1,0 +1,1012 @@
+{
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Jawab"
+  },
+  {
+   "at": "c1",
+   "title": "Ab tak"
+  },
+  {
+   "at": "c2",
+   "title": "Pensioners"
+  },
+  {
+   "at": "c3",
+   "title": "Fitment"
+  },
+  {
+   "at": "c4",
+   "title": "DA jaal"
+  },
+  {
+   "at": "c5",
+   "title": "Hisaab"
+  },
+  {
+   "at": "c6",
+   "title": "Kab"
+  },
+  {
+   "at": "c7",
+   "title": "Jawab"
+  }
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "big": "PENSION KITNI BADHEGI?",
+   "color": "gold",
+   "tag": "8TH PAY COMMISSION",
+   "img": "long-8th-pay-hisaab/ai/pension.jpg"
+  },
+  {
+   "at": "open",
+   "big": "\"RAMESH JI\" · RETIRED 2019",
+   "color": "white",
+   "tag": "MAAN LIJIYE: EK MISAAL",
+   "img": "long-8th-pay-hisaab/ai/bench.jpg"
+  },
+  {
+   "at": "count",
+   "chart": {
+    "type": "numbers",
+    "title": "Ek hi sawaal",
+    "items": [
+     [
+      "Pensioners",
+      "69 lakh",
+      "gold"
+     ],
+     [
+      "Employees",
+      "~50 lakh",
+      "white"
+     ]
+    ]
+   },
+   "say": [
+    "69",
+    "50"
+   ],
+   "img": "long-8th-pay-hisaab/real/ppl-0.jpg",
+   "credit": "PHOTO: GEOEVAN, CC BY 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "ans",
+   "big": "ABHI KUCH OFFICIAL NAHI",
+   "color": "red",
+   "tag": "REPORT ~MAY 2027",
+   "img": "long-8th-pay-hisaab/real/cpc-1.jpg",
+   "credit": "PHOTO: VIA PSUCONNECT.IN"
+  },
+  {
+   "at": "twist",
+   "big": "DA 63% → 0",
+   "color": "red",
+   "tag": "YAHI ASLI KHEL HAI",
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "math",
+   "chart": {
+    "type": "compare",
+    "title": "Factor 1.83: hike kitni? (%)",
+    "rows": [
+     [
+      "Kaagaz par",
+      83,
+      "white"
+     ],
+     [
+      "Jeb mein",
+      12,
+      "red"
+     ]
+    ],
+    "max": 100
+   },
+   "say": [
+    "83",
+    "12"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "how",
+   "big": "HISAAB KHUD, KAAGAZ PAR",
+   "color": "gold",
+   "tag": "3 PAY LEVEL + 1 PENSIONER",
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "note",
+   "big": "ANDAAZA, SALAH NAHI",
+   "color": "white",
+   "tag": "SOURCES: LOK SABHA + NEWS REPORTS",
+   "img": "long-8th-pay-hisaab/real/cpc-0.jpg",
+   "credit": "PHOTO: VIA UPSTOX.COM"
+  },
+  {
+   "at": "c1",
+   "big": "AB TAK KYA HUA?",
+   "color": "gold",
+   "tag": "CHAPTER 1",
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "made",
+   "big": "3 NOV 2025: 8TH CPC BANA",
+   "color": "gold",
+   "tag": "FINANCE MINISTRY RESOLUTION",
+   "img": "long-8th-pay-hisaab/real/cpc-1.jpg",
+   "credit": "PHOTO: VIA PSUCONNECT.IN"
+  },
+  {
+   "at": "ten",
+   "chart": {
+    "type": "steps",
+    "title": "Har 10 saal",
+    "items": [
+     "6th CPC: 2006",
+     "7th CPC: 2016",
+     "8th CPC: 2026?"
+    ]
+   },
+   "say": [
+    "das",
+    "saatva",
+    "do"
+   ],
+   "img": "long-8th-pay-hisaab/ai/calendar.jpg"
+  },
+  {
+   "at": "chair",
+   "chart": {
+    "type": "steps",
+    "title": "Commission",
+    "items": [
+     "Chair: Justice Ranjana Prakash Desai",
+     "Member: Prof Pulak Ghosh (IIM-B)",
+     "Member Secretary: Pankaj Jain"
+    ]
+   },
+   "say": [
+    "Chairperson",
+    "Pulak",
+    "Pankaj"
+   ],
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "time",
+   "big": "18 MAHINE → ~MAY 2027",
+   "color": "gold",
+   "tag": "REPORT KI DEADLINE",
+   "img": "long-8th-pay-hisaab/ai/calendar.jpg"
+  },
+  {
+   "at": "memo",
+   "chart": {
+    "type": "steps",
+    "title": "2026 mein",
+    "items": [
+     "Memoranda band: 15 June",
+     "Jaipur",
+     "Chandigarh",
+     "Bengaluru",
+     "Mumbai"
+    ]
+   },
+   "say": [
+    "pandrah",
+    "Jaipur",
+    "Chandigarh",
+    "Bengaluru",
+    "Mumbai"
+   ],
+   "video": "long-8th-pay-hisaab/ft/office.mp4"
+  },
+  {
+   "at": "nothing",
+   "chart": {
+    "type": "numbers",
+    "title": "Abhi tak",
+    "items": [
+     [
+      "Final report",
+      "nahi",
+      "red"
+     ],
+     [
+      "Fitment factor",
+      "nahi",
+      "red"
+     ],
+     [
+      "Naya min pay",
+      "nahi",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "report",
+    "fitment",
+    "minimum"
+   ],
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "rule",
+   "big": "COMMISSION APNA TAREEKA KHUD",
+   "color": "white",
+   "tag": "RAJYA SABHA, 28 JUL 2026",
+   "img": "long-8th-pay-hisaab/real/cpc-2.jpg",
+   "credit": "IMAGE: VIA VAJIRAMANDRAVI.COM"
+  },
+  {
+   "at": "wait",
+   "big": "\"PAKKI KHABAR\" = ANDAR SE NAHI",
+   "color": "red",
+   "tag": "SAVDHAAN",
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "c2",
+   "big": "PENSIONERS KA DAR",
+   "color": "gold",
+   "tag": "CHAPTER 2",
+   "img": "long-8th-pay-hisaab/ai/bench.jpg"
+  },
+  {
+   "at": "fear",
+   "big": "EK LINE MEIN DAR",
+   "color": "white",
+   "tag": "\"RAMESH JI\"",
+   "img": "long-8th-pay-hisaab/ai/pension.jpg"
+  },
+  {
+   "at": "tor",
+   "big": "1 JAN 2026 SE PEHLE RETIRED?",
+   "color": "red",
+   "tag": "TOR MEIN ALAG SE NAAM NAHI",
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "letter",
+   "big": "CHITTHI: FM KO, 13 DEC",
+   "color": "gold",
+   "tag": "RAILWAY SENIOR CITIZENS WELFARE SOCIETY",
+   "img": "long-8th-pay-hisaab/ai/letter.jpg"
+  },
+  {
+   "at": "past",
+   "chart": {
+    "type": "steps",
+    "title": "Purane pensioners shaamil the",
+    "items": [
+     "5th CPC",
+     "6th CPC",
+     "7th CPC"
+    ]
+   },
+   "say": [
+    "Paanchve",
+    "chhathe",
+    "saatve"
+   ],
+   "img": "long-8th-pay-hisaab/real/ppl-1.jpg",
+   "credit": "PHOTO: GEOEVAN, CC BY 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "nakara",
+   "big": "\"PENSION DAYA NAHI\"",
+   "color": "gold",
+   "tag": "SUPREME COURT · D.S. NAKARA CASE",
+   "img": "long-8th-pay-hisaab/real/ppl-2.jpg",
+   "credit": "PHOTO: PINAKPANI, CC BY-SA 4.0 · WIKIMEDIA COMMONS"
+  },
+  {
+   "at": "ls",
+   "big": "LOK SABHA, 28 DEC: DAAYRE MEIN",
+   "color": "gold",
+   "tag": "LIKHIT JAWAB",
+   "img": "long-8th-pay-hisaab/real/cpc-0.jpg",
+   "credit": "PHOTO: VIA UPSTOX.COM"
+  },
+  {
+   "at": "but",
+   "chart": {
+    "type": "numbers",
+    "title": "Daayre mein ≠ pakka",
+    "items": [
+     [
+      "Kitni",
+      "?",
+      "red"
+     ],
+     [
+      "Kab se",
+      "?",
+      "red"
+     ],
+     [
+      "Formula",
+      "?",
+      "red"
+     ]
+    ]
+   },
+   "say": [
+    "Kitni",
+    "kab",
+    "formula"
+   ],
+   "img": "long-8th-pay-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "relief",
+   "big": "DARWAZA KHULA · KAAGAZ KHAALI",
+   "color": "white",
+   "tag": "AADHI ACHHI KHABAR",
+   "img": "long-8th-pay-hisaab/ai/bench.jpg"
+  },
+  {
+   "at": "c3",
+   "big": "FITMENT FACTOR KYA HAI?",
+   "color": "gold",
+   "tag": "CHAPTER 3",
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "ff",
+   "big": "PURANI BASIC × FACTOR = NAYI",
+   "color": "gold",
+   "tag": "EK SEEDHA GUNA",
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "seven",
+   "chart": {
+    "type": "bars",
+    "title": "7th CPC: min basic (₹)",
+    "bars": [
+     [
+      "6th CPC",
+      7000
+     ],
+     [
+      "7th CPC (×2.57)",
+      18000
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Factor 2.57"
+   },
+   "say": [
+    "7000",
+    "18000"
+   ],
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "minpen",
+   "chart": {
+    "type": "bars",
+    "title": "7th CPC: min pension (₹)",
+    "bars": [
+     [
+      "Pehle",
+      3500
+     ],
+     [
+      "Baad mein",
+      9000
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": ""
+   },
+   "say": [
+    "3500",
+    "9000"
+   ],
+   "img": "long-8th-pay-hisaab/ai/pension.jpg"
+  },
+  {
+   "at": "demand",
+   "chart": {
+    "type": "numbers",
+    "title": "Employees ki maang",
+    "items": [
+     [
+      "Min pay",
+      "~₹69,000",
+      "gold"
+     ],
+     [
+      "Factor",
+      "~3.83",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "69000",
+    "3.83"
+   ],
+   "img": "long-8th-pay-hisaab/real/cpc-2.jpg",
+   "credit": "IMAGE: VIA VAJIRAMANDRAVI.COM"
+  },
+  {
+   "at": "range",
+   "big": "MAANG: 2.86 SE 3.83",
+   "color": "gold",
+   "tag": "ALAG UNIONS, ALAG REPORTS",
+   "img": "long-8th-pay-hisaab/real/cpc-1.jpg",
+   "credit": "PHOTO: VIA PSUCONNECT.IN"
+  },
+  {
+   "at": "jpm",
+   "big": "JP MORGAN: ~1.83",
+   "color": "red",
+   "tag": "BROKERAGE KA ANDAAZA",
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "gap",
+   "chart": {
+    "type": "compare",
+    "title": "Fitment factor",
+    "rows": [
+     [
+      "JP Morgan",
+      1.83,
+      "red"
+     ],
+     [
+      "Unions (max)",
+      3.83,
+      "gold"
+     ]
+    ],
+    "max": 4
+   },
+   "say": [
+    "",
+    "dugne"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "fake",
+   "big": "\"FACTOR 3 PAKKA\" = ANDAAZA",
+   "color": "red",
+   "tag": "KHABAR NAHI",
+   "img": "long-8th-pay-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "c4",
+   "big": "MEHANGAI BHATTE KA JAAL",
+   "color": "gold",
+   "tag": "CHAPTER 4",
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "trap",
+   "big": "SABSE ZAROORI HISSA",
+   "color": "red",
+   "tag": "YE LOG BHOOL JAATE HAIN",
+   "img": "long-8th-pay-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "now",
+   "big": "DA AAJ: 63%",
+   "color": "gold",
+   "tag": "1 JULY 2026 SE",
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "reset",
+   "chart": {
+    "type": "steps",
+    "title": "Naya Pay Commission",
+    "items": [
+     "DA basic mein judta hai",
+     "DA phir 0 se"
+    ]
+   },
+   "say": [
+    "basic",
+    "zero"
+   ],
+   "video": "long-8th-pay-hisaab/ft/office.mp4"
+  },
+  {
+   "at": "ex",
+   "chart": {
+    "type": "stack",
+    "title": "Level 1 aaj (₹)",
+    "unit": "",
+    "parts": [
+     [
+      "Basic",
+      18000,
+      "white"
+     ],
+     [
+      "DA 63%",
+      11340,
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "18000",
+    "29340"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "x183",
+   "chart": {
+    "type": "compare",
+    "title": "Level 1 (₹)",
+    "rows": [
+     [
+      "Aaj (basic+DA)",
+      29340,
+      "white"
+     ],
+     [
+      "Factor 1.83",
+      32940,
+      "red"
+     ]
+    ],
+    "max": 70000
+   },
+   "say": [
+    "",
+    "32940",
+    "3600"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "rule2",
+   "big": "ASLI BADHAT = FACTOR ÷ 1.63",
+   "color": "gold",
+   "tag": "1.83 ÷ 1.63 ≈ 1.12 = 12%",
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "x257",
+   "chart": {
+    "type": "compare",
+    "title": "Level 1 (₹)",
+    "rows": [
+     [
+      "Aaj",
+      29340,
+      "white"
+     ],
+     [
+      "Factor 1.83",
+      32940,
+      "red"
+     ],
+     [
+      "Factor 2.57",
+      46260,
+      "gold"
+     ]
+    ],
+    "max": 70000
+   },
+   "say": [
+    "",
+    "",
+    "46260"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "x383",
+   "chart": {
+    "type": "compare",
+    "title": "Level 1 (₹)",
+    "rows": [
+     [
+      "Aaj",
+      29340,
+      "white"
+     ],
+     [
+      "Factor 1.83",
+      32940,
+      "red"
+     ],
+     [
+      "Factor 2.57",
+      46260,
+      "gold"
+     ],
+     [
+      "Factor 3.83",
+      68940,
+      "gold"
+     ]
+    ],
+    "max": 70000
+   },
+   "say": [
+    "",
+    "",
+    "",
+    "68940"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "real",
+   "big": "FACTOR > 1.63 KITNA?",
+   "color": "gold",
+   "tag": "ASLI SAWAAL YAHI HAI",
+   "img": "long-8th-pay-hisaab/ai/scale.jpg"
+  },
+  {
+   "at": "hra",
+   "big": "HRA BHI BADLEGA",
+   "color": "white",
+   "tag": "HISAAB COMMISSION KA, HAMARA NAHI",
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "c5",
+   "big": "AAPKI TANKHWAH, HAMARA HISAAB",
+   "color": "gold",
+   "tag": "CHAPTER 5",
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "levels",
+   "big": "3 PAY LEVEL",
+   "color": "white",
+   "tag": "7TH CPC MATRIX, STARTING BASIC",
+   "video": "long-8th-pay-hisaab/ft/office.mp4"
+  },
+  {
+   "at": "l1",
+   "chart": {
+    "type": "bars",
+    "title": "Level 1 · basic ₹18,000 (₹/mahina)",
+    "bars": [
+     [
+      "Aaj",
+      29340
+     ],
+     [
+      "×1.83",
+      32940
+     ],
+     [
+      "×2.57",
+      46260
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Basic + DA, hamara andaaza"
+   },
+   "say": [
+    "29340",
+    "32940",
+    "46260"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "l6",
+   "chart": {
+    "type": "bars",
+    "title": "Level 6 · basic ₹35,400 (₹/mahina)",
+    "bars": [
+     [
+      "Aaj",
+      57702
+     ],
+     [
+      "×1.83",
+      64782
+     ],
+     [
+      "×2.57",
+      90978
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Basic + DA, hamara andaaza"
+   },
+   "say": [
+    "57702",
+    "64782",
+    "90978"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "l10",
+   "chart": {
+    "type": "bars",
+    "title": "Level 10 · basic ₹56,100 (₹/mahina)",
+    "bars": [
+     [
+      "Aaj",
+      91443
+     ],
+     [
+      "×1.83",
+      102663
+     ],
+     [
+      "×2.57",
+      144177
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Basic + DA, hamara andaaza"
+   },
+   "say": [
+    "91443",
+    "102663",
+    "144177"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "pen",
+   "chart": {
+    "type": "stack",
+    "title": "Min pension aaj (₹)",
+    "unit": "",
+    "parts": [
+     [
+      "Pension",
+      9000,
+      "white"
+     ],
+     [
+      "DR 63%",
+      5670,
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "9000",
+    "14670"
+   ],
+   "img": "long-8th-pay-hisaab/ai/pension.jpg"
+  },
+  {
+   "at": "penlow",
+   "chart": {
+    "type": "bars",
+    "title": "\"Ramesh ji\" ki pension (₹/mahina)",
+    "bars": [
+     [
+      "Aaj",
+      14670
+     ],
+     [
+      "×1.83",
+      16470
+     ],
+     [
+      "×2.57",
+      23130
+     ]
+    ],
+    "hi": [
+     1
+    ],
+    "unit": "Hamara andaaza"
+   },
+   "say": [
+    "",
+    "16470",
+    "23130"
+   ],
+   "img": "long-8th-pay-hisaab/ai/pension.jpg"
+  },
+  {
+   "at": "caveat",
+   "big": "SIRF BASIC + DA",
+   "color": "white",
+   "tag": "TAX, HRA NAHI · PENSION FACTOR PAKKA NAHI",
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "c6",
+   "big": "PAISA KAB AAYEGA?",
+   "color": "gold",
+   "tag": "CHAPTER 6",
+   "img": "long-8th-pay-hisaab/ai/calendar.jpg"
+  },
+  {
+   "at": "hist",
+   "chart": {
+    "type": "steps",
+    "title": "7th CPC ka calendar",
+    "items": [
+     "Report: 19 Nov 2015",
+     "Cabinet: 29 Jun 2016",
+     "~7 mahine"
+    ]
+   },
+   "say": [
+    "November",
+    "June",
+    "saat"
+   ],
+   "img": "long-8th-pay-hisaab/ai/calendar.jpg"
+  },
+  {
+   "at": "now8",
+   "chart": {
+    "type": "steps",
+    "title": "8th CPC (andaaza)",
+    "items": [
+     "Report: ~May 2027",
+     "Nayi tankhwah: ~end 2027",
+     "JP Morgan: ~Nov 2027"
+    ]
+   },
+   "say": [
+    "May",
+    "aakhir",
+    "JP"
+   ],
+   "img": "long-8th-pay-hisaab/ai/calendar.jpg"
+  },
+  {
+   "at": "arrear",
+   "big": "1 JAN 2026 SE? = ARREAR",
+   "color": "gold",
+   "tag": "AGAR YAHI TAAREEKH RAHI",
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "arrcalc",
+   "chart": {
+    "type": "numbers",
+    "title": "Level 1 arrear @1.83 (andaaza)",
+    "items": [
+     [
+      "Har mahina",
+      "₹3,600",
+      "white"
+     ],
+     [
+      "Mahine",
+      "22",
+      "white"
+     ],
+     [
+      "Kul",
+      "~₹79,200",
+      "gold"
+     ]
+    ]
+   },
+   "say": [
+    "3600",
+    "22",
+    "79200"
+   ],
+   "video": "long-8th-pay-hisaab/ft/calc.mp4"
+  },
+  {
+   "at": "jparr",
+   "big": "JP MORGAN: ~₹3.4 LAKH",
+   "color": "gold",
+   "tag": "AVERAGE ARREAR, ANDAAZA",
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "nodate",
+   "big": "TAAREEKH NOTIFY NAHI",
+   "color": "red",
+   "tag": "ARREAR BHI SARKAR TAY KAREGI",
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
+  },
+  {
+   "at": "c7",
+   "big": "AAKHIR JAWAB KYA HAI?",
+   "color": "gold",
+   "tag": "CHAPTER 7",
+   "img": "long-8th-pay-hisaab/ai/bench.jpg"
+  },
+  {
+   "at": "back",
+   "big": "\"MERI PENSION KITNI BADHEGI?\"",
+   "color": "white",
+   "tag": "\"RAMESH JI\"",
+   "img": "long-8th-pay-hisaab/ai/pension.jpg"
+  },
+  {
+   "at": "v1",
+   "big": "1. PENSION DAAYRE MEIN",
+   "color": "gold",
+   "tag": "LOK SABHA, LIKHIT",
+   "img": "long-8th-pay-hisaab/real/cpc-0.jpg",
+   "credit": "PHOTO: VIA UPSTOX.COM"
+  },
+  {
+   "at": "v2",
+   "big": "2. KOI NUMBER OFFICIAL NAHI",
+   "color": "red",
+   "tag": "MAANG YA ANDAAZA",
+   "img": "long-8th-pay-hisaab/real/cpc-1.jpg",
+   "credit": "PHOTO: VIA PSUCONNECT.IN"
+  },
+  {
+   "at": "v3",
+   "big": "3. DA 63% → 0",
+   "color": "red",
+   "tag": "FACTOR 1.63 SE KAAFI UPAR CHAHIYE",
+   "img": "long-8th-pay-hisaab/ai/rupee.jpg"
+  },
+  {
+   "at": "end",
+   "chart": {
+    "type": "compare",
+    "title": "\"Ramesh ji\" ko kitna zyada (₹/mahina)",
+    "rows": [
+     [
+      "Factor 1.83",
+      1800,
+      "red"
+     ],
+     [
+      "Factor 2.57",
+      8460,
+      "gold"
+     ]
+    ],
+    "max": 9000
+   },
+   "say": [
+    "",
+    "saadhe"
+   ],
+   "img": "long-8th-pay-hisaab/ai/pension.jpg"
+  },
+  {
+   "at": "life",
+   "big": "DAWAI · BIJLI · GHAR",
+   "color": "white",
+   "tag": "CHHOTA FARAK NAHI",
+   "img": "long-8th-pay-hisaab/ai/medicine.jpg"
+  },
+  {
+   "at": "final",
+   "big": "PAKKA NUMBER? ABHI NAHI",
+   "color": "gold",
+   "tag": "REPORT TAK SAB ANDAAZA",
+   "img": "long-8th-pay-hisaab/ai/bench.jpg"
+  }
+ ]
+}
