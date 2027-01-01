@@ -1,0 +1,27 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unsourced claim: \"Prosecutors passed on felonies. These are misdemeanors.\" lacks citation"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Kiefer@hook",
+    "An@answer",
+    "And@dashcam",
+    "So@jail",
+    "Our@take",
+    "The@verdict"
+   ],
+   "one_line_verdict": "No number mismatches; one unsourced legal claim flagged; placeholder tokens need correction; no hook options provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

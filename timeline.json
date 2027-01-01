@@ -1,0 +1,627 @@
+{
+ "total": 38.173,
+ "voice": "20270101-us-kiefer/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Kiefer Sutherland, Jack Bauer himself, is now charged with a crime. Three counts.",
+   "end": 5.502
+  },
+  {
+   "start": 5.96,
+   "text": "What did he actually do? An Uber driver says Kiefer punched him and tried to choke him in Hollywood.",
+   "end": 12.18
+  },
+  {
+   "start": 12.689,
+   "text": "Kiefer's side? He says he kept asking the driver to pull over, and only defended himself.",
+   "end": 17.634
+  },
+  {
+   "start": 18.211,
+   "text": "And the whole ride was on the dashcam.",
+   "end": 20.025
+  },
+  {
+   "start": 20.596,
+   "text": "So could he go to jail? Prosecutors passed on felonies. These are misdemeanors.",
+   "end": 25.244
+  },
+  {
+   "start": 25.841,
+   "text": "Our take? That dashcam settles this, not the headlines.",
+   "end": 30.462
+  },
+  {
+   "start": 30.462,
+   "text": "The answer? Jail is possible, but nothing is decided. He's presumed innocent until court, January twenty seventh.",
+   "end": 37.173
+  }
+ ],
+ "words": [
+  {
+   "w": "Kiefer",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "w": "Sutherland,",
+   "start": 0.36,
+   "end": 1.16
+  },
+  {
+   "w": "Jack",
+   "start": 1.38,
+   "end": 1.52
+  },
+  {
+   "w": "Bauer",
+   "start": 1.54,
+   "end": 1.88
+  },
+  {
+   "w": "himself,",
+   "start": 1.9,
+   "end": 2.18
+  },
+  {
+   "w": "is",
+   "start": 2.2,
+   "end": 2.78
+  },
+  {
+   "w": "now",
+   "start": 2.8,
+   "end": 2.94
+  },
+  {
+   "w": "charged",
+   "start": 2.96,
+   "end": 3.38
+  },
+  {
+   "w": "with",
+   "start": 3.4,
+   "end": 3.64
+  },
+  {
+   "w": "a",
+   "start": 3.66,
+   "end": 3.74
+  },
+  {
+   "w": "crime.",
+   "start": 3.76,
+   "end": 4.56
+  },
+  {
+   "w": "Three",
+   "start": 4.62,
+   "end": 4.92
+  },
+  {
+   "w": "counts.",
+   "start": 4.94,
+   "end": 5.74
+  },
+  {
+   "w": "What",
+   "start": 5.96,
+   "end": 6.48
+  },
+  {
+   "w": "did",
+   "start": 6.5,
+   "end": 6.6
+  },
+  {
+   "w": "he",
+   "start": 6.62,
+   "end": 6.7
+  },
+  {
+   "w": "actually",
+   "start": 6.72,
+   "end": 6.96
+  },
+  {
+   "w": "do?",
+   "start": 6.98,
+   "end": 7.78
+  },
+  {
+   "w": "An",
+   "start": 8.248,
+   "end": 8.442
+  },
+  {
+   "w": "Uber",
+   "start": 8.462,
+   "end": 8.6
+  },
+  {
+   "w": "driver",
+   "start": 8.62,
+   "end": 9.02
+  },
+  {
+   "w": "says",
+   "start": 9.04,
+   "end": 9.26
+  },
+  {
+   "w": "Kiefer",
+   "start": 9.28,
+   "end": 9.64
+  },
+  {
+   "w": "punched",
+   "start": 9.66,
+   "end": 10.08
+  },
+  {
+   "w": "him",
+   "start": 10.1,
+   "end": 10.3
+  },
+  {
+   "w": "and",
+   "start": 10.32,
+   "end": 10.62
+  },
+  {
+   "w": "tried",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "w": "to",
+   "start": 10.82,
+   "end": 10.92
+  },
+  {
+   "w": "choke",
+   "start": 10.94,
+   "end": 11.28
+  },
+  {
+   "w": "him",
+   "start": 11.3,
+   "end": 11.48
+  },
+  {
+   "w": "in",
+   "start": 11.5,
+   "end": 11.64
+  },
+  {
+   "w": "Hollywood.",
+   "start": 11.66,
+   "end": 12.46
+  },
+  {
+   "w": "Kiefer's",
+   "start": 12.689,
+   "end": 12.98
+  },
+  {
+   "w": "side?",
+   "start": 13.0,
+   "end": 13.8
+  },
+  {
+   "w": "He",
+   "start": 13.937,
+   "end": 14.02
+  },
+  {
+   "w": "says",
+   "start": 14.04,
+   "end": 14.16
+  },
+  {
+   "w": "he",
+   "start": 14.18,
+   "end": 14.32
+  },
+  {
+   "w": "kept",
+   "start": 14.34,
+   "end": 14.56
+  },
+  {
+   "w": "asking",
+   "start": 14.58,
+   "end": 14.94
+  },
+  {
+   "w": "the",
+   "start": 14.96,
+   "end": 15.1
+  },
+  {
+   "w": "driver",
+   "start": 15.12,
+   "end": 15.34
+  },
+  {
+   "w": "to",
+   "start": 15.36,
+   "end": 15.5
+  },
+  {
+   "w": "pull",
+   "start": 15.52,
+   "end": 15.72
+  },
+  {
+   "w": "over,",
+   "start": 15.74,
+   "end": 15.96
+  },
+  {
+   "w": "and",
+   "start": 15.98,
+   "end": 16.4
+  },
+  {
+   "w": "only",
+   "start": 16.42,
+   "end": 16.72
+  },
+  {
+   "w": "defended",
+   "start": 16.74,
+   "end": 17.08
+  },
+  {
+   "w": "himself.",
+   "start": 17.1,
+   "end": 17.9
+  },
+  {
+   "w": "And",
+   "start": 18.211,
+   "end": 18.26
+  },
+  {
+   "w": "the",
+   "start": 18.28,
+   "end": 18.32
+  },
+  {
+   "w": "whole",
+   "start": 18.34,
+   "end": 18.44
+  },
+  {
+   "w": "ride",
+   "start": 18.46,
+   "end": 18.78
+  },
+  {
+   "w": "was",
+   "start": 18.8,
+   "end": 19.12
+  },
+  {
+   "w": "on",
+   "start": 19.14,
+   "end": 19.26
+  },
+  {
+   "w": "the",
+   "start": 19.28,
+   "end": 19.34
+  },
+  {
+   "w": "dashcam.",
+   "start": 19.36,
+   "end": 20.16
+  },
+  {
+   "w": "So",
+   "start": 20.596,
+   "end": 20.7
+  },
+  {
+   "w": "could",
+   "start": 20.72,
+   "end": 21.1
+  },
+  {
+   "w": "he",
+   "start": 21.12,
+   "end": 21.2
+  },
+  {
+   "w": "go",
+   "start": 21.22,
+   "end": 21.28
+  },
+  {
+   "w": "to",
+   "start": 21.3,
+   "end": 21.38
+  },
+  {
+   "w": "jail?",
+   "start": 21.4,
+   "end": 22.2
+  },
+  {
+   "w": "Prosecutors",
+   "start": 22.52,
+   "end": 23.02
+  },
+  {
+   "w": "passed",
+   "start": 23.04,
+   "end": 23.34
+  },
+  {
+   "w": "on",
+   "start": 23.36,
+   "end": 23.56
+  },
+  {
+   "w": "felonies.",
+   "start": 23.58,
+   "end": 24.32
+  },
+  {
+   "w": "These",
+   "start": 24.34,
+   "end": 24.4
+  },
+  {
+   "w": "are",
+   "start": 24.42,
+   "end": 24.52
+  },
+  {
+   "w": "misdemeanors.",
+   "start": 24.54,
+   "end": 25.34
+  },
+  {
+   "w": "Our",
+   "start": 25.841,
+   "end": 25.98
+  },
+  {
+   "w": "take?",
+   "start": 26.0,
+   "end": 26.8
+  },
+  {
+   "w": "That",
+   "start": 27.14,
+   "end": 27.764
+  },
+  {
+   "w": "dashcam",
+   "start": 27.784,
+   "end": 28.12
+  },
+  {
+   "w": "settles",
+   "start": 28.14,
+   "end": 28.5
+  },
+  {
+   "w": "this,",
+   "start": 28.52,
+   "end": 29.008
+  },
+  {
+   "w": "not",
+   "start": 29.028,
+   "end": 29.14
+  },
+  {
+   "w": "the",
+   "start": 29.16,
+   "end": 29.26
+  },
+  {
+   "w": "headlines.",
+   "start": 29.28,
+   "end": 30.08
+  },
+  {
+   "w": "The",
+   "start": 30.462,
+   "end": 30.54
+  },
+  {
+   "w": "answer?",
+   "start": 30.56,
+   "end": 31.36
+  },
+  {
+   "w": "Jail",
+   "start": 31.402,
+   "end": 31.64
+  },
+  {
+   "w": "is",
+   "start": 31.66,
+   "end": 31.72
+  },
+  {
+   "w": "possible,",
+   "start": 31.74,
+   "end": 32.528
+  },
+  {
+   "w": "but",
+   "start": 32.548,
+   "end": 32.6
+  },
+  {
+   "w": "nothing",
+   "start": 32.62,
+   "end": 32.98
+  },
+  {
+   "w": "is",
+   "start": 33.0,
+   "end": 33.3
+  },
+  {
+   "w": "decided.",
+   "start": 33.32,
+   "end": 34.12
+  },
+  {
+   "w": "He's",
+   "start": 34.18,
+   "end": 34.36
+  },
+  {
+   "w": "presumed",
+   "start": 34.38,
+   "end": 34.76
+  },
+  {
+   "w": "innocent",
+   "start": 34.78,
+   "end": 35.08
+  },
+  {
+   "w": "until",
+   "start": 35.1,
+   "end": 35.48
+  },
+  {
+   "w": "court,",
+   "start": 35.5,
+   "end": 35.82
+  },
+  {
+   "w": "January",
+   "start": 35.84,
+   "end": 36.264
+  },
+  {
+   "w": "twenty",
+   "start": 36.284,
+   "end": 36.709
+  },
+  {
+   "w": "seventh.",
+   "start": 36.729,
+   "end": 37.173
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "answer": 5.96,
+  "driver": 8.248,
+  "side": 12.689,
+  "dashcam": 18.211,
+  "jail": 20.596,
+  "take": 25.841,
+  "verdict": 30.462
+ },
+ "numbers": [],
+ "heard": [
+  "Keifer",
+  "Sutherland.",
+  "Jack",
+  "Bauer",
+  "himself",
+  "is",
+  "now",
+  "charged",
+  "with",
+  "a",
+  "crime.",
+  "Three",
+  "counts.",
+  "What",
+  "did",
+  "he",
+  "actually",
+  "do?",
+  "An",
+  "Uber",
+  "driver",
+  "says",
+  "Kiefer",
+  "punched",
+  "him",
+  "and",
+  "tried",
+  "to",
+  "choke",
+  "him",
+  "in",
+  "Hollywood.",
+  "Kiefer",
+  "sighed.",
+  "He",
+  "says",
+  "he",
+  "kept",
+  "asking.",
+  "the",
+  "driver",
+  "to",
+  "pull",
+  "over",
+  "and",
+  "only",
+  "defended",
+  "himself.",
+  "And",
+  "the",
+  "whole",
+  "ride",
+  "was",
+  "on",
+  "the",
+  "dash",
+  "camp.",
+  "So",
+  "could",
+  "he",
+  "go",
+  "to",
+  "jail?",
+  "Prosecutors",
+  "passed",
+  "on",
+  "felonies.",
+  "These",
+  "are",
+  "misdemeanors.",
+  "Our",
+  "take?",
+  "That",
+  "dash",
+  "cam",
+  "settles",
+  "this.",
+  "not",
+  "the",
+  "headlines.",
+  "The",
+  "answer?",
+  "Jail",
+  "is",
+  "possible,",
+  "but",
+  "nothing",
+  "is",
+  "decided.",
+  "He's",
+  "presumed",
+  "innocent",
+  "until",
+  "court.",
+  "January",
+  "27th."
+ ]
+}
