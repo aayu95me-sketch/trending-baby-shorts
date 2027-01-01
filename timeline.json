@@ -1,0 +1,564 @@
+{
+ "total": 31.639,
+ "voice": "20270102-new-year-1jan/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Kal sabne Happy New Year bola. Par ek January hi kyun?",
+   "end": 4.027
+  },
+  {
+   "start": 4.027,
+   "text": "Purane Rome mein saal March se shuru hota tha. Isliye September matlab, saatva mahina!",
+   "end": 9.949
+  },
+  {
+   "start": 10.36,
+   "text": "Phir 153 BC mein, Rome ke neta ek January se kursi sambhalne lage.",
+   "end": 14.967
+  },
+  {
+   "start": 15.56,
+   "text": "Julius Caesar ne bhi calendar usi din se chalaya.",
+   "end": 17.677
+  },
+  {
+   "start": 17.841,
+   "text": "Aur England? Wahan toh 1752 tak, saal pachchees March ko badalta tha!",
+   "end": 22.528
+  },
+  {
+   "start": 22.869,
+   "text": "Toh ek January kisne chuni? Na chaand ne, na suraj ne. Rome ki kursi ne!",
+   "end": 28.268
+  },
+  {
+   "start": 28.63,
+   "text": "Ab koi poochhe, toh jawab aapke paas hai.",
+   "end": 30.639
+  }
+ ],
+ "words": [
+  {
+   "w": "Kal",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "sabne",
+   "start": 0.14,
+   "end": 0.5
+  },
+  {
+   "w": "Happy",
+   "start": 0.52,
+   "end": 0.82
+  },
+  {
+   "w": "New",
+   "start": 0.84,
+   "end": 0.98
+  },
+  {
+   "w": "Year",
+   "start": 1.0,
+   "end": 1.12
+  },
+  {
+   "w": "bola.",
+   "start": 1.14,
+   "end": 1.94
+  },
+  {
+   "w": "Par",
+   "start": 2.02,
+   "end": 2.26
+  },
+  {
+   "w": "ek",
+   "start": 2.28,
+   "end": 2.58
+  },
+  {
+   "w": "January",
+   "start": 2.6,
+   "end": 2.98
+  },
+  {
+   "w": "hi",
+   "start": 3.0,
+   "end": 3.1
+  },
+  {
+   "w": "kyun?",
+   "start": 3.12,
+   "end": 3.92
+  },
+  {
+   "w": "Purane",
+   "start": 4.027,
+   "end": 4.4
+  },
+  {
+   "w": "Rome",
+   "start": 4.42,
+   "end": 4.62
+  },
+  {
+   "w": "mein",
+   "start": 4.64,
+   "end": 4.82
+  },
+  {
+   "w": "saal",
+   "start": 4.84,
+   "end": 5.3
+  },
+  {
+   "w": "March",
+   "start": 5.32,
+   "end": 5.66
+  },
+  {
+   "w": "se",
+   "start": 5.68,
+   "end": 5.8
+  },
+  {
+   "w": "shuru",
+   "start": 5.82,
+   "end": 6.02
+  },
+  {
+   "w": "hota",
+   "start": 6.04,
+   "end": 6.22
+  },
+  {
+   "w": "tha.",
+   "start": 6.24,
+   "end": 7.04
+  },
+  {
+   "w": "Isliye",
+   "start": 7.42,
+   "end": 8.02
+  },
+  {
+   "w": "September",
+   "start": 8.04,
+   "end": 8.68
+  },
+  {
+   "w": "matlab,",
+   "start": 8.7,
+   "end": 9.14
+  },
+  {
+   "w": "saatva",
+   "start": 9.16,
+   "end": 9.62
+  },
+  {
+   "w": "mahina!",
+   "start": 9.64,
+   "end": 10.34
+  },
+  {
+   "w": "Phir",
+   "start": 10.36,
+   "end": 10.71
+  },
+  {
+   "w": "153",
+   "start": 10.73,
+   "end": 11.53
+  },
+  {
+   "w": "BC",
+   "start": 11.84,
+   "end": 12.1
+  },
+  {
+   "w": "mein,",
+   "start": 12.12,
+   "end": 12.5
+  },
+  {
+   "w": "Rome",
+   "start": 12.52,
+   "end": 12.84
+  },
+  {
+   "w": "ke",
+   "start": 12.86,
+   "end": 12.96
+  },
+  {
+   "w": "neta",
+   "start": 12.98,
+   "end": 13.26
+  },
+  {
+   "w": "ek",
+   "start": 13.28,
+   "end": 13.52
+  },
+  {
+   "w": "January",
+   "start": 13.54,
+   "end": 13.86
+  },
+  {
+   "w": "se",
+   "start": 13.88,
+   "end": 14.0
+  },
+  {
+   "w": "kursi",
+   "start": 14.02,
+   "end": 14.34
+  },
+  {
+   "w": "sambhalne",
+   "start": 14.36,
+   "end": 14.74
+  },
+  {
+   "w": "lage.",
+   "start": 14.76,
+   "end": 15.54
+  },
+  {
+   "w": "Julius",
+   "start": 15.56,
+   "end": 15.92
+  },
+  {
+   "w": "Caesar",
+   "start": 15.94,
+   "end": 16.2
+  },
+  {
+   "w": "ne",
+   "start": 16.22,
+   "end": 16.28
+  },
+  {
+   "w": "bhi",
+   "start": 16.3,
+   "end": 16.38
+  },
+  {
+   "w": "calendar",
+   "start": 16.4,
+   "end": 16.84
+  },
+  {
+   "w": "usi",
+   "start": 16.86,
+   "end": 17.06
+  },
+  {
+   "w": "din",
+   "start": 17.08,
+   "end": 17.24
+  },
+  {
+   "w": "se",
+   "start": 17.26,
+   "end": 17.36
+  },
+  {
+   "w": "chalaya.",
+   "start": 17.38,
+   "end": 17.821
+  },
+  {
+   "w": "Aur",
+   "start": 17.841,
+   "end": 18.18
+  },
+  {
+   "w": "England?",
+   "start": 18.2,
+   "end": 19.0
+  },
+  {
+   "w": "Wahan",
+   "start": 19.02,
+   "end": 19.42
+  },
+  {
+   "w": "toh",
+   "start": 19.44,
+   "end": 19.69
+  },
+  {
+   "w": "1752",
+   "start": 19.71,
+   "end": 20.5
+  },
+  {
+   "w": "tak,",
+   "start": 20.52,
+   "end": 20.86
+  },
+  {
+   "w": "saal",
+   "start": 20.88,
+   "end": 21.24
+  },
+  {
+   "w": "pachchees",
+   "start": 21.26,
+   "end": 21.62
+  },
+  {
+   "w": "March",
+   "start": 21.64,
+   "end": 21.88
+  },
+  {
+   "w": "ko",
+   "start": 21.9,
+   "end": 22.12
+  },
+  {
+   "w": "badalta",
+   "start": 22.14,
+   "end": 22.36
+  },
+  {
+   "w": "tha!",
+   "start": 22.38,
+   "end": 22.849
+  },
+  {
+   "w": "Toh",
+   "start": 22.869,
+   "end": 23.22
+  },
+  {
+   "w": "ek",
+   "start": 23.24,
+   "end": 23.48
+  },
+  {
+   "w": "January",
+   "start": 23.5,
+   "end": 23.82
+  },
+  {
+   "w": "kisne",
+   "start": 23.84,
+   "end": 24.04
+  },
+  {
+   "w": "chuni?",
+   "start": 24.06,
+   "end": 24.86
+  },
+  {
+   "w": "Na",
+   "start": 25.04,
+   "end": 25.32
+  },
+  {
+   "w": "chaand",
+   "start": 25.34,
+   "end": 25.78
+  },
+  {
+   "w": "ne,",
+   "start": 25.8,
+   "end": 26.0
+  },
+  {
+   "w": "na",
+   "start": 26.02,
+   "end": 26.32
+  },
+  {
+   "w": "suraj",
+   "start": 26.34,
+   "end": 26.56
+  },
+  {
+   "w": "ne.",
+   "start": 26.58,
+   "end": 27.0
+  },
+  {
+   "w": "Rome",
+   "start": 27.02,
+   "end": 27.5
+  },
+  {
+   "w": "ki",
+   "start": 27.52,
+   "end": 27.752
+  },
+  {
+   "w": "kursi",
+   "start": 27.772,
+   "end": 28.16
+  },
+  {
+   "w": "ne!",
+   "start": 28.18,
+   "end": 28.61
+  },
+  {
+   "w": "Ab",
+   "start": 28.63,
+   "end": 29.06
+  },
+  {
+   "w": "koi",
+   "start": 29.08,
+   "end": 29.22
+  },
+  {
+   "w": "poochhe,",
+   "start": 29.24,
+   "end": 29.69
+  },
+  {
+   "w": "toh",
+   "start": 29.71,
+   "end": 29.84
+  },
+  {
+   "w": "jawab",
+   "start": 29.86,
+   "end": 30.12
+  },
+  {
+   "w": "aapke",
+   "start": 30.14,
+   "end": 30.36
+  },
+  {
+   "w": "paas",
+   "start": 30.38,
+   "end": 30.54
+  },
+  {
+   "w": "hai.",
+   "start": 30.56,
+   "end": 30.639
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "rome": 4.027,
+  "sept": 7.42,
+  "consul": 10.36,
+  "caesar": 15.56,
+  "brit": 17.841,
+  "q": 22.869,
+  "payoff": 25.04,
+  "kursi": 27.02,
+  "verdict": 28.63
+ },
+ "numbers": [
+  {
+   "show": "153",
+   "spoken": "ek sau tirpan",
+   "heard": 1.0,
+   "digit_diff": 0
+  },
+  {
+   "show": "1752",
+   "spoken": "satrah sau baavan",
+   "heard": 1.0,
+   "digit_diff": 0
+  }
+ ],
+ "heard": [
+  "कल",
+  "सबने",
+  "happy",
+  "new",
+  "year",
+  "पोला,",
+  "पर",
+  "एक",
+  "जन्वरी",
+  "ही",
+  "क्यूँ?",
+  "पूराने",
+  "रूम",
+  "में",
+  "साल",
+  "मार्ज",
+  "से",
+  "शुरू",
+  "होता",
+  "था.",
+  "इसलिए",
+  "साथ",
+  "सेप्तेमबर",
+  "मतलब",
+  "सात्वा",
+  "महिना",
+  "फिर",
+  "153",
+  "BC",
+  "में",
+  "रोम",
+  "के",
+  "निता",
+  "एक",
+  "जन्वरी",
+  "से",
+  "कूर्सी",
+  "समभालने",
+  "लगे",
+  "जूल्येस",
+  "सीजर",
+  "ने",
+  "भी",
+  "कालिंडर",
+  "उस",
+  "दिन",
+  "से",
+  "चलाया",
+  "और",
+  "इंगलिंड,",
+  "वहां",
+  "तो",
+  "1752",
+  "तक",
+  "साल",
+  "25",
+  "मार्ज",
+  "को",
+  "पर",
+  "था",
+  "तो",
+  "एक",
+  "जन्वरी",
+  "किसने",
+  "चुनी?",
+  "ना",
+  "चान",
+  "ने",
+  "ना",
+  "सूरज",
+  "ने",
+  "रोम",
+  "की",
+  "कृर्सी",
+  "ने",
+  "आप",
+  "कोई",
+  "पूछे",
+  "तो",
+  "जवाव",
+  "आपके",
+  "पास",
+  "है।"
+ ]
+}
