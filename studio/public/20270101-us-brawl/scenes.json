@@ -60,13 +60,14 @@
    "counter": {
     "from": 0,
     "to": 7,
-    "prefix": ""
+    "prefix": "",
+    "label": "EJECTED"
    },
    "fit": "cover"
   },
   {
    "at": "twist",
-   "big": "HIT-MAN? STILL IN",
+   "big": "THE HITTER? STAYED IN",
    "color": "white",
    "tag": "GAVIN FREEMAN NOT EJECTED",
    "focus": "50% 40%",

@@ -52,10 +52,9 @@
    "big": "A WATCH. NO RING.",
    "color": "gold",
    "tag": "THE BEACH PROPOSAL",
-   "focus": "75% 75%",
    "credit": "PHOTO: INSTAGRAM VIA YAHOO",
    "img": "20270101-us-cohen/real/news-4.jpg",
-   "fit": "cover"
+   "fit": "blur"
   },
   {
    "at": "who",
@@ -76,10 +75,10 @@
    "color": "white",
    "tag": "LIVE ON CNN \u00b7 NYE",
    "focus": "50% 30%",
-   "credit": "PHOTO: COMMONS \u00b7 WIKIPEDIA",
+   "credit": "PHOTO: WIKIPEDIA \u00b7 THE DAILY BEAST",
    "videos": [
-    "20270101-us-cohen/real/nye-0.jpg",
-    "20270101-us-cohen/real/andy-1.jpg"
+    "20270101-us-cohen/real/andy-1.jpg",
+    "20270101-us-cohen/real/news-2.jpg"
    ],
    "fit": "cover"
   },
