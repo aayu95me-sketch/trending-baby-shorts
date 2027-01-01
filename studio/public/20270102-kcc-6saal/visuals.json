@@ -1,34 +1,28 @@
 {
- "kisan": [
-  {
-   "og": "https://commons.wikimedia.org/wiki/File:Indian_farmers.jpg"
-  },
-  {
-   "og": "https://commons.wikimedia.org/wiki/File:A_Rajasthani_farmer_in_dhoti_and_traditional_head_dress.jpg"
-  },
+ "far": [
   {
    "wiki": "farmer Maharashtra",
    "n": 4
   },
   {
-   "wiki": "Kisan farmer Punjab India",
+   "wiki": "farmer Punjab India wheat",
    "n": 3
   }
  ],
- "kbank": [
+ "gb": [
   {
-   "wiki": "Gramin Bank India",
+   "wiki": "Gramin Bank",
    "n": 3
   },
   {
-   "wiki": "State Bank of India village branch",
+   "wiki": "State Bank of India branch",
    "n": 3
   }
  ],
- "kfield": [
+ "cane": [
   {
    "wiki": "sugarcane farmer India",
-   "n": 3
+   "n": 2
   }
  ]
 }

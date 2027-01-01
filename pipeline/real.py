@@ -56,7 +56,7 @@ def og(url):
 def wiki(q, n=3):
     r = get("https://commons.wikimedia.org/w/api.php", headers=WUA, params={
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": n,
-        "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600}).json()
+        "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1280}).json()
     pages = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
     for p in pages:
