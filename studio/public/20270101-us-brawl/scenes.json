@@ -28,7 +28,7 @@
    "at": "kick",
    "big": "THE LATE HIT",
    "color": "red",
-   "tag": "ONSIDE KICK RECOVERED",
+   "tag": "HE HAD TAKEN A KNEE",
    "focus": "30% 50%",
    "credit": "PHOTO: VIA YAHOO SPORTS",
    "img": "20270101-us-brawl/real/news-0.jpg",
@@ -40,9 +40,9 @@
   },
   {
    "at": "stomp",
-   "big": "A STOMP",
+   "big": "ON HIS HELMET",
    "color": "red",
-   "tag": "BAYLOR'S MICAH GIFFORD, EJECTED",
+   "tag": "BAYLOR'S MICAH GIFFORD \u00b7 EJECTED",
    "focus": "70% 60%",
    "credit": "PHOTO: VIA YAHOO SPORTS",
    "img": "20270101-us-brawl/real/news-0.jpg",
@@ -51,18 +51,12 @@
   },
   {
    "at": "eject",
-   "big": "7 EJECTED",
+   "big": "7+ EJECTED",
    "color": "gold",
-   "tag": "3 MIZZOU \u00b7 4 BAYLOR",
+   "tag": "REPORTS SAY 7 TO 8",
    "focus": "50% 40%",
    "credit": "PHOTO: VIA BLEACHER REPORT",
    "img": "20270101-us-brawl/real/news-1.jpg",
-   "counter": {
-    "from": 0,
-    "to": 7,
-    "prefix": "",
-    "label": "EJECTED"
-   },
    "fit": "cover"
   },
   {
@@ -74,16 +68,6 @@
    "credit": "PHOTO: VIA YAHOO SPORTS",
    "img": "20270101-us-brawl/real/news-0.jpg",
    "drop": true,
-   "fit": "cover"
-  },
-  {
-   "at": "coach",
-   "big": "\"THAT'S NOT US\"",
-   "color": "gold",
-   "tag": "ELI DRINKWITZ \u00b7 MIZZOU",
-   "focus": "50% 30%",
-   "credit": "PHOTO: COMMONS (CC BY 3.0)",
-   "img": "20270101-us-brawl/real/coach-0.jpg",
    "fit": "cover"
   },
   {
