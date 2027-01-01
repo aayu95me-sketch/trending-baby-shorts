@@ -206,7 +206,7 @@
     "Bengaluru",
     "Mumbai"
    ],
-   "video": "long-8th-pay-hisaab/ft/office.mp4"
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
   },
   {
    "at": "nothing",
@@ -515,18 +515,32 @@
   {
    "at": "reset",
    "chart": {
-    "type": "steps",
-    "title": "Naya Pay Commission",
+    "type": "numbers",
+    "title": "DA ka reset",
     "items": [
-     "DA basic mein judta hai",
-     "DA phir 0 se"
+     [
+      "Aaj",
+      "Basic × 1.63",
+      "white"
+     ],
+     [
+      "Naya CPC",
+      "Basic × Factor",
+      "gold"
+     ],
+     [
+      "DA",
+      "0%",
+      "red"
+     ]
     ]
    },
    "say": [
+    "naya",
     "basic",
     "zero"
    ],
-   "video": "long-8th-pay-hisaab/ft/office.mp4"
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
   },
   {
    "at": "ex",
@@ -680,7 +694,7 @@
    "big": "3 PAY LEVEL",
    "color": "white",
    "tag": "7TH CPC MATRIX, STARTING BASIC",
-   "video": "long-8th-pay-hisaab/ft/office.mp4"
+   "img": "long-8th-pay-hisaab/ai/files.jpg"
   },
   {
    "at": "l1",
