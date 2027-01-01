@@ -1,2 +1,2 @@
-# r3: KCC voice with more emotion (council 7.0)
+# r4: KCC voice, cues fixed
 20270102-kcc-6saal
