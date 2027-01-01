@@ -15,7 +15,14 @@ Category: News & Politics. Language: Hindi. Playlist: "Poora Hisaab". Schedule: 
 Lok Sabha (28 Dec 2026): pension commission ke daayre mein hai, lekin hike, formula aur taareekh abhi tay nahi. "Ramesh ji" ek misaal hain, asli vyakti nahi.
 
 Chapters
-CHAPTERS_AFTER_RENDER
+0:00 Jawab: salary aur pension kitni badhegi?
+1:00 Ab tak kya hua?
+2:01 Pensioners ka dar: Lok Sabha ne kya kaha
+3:06 Fitment factor kya hai?
+4:00 Mehangai bhatte (DA) ka jaal
+5:33 Aapki tankhwah: Level 1, 6, 10 aur pension ka hisaab
+6:44 Paisa kab aayega? Arrear
+7:45 Aakhir jawab kya hai?
 
 Numbers: fitment factor 1.83 (JP Morgan estimate), 2.57 (7th CPC), 3.83 (employee demand) are examples, not official. Salary, pension and arrear figures are our own calculations (basic + DA only; HRA, tax and other allowances not included). This is not financial advice.
 
