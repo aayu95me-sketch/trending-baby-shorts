@@ -1,0 +1,11 @@
+{"mixkit": {"calc": ["calculator", "accounting"], "office": ["office-work", "documents"], "train": ["train", "railway"]},
+ "ai": {
+  "pension": "an elderly Indian man's wrinkled hands holding a bank passbook and a pension slip on a wooden table, reading glasses beside, warm morning light, cinematic, no readable text, no face",
+  "letter": "a handwritten letter in an envelope on a desk beside a cup of tea and reading glasses, Indian home, warm light, cinematic, no readable text",
+  "files": "stacks of government files tied with red ribbon on a wooden office desk in an old Indian ministry building, window light, cinematic, no readable text",
+  "rupee": "Indian rupee notes of 500 and 200 neatly stacked next to a simple calculator on a table, soft light, cinematic, no readable text",
+  "calendar": "a wall calendar with pages turning in an Indian home, soft light, blurred, cinematic, no readable text",
+  "scale": "an antique brass balance scale with Indian rupee coins on one pan and a small stack of papers on the other, dark background, warm light, cinematic, no text",
+  "bench": "an elderly Indian man seen from behind sitting on a railway platform bench at sunrise, a train in the distance, cinematic, no face visible, no readable text",
+  "medicine": "a monthly pill organiser, an electricity bill envelope and some rupee notes on a kitchen table in an Indian home, warm light, cinematic, no readable text"
+ }}
