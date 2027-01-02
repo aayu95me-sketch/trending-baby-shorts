@@ -33,7 +33,7 @@ Voice: AI-generated (Charon).
 
 #YashasviJaiswal #INDvsZIM #VijayHazareTrophy #DoubtClear
 
-Pinned comment: Aap captain hote, toh aaj Jaiswal ko khilate ya Test ke liye aaram dete?
+Pinned comment: Jaiswal ko aaj Zimbabwe ODI khilana chahiye tha, ya Test camp zyada zaroori hai?
 Related video: Kohli 88 shatak (rfpXX3W61VE)
 
 ## 20270103-petrol-iran
