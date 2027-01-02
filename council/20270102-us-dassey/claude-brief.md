@@ -1,0 +1,6 @@
+# Claude round 0, US batch 2 Jan 2027: dassey (written before any reply)
+My scores: acquisition 8, hook 8, story 8, emotion 7.5, retention 7.5, ending 8.5, engagement 8.5, subscribe 6.5, brand/trust 8.5, human touch 7.5.
+Channel: Settle The Debate, US viewers, American English. No captions by the owner's choice. Story format (hook scene, one question, build, "Our take?", spoken verdict + held verdict card). Owner wants emotion, a storyline, a clear ending, human touch; AI voice is labelled.
+Rules: no spoken "comment below"; max 3 figures. Score all 9 growth factors plus human touch AS IT IS NOW in both rounds, not after your fixes. Invented personal anecdotes or a made-up host are not allowed. Name the exact second you would swipe and one fix. List any word the voice says wrongly or cuts off.
+Facts (after your training, already checked; dates correct): On 1 Jan 2027 Gov. Evers commuted Brendan Dassey's life sentence: extended supervision from 8 Feb 2036 (before: could petition in 2048). Commutation, not a pardon. Confessed at 16, now 37, says it was "made up"; prosecutors say voluntary; authorities had no physical evidence tying him to the crimes (AP). Halbach's cousin: a "painful message". His lawyers wanted immediate release. "Nobody here got what they wanted" is our labelled opinion.
+Weak spot I see: only a few photos of him exist, so faces repeat.

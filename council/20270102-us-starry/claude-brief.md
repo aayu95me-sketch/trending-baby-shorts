@@ -1,0 +1,6 @@
+# Claude round 0, US batch 2 Jan 2027: starry (written before any reply)
+My scores: acquisition 8.5, hook 9, story 8, emotion 8, retention 8, ending 8, engagement 8, subscribe 6.5, brand/trust 8, human touch 7.5.
+Channel: Settle The Debate, US viewers, American English. No captions by the owner's choice. Story format (hook scene, one question, build, "Our take?", spoken verdict + held verdict card). Owner wants emotion, a storyline, a clear ending, human touch; AI voice is labelled.
+Rules: no spoken "comment below"; max 3 figures. Score all 9 growth factors plus human touch AS IT IS NOW in both rounds, not after your fixes. Invented personal anecdotes or a made-up host are not allowed. Name the exact second you would swipe and one fix. List any word the voice says wrongly or cuts off.
+Facts (after your training, already checked; dates correct): On 1 Jan 2027 about 3:20 pm a man stepped behind the rope at MoMA and threw red paint; it hit the protective glass and frame. MoMA: initial assessment, "no change to the condition of the painting"; temporarily off view, no return date. He cited US arms for Israel and children killed in Gaza. Visitors yelled "get out". "The hero is a sheet of glass" is our labelled opinion.
+Weak spot I see: photos are small phone stills.

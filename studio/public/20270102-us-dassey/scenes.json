@@ -28,9 +28,9 @@
    "big": "CONFESSED AT 16",
    "color": "white",
    "tag": "TERESA HALBACH CASE, 2005",
-   "focus": "45% 40%",
-   "credit": "PHOTO: VIA FOX6",
-   "img": "20270102-us-dassey/real/news-1.jpg",
+   "focus": "88% 30%",
+   "credit": "PHOTO: VIA NBC NEWS",
+   "img": "20270102-us-dassey/real/news-6.jpg",
    "fit": "cover"
   },
   {
@@ -48,19 +48,20 @@
    "big": "NO PHYSICAL EVIDENCE",
    "color": "red",
    "tag": "BUT A VIDEO CONFESSION",
-   "focus": "88% 30%",
-   "credit": "PHOTO: VIA NBC NEWS",
-   "img": "20270102-us-dassey/real/news-6.jpg",
+   "focus": "45% 40%",
+   "credit": "PHOTO: VIA FOX6",
+   "img": "20270102-us-dassey/real/news-1.jpg",
    "fit": "cover"
   },
   {
    "at": "family",
-   "tag": "HER FAMILY",
-   "fit": "blur",
-   "credit": "PHOTO: VIA FOX6",
-   "big": "\"A PAINFUL MESSAGE\"",
-   "color": "white",
-   "img": "20270102-us-dassey/real/news-2.jpg",
+   "credit": "QUOTE: JENNIFER CAMP VIA FOX6",
+   "headline": {
+    "source": "Teresa Halbach's cousin",
+    "title": "A commutation “would send a painful message to Teresa’s family.”"
+   },
+   "img": "20270102-us-dassey/real/bg.jpg",
+   "fit": "cover",
    "focus": "50% 30%"
   },
   {
@@ -68,11 +69,11 @@
    "big": "NOBODY WON",
    "color": "white",
    "tag": "OUR TAKE",
-   "focus": "50% 20%",
-   "credit": "GOV. TONY EVERS · PHOTO: WIKIPEDIA",
+   "fit": "blur",
+   "credit": "PHOTO: VIA FOX6",
    "drop": true,
-   "img": "20270102-us-dassey/real/evers-0.jpg",
-   "fit": "cover"
+   "img": "20270102-us-dassey/real/news-2.jpg",
+   "focus": "50% 30%"
   },
   {
    "at": "verdict",

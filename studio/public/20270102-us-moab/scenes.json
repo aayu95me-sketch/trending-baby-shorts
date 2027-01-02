@@ -5,14 +5,14 @@
  "scenes": [
   {
    "at": 0,
-   "big": "WHY SO BIG?",
+   "big": "ONE TINY ISLAND",
    "color": "red",
    "tag": "MOTHER OF ALL BOMBS",
-   "focus": "28% 40%",
-   "credit": "VIDEO STILL: CENTCOM · PHOTO: U.S. AIR FORCE",
+   "focus": "40% 40%",
+   "credit": "PHOTO: U.S. AIR FORCE · VIDEO STILL: CENTCOM",
    "videos": [
-    "20270102-us-moab/real/blast-0.jpg",
-    "20270102-us-moab/real/bomb-0.jpg"
+    "20270102-us-moab/real/bomb-c.jpg",
+    "20270102-us-moab/real/blast-0c.jpg"
    ],
    "fit": "cover"
   },
@@ -42,7 +42,7 @@
    "color": "red",
    "tag": "THE U.S. MILITARY SAYS",
    "focus": "55% 50%",
-   "credit": "PHOTOS: NASA VIA WIKIPEDIA · NAVCENT, 2020",
+   "credit": "PHOTOS: VIA WIKIPEDIA · NAVCENT, 2020",
    "videos": [
     "20270102-us-moab/real/more-4.jpg",
     "20270102-us-moab/real/ships-1.jpg"
@@ -67,7 +67,7 @@
    "big": "TOO SLOW",
    "color": "red",
    "tag": "TO GO DEEP INTO IRAN",
-   "focus": "88% 40%",
+   "focus": "78% 40%",
    "credit": "PHOTO: VIA TWZ, 2015",
    "img": "20270102-us-moab/real/more-3.jpg",
    "fit": "cover"
@@ -80,7 +80,7 @@
    "focus": "28% 40%",
    "credit": "VIDEO STILL: CENTCOM",
    "drop": true,
-   "img": "20270102-us-moab/real/blast-3.jpg",
+   "img": "20270102-us-moab/real/blast-3c.jpg",
    "fit": "cover"
   },
   {
@@ -93,7 +93,7 @@
    "ask": "MESSAGE OR OVERKILL?",
    "videos": [
     "20270102-us-moab/real/more-0.jpg",
-    "20270102-us-moab/real/blast-0.jpg"
+    "20270102-us-moab/real/blast-0c.jpg"
    ],
    "fit": "cover",
    "note": "FOLLOW FOR THE NEXT DEBATE",
