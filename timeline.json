@@ -1,0 +1,589 @@
+{
+ "total": 34.687,
+ "voice": "20270102-us-starry/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Someone just threw red paint at The Starry Night. The real one, in New York.",
+   "end": 5.2
+  },
+  {
+   "start": 5.2,
+   "text": "Is it ruined?",
+   "end": 6.813
+  },
+  {
+   "start": 6.813,
+   "text": "New Year's afternoon. A man steps past the rope at MoMA, and Van Gogh's sky turns red.",
+   "end": 12.336
+  },
+  {
+   "start": 12.82,
+   "text": "People yell at him to get out. It's a protest over Gaza.",
+   "end": 17.467
+  },
+  {
+   "start": 17.582,
+   "text": "But look closer. That red isn't on the canvas. It's on the glass, and the frame.",
+   "end": 22.901
+  },
+  {
+   "start": 23.293,
+   "text": "Our take? The hero here is a sheet of glass.",
+   "end": 26.858
+  },
+  {
+   "start": 27.428,
+   "text": "The answer? MoMA says the painting is unharmed. But it's off view, with no return date.",
+   "end": 33.687
+  }
+ ],
+ "words": [
+  {
+   "w": "Someone",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "w": "just",
+   "start": 0.82,
+   "end": 1.02
+  },
+  {
+   "w": "threw",
+   "start": 1.04,
+   "end": 1.26
+  },
+  {
+   "w": "red",
+   "start": 1.28,
+   "end": 1.58
+  },
+  {
+   "w": "paint",
+   "start": 1.6,
+   "end": 1.86
+  },
+  {
+   "w": "at",
+   "start": 1.88,
+   "end": 2.06
+  },
+  {
+   "w": "The",
+   "start": 2.08,
+   "end": 2.2
+  },
+  {
+   "w": "Starry",
+   "start": 2.22,
+   "end": 2.58
+  },
+  {
+   "w": "Night.",
+   "start": 2.6,
+   "end": 3.0
+  },
+  {
+   "w": "The",
+   "start": 3.02,
+   "end": 3.14
+  },
+  {
+   "w": "real",
+   "start": 3.16,
+   "end": 3.44
+  },
+  {
+   "w": "one,",
+   "start": 3.46,
+   "end": 3.878
+  },
+  {
+   "w": "in",
+   "start": 3.898,
+   "end": 3.98
+  },
+  {
+   "w": "New",
+   "start": 4.0,
+   "end": 4.06
+  },
+  {
+   "w": "York.",
+   "start": 4.08,
+   "end": 4.88
+  },
+  {
+   "w": "Is",
+   "start": 5.2,
+   "end": 5.28
+  },
+  {
+   "w": "it",
+   "start": 5.3,
+   "end": 5.4
+  },
+  {
+   "w": "ruined?",
+   "start": 5.42,
+   "end": 6.22
+  },
+  {
+   "w": "New",
+   "start": 6.813,
+   "end": 7.26
+  },
+  {
+   "w": "Year's",
+   "start": 7.28,
+   "end": 7.54
+  },
+  {
+   "w": "afternoon.",
+   "start": 7.56,
+   "end": 8.16
+  },
+  {
+   "w": "A",
+   "start": 8.18,
+   "end": 8.24
+  },
+  {
+   "w": "man",
+   "start": 8.26,
+   "end": 8.44
+  },
+  {
+   "w": "steps",
+   "start": 8.46,
+   "end": 8.72
+  },
+  {
+   "w": "past",
+   "start": 8.74,
+   "end": 9.2
+  },
+  {
+   "w": "the",
+   "start": 9.22,
+   "end": 9.44
+  },
+  {
+   "w": "rope",
+   "start": 9.46,
+   "end": 9.64
+  },
+  {
+   "w": "at",
+   "start": 9.66,
+   "end": 9.76
+  },
+  {
+   "w": "MoMA,",
+   "start": 9.78,
+   "end": 10.36
+  },
+  {
+   "w": "and",
+   "start": 10.38,
+   "end": 10.52
+  },
+  {
+   "w": "Van",
+   "start": 10.54,
+   "end": 10.7
+  },
+  {
+   "w": "Gogh's",
+   "start": 10.72,
+   "end": 11.08
+  },
+  {
+   "w": "sky",
+   "start": 11.1,
+   "end": 11.34
+  },
+  {
+   "w": "turns",
+   "start": 11.36,
+   "end": 11.68
+  },
+  {
+   "w": "red.",
+   "start": 11.7,
+   "end": 12.5
+  },
+  {
+   "w": "People",
+   "start": 12.82,
+   "end": 12.98
+  },
+  {
+   "w": "yell",
+   "start": 13.0,
+   "end": 13.22
+  },
+  {
+   "w": "at",
+   "start": 13.24,
+   "end": 13.34
+  },
+  {
+   "w": "him",
+   "start": 13.36,
+   "end": 13.46
+  },
+  {
+   "w": "to",
+   "start": 13.48,
+   "end": 13.56
+  },
+  {
+   "w": "get",
+   "start": 13.58,
+   "end": 13.992
+  },
+  {
+   "w": "out.",
+   "start": 14.012,
+   "end": 14.812
+  },
+  {
+   "w": "It's",
+   "start": 15.604,
+   "end": 15.8
+  },
+  {
+   "w": "a",
+   "start": 15.82,
+   "end": 15.96
+  },
+  {
+   "w": "protest",
+   "start": 15.98,
+   "end": 16.12
+  },
+  {
+   "w": "over",
+   "start": 16.14,
+   "end": 16.38
+  },
+  {
+   "w": "Gaza.",
+   "start": 16.4,
+   "end": 17.2
+  },
+  {
+   "w": "But",
+   "start": 17.582,
+   "end": 17.721
+  },
+  {
+   "w": "look",
+   "start": 17.741,
+   "end": 17.88
+  },
+  {
+   "w": "closer.",
+   "start": 17.9,
+   "end": 18.7
+  },
+  {
+   "w": "That",
+   "start": 19.0,
+   "end": 19.08
+  },
+  {
+   "w": "red",
+   "start": 19.1,
+   "end": 19.3
+  },
+  {
+   "w": "isn't",
+   "start": 19.32,
+   "end": 19.94
+  },
+  {
+   "w": "on",
+   "start": 19.96,
+   "end": 20.08
+  },
+  {
+   "w": "the",
+   "start": 20.1,
+   "end": 20.2
+  },
+  {
+   "w": "canvas.",
+   "start": 20.22,
+   "end": 21.02
+  },
+  {
+   "w": "It's",
+   "start": 21.16,
+   "end": 21.3
+  },
+  {
+   "w": "on",
+   "start": 21.32,
+   "end": 21.4
+  },
+  {
+   "w": "the",
+   "start": 21.42,
+   "end": 21.5
+  },
+  {
+   "w": "glass,",
+   "start": 21.52,
+   "end": 21.84
+  },
+  {
+   "w": "and",
+   "start": 21.86,
+   "end": 22.02
+  },
+  {
+   "w": "the",
+   "start": 22.04,
+   "end": 22.12
+  },
+  {
+   "w": "frame.",
+   "start": 22.14,
+   "end": 22.94
+  },
+  {
+   "w": "Our",
+   "start": 23.293,
+   "end": 23.82
+  },
+  {
+   "w": "take?",
+   "start": 23.84,
+   "end": 24.367
+  },
+  {
+   "w": "The",
+   "start": 24.387,
+   "end": 24.44
+  },
+  {
+   "w": "hero",
+   "start": 24.46,
+   "end": 24.72
+  },
+  {
+   "w": "here",
+   "start": 24.74,
+   "end": 25.02
+  },
+  {
+   "w": "is",
+   "start": 25.04,
+   "end": 25.34
+  },
+  {
+   "w": "a",
+   "start": 25.36,
+   "end": 25.58
+  },
+  {
+   "w": "sheet",
+   "start": 25.6,
+   "end": 25.7
+  },
+  {
+   "w": "of",
+   "start": 25.72,
+   "end": 25.82
+  },
+  {
+   "w": "glass.",
+   "start": 25.84,
+   "end": 26.64
+  },
+  {
+   "w": "The",
+   "start": 27.428,
+   "end": 28.228
+  },
+  {
+   "w": "answer?",
+   "start": 28.38,
+   "end": 29.18
+  },
+  {
+   "w": "MoMA",
+   "start": 29.346,
+   "end": 29.58
+  },
+  {
+   "w": "says",
+   "start": 29.6,
+   "end": 29.68
+  },
+  {
+   "w": "the",
+   "start": 29.7,
+   "end": 29.86
+  },
+  {
+   "w": "painting",
+   "start": 29.88,
+   "end": 30.08
+  },
+  {
+   "w": "is",
+   "start": 30.1,
+   "end": 30.28
+  },
+  {
+   "w": "unharmed.",
+   "start": 30.3,
+   "end": 31.1
+  },
+  {
+   "w": "But",
+   "start": 31.701,
+   "end": 31.76
+  },
+  {
+   "w": "it's",
+   "start": 31.78,
+   "end": 31.96
+  },
+  {
+   "w": "off",
+   "start": 31.98,
+   "end": 32.1
+  },
+  {
+   "w": "view,",
+   "start": 32.12,
+   "end": 32.34
+  },
+  {
+   "w": "with",
+   "start": 32.36,
+   "end": 32.94
+  },
+  {
+   "w": "no",
+   "start": 32.96,
+   "end": 33.16
+  },
+  {
+   "w": "return",
+   "start": 33.18,
+   "end": 33.44
+  },
+  {
+   "w": "date.",
+   "start": 33.46,
+   "end": 33.687
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "why": 5.2,
+  "rope": 6.813,
+  "red": 10.38,
+  "yell": 12.82,
+  "glass": 17.582,
+  "take": 23.293,
+  "verdict": 27.428
+ },
+ "numbers": [],
+ "heard": [
+  "Someone",
+  "just",
+  "threw",
+  "red",
+  "paint",
+  "at",
+  "the",
+  "starry",
+  "night,",
+  "the",
+  "real",
+  "one,",
+  "in",
+  "New",
+  "York.",
+  "Is",
+  "it",
+  "ruined?",
+  "New",
+  "Year's",
+  "Afternoon.",
+  "a",
+  "man",
+  "steps",
+  "past",
+  "the",
+  "rope",
+  "at",
+  "MoMA,",
+  "and",
+  "Van",
+  "Gogh's",
+  "sky",
+  "turns",
+  "red.",
+  "People",
+  "yell",
+  "at",
+  "him",
+  "to",
+  "get",
+  "out.",
+  "out.",
+  "It's",
+  "a",
+  "over",
+  "Gaza.",
+  "But",
+  "closer.",
+  "That",
+  "red",
+  "isn't",
+  "on",
+  "the",
+  "canvas.",
+  "It's",
+  "on",
+  "the",
+  "glass.",
+  "and",
+  "the",
+  "frame.",
+  "Artec?",
+  "The",
+  "hero",
+  "here",
+  "is",
+  "a",
+  "sheet",
+  "of",
+  "glass.",
+  "The",
+  "answer?",
+  "answer?",
+  "Moma",
+  "says",
+  "the",
+  "painting",
+  "is",
+  "unharmed,",
+  "but",
+  "it's",
+  "off",
+  "view",
+  "with",
+  "no",
+  "return",
+  "date."
+ ]
+}
