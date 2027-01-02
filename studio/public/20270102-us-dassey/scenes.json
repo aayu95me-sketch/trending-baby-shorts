@@ -1,0 +1,94 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: AP VIA PBS · FOX6 MILWAUKEE",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "LIFE SENTENCE CUT",
+   "color": "red",
+   "tag": "\"MAKING A MURDERER\"",
+   "focus": "78% 20%",
+   "credit": "PHOTO: AP VIA AOL",
+   "img": "20270102-us-dassey/real/news-3.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "why",
+   "big": "IS HE FREE?",
+   "color": "gold",
+   "tag": "BRENDAN DASSEY",
+   "focus": "48% 30%",
+   "credit": "PHOTO: VIA FOX6",
+   "img": "20270102-us-dassey/real/news-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "kid",
+   "big": "CONFESSED AT 16",
+   "color": "white",
+   "tag": "TERESA HALBACH CASE, 2005",
+   "focus": "45% 40%",
+   "credit": "PHOTO: VIA FOX6",
+   "img": "20270102-us-dassey/real/news-1.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "now",
+   "big": "\"MADE UP\"",
+   "color": "gold",
+   "tag": "HIS WORDS, DEC 11 HEARING",
+   "focus": "52% 30%",
+   "credit": "PHOTO: VIA WBAY",
+   "img": "20270102-us-dassey/real/news-5.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "evidence",
+   "big": "NO PHYSICAL EVIDENCE",
+   "color": "red",
+   "tag": "BUT A VIDEO CONFESSION",
+   "focus": "88% 30%",
+   "credit": "PHOTO: VIA NBC NEWS",
+   "img": "20270102-us-dassey/real/news-6.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "family",
+   "tag": "HER FAMILY",
+   "fit": "blur",
+   "credit": "PHOTO: VIA FOX6",
+   "big": "\"A PAINFUL MESSAGE\"",
+   "color": "white",
+   "img": "20270102-us-dassey/real/news-2.jpg",
+   "focus": "50% 30%"
+  },
+  {
+   "at": "take",
+   "big": "NOBODY WON",
+   "color": "white",
+   "tag": "OUR TAKE",
+   "focus": "50% 20%",
+   "credit": "GOV. TONY EVERS · PHOTO: WIKIPEDIA",
+   "drop": true,
+   "img": "20270102-us-dassey/real/evers-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "verdict",
+   "big": "NOT FREE UNTIL 2036",
+   "color": "green",
+   "tag": "COMMUTED, NOT PARDONED",
+   "focus": "60% 25%",
+   "credit": "PHOTOS: VIA FOX6 · AP VIA AOL",
+   "ask": "TOO SOON OR TOO LATE?",
+   "videos": [
+    "20270102-us-dassey/real/news-0.jpg",
+    "20270102-us-dassey/real/news-3.jpg"
+   ],
+   "fit": "cover",
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "drop": true
+  }
+ ]
+}

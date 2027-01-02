@@ -1,0 +1,103 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: CENTCOM · THE AVIATIONIST · TWZ",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "WHY SO BIG?",
+   "color": "red",
+   "tag": "MOTHER OF ALL BOMBS",
+   "focus": "28% 40%",
+   "credit": "VIDEO STILL: CENTCOM · PHOTO: U.S. AIR FORCE",
+   "videos": [
+    "20270102-us-moab/real/blast-0.jpg",
+    "20270102-us-moab/real/bomb-0.jpg"
+   ],
+   "fit": "cover"
+  },
+  {
+   "at": "why",
+   "big": "WHY HERE?",
+   "color": "gold",
+   "tag": "0.1 SQUARE MILE",
+   "focus": "45% 45%",
+   "credit": "IMAGE: GOOGLE EARTH VIA TWZ",
+   "img": "20270102-us-moab/real/island-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "island",
+   "big": "FARSI ISLAND",
+   "color": "white",
+   "tag": "2016: 10 U.S. SAILORS HELD HERE",
+   "focus": "35% 30%",
+   "credit": "MAP: GOOGLE EARTH VIA TWZ",
+   "img": "20270102-us-moab/real/island-1.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "ships",
+   "big": "THREAT TO SHIPS",
+   "color": "red",
+   "tag": "THE U.S. MILITARY SAYS",
+   "focus": "55% 50%",
+   "credit": "PHOTOS: NASA VIA WIKIPEDIA · NAVCENT, 2020",
+   "videos": [
+    "20270102-us-moab/real/more-4.jpg",
+    "20270102-us-moab/real/ships-1.jpg"
+   ],
+   "fit": "cover"
+  },
+  {
+   "at": "plane",
+   "big": "NOT A BOMBER",
+   "color": "gold",
+   "tag": "A CARGO PLANE DROPS IT",
+   "focus": "50% 50%",
+   "credit": "PHOTO: WIKIPEDIA · VIDEO STILL: CENTCOM",
+   "videos": [
+    "20270102-us-moab/real/more-2.jpg",
+    "20270102-us-moab/real/blast-2.jpg"
+   ],
+   "fit": "cover"
+  },
+  {
+   "at": "risk",
+   "big": "TOO SLOW",
+   "color": "red",
+   "tag": "TO GO DEEP INTO IRAN",
+   "focus": "88% 40%",
+   "credit": "PHOTO: VIA TWZ, 2015",
+   "img": "20270102-us-moab/real/more-3.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "take",
+   "big": "LOUD MESSAGE",
+   "color": "white",
+   "tag": "OUR TAKE",
+   "focus": "28% 40%",
+   "credit": "VIDEO STILL: CENTCOM",
+   "drop": true,
+   "img": "20270102-us-moab/real/blast-3.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "verdict",
+   "big": "BUILT TO SCARE",
+   "color": "green",
+   "tag": "EXPERTS SAY",
+   "focus": "28% 50%",
+   "credit": "PHOTO: WIKIPEDIA · VIDEO STILL: CENTCOM",
+   "ask": "MESSAGE OR OVERKILL?",
+   "videos": [
+    "20270102-us-moab/real/more-0.jpg",
+    "20270102-us-moab/real/blast-0.jpg"
+   ],
+   "fit": "cover",
+   "note": "FOLLOW FOR THE NEXT DEBATE",
+   "drop": true
+  }
+ ]
+}

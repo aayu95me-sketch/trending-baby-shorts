@@ -1,0 +1,91 @@
+{
+ "banner": "SETTLE THE DEBATE",
+ "note": "SOURCE: MoMA STATEMENT VIA NL TIMES · YAHOO",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "THE REAL ONE",
+   "color": "red",
+   "tag": "THE STARRY NIGHT, MoMA",
+   "focus": "72% 40%",
+   "credit": "PHOTO: VIA LB.UA",
+   "img": "20270102-us-starry/real/red-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "why",
+   "big": "RUINED?",
+   "color": "gold",
+   "tag": "VAN GOGH, 1889",
+   "focus": "50% 20%",
+   "credit": "VAN GOGH SELF-PORTRAIT · WIKIPEDIA",
+   "img": "20270102-us-starry/real/gogh-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "rope",
+   "big": "PAST THE ROPE",
+   "color": "white",
+   "tag": "JAN 1, ABOUT 3:20 PM",
+   "focus": "35% 40%",
+   "credit": "PHOTO: VIA YAHOO",
+   "img": "20270102-us-starry/real/paint-0.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "red",
+   "big": "RED SKY",
+   "color": "red",
+   "tag": "NEW YEAR'S DAY",
+   "focus": "45% 40%",
+   "credit": "PHOTO: VIA LA VOCE DI NEW YORK",
+   "img": "20270102-us-starry/real/red-3.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "yell",
+   "big": "\"GET OUT!\"",
+   "color": "gold",
+   "tag": "VISITORS SHOUT AT HIM",
+   "focus": "92% 40%",
+   "credit": "PHOTO: VIA NEW YORK POST",
+   "img": "20270102-us-starry/real/red-7.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "glass",
+   "big": "LOOK CLOSER",
+   "color": "white",
+   "tag": "GLASS + FRAME, NOT CANVAS",
+   "focus": "88% 40%",
+   "credit": "PHOTO: VIA NEWSGRAM",
+   "drop": true,
+   "img": "20270102-us-starry/real/red-4.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "take",
+   "big": "THANK THE GLASS",
+   "color": "gold",
+   "tag": "OUR TAKE",
+   "focus": "62% 40%",
+   "credit": "PHOTO: VIA IBTIMES",
+   "img": "20270102-us-starry/real/red-8.jpg",
+   "fit": "cover"
+  },
+  {
+   "at": "verdict",
+   "big": "NOT RUINED",
+   "color": "green",
+   "tag": "MoMA: \"NO CHANGE\"",
+   "focus": "35% 40%",
+   "credit": "THE STARRY NIGHT, VINCENT VAN GOGH",
+   "drop": true,
+   "ask": "PROTEST OR VANDALISM?",
+   "img": "20270102-us-starry/real/art-0.jpg",
+   "fit": "cover",
+   "note": "FOLLOW FOR THE NEXT DEBATE"
+  }
+ ]
+}
