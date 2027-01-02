@@ -1,0 +1,109 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: FILMIBEAT · TALKESPORT · PINKVILLA · OUTLOOK",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "SCOUT-KAASH ALAG",
+   "color": "red",
+   "tag": "YOUTUBE LIVE · 1 JANUARY 2027",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "0% 50%"
+  },
+  {
+   "at": "bb",
+   "big": "'SHE IS MY FIANCEE'",
+   "color": "gold",
+   "tag": "SCOUT · BIGG BOSS 20 · NOV 2026",
+   "credit": "PHOTO: PINKVILLA",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/fi-0.jpg",
+   "focus": "25% 50%"
+  },
+  {
+   "at": "fi",
+   "big": "PEHLI BAAR BOLA",
+   "color": "gold",
+   "tag": "5-6 SAAL KA RISHTA",
+   "credit": "PHOTO: BUSINESS UPTURN",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/ka-0.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "lekin",
+   "big": "LOVE GILL CONTROVERSY",
+   "color": "red",
+   "tag": "SHOW PE BAWAAL",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "0% 40%"
+  },
+  {
+   "at": "finale",
+   "big": "FINALE MEIN GAYAB",
+   "color": "red",
+   "tag": "KAASHVI NAHI AAYI · 20 DEC",
+   "credit": "PHOTO: OUTLOOK INDIA",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/fn-0.jpg",
+   "focus": "70% 50%"
+  },
+  {
+   "at": "q",
+   "big": "KISKI GALTI?",
+   "color": "red",
+   "tag": "ASLI DOUBT",
+   "credit": "PHOTO: TALKESPORT",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-3.jpg",
+   "focus": "30% 50%"
+  },
+  {
+   "at": "galti",
+   "big": "'GALTI MERI HAI'",
+   "color": "green",
+   "tag": "SCOUT KE APNE SHABD",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "0% 50%",
+   "drop": true
+  },
+  {
+   "at": "hate",
+   "big": "HATE MAT BHEJO",
+   "color": "gold",
+   "tag": "'HUM DOST RAHENGE'",
+   "credit": "PHOTO: DAILY JAGRAN",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/ka-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "chup",
+   "big": "KAASHVI CHUP",
+   "color": "gold",
+   "tag": "AB TAK KOI BAYAN NAHI",
+   "credit": "PHOTO: FILMIBEAT",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "100% 50%"
+  },
+  {
+   "at": "verdict",
+   "big": "GALTI SCOUT NE MAANI",
+   "color": "green",
+   "tag": "KAASHVI KO BLAME MAT KARO",
+   "credit": "PHOTO: OUTLOOK INDIA · FILMIBEAT",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/fn-0.jpg",
+   "focus": "50% 50%",
+   "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
+  }
+ ]
+}
