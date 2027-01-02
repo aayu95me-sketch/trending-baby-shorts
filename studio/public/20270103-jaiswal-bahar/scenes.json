@@ -1,0 +1,99 @@
+{
+ "banner": "DOUBT CLEAR",
+ "note": "SOURCE: TRIBUNE · TELANGANA TODAY · CREX · CRICTRACKER",
+ "loopTail": 1.5,
+ "scenes": [
+  {
+   "at": 0,
+   "big": "JAISWAL 117 (71)",
+   "color": "gold",
+   "tag": "MUMBAI vs UP · 2 JANUARY",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "aaj",
+   "big": "TEAM MEIN NAAM NAHI",
+   "color": "red",
+   "tag": "IND vs ZIM · PEHLA ODI · 3 JANUARY",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "record",
+   "big": "5VA SHATAK",
+   "color": "gold",
+   "tag": "VIJAY HAZARE RECORD BARABAR",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "lekin",
+   "big": "ZIMBABWE ODI: BAHAR",
+   "color": "red",
+   "tag": "781 RUN KE BAAD BHI",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "socho",
+   "big": "PHIR BHI TV PE",
+   "color": "red",
+   "tag": "MATCH 2 BAJE SE",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "q",
+   "big": "SELECTORS BHOOL GAYE?",
+   "color": "red",
+   "tag": "ASLI DOUBT",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "gill",
+   "big": "GILL NE BATAYA THA",
+   "color": "gold",
+   "tag": "DECEMBER 2026",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": "camp",
+   "big": "TEST CAMP MEIN",
+   "color": "green",
+   "tag": "5 JANUARY SE · BENGALURU",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%",
+   "drop": true
+  },
+  {
+   "at": "verdict",
+   "big": "AB AUSTRALIA KI BAARI",
+   "color": "green",
+   "tag": "PEHLA TEST 21 JANUARY · NAGPUR",
+   "credit": "",
+   "fit": "cover",
+   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "focus": "50% 50%",
+   "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
+  }
+ ]
+}
