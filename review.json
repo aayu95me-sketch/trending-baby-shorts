@@ -1,0 +1,27 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Unverified claim: Jaiswal scored 117 runs yesterday (no source)",
+    "Unverified claim: Season record’s fifth century equals Vijay Hazare record (no source)",
+    "Speculative claim: selectors have ‘forgotten’ Jaiswal (rumour)",
+    "Speculative claim: Jaiswal being prepared for Australia (no official confirmation)"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "Repeated word ‘aaj aaj’ sounds unnatural",
+    "Use of ‘q’ instead of ‘kyun’ is overly shorthand",
+    "Mix of English ‘Season’, ‘verdict’ with Hindi may feel jarring for Delhi youth"
+   ],
+   "one_line_verdict": "Script contains several unverified/speculative claims and minor Hinglish awkwardness; no hook options provided."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}

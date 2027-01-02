@@ -1,0 +1,530 @@
+{
+ "total": 28.918,
+ "voice": "20270103-jaiswal-bahar/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Jaiswal ne kal ek sau satrah maare. Aur aaj, India ki team mein naam hi nahi!",
+   "end": 4.728
+  },
+  {
+   "start": 5.19,
+   "text": "Season ka paanchva shatak, Vijay Hazare record ki barabari. Lekin Zimbabwe ke khilaaf, woh bahar.",
+   "end": 11.193
+  },
+  {
+   "start": 11.5,
+   "text": "Socho itne run banao, phir bhi match TV pe dekho.",
+   "end": 14.773
+  },
+  {
+   "start": 15.118,
+   "text": "Toh kya selectors bhool gaye?",
+   "end": 17.763
+  },
+  {
+   "start": 17.763,
+   "text": "Gill ne pehle hi bataya tha, Test wale zyadatar khiladi camp mein jayenge.",
+   "end": 21.009
+  },
+  {
+   "start": 21.34,
+   "text": "Aur Jaiswal? Unhe usi camp mein jaana hai.",
+   "end": 23.685
+  },
+  {
+   "start": 23.878,
+   "text": "Toh jawab: Jaiswal bhoole nahi gaye, Australia ke liye taiyar ho rahe hain.",
+   "end": 27.918
+  }
+ ],
+ "words": [
+  {
+   "w": "Jaiswal",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "w": "ne",
+   "start": 0.74,
+   "end": 0.86
+  },
+  {
+   "w": "kal",
+   "start": 0.88,
+   "end": 1.1
+  },
+  {
+   "w": "ek",
+   "start": 1.12,
+   "end": 1.54
+  },
+  {
+   "w": "sau",
+   "start": 1.56,
+   "end": 1.72
+  },
+  {
+   "w": "satrah",
+   "start": 1.74,
+   "end": 2.06
+  },
+  {
+   "w": "maare.",
+   "start": 2.08,
+   "end": 2.59
+  },
+  {
+   "w": "Aur",
+   "start": 2.61,
+   "end": 2.98
+  },
+  {
+   "w": "aaj,",
+   "start": 3.0,
+   "end": 3.509
+  },
+  {
+   "w": "India",
+   "start": 3.529,
+   "end": 3.86
+  },
+  {
+   "w": "ki",
+   "start": 3.88,
+   "end": 3.96
+  },
+  {
+   "w": "team",
+   "start": 3.98,
+   "end": 4.12
+  },
+  {
+   "w": "mein",
+   "start": 4.14,
+   "end": 4.22
+  },
+  {
+   "w": "naam",
+   "start": 4.24,
+   "end": 4.37
+  },
+  {
+   "w": "hi",
+   "start": 4.39,
+   "end": 4.52
+  },
+  {
+   "w": "nahi!",
+   "start": 4.54,
+   "end": 5.17
+  },
+  {
+   "w": "Season",
+   "start": 5.19,
+   "end": 5.7
+  },
+  {
+   "w": "ka",
+   "start": 5.72,
+   "end": 5.948
+  },
+  {
+   "w": "paanchva",
+   "start": 5.968,
+   "end": 6.42
+  },
+  {
+   "w": "shatak,",
+   "start": 6.44,
+   "end": 6.72
+  },
+  {
+   "w": "Vijay",
+   "start": 6.74,
+   "end": 7.12
+  },
+  {
+   "w": "Hazare",
+   "start": 7.14,
+   "end": 7.48
+  },
+  {
+   "w": "record",
+   "start": 7.5,
+   "end": 7.8
+  },
+  {
+   "w": "ki",
+   "start": 7.82,
+   "end": 8.202
+  },
+  {
+   "w": "barabari.",
+   "start": 8.222,
+   "end": 8.603
+  },
+  {
+   "w": "Lekin",
+   "start": 8.623,
+   "end": 8.88
+  },
+  {
+   "w": "Zimbabwe",
+   "start": 8.9,
+   "end": 9.32
+  },
+  {
+   "w": "ke",
+   "start": 9.34,
+   "end": 9.42
+  },
+  {
+   "w": "khilaaf,",
+   "start": 9.44,
+   "end": 9.915
+  },
+  {
+   "w": "woh",
+   "start": 9.935,
+   "end": 10.0
+  },
+  {
+   "w": "bahar.",
+   "start": 10.02,
+   "end": 10.82
+  },
+  {
+   "w": "Socho",
+   "start": 11.5,
+   "end": 12.08
+  },
+  {
+   "w": "itne",
+   "start": 12.1,
+   "end": 12.64
+  },
+  {
+   "w": "run",
+   "start": 12.66,
+   "end": 12.82
+  },
+  {
+   "w": "banao,",
+   "start": 12.84,
+   "end": 13.521
+  },
+  {
+   "w": "phir",
+   "start": 13.541,
+   "end": 13.66
+  },
+  {
+   "w": "bhi",
+   "start": 13.68,
+   "end": 13.8
+  },
+  {
+   "w": "match",
+   "start": 13.82,
+   "end": 14.06
+  },
+  {
+   "w": "TV",
+   "start": 14.08,
+   "end": 14.36
+  },
+  {
+   "w": "pe",
+   "start": 14.38,
+   "end": 14.48
+  },
+  {
+   "w": "dekho.",
+   "start": 14.5,
+   "end": 15.098
+  },
+  {
+   "w": "Toh",
+   "start": 15.118,
+   "end": 15.716
+  },
+  {
+   "w": "kya",
+   "start": 15.736,
+   "end": 15.98
+  },
+  {
+   "w": "selectors",
+   "start": 16.0,
+   "end": 16.44
+  },
+  {
+   "w": "bhool",
+   "start": 16.46,
+   "end": 17.092
+  },
+  {
+   "w": "gaye?",
+   "start": 17.112,
+   "end": 17.743
+  },
+  {
+   "w": "Gill",
+   "start": 17.763,
+   "end": 17.932
+  },
+  {
+   "w": "ne",
+   "start": 17.952,
+   "end": 18.12
+  },
+  {
+   "w": "pehle",
+   "start": 18.14,
+   "end": 18.21
+  },
+  {
+   "w": "hi",
+   "start": 18.23,
+   "end": 18.3
+  },
+  {
+   "w": "bataya",
+   "start": 18.32,
+   "end": 18.703
+  },
+  {
+   "w": "tha,",
+   "start": 18.723,
+   "end": 19.107
+  },
+  {
+   "w": "Test",
+   "start": 19.127,
+   "end": 19.32
+  },
+  {
+   "w": "wale",
+   "start": 19.34,
+   "end": 19.5
+  },
+  {
+   "w": "zyadatar",
+   "start": 19.52,
+   "end": 19.74
+  },
+  {
+   "w": "khiladi",
+   "start": 19.76,
+   "end": 20.26
+  },
+  {
+   "w": "camp",
+   "start": 20.28,
+   "end": 20.58
+  },
+  {
+   "w": "mein",
+   "start": 20.6,
+   "end": 20.68
+  },
+  {
+   "w": "jayenge.",
+   "start": 20.7,
+   "end": 21.32
+  },
+  {
+   "w": "Aur",
+   "start": 21.34,
+   "end": 21.46
+  },
+  {
+   "w": "Jaiswal?",
+   "start": 21.48,
+   "end": 22.153
+  },
+  {
+   "w": "Unhe",
+   "start": 22.173,
+   "end": 22.72
+  },
+  {
+   "w": "usi",
+   "start": 22.74,
+   "end": 22.94
+  },
+  {
+   "w": "camp",
+   "start": 22.96,
+   "end": 23.16
+  },
+  {
+   "w": "mein",
+   "start": 23.18,
+   "end": 23.28
+  },
+  {
+   "w": "jaana",
+   "start": 23.3,
+   "end": 23.54
+  },
+  {
+   "w": "hai.",
+   "start": 23.56,
+   "end": 23.858
+  },
+  {
+   "w": "Toh",
+   "start": 23.878,
+   "end": 24.36
+  },
+  {
+   "w": "jawab:",
+   "start": 24.38,
+   "end": 24.973
+  },
+  {
+   "w": "Jaiswal",
+   "start": 24.993,
+   "end": 25.42
+  },
+  {
+   "w": "bhoole",
+   "start": 25.44,
+   "end": 25.82
+  },
+  {
+   "w": "nahi",
+   "start": 25.84,
+   "end": 26.0
+  },
+  {
+   "w": "gaye,",
+   "start": 26.02,
+   "end": 26.356
+  },
+  {
+   "w": "Australia",
+   "start": 26.376,
+   "end": 27.0
+  },
+  {
+   "w": "ke",
+   "start": 27.02,
+   "end": 27.12
+  },
+  {
+   "w": "liye",
+   "start": 27.14,
+   "end": 27.296
+  },
+  {
+   "w": "taiyar",
+   "start": 27.316,
+   "end": 27.66
+  },
+  {
+   "w": "ho",
+   "start": 27.68,
+   "end": 27.76
+  },
+  {
+   "w": "rahe",
+   "start": 27.78,
+   "end": 27.829
+  },
+  {
+   "w": "hain.",
+   "start": 27.849,
+   "end": 27.918
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "aaj": 2.61,
+  "record": 5.19,
+  "lekin": 8.623,
+  "socho": 11.5,
+  "q": 15.118,
+  "gill": 17.763,
+  "camp": 21.34,
+  "verdict": 23.878
+ },
+ "numbers": [],
+ "heard": [
+  "जैस्वाल",
+  "ने",
+  "कल",
+  "एक",
+  "सो",
+  "सत्रा",
+  "मारे",
+  "और",
+  "आज",
+  "यन्दिया",
+  "की",
+  "तीम",
+  "में",
+  "नामी",
+  "नहीं",
+  "सीजन",
+  "का",
+  "पाच्वाशा",
+  "ताख",
+  "विज़े",
+  "हजारे",
+  "रेकोट",
+  "की",
+  "बच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वाच्वा",
+  "लेकिं",
+  "जिंबाबदे",
+  "के",
+  "खिलाफ",
+  "वो",
+  "बाहर",
+  "सुचो",
+  "इतने",
+  "रन",
+  "बनाव",
+  "फिर",
+  "भी",
+  "मैच",
+  "तीवी",
+  "पे",
+  "देखो",
+  "क्या",
+  "सेलेक्टस",
+  "बूलते?",
+  "गिलने",
+  "पहली",
+  "बतायता,",
+  "टेस्ट",
+  "वाले",
+  "जियाद",
+  "तर्खेलाडी",
+  "क्याम्प",
+  "में",
+  "जाएंगे.",
+  "और",
+  "जैस्वाल",
+  "उने",
+  "उसी",
+  "कैंप",
+  "में",
+  "जाना",
+  "है",
+  "तो",
+  "जबाब",
+  "जैस्वाल",
+  "बहुले",
+  "नहीं",
+  "गए",
+  "अस्ट्रेलिया",
+  "के",
+  "लिए",
+  "तैयार",
+  "हो",
+  "रहें"
+ ]
+}
