@@ -1,0 +1,562 @@
+{
+ "total": 36.01,
+ "voice": "20270102-us-moab/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "America just dropped the Mother of All Bombs on one tiny island. Only its second time ever in combat.",
+   "end": 7.635
+  },
+  {
+   "start": 8.038,
+   "text": "Why there?",
+   "end": 9.494
+  },
+  {
+   "start": 9.494,
+   "text": "This is Farsi Island, an outpost of Iran's Revolutionary Guard, accused of threatening ships near Hormuz.",
+   "end": 15.533
+  },
+  {
+   "start": 15.728,
+   "text": "But here's the strange part. This bomb rolls out of a slow cargo plane, so flying it deep into Iran is risky.",
+   "end": 22.083
+  },
+  {
+   "start": 22.541,
+   "text": "Our take? Small target. Loud message.",
+   "end": 26.524
+  },
+  {
+   "start": 27.02,
+   "text": "The answer? The military hasn't explained the choice. But experts say this bomb is built to scare, not just destroy.",
+   "end": 35.01
+  }
+ ],
+ "words": [
+  {
+   "w": "America",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "w": "just",
+   "start": 1.02,
+   "end": 1.26
+  },
+  {
+   "w": "dropped",
+   "start": 1.28,
+   "end": 1.54
+  },
+  {
+   "w": "the",
+   "start": 1.56,
+   "end": 1.82
+  },
+  {
+   "w": "Mother",
+   "start": 1.84,
+   "end": 2.26
+  },
+  {
+   "w": "of",
+   "start": 2.28,
+   "end": 2.62
+  },
+  {
+   "w": "All",
+   "start": 2.64,
+   "end": 2.88
+  },
+  {
+   "w": "Bombs",
+   "start": 2.9,
+   "end": 3.3
+  },
+  {
+   "w": "on",
+   "start": 3.32,
+   "end": 3.64
+  },
+  {
+   "w": "one",
+   "start": 3.66,
+   "end": 3.94
+  },
+  {
+   "w": "tiny",
+   "start": 3.96,
+   "end": 4.32
+  },
+  {
+   "w": "island.",
+   "start": 4.34,
+   "end": 5.14
+  },
+  {
+   "w": "Only",
+   "start": 5.354,
+   "end": 5.58
+  },
+  {
+   "w": "its",
+   "start": 5.6,
+   "end": 5.7
+  },
+  {
+   "w": "second",
+   "start": 5.72,
+   "end": 5.94
+  },
+  {
+   "w": "time",
+   "start": 5.96,
+   "end": 6.18
+  },
+  {
+   "w": "ever",
+   "start": 6.2,
+   "end": 6.46
+  },
+  {
+   "w": "in",
+   "start": 6.48,
+   "end": 6.98
+  },
+  {
+   "w": "combat.",
+   "start": 7.0,
+   "end": 7.8
+  },
+  {
+   "w": "Why",
+   "start": 8.038,
+   "end": 8.24
+  },
+  {
+   "w": "there?",
+   "start": 8.26,
+   "end": 9.06
+  },
+  {
+   "w": "This",
+   "start": 9.494,
+   "end": 9.7
+  },
+  {
+   "w": "is",
+   "start": 9.72,
+   "end": 9.92
+  },
+  {
+   "w": "Farsi",
+   "start": 9.94,
+   "end": 10.4
+  },
+  {
+   "w": "Island,",
+   "start": 10.42,
+   "end": 11.18
+  },
+  {
+   "w": "an",
+   "start": 11.2,
+   "end": 11.26
+  },
+  {
+   "w": "outpost",
+   "start": 11.28,
+   "end": 11.6
+  },
+  {
+   "w": "of",
+   "start": 11.62,
+   "end": 11.76
+  },
+  {
+   "w": "Iran's",
+   "start": 11.78,
+   "end": 12.12
+  },
+  {
+   "w": "Revolutionary",
+   "start": 12.14,
+   "end": 12.62
+  },
+  {
+   "w": "Guard,",
+   "start": 12.64,
+   "end": 13.16
+  },
+  {
+   "w": "accused",
+   "start": 13.18,
+   "end": 13.46
+  },
+  {
+   "w": "of",
+   "start": 13.48,
+   "end": 13.68
+  },
+  {
+   "w": "threatening",
+   "start": 13.7,
+   "end": 13.92
+  },
+  {
+   "w": "ships",
+   "start": 13.94,
+   "end": 14.32
+  },
+  {
+   "w": "near",
+   "start": 14.34,
+   "end": 14.56
+  },
+  {
+   "w": "Hormuz.",
+   "start": 14.58,
+   "end": 15.38
+  },
+  {
+   "w": "But",
+   "start": 15.728,
+   "end": 16.0
+  },
+  {
+   "w": "here's",
+   "start": 16.02,
+   "end": 16.34
+  },
+  {
+   "w": "the",
+   "start": 16.36,
+   "end": 16.46
+  },
+  {
+   "w": "strange",
+   "start": 16.48,
+   "end": 16.76
+  },
+  {
+   "w": "part.",
+   "start": 16.78,
+   "end": 17.58
+  },
+  {
+   "w": "This",
+   "start": 17.645,
+   "end": 17.74
+  },
+  {
+   "w": "bomb",
+   "start": 17.76,
+   "end": 17.96
+  },
+  {
+   "w": "rolls",
+   "start": 17.98,
+   "end": 18.18
+  },
+  {
+   "w": "out",
+   "start": 18.2,
+   "end": 18.38
+  },
+  {
+   "w": "of",
+   "start": 18.4,
+   "end": 18.46
+  },
+  {
+   "w": "a",
+   "start": 18.48,
+   "end": 18.54
+  },
+  {
+   "w": "slow",
+   "start": 18.56,
+   "end": 18.96
+  },
+  {
+   "w": "cargo",
+   "start": 18.98,
+   "end": 19.4
+  },
+  {
+   "w": "plane,",
+   "start": 19.42,
+   "end": 19.84
+  },
+  {
+   "w": "so",
+   "start": 19.86,
+   "end": 19.9
+  },
+  {
+   "w": "flying",
+   "start": 19.92,
+   "end": 20.2
+  },
+  {
+   "w": "it",
+   "start": 20.22,
+   "end": 20.38
+  },
+  {
+   "w": "deep",
+   "start": 20.4,
+   "end": 20.62
+  },
+  {
+   "w": "into",
+   "start": 20.64,
+   "end": 20.86
+  },
+  {
+   "w": "Iran",
+   "start": 20.88,
+   "end": 21.14
+  },
+  {
+   "w": "is",
+   "start": 21.16,
+   "end": 21.3
+  },
+  {
+   "w": "risky.",
+   "start": 21.32,
+   "end": 22.12
+  },
+  {
+   "w": "Our",
+   "start": 22.541,
+   "end": 22.74
+  },
+  {
+   "w": "take?",
+   "start": 22.76,
+   "end": 23.56
+  },
+  {
+   "w": "Small",
+   "start": 23.74,
+   "end": 23.88
+  },
+  {
+   "w": "target.",
+   "start": 23.9,
+   "end": 24.7
+  },
+  {
+   "w": "Loud",
+   "start": 24.808,
+   "end": 25.2
+  },
+  {
+   "w": "message.",
+   "start": 25.22,
+   "end": 26.02
+  },
+  {
+   "w": "The",
+   "start": 27.02,
+   "end": 27.76
+  },
+  {
+   "w": "answer?",
+   "start": 27.78,
+   "end": 28.58
+  },
+  {
+   "w": "The",
+   "start": 29.027,
+   "end": 29.06
+  },
+  {
+   "w": "military",
+   "start": 29.08,
+   "end": 29.46
+  },
+  {
+   "w": "hasn't",
+   "start": 29.48,
+   "end": 29.78
+  },
+  {
+   "w": "explained",
+   "start": 29.8,
+   "end": 30.04
+  },
+  {
+   "w": "the",
+   "start": 30.06,
+   "end": 30.2
+  },
+  {
+   "w": "choice.",
+   "start": 30.22,
+   "end": 31.02
+  },
+  {
+   "w": "But",
+   "start": 31.34,
+   "end": 31.42
+  },
+  {
+   "w": "experts",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "w": "say",
+   "start": 31.7,
+   "end": 31.98
+  },
+  {
+   "w": "this",
+   "start": 32.0,
+   "end": 32.16
+  },
+  {
+   "w": "bomb",
+   "start": 32.18,
+   "end": 32.42
+  },
+  {
+   "w": "is",
+   "start": 32.44,
+   "end": 32.804
+  },
+  {
+   "w": "built",
+   "start": 32.824,
+   "end": 33.051
+  },
+  {
+   "w": "to",
+   "start": 33.071,
+   "end": 33.16
+  },
+  {
+   "w": "scare,",
+   "start": 33.18,
+   "end": 33.98
+  },
+  {
+   "w": "not",
+   "start": 34.209,
+   "end": 34.36
+  },
+  {
+   "w": "just",
+   "start": 34.38,
+   "end": 34.54
+  },
+  {
+   "w": "destroy.",
+   "start": 34.56,
+   "end": 35.01
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "why": 8.038,
+  "island": 9.494,
+  "ships": 13.18,
+  "plane": 15.728,
+  "risk": 19.86,
+  "take": 22.541,
+  "verdict": 27.02
+ },
+ "numbers": [],
+ "heard": [
+  "America",
+  "just",
+  "dropped",
+  "the",
+  "mother",
+  "of",
+  "all",
+  "bombs",
+  "on",
+  "one",
+  "tiny",
+  "island,",
+  "only",
+  "its",
+  "second",
+  "time",
+  "ever",
+  "in",
+  "combat.",
+  "combat.",
+  "Why",
+  "there?",
+  "This",
+  "is",
+  "Farsi",
+  "Island,",
+  "an",
+  "outpost",
+  "of",
+  "Iran's",
+  "revolutionary",
+  "guard,",
+  "accused",
+  "of",
+  "threatening",
+  "ships",
+  "near",
+  "Hormuz.",
+  "But",
+  "here's",
+  "the",
+  "strange",
+  "part,",
+  "this",
+  "bomb",
+  "rolls",
+  "out",
+  "of",
+  "a",
+  "slow",
+  "cargo",
+  "plane,",
+  "so",
+  "flying",
+  "it",
+  "deep",
+  "into",
+  "Iran",
+  "is",
+  "risky.",
+  "Art",
+  "take?",
+  "Small",
+  "target?",
+  "Loud",
+  "message.",
+  "The",
+  "answer?",
+  "The",
+  "military",
+  "hasn't",
+  "explained",
+  "the",
+  "choice,",
+  "but",
+  "experts",
+  "say",
+  "this",
+  "bomb",
+  "is",
+  "built",
+  "to",
+  "scare,",
+  "not",
+  "just",
+  "destroy."
+ ]
+}
