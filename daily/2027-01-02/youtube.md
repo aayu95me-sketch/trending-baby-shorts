@@ -1,7 +1,7 @@
 # YouTube, Doubt Clear, 2 Jan 2027 (MH CSV 1 Jan 22:35 IST)
 AI voice disclosure goes in every description footer: "Voice: AI-generated (Charon)." Schedule, never instant publish. Check Studio is on Doubt Clear (UCnr4ef3wsderFvW-CKri3ZQ), not Settle The Debate.
 
-## 1. New Year history, planned 2 Jan 09:30 IST (needs Ayush's OK)
+## 1. New Year history, SCHEDULED 2 Jan 10:15 IST, vC7NGmra2A0
 File: render-20270102-new-year-1jan; project files trending-baby/2027-01-02/new-year-1jan.mp4
 Title: 1 January ko hi naya saal kyun? Tareekh chuni kisne 🤔 #shorts
 Description:
@@ -33,7 +33,7 @@ Tags: rbi new notes, 100 rupee note band, 20 rupee note new, 10 rupee note new, 
 Pinned comment: Kabhi kisi ne aapka note lene se mana kiya? Kaunsa? 👇
 Related video: note gaddi (eI0l3Lh8080).
 
-## 3. Salman New Year photo, planned 2 Jan 17:30 IST (needs Ayush's OK)
+## 3. Salman New Year photo, SCHEDULED 2 Jan 17:30 IST, MFeXNR5hmHA
 File: render-20270102-salman-photo; project files trending-baby/2027-01-02/salman-photo.mp4
 Title: Salman ki New Year photo: shaadi pakki? Sach kya hai #shorts
 Description:
@@ -47,7 +47,7 @@ Voice: AI-generated (Charon).
 #salmankhan #iuliavantur #bollywood #newyear2027 #shorts
 Tags: salman khan new year photo, iulia vantur, salman khan iulia vantur, salman khan shaadi, salman khan girlfriend, salman khan 2027, koffee with karan salman khan
 Pinned comment: Aapko kya lagta hai, bhai shaadi karenge? 👇
-Related video: King box office (pick in Studio).
+Related video: King 4 din mein 167 crore (set).
 
 ## Dropped: Salary aayi, balance zero (Bank of Maharashtra), uploaded as cm0UthUrg3c, set back to PRIVATE (Ayush dropped it)
 File: render-20270102-bom-zero; project files trending-baby/2027-01-02/bom-zero.mp4
