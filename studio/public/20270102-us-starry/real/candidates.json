@@ -1,0 +1,51 @@
+{
+ "paint-0.jpg": {
+  "page": "https://www.yahoo.com/news/us/articles/vincent-van-gogh-original-starry-041852314.html",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://s.yimg.com/lo/mysterio/api/0df8e77319f008bceb9ef4dfa22b3390a37f18d6f2b8b350a6b69201809aff6e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparade_250%2F44cefa48282f9d0532467845b61566fb.jpg"
+ },
+ "paint-1.jpg": {
+  "page": "https://artdependence.com/articles/red-paint-thrown-at-van-goghs-starry-night-at-moma/",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://artdependence.com/media/45dfjpci/van_gogh_-_starry_night_-_google_art_project-1.jpg"
+ },
+ "paint-2.jpg": {
+  "page": "https://www.outlooktraveller.com/News/van-goghs-the-starry-night-vandalised-at-moma-in-new-york-painting-escapes-damage",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://media.assettype.com/outlooktraveller/import/outlooktraveller/public/uploads/articles/explore/Shutterstock_2141177241.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+ },
+ "paint-3.jpg": {
+  "page": "https://www.outlooktraveller.com/News/van-goghs-the-starry-night-vandalised-at-moma-in-new-york-painting-escapes-damage",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://media.assettype.com/outlooktraveller/import/outlooktraveller/public/uploads/articles/explore/Shutterstock_2141177241.png?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
+ },
+ "art-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/The_Starry_Night",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/VanGogh-starry_night_ballance1.jpg/1280px-VanGogh-starry_night_ballance1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "moma-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Museum_of_Modern_Art",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/MoMa_NY_USA_1.jpg/960px-MoMa_NY_USA_1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ },
+ "moma-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Scenes_of_modern_New_York._(1906)_(14753237236).jpg",
+  "title": "File:Scenes of modern New York. (1906) (14753237236).jpg",
+  "lic": "No restrictions",
+  "author": "Internet Archive Book Images",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Scenes_of_modern_New_York._%281906%29_%2814753237236%29.jpg/1280px-Scenes_of_modern_New_York._%281906%29_%2814753237236%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "moma-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:MANHATTAN,_NEW_YORK_30_-_Flickr_id_32656144758.jpg",
+  "title": "File:MANHATTAN, NEW YORK 30 - Flickr id 32656144758.jpg",
+  "lic": "CC BY 2.0",
+  "author": "Michael Beaton",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/MANHATTAN%2C_NEW_YORK_30_-_Flickr_id_32656144758.jpg/1280px-MANHATTAN%2C_NEW_YORK_30_-_Flickr_id_32656144758.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "gogh-0.jpg": {
+  "page": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+  "lic": "news photo (copyright of the publisher; used as news clip, Ayush's risk)",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/960px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+ }
+}
