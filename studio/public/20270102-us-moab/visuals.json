@@ -1,0 +1,66 @@
+{
+ "blast": [
+  {
+   "img": "https://theaviationist.com/wp-content/uploads/2027/01/EpicFuryMOAB_1.jpg"
+  },
+  {
+   "img": "https://www.twz.com/wp-content/uploads/2027/01/MC130-MOAB-IRAN.jpg"
+  },
+  {
+   "img": "https://www.globaltimes.cn/Portals/0/attachment/2027/2027-01-02/00493cb7-84e1-48b7-b1d5-0dd6ea5d341e.jpeg"
+  },
+  {
+   "og": "https://www.pravda.com.ua/eng/news/2027/01/02/8070422/"
+  },
+  {
+   "og": "https://www.kyivpost.com/post/94374"
+  }
+ ],
+ "island": [
+  {
+   "img": "https://www.twz.com/wp-content/uploads/2027/01/asd5.jpg"
+  },
+  {
+   "img": "https://www.twz.com/wp-content/uploads/2027/01/ad545.jpg"
+  },
+  {
+   "img": "https://www.globaltimes.cn/Portals/0/attachment/2027/2027-01-02/3fd63da2-17bb-49a1-8692-1a4e692f19e9.jpeg"
+  },
+  {
+   "wiki": "Farsi Island US sailors detained 2016",
+   "n": 2
+  }
+ ],
+ "bomb": [
+  {
+   "img": "https://www.twz.com/wp-content/uploads/2027/01/031108-F-1111S-101-copy.jpg"
+  },
+  {
+   "wiki": "GBU-43 Massive Ordnance Air Blast",
+   "n": 4
+  }
+ ],
+ "plane": [
+  {
+   "wiki": "MC-130J Commando II",
+   "n": 3
+  },
+  {
+   "wiki": "C-130 cargo ramp airdrop",
+   "n": 2
+  }
+ ],
+ "ships": [
+  {
+   "wiki": "Strait of Hormuz tanker ship",
+   "n": 3
+  }
+ ],
+ "clip": [
+  {
+   "yt": "ytsearch1:CENTCOM MOAB Farsi Island strike footage January 2027",
+   "start": 2,
+   "dur": 8
+  }
+ ]
+}

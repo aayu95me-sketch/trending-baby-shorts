@@ -1,0 +1,54 @@
+{
+ "news": [
+  {
+   "img": "https://images.foxtv.com/static.fox6now.com/www.fox6now.com/content/uploads/2026/12/1280/720/making-a-murderer-subject-brendan-dassey-seeks-early-prison-release-1.jpg?ve=1&tl=1"
+  },
+  {
+   "img": "https://images.foxtv.com/static.fox6now.com/www.fox6now.com/content/uploads/2026/12/932/524/brendan-dassey.jpg?ve=1&tl=1"
+  },
+  {
+   "img": "https://images.foxtv.com/static.fox6now.com/www.fox6now.com/content/uploads/2026/12/932/524/steven-avery-brendan-dassey.jpg?ve=1&tl=1"
+  },
+  {
+   "img": "https://hermes.media.static.aol.com/media/2027/01/01/9dab36a7-86db-39e4-8cc9-299cead78fd8/f3347468-6a8f-4ea1-9ebf-0af18f92b874.jpg"
+  },
+  {
+   "og": "https://www.pbs.org/newshour/nation/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan-dassey"
+  },
+  {
+   "og": "https://www.wbay.com/2027/01/01/gov-evers-grants-commutation-brendan-dassey-23-others/"
+  },
+  {
+   "og": "https://www.nbcnews.com/news/crime-courts/making-murderer-subject-brendan-dassey-asks-wisconsin-governor-pardon-commutation-n1061396"
+  },
+  {
+   "og": "https://globalnews.ca/news/3068303/wisconsin-attorney-general-plans-to-block-brendan-dasseys-release-from-jail"
+  },
+  {
+   "og": "https://www.wmtv15news.com/2027/01/01/gov-evers-commutes-sentence-making-murderer-brendan-dassey/"
+  }
+ ],
+ "teresa": [
+  {
+   "og": "https://en.wikipedia.org/wiki/Murder_of_Teresa_Halbach"
+  },
+  {
+   "og": "https://en.wikipedia.org/wiki/Making_a_Murderer"
+  }
+ ],
+ "evers": [
+  {
+   "og": "https://en.wikipedia.org/wiki/Tony_Evers"
+  }
+ ],
+ "place": [
+  {
+   "wiki": "Manitowoc County Courthouse Wisconsin",
+   "n": 2
+  },
+  {
+   "wiki": "Wisconsin prison correctional institution",
+   "n": 3
+  }
+ ]
+}
