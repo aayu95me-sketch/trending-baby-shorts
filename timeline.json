@@ -1,0 +1,568 @@
+{
+ "total": 35.797,
+ "voice": "20270102-us-dassey/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "The kid from Making a Murderer just had his life sentence cut.",
+   "end": 4.52
+  },
+  {
+   "start": 4.52,
+   "text": "So is Brendan Dassey finally free?",
+   "end": 7.422
+  },
+  {
+   "start": 7.422,
+   "text": "He was sixteen when he confessed to helping kill Teresa Halbach. Now he's thirty seven, and says he made it up.",
+   "end": 14.798
+  },
+  {
+   "start": 14.798,
+   "text": "No physical evidence tied him to it, but prosecutors say the confession was voluntary.",
+   "end": 20.243
+  },
+  {
+   "start": 20.5,
+   "text": "Her family called a shorter sentence a painful message.",
+   "end": 25.086
+  },
+  {
+   "start": 25.086,
+   "text": "Our take? Nobody here got what they wanted.",
+   "end": 28.558
+  },
+  {
+   "start": 28.558,
+   "text": "The answer? Not free, and not pardoned. He leaves prison in twenty thirty six, under supervision.",
+   "end": 34.797
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "kid",
+   "start": 0.14,
+   "end": 0.34
+  },
+  {
+   "w": "from",
+   "start": 0.36,
+   "end": 0.56
+  },
+  {
+   "w": "Making",
+   "start": 0.58,
+   "end": 0.8
+  },
+  {
+   "w": "a",
+   "start": 0.82,
+   "end": 0.94
+  },
+  {
+   "w": "Murderer",
+   "start": 0.96,
+   "end": 1.737
+  },
+  {
+   "w": "just",
+   "start": 1.757,
+   "end": 1.94
+  },
+  {
+   "w": "had",
+   "start": 1.96,
+   "end": 2.1
+  },
+  {
+   "w": "his",
+   "start": 2.12,
+   "end": 2.26
+  },
+  {
+   "w": "life",
+   "start": 2.28,
+   "end": 2.74
+  },
+  {
+   "w": "sentence",
+   "start": 2.76,
+   "end": 3.24
+  },
+  {
+   "w": "cut.",
+   "start": 3.26,
+   "end": 4.06
+  },
+  {
+   "w": "So",
+   "start": 4.52,
+   "end": 4.9
+  },
+  {
+   "w": "is",
+   "start": 4.92,
+   "end": 5.06
+  },
+  {
+   "w": "Brendan",
+   "start": 5.08,
+   "end": 5.3
+  },
+  {
+   "w": "Dassey",
+   "start": 5.32,
+   "end": 5.78
+  },
+  {
+   "w": "finally",
+   "start": 5.8,
+   "end": 6.04
+  },
+  {
+   "w": "free?",
+   "start": 6.06,
+   "end": 6.86
+  },
+  {
+   "w": "He",
+   "start": 7.422,
+   "end": 7.54
+  },
+  {
+   "w": "was",
+   "start": 7.56,
+   "end": 7.77
+  },
+  {
+   "w": "sixteen",
+   "start": 7.79,
+   "end": 8.0
+  },
+  {
+   "w": "when",
+   "start": 8.02,
+   "end": 8.5
+  },
+  {
+   "w": "he",
+   "start": 8.52,
+   "end": 8.66
+  },
+  {
+   "w": "confessed",
+   "start": 8.68,
+   "end": 8.98
+  },
+  {
+   "w": "to",
+   "start": 9.0,
+   "end": 9.14
+  },
+  {
+   "w": "helping",
+   "start": 9.16,
+   "end": 9.3
+  },
+  {
+   "w": "kill",
+   "start": 9.32,
+   "end": 9.54
+  },
+  {
+   "w": "Teresa",
+   "start": 9.56,
+   "end": 9.88
+  },
+  {
+   "w": "Halbach.",
+   "start": 9.9,
+   "end": 10.7
+  },
+  {
+   "w": "Now",
+   "start": 11.103,
+   "end": 11.26
+  },
+  {
+   "w": "he's",
+   "start": 11.28,
+   "end": 11.513
+  },
+  {
+   "w": "thirty",
+   "start": 11.533,
+   "end": 11.767
+  },
+  {
+   "w": "seven,",
+   "start": 11.787,
+   "end": 12.02
+  },
+  {
+   "w": "and",
+   "start": 12.04,
+   "end": 12.84
+  },
+  {
+   "w": "says",
+   "start": 12.9,
+   "end": 13.02
+  },
+  {
+   "w": "he",
+   "start": 13.04,
+   "end": 13.18
+  },
+  {
+   "w": "made",
+   "start": 13.2,
+   "end": 13.34
+  },
+  {
+   "w": "it",
+   "start": 13.36,
+   "end": 13.42
+  },
+  {
+   "w": "up.",
+   "start": 13.44,
+   "end": 14.24
+  },
+  {
+   "w": "No",
+   "start": 14.798,
+   "end": 15.0
+  },
+  {
+   "w": "physical",
+   "start": 15.02,
+   "end": 15.26
+  },
+  {
+   "w": "evidence",
+   "start": 15.28,
+   "end": 15.6
+  },
+  {
+   "w": "tied",
+   "start": 15.62,
+   "end": 15.88
+  },
+  {
+   "w": "him",
+   "start": 15.9,
+   "end": 16.02
+  },
+  {
+   "w": "to",
+   "start": 16.04,
+   "end": 16.2
+  },
+  {
+   "w": "it,",
+   "start": 16.22,
+   "end": 16.56
+  },
+  {
+   "w": "but",
+   "start": 16.58,
+   "end": 16.858
+  },
+  {
+   "w": "prosecutors",
+   "start": 16.878,
+   "end": 17.16
+  },
+  {
+   "w": "say",
+   "start": 17.18,
+   "end": 17.54
+  },
+  {
+   "w": "the",
+   "start": 17.56,
+   "end": 17.66
+  },
+  {
+   "w": "confession",
+   "start": 17.68,
+   "end": 18.06
+  },
+  {
+   "w": "was",
+   "start": 18.08,
+   "end": 18.32
+  },
+  {
+   "w": "voluntary.",
+   "start": 18.34,
+   "end": 19.14
+  },
+  {
+   "w": "Her",
+   "start": 20.5,
+   "end": 21.02
+  },
+  {
+   "w": "family",
+   "start": 21.04,
+   "end": 21.56
+  },
+  {
+   "w": "called",
+   "start": 21.58,
+   "end": 21.82
+  },
+  {
+   "w": "a",
+   "start": 21.84,
+   "end": 22.0
+  },
+  {
+   "w": "shorter",
+   "start": 22.02,
+   "end": 22.18
+  },
+  {
+   "w": "sentence",
+   "start": 22.2,
+   "end": 22.5
+  },
+  {
+   "w": "a",
+   "start": 22.52,
+   "end": 22.8
+  },
+  {
+   "w": "painful",
+   "start": 22.82,
+   "end": 23.2
+  },
+  {
+   "w": "message.",
+   "start": 23.22,
+   "end": 24.02
+  },
+  {
+   "w": "Our",
+   "start": 25.086,
+   "end": 25.726
+  },
+  {
+   "w": "take?",
+   "start": 25.746,
+   "end": 26.386
+  },
+  {
+   "w": "Nobody",
+   "start": 26.406,
+   "end": 26.66
+  },
+  {
+   "w": "here",
+   "start": 26.68,
+   "end": 26.92
+  },
+  {
+   "w": "got",
+   "start": 26.94,
+   "end": 27.1
+  },
+  {
+   "w": "what",
+   "start": 27.12,
+   "end": 27.26
+  },
+  {
+   "w": "they",
+   "start": 27.28,
+   "end": 27.38
+  },
+  {
+   "w": "wanted.",
+   "start": 27.4,
+   "end": 28.2
+  },
+  {
+   "w": "The",
+   "start": 28.558,
+   "end": 28.68
+  },
+  {
+   "w": "answer?",
+   "start": 28.7,
+   "end": 29.5
+  },
+  {
+   "w": "Not",
+   "start": 29.648,
+   "end": 29.88
+  },
+  {
+   "w": "free,",
+   "start": 29.9,
+   "end": 30.22
+  },
+  {
+   "w": "and",
+   "start": 30.24,
+   "end": 30.7
+  },
+  {
+   "w": "not",
+   "start": 30.72,
+   "end": 30.96
+  },
+  {
+   "w": "pardoned.",
+   "start": 30.98,
+   "end": 31.78
+  },
+  {
+   "w": "He",
+   "start": 32.045,
+   "end": 32.12
+  },
+  {
+   "w": "leaves",
+   "start": 32.14,
+   "end": 32.28
+  },
+  {
+   "w": "prison",
+   "start": 32.3,
+   "end": 32.56
+  },
+  {
+   "w": "in",
+   "start": 32.58,
+   "end": 32.81
+  },
+  {
+   "w": "twenty",
+   "start": 32.83,
+   "end": 33.06
+  },
+  {
+   "w": "thirty",
+   "start": 33.08,
+   "end": 33.31
+  },
+  {
+   "w": "six,",
+   "start": 33.33,
+   "end": 33.56
+  },
+  {
+   "w": "under",
+   "start": 33.58,
+   "end": 34.16
+  },
+  {
+   "w": "supervision.",
+   "start": 34.18,
+   "end": 34.797
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "why": 4.52,
+  "kid": 7.422,
+  "now": 11.103,
+  "evidence": 14.798,
+  "family": 20.5,
+  "take": 25.086,
+  "verdict": 28.558
+ },
+ "numbers": [],
+ "heard": [
+  "The",
+  "kid",
+  "from",
+  "Making",
+  "a",
+  "Murderer",
+  "just",
+  "had",
+  "his",
+  "life",
+  "sentence",
+  "cut.",
+  "So,",
+  "is",
+  "Brendan",
+  "Dassey",
+  "finally",
+  "free?",
+  "He",
+  "was",
+  "16.",
+  "when",
+  "he",
+  "confessed",
+  "to",
+  "helping",
+  "kill",
+  "Tarita",
+  "Hallback.",
+  "Now",
+  "he's",
+  "37",
+  "and",
+  "says",
+  "he",
+  "made",
+  "it",
+  "up.",
+  "No",
+  "physical",
+  "evidence",
+  "tied",
+  "him",
+  "to",
+  "it,",
+  "but",
+  "prosecutors",
+  "say",
+  "the",
+  "confession",
+  "was",
+  "voluntary.",
+  "Her",
+  "family",
+  "called",
+  "a",
+  "sh",
+  "sentence",
+  "a",
+  "painful",
+  "message.",
+  "Artic,",
+  "nobody",
+  "here",
+  "got",
+  "what",
+  "they",
+  "wanted.",
+  "The",
+  "answer?",
+  "Not",
+  "free",
+  "and",
+  "not",
+  "pardoned.",
+  "He",
+  "leaves",
+  "prison",
+  "in",
+  "2036",
+  "under",
+  "supervision."
+ ]
+}
