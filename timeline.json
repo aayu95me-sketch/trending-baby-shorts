@@ -1,0 +1,579 @@
+{
+ "total": 36.005,
+ "voice": "20270103-scout-kaashvi/voice.wav",
+ "lines": [
+  {
+   "start": 0.393,
+   "text": "Scout ne live aake bola, Kaash aur main ab saath nahi hain.",
+   "end": 5.111
+  },
+  {
+   "start": 5.111,
+   "text": "Wahi Scout, jisne Bigg Boss mein kaha tha, she is my fiancée. Maine aaj tak kahin bola nahi tha.",
+   "end": 11.42
+  },
+  {
+   "start": 11.42,
+   "text": "Lekin show pe Love Gill wali controversy hui. Aur finale mein Kaashvi aayi hi nahi.",
+   "end": 17.388
+  },
+  {
+   "start": 17.388,
+   "text": "Toh breakup kiski wajah se?",
+   "end": 19.292
+  },
+  {
+   "start": 19.292,
+   "text": "Scout ne khud kaha, mere purane actions, aur show pe jo hua, usne humpe asar dala. Galti meri hai.",
+   "end": 28.043
+  },
+  {
+   "start": 28.043,
+   "text": "Kaash ko hate mat bhejo, hum dost rahenge.",
+   "end": 31.1
+  },
+  {
+   "start": 31.1,
+   "text": "Kaashvi abhi chup hain. Breakup ki zimmedari, Scout ne khud li.",
+   "end": 35.005
+  }
+ ],
+ "words": [
+  {
+   "w": "Scout",
+   "start": 0.393,
+   "end": 0.766
+  },
+  {
+   "w": "ne",
+   "start": 0.786,
+   "end": 1.159
+  },
+  {
+   "w": "live",
+   "start": 1.179,
+   "end": 1.553
+  },
+  {
+   "w": "aake",
+   "start": 1.573,
+   "end": 1.946
+  },
+  {
+   "w": "bola,",
+   "start": 1.966,
+   "end": 2.339
+  },
+  {
+   "w": "Kaash",
+   "start": 2.359,
+   "end": 2.732
+  },
+  {
+   "w": "aur",
+   "start": 2.752,
+   "end": 3.125
+  },
+  {
+   "w": "main",
+   "start": 3.145,
+   "end": 3.518
+  },
+  {
+   "w": "ab",
+   "start": 3.538,
+   "end": 3.911
+  },
+  {
+   "w": "saath",
+   "start": 3.931,
+   "end": 4.304
+  },
+  {
+   "w": "nahi",
+   "start": 4.324,
+   "end": 4.698
+  },
+  {
+   "w": "hain.",
+   "start": 4.718,
+   "end": 5.091
+  },
+  {
+   "w": "Wahi",
+   "start": 5.111,
+   "end": 5.656
+  },
+  {
+   "w": "Scout,",
+   "start": 5.676,
+   "end": 6.221
+  },
+  {
+   "w": "jisne",
+   "start": 6.241,
+   "end": 6.35
+  },
+  {
+   "w": "Bigg",
+   "start": 6.37,
+   "end": 6.48
+  },
+  {
+   "w": "Boss",
+   "start": 6.5,
+   "end": 6.84
+  },
+  {
+   "w": "mein",
+   "start": 6.86,
+   "end": 7.0
+  },
+  {
+   "w": "kaha",
+   "start": 7.02,
+   "end": 7.13
+  },
+  {
+   "w": "tha,",
+   "start": 7.15,
+   "end": 7.26
+  },
+  {
+   "w": "she",
+   "start": 7.28,
+   "end": 7.5
+  },
+  {
+   "w": "is",
+   "start": 7.52,
+   "end": 7.74
+  },
+  {
+   "w": "my",
+   "start": 7.76,
+   "end": 7.98
+  },
+  {
+   "w": "fiancée.",
+   "start": 8.0,
+   "end": 8.8
+  },
+  {
+   "w": "Maine",
+   "start": 9.368,
+   "end": 9.52
+  },
+  {
+   "w": "aaj",
+   "start": 9.54,
+   "end": 9.68
+  },
+  {
+   "w": "tak",
+   "start": 9.7,
+   "end": 9.84
+  },
+  {
+   "w": "kahin",
+   "start": 9.86,
+   "end": 10.06
+  },
+  {
+   "w": "bola",
+   "start": 10.08,
+   "end": 10.28
+  },
+  {
+   "w": "nahi",
+   "start": 10.3,
+   "end": 10.42
+  },
+  {
+   "w": "tha.",
+   "start": 10.44,
+   "end": 11.24
+  },
+  {
+   "w": "Lekin",
+   "start": 11.42,
+   "end": 11.68
+  },
+  {
+   "w": "show",
+   "start": 11.7,
+   "end": 11.94
+  },
+  {
+   "w": "pe",
+   "start": 11.96,
+   "end": 12.22
+  },
+  {
+   "w": "Love",
+   "start": 12.24,
+   "end": 12.76
+  },
+  {
+   "w": "Gill",
+   "start": 12.78,
+   "end": 12.94
+  },
+  {
+   "w": "wali",
+   "start": 12.96,
+   "end": 13.18
+  },
+  {
+   "w": "controversy",
+   "start": 13.2,
+   "end": 14.0
+  },
+  {
+   "w": "hui.",
+   "start": 14.728,
+   "end": 14.708
+  },
+  {
+   "w": "Aur",
+   "start": 14.728,
+   "end": 14.86
+  },
+  {
+   "w": "finale",
+   "start": 14.88,
+   "end": 15.26
+  },
+  {
+   "w": "mein",
+   "start": 15.28,
+   "end": 15.4
+  },
+  {
+   "w": "Kaashvi",
+   "start": 15.42,
+   "end": 15.72
+  },
+  {
+   "w": "aayi",
+   "start": 15.74,
+   "end": 16.04
+  },
+  {
+   "w": "hi",
+   "start": 16.06,
+   "end": 16.2
+  },
+  {
+   "w": "nahi.",
+   "start": 16.22,
+   "end": 17.02
+  },
+  {
+   "w": "Toh",
+   "start": 17.388,
+   "end": 17.46
+  },
+  {
+   "w": "breakup",
+   "start": 17.48,
+   "end": 17.76
+  },
+  {
+   "w": "kiski",
+   "start": 17.78,
+   "end": 18.04
+  },
+  {
+   "w": "wajah",
+   "start": 18.06,
+   "end": 18.28
+  },
+  {
+   "w": "se?",
+   "start": 18.3,
+   "end": 19.1
+  },
+  {
+   "w": "Scout",
+   "start": 19.292,
+   "end": 19.62
+  },
+  {
+   "w": "ne",
+   "start": 19.64,
+   "end": 19.72
+  },
+  {
+   "w": "khud",
+   "start": 19.74,
+   "end": 19.96
+  },
+  {
+   "w": "kaha,",
+   "start": 19.98,
+   "end": 20.78
+  },
+  {
+   "w": "mere",
+   "start": 22.161,
+   "end": 22.48
+  },
+  {
+   "w": "purane",
+   "start": 22.5,
+   "end": 22.9
+  },
+  {
+   "w": "actions,",
+   "start": 22.92,
+   "end": 23.5
+  },
+  {
+   "w": "aur",
+   "start": 23.52,
+   "end": 23.68
+  },
+  {
+   "w": "show",
+   "start": 23.7,
+   "end": 23.87
+  },
+  {
+   "w": "pe",
+   "start": 23.89,
+   "end": 24.06
+  },
+  {
+   "w": "jo",
+   "start": 24.08,
+   "end": 24.22
+  },
+  {
+   "w": "hua,",
+   "start": 24.24,
+   "end": 24.48
+  },
+  {
+   "w": "usne",
+   "start": 24.5,
+   "end": 24.76
+  },
+  {
+   "w": "humpe",
+   "start": 24.78,
+   "end": 25.1
+  },
+  {
+   "w": "asar",
+   "start": 25.12,
+   "end": 25.3
+  },
+  {
+   "w": "dala.",
+   "start": 25.32,
+   "end": 26.12
+  },
+  {
+   "w": "Galti",
+   "start": 26.343,
+   "end": 26.68
+  },
+  {
+   "w": "meri",
+   "start": 26.7,
+   "end": 26.96
+  },
+  {
+   "w": "hai.",
+   "start": 26.98,
+   "end": 27.78
+  },
+  {
+   "w": "Kaash",
+   "start": 28.043,
+   "end": 28.34
+  },
+  {
+   "w": "ko",
+   "start": 28.36,
+   "end": 28.48
+  },
+  {
+   "w": "hate",
+   "start": 28.5,
+   "end": 28.68
+  },
+  {
+   "w": "mat",
+   "start": 28.7,
+   "end": 28.86
+  },
+  {
+   "w": "bhejo,",
+   "start": 28.88,
+   "end": 29.16
+  },
+  {
+   "w": "hum",
+   "start": 29.18,
+   "end": 29.4
+  },
+  {
+   "w": "dost",
+   "start": 29.42,
+   "end": 29.68
+  },
+  {
+   "w": "rahenge.",
+   "start": 29.7,
+   "end": 30.5
+  },
+  {
+   "w": "Kaashvi",
+   "start": 31.1,
+   "end": 31.38
+  },
+  {
+   "w": "abhi",
+   "start": 31.4,
+   "end": 31.5
+  },
+  {
+   "w": "chup",
+   "start": 31.52,
+   "end": 31.72
+  },
+  {
+   "w": "hain.",
+   "start": 31.74,
+   "end": 32.54
+  },
+  {
+   "w": "Breakup",
+   "start": 32.815,
+   "end": 33.08
+  },
+  {
+   "w": "ki",
+   "start": 33.1,
+   "end": 33.26
+  },
+  {
+   "w": "zimmedari,",
+   "start": 33.28,
+   "end": 33.72
+  },
+  {
+   "w": "Scout",
+   "start": 33.74,
+   "end": 34.54
+  },
+  {
+   "w": "ne",
+   "start": 34.58,
+   "end": 34.66
+  },
+  {
+   "w": "khud",
+   "start": 34.68,
+   "end": 34.822
+  },
+  {
+   "w": "li.",
+   "start": 34.842,
+   "end": 35.005
+  }
+ ],
+ "cues": {
+  "hook": 0.393,
+  "bb": 5.111,
+  "fi": 9.368,
+  "lekin": 11.42,
+  "finale": 14.728,
+  "q": 17.388,
+  "galti": 19.292,
+  "hate": 28.043,
+  "chup": 31.1,
+  "verdict": 32.815
+ },
+ "numbers": [],
+ "heard": [
+  "वही",
+  "श्काचछाः,",
+  "जिसने",
+  "बिगवोस",
+  "में",
+  "काता",
+  "शीजा",
+  "बाईगा।",
+  "फियोंसे.",
+  "मैंने",
+  "आज",
+  "तक",
+  "कहीं",
+  "बोला",
+  "नी",
+  "ता.",
+  "लेकिन",
+  "शो",
+  "पे",
+  "लव",
+  "गिल",
+  "वाली",
+  "कुन्द्रूवसी",
+  "हुई",
+  "हुई.",
+  "और",
+  "फिनाले",
+  "में",
+  "काश्वी",
+  "आई",
+  "ही",
+  "नहीं",
+  "तो",
+  "ब्रेखव",
+  "किस",
+  "की",
+  "वज़े",
+  "से",
+  "शकाूत",
+  "नहीं",
+  "खुद",
+  "कहा",
+  "मेरे",
+  "पुराने",
+  "आक्छिन्स",
+  "और",
+  "शोपे",
+  "जो",
+  "हूँआ",
+  "उसने",
+  "हम",
+  "प्या",
+  "सार",
+  "डाला",
+  "गलती",
+  "मेरी",
+  "है",
+  "काश",
+  "को",
+  "हेट",
+  "मद",
+  "भी",
+  "हम",
+  "दोस",
+  "तरहेंगे",
+  "खाश",
+  "भी",
+  "आभी",
+  "चुप",
+  "हैं",
+  "ब्रेखव",
+  "के",
+  "जिम्यदारी",
+  "श्काूट",
+  "ने",
+  "खुदली"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "reviewers": {
+  "gemini": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [],
+   "one_line_verdict": "Clear, well-attributed summary of recent internet creator news with natural Hinglish phrasing."
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "live aake",
+    "she is my fiancée",
+    "Love Gill",
+    "finale finale",
+    "hate ko hate mat bhejo",
+    "verdict"
+   ],
+   "one_line_verdict": "Script is clean of number mismatches and compliance issues, lacks hook options, and contains a few Hinglish phrases that sound slightly unnatural for a young Delhi speaker."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
