@@ -15,3 +15,40 @@ Voice: AI-generated (Charon).
 #ScoutOP #Kaashvi #BiggBoss20 #ScoutKaashvi #DoubtClear
 
 Pinned comment: Scout ne toh khud zimmedari le li. Aapke group mein kaun abhi bhi Kaashvi ko blame kar raha hai?
+
+---
+# Doubt Clear, 3 Jan 2027 (MH CSV of 2 Jan)
+
+## 20270103-jaiswal-bahar
+Slot: Sun 3 Jan 15:30 IST (during IND vs ZIM). Says "kal" for 2 Jan: post on 3 Jan only. State: made, waiting for Ayush's OK.
+
+Title: Jaiswal 117 maarke bhi India team se bahar kyun? #shorts
+
+Description:
+Jaiswal ne Vijay Hazare mein is season ka paanchva shatak maara, record ki barabari. Phir bhi Zimbabwe ODI squad mein naam nahi. Wajah Test camp hai, Australia series se pehle.
+
+Sources: The Tribune, Telangana Today (2 Jan 2027), CREX (Gill, 20 Dec 2026), CricTracker
+Photos: PHOTOS_B
+Voice: AI-generated (Charon).
+
+#YashasviJaiswal #INDvsZIM #VijayHazareTrophy #DoubtClear
+
+Pinned comment: Aap captain hote, toh aaj Jaiswal ko khilate ya Test ke liye aaram dete?
+Related video: Kohli 88 shatak (rfpXX3W61VE)
+
+## 20270103-petrol-iran
+Slot: Sun 3 Jan 19:00 IST (oil markets reopen Monday morning). Re-check before upload: if the Delhi price moves from 102.12 or the government speaks, lines 2 and 7 must change. State: made, waiting for Ayush's OK.
+
+Title: Iran pe hamla: kya ab petrol mehnga hoga? #shorts
+
+Description:
+Iran pe naye hamle ke baad sabka ek hi sawaal: petrol mehnga hoga? Delhi mein daam abhi ₹102.12 hai. Pichhli baar jung ke 76 din baad daam badhe the. Poora hisaab video mein.
+
+Sources: NewsDrum, Marketcalls (PPAC data), Business Today, Ynet (2 Jan 2027)
+Photos: PHOTOS_A
+Voice: AI-generated (Charon).
+
+#PetrolPrice #IranNews #CrudeOil #DoubtClear
+
+Pinned comment: Aapke shehar mein aaj petrol kitne ka hai?
+Related video: 8th Pay pension (2CSaphO6hMs)
