@@ -1,35 +1,38 @@
 # Doubt Clear comments and engagement
 
-Updated 02 Jan 2027 00:04 IST from the YouTube Data API. 97 public uploads, 197,916 views, 2,264 likes, 85 comments.
+Updated 02 Jan 2027 22:52 IST from the YouTube Data API. 100 public uploads, 201,593 views, 2,290 likes, 89 comments.
 
 | Posted (IST) | Video | Views | Likes | Comments | Like % |
 |---|---|---|---|---|---|
-| 2026-12-31 19:30 | [Aaj raat 12 baje WhatsApp band? Asli badlaav bank SMS mein 😳 #shorts](https://youtu.be/MrGsk9at7fI) | 323 | 2 | 0 | 0.6 |
-| 2026-12-31 17:30 | [7 ball, 3 wicket: India series kaise haari? Charani ka record ruka 💔 #shorts](https://youtu.be/-Zdim4zCgus) | 1957 | 33 | 0 | 1.7 |
-| 2026-12-30 22:30 | [Kohli 88 shatak: Sachin ke 100 tak pahunchenge? Poora hisaab 🏏 #shorts](https://youtu.be/rfpXX3W61VE) | 1936 | 29 | 0 | 1.5 |
+| 2027-01-02 17:30 | [Salman ki New Year photo: shaadi pakki? Sach kya hai #shorts](https://youtu.be/MFeXNR5hmHA) | 885 | 15 | 2 | 1.7 |
+| 2027-01-02 12:30 | [Purana ₹100 ka note band? RBI ne asal mein kya badla #shorts](https://youtu.be/Y-f8_hC1yhc) | 253 | 2 | 1 | 0.8 |
+| 2027-01-02 10:15 | [1 January ko hi naya saal kyun? Tareekh chuni kisne 🤔 #shorts](https://youtu.be/vC7NGmra2A0) | 202 | 4 | 1 | 2.0 |
+| 2026-12-31 19:30 | [Aaj raat 12 baje WhatsApp band? Asli badlaav bank SMS mein 😳 #shorts](https://youtu.be/MrGsk9at7fI) | 336 | 2 | 0 | 0.6 |
+| 2026-12-31 17:30 | [7 ball, 3 wicket: India series kaise haari? Charani ka record ruka 💔 #shorts](https://youtu.be/-Zdim4zCgus) | 2010 | 32 | 0 | 1.6 |
+| 2026-12-30 22:30 | [Kohli 88 shatak: Sachin ke 100 tak pahunchenge? Poora hisaab 🏏 #shorts](https://youtu.be/rfpXX3W61VE) | 1995 | 29 | 0 | 1.5 |
 | 2026-12-30 19:30 | [Shree Charani: 1 saal mein 50 T20 wicket! Pehle kisi ne kiya? 🏏 #shorts](https://youtu.be/-N0-J7xlQnM) | 24 | 0 | 0 | 0.0 |
-| 2026-12-30 09:30 | [8th Pay Commission: purani pension badhegi? Sarkar ka Lok Sabha jawaab 🧓 #shorts](https://youtu.be/2CSaphO6hMs) | 32166 | 129 | 0 | 0.4 |
-| 2026-12-29 22:30 | [Red Chillies website hack? King Monday ₹38 se ₹15 crore 😱 Sach kya hai #shorts](https://youtu.be/rcq9wQLnBqs) | 2258 | 37 | 0 | 1.6 |
-| 2026-12-29 08:00 | [Trump bole: Cuba pe 32 bomb giraaye! Kya jung shuru ho gayi? #shorts](https://youtu.be/EATAx9_JdC8) | 2849 | 21 | 0 | 0.7 |
+| 2026-12-30 09:30 | [8th Pay Commission: purani pension badhegi? Sarkar ka Lok Sabha jawaab 🧓 #shorts](https://youtu.be/2CSaphO6hMs) | 34287 | 135 | 0 | 0.4 |
+| 2026-12-29 22:30 | [Red Chillies website hack? King Monday ₹38 se ₹15 crore 😱 Sach kya hai #shorts](https://youtu.be/rcq9wQLnBqs) | 2272 | 37 | 0 | 1.6 |
+| 2026-12-29 08:00 | [Trump bole: Cuba pe 32 bomb giraaye! Kya jung shuru ho gayi? #shorts](https://youtu.be/EATAx9_JdC8) | 2855 | 21 | 0 | 0.7 |
 | 2026-12-28 23:15 | [Trump ne Taiwan ko China bola? China ka jawaab aaya! #shorts](https://youtu.be/MgADMw2DaSY) | 164 | 0 | 0 | 0.0 |
-| 2026-12-28 17:30 | [King 4 din mein ₹167 crore! Hit ya flop? Pathaan, Jawan, Ramayana se kitna peeche 👑 #shorts](https://youtu.be/5gfY1tjtKFY) | 25388 | 276 | 0 | 1.1 |
-| 2026-12-28 12:30 | [33 run khaaye, phir 48 maare! Chamindu ka badla poora hua? 🏏 #shorts](https://youtu.be/oKrI1eZ5NMY) | 1993 | 26 | 0 | 1.3 |
-| 2026-12-27 22:30 | [15 saal ke Vaibhav ne 1 over mein 33 maare! Yuvraj ka record gaya? 🏏 #shorts](https://youtu.be/fqZbowxYZo0) | 9926 | 55 | 0 | 0.6 |
+| 2026-12-28 17:30 | [King 4 din mein ₹167 crore! Hit ya flop? Pathaan, Jawan, Ramayana se kitna peeche 👑 #shorts](https://youtu.be/5gfY1tjtKFY) | 25423 | 276 | 0 | 1.1 |
+| 2026-12-28 12:30 | [33 run khaaye, phir 48 maare! Chamindu ka badla poora hua? 🏏 #shorts](https://youtu.be/oKrI1eZ5NMY) | 1994 | 26 | 0 | 1.3 |
+| 2026-12-27 22:30 | [15 saal ke Vaibhav ne 1 over mein 33 maare! Yuvraj ka record gaya? 🏏 #shorts](https://youtu.be/fqZbowxYZo0) | 9927 | 55 | 0 | 0.6 |
 | 2026-12-27 15:30 | [Shafali 61*! South Africa ke ghar mein India kaise jeeti? 🏏 #shorts](https://youtu.be/pNLauW_IiOk) | 1450 | 34 | 1 | 2.3 |
-| 2026-12-27 14:00 | [King Box Office Day 3: ₹129 Crore, Phir Bhi Hit Nahi? Pathaan Jawan Se Tulna, Poora Hisaab](https://youtu.be/vWjkXVXH6Oo) | 174 | 1 | 1 | 0.6 |
-| 2026-12-25 17:30 | [King Day 1: 49 crore! Pathaan ka 57 crore record toota? 🔴 #shorts](https://youtu.be/hAKKQ-m3v2w) | 11837 | 191 | 3 | 1.6 |
+| 2026-12-27 14:00 | [King Box Office Day 3: ₹129 Crore, Phir Bhi Hit Nahi? Pathaan Jawan Se Tulna, Poora Hisaab](https://youtu.be/vWjkXVXH6Oo) | 175 | 1 | 1 | 0.6 |
+| 2026-12-25 17:30 | [King Day 1: 49 crore! Pathaan ka 57 crore record toota? 🔴 #shorts](https://youtu.be/hAKKQ-m3v2w) | 11846 | 191 | 3 | 1.6 |
 | 2026-12-24 13:30 | [CM Kamal Yojana: 1 crore mahilaon ko ₹10,000! Aapka aaya ya nahi? 💰 #shorts](https://youtu.be/olN4ID4JKQg) | 3242 | 14 | 1 | 0.4 |
 | 2026-12-24 11:00 | [Scout live pe 13 lakh, winner DSA pe sirf 1.5 lakh! Record sach mein toota? 🔴 #shorts](https://youtu.be/aWAzQ6FMhYs) | 1636 | 9 | 1 | 0.6 |
 | 2026-12-24 10:30 | [Kohli-Rohit ab Shreyas Iyer ki captaincy mein! Gill ko hata diya? 🏏 #shorts](https://youtu.be/x3bZvMwmKnQ) | 1290 | 12 | 1 | 0.9 |
 | 2026-12-22 15:00 | [Yung DSA ka asli naam kya hai? BPO night shift se Bigg Boss 20 winner tak 🏆 #shorts](https://youtu.be/N9CCYL03r7A) | 1336 | 14 | 1 | 1.0 |
-| 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 194 | 6 | 0 | 3.1 |
+| 2026-12-22 11:00 | [Musheer Khan kaun hai? 21 saal, 10 chhakke, 139* aur Jaiswal ke 166* 🔥 #shorts](https://youtu.be/rBb9lx1pJUs) | 195 | 6 | 0 | 3.1 |
 | 2026-12-21 19:00 | [Bigg Boss 20 winner Yung DSA! Voting list galat nikli? Qazi ke saath galat hua? 🏆 #shorts](https://youtu.be/6ePXf9RYR2s) | 11 | 0 | 0 | 0.0 |
 | 2026-12-20 17:30 | [Bank of Maharashtra par cyber attack! Customers ka paisa safe hai? 🏦 #shorts](https://youtu.be/eZfEKGROckc) | 256 | 2 | 0 | 0.8 |
 | 2026-12-20 14:30 | [Sayali Satghare kaun hai? Pehli ball pe captain out, 4 wicket! 🏏 #shorts](https://youtu.be/LMDkhYYEWNk) | 2044 | 26 | 1 | 1.3 |
-| 2026-12-20 12:00 | [King Box Office: ₹665 Crore Pehle Hi, Phir Bhi Hit Pakki Nahi? Jawan Ka Record Tootega? Poora Hisaab](https://youtu.be/ZCJ0LQNQhzc) | 382 | 6 | 0 | 1.6 |
+| 2026-12-20 12:00 | [King Box Office: ₹665 Crore Pehle Hi, Phir Bhi Hit Pakki Nahi? Jawan Ka Record Tootega? Poora Hisaab](https://youtu.be/ZCJ0LQNQhzc) | 383 | 6 | 0 | 1.6 |
 | 2026-12-20 00:30 | [Pehla match haare, phir bhi series India ki! Gill 172* ya Kohli ka 57va? 🏏 #shorts](https://youtu.be/Bp0-rrls1ps) | 1842 | 31 | 1 | 1.7 |
 | 2026-12-18 15:30 | [Bigg Boss 20 winner kaun? Viral voting list ka sach 🏆 Qazi ya ScoutOP? #shorts](https://youtu.be/77AYDCrBL-Y) | 4895 | 45 | 7 | 0.9 |
-| 2026-12-18 12:30 | [Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts](https://youtu.be/pcAArmpmRrc) | 2453 | 27 | 3 | 1.1 |
+| 2026-12-18 12:30 | [Avengers Doomsday ne Pushpa 2 ka record toda? Day 1 ka sach 🔥 #shorts](https://youtu.be/pcAArmpmRrc) | 2454 | 27 | 3 | 1.1 |
 | 2026-12-16 12:30 | [CM Kamal Yojana ₹20,000 sabko muft? Shart kya hai, madad ya chunavi tohfa? #shorts](https://youtu.be/VX3p4sFygvw) | 1195 | 1 | 0 | 0.1 |
 | 2026-12-16 09:30 | [King release se pehle hi ₹665 crore! Jawan ka record todegi ya nahi? 👑 #shorts](https://youtu.be/KQisWo_pDwI) | 3967 | 45 | 1 | 1.1 |
 | 2026-12-15 21:58 | [Doubt Clear Live Stream](https://youtu.be/gjxvYsVmKLY) | 0 | 0 | 0 | - |
@@ -46,7 +49,7 @@ Updated 02 Jan 2027 00:04 IST from the YouTube Data API. 97 public uploads, 197,
 | 2026-12-09 09:30 | [1 January se WhatsApp BAND? SIM nikala toh chat gayi? 😳 #shorts](https://youtu.be/vZdk_rV7qIA) | 1109 | 7 | 0 | 0.6 |
 | 2026-12-08 09:30 | [₹1000 ki gaddi ₹1500 mein? Bank mein ₹10 ke note KHATAM? 😳 #shorts](https://youtu.be/eI0l3Lh8080) | 1063 | 5 | 0 | 0.5 |
 | 2026-12-07 10:00 | [Delimitation Bill: Kis State Ko Kitni Seats? UP 80 se 120, South Ka Nuksaan? Poora Hisaab](https://youtu.be/tueCDxfrgp0) | 7 | 0 | 1 | 0.0 |
-| 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1763 | 22 | 0 | 1.2 |
+| 2026-12-06 22:30 | [Vrinda Dinesh kaun hai? Ek over mein LAGAATAAR 5 chhakke 🔥 #shorts](https://youtu.be/amaRcnkPqBA) | 1765 | 22 | 0 | 1.2 |
 | 2026-12-04 12:00 | [AI ne Bitcoin TOD diya? Seedha jawab: NAHI 📉 #shorts](https://youtu.be/LhzT5wGe3pQ) | 20 | 1 | 0 | 5.0 |
 | 2026-12-03 15:30 | [T20 mein 326! RECORD hai ya NAHI? Abhishek 140 off 52 🏏 #shorts](https://youtu.be/11Ikj_uNYdk) | 83 | 1 | 0 | 1.2 |
 | 2026-12-03 12:30 | [Warren Buffett ke $160 Billion ab KISKO milenge? Bachchon ko NAHI 💰 #shorts](https://youtu.be/4bYj_6en-ck) | 262 | 3 | 0 | 1.1 |
@@ -70,12 +73,12 @@ Updated 02 Jan 2027 00:04 IST from the YouTube Data API. 97 public uploads, 197,
 | 2026-11-20 12:00 | [Farah Khan ke cook ko Rs 1 lakh ki ghadi! Ananya Birla kaun hai? 💰 #shorts](https://youtu.be/Z-sDvDlHaTY) | 1375 | 12 | 3 | 0.9 |
 | 2026-11-20 08:00 | [Diwali pe 100 mein 74 loan sirf PHONE ke liye! EMI lene se pehle dekho ⚠️ #shorts](https://youtu.be/kDSXPNq8IUs) | 192 | 0 | 1 | 0.0 |
 | 2026-11-19 20:00 | [Ramayana ne 1,483 crore kamaye... phir bhi 4,000 crore wapas aayenge? Poora hisaab](https://youtu.be/fnR6xSH7lSo) | 12 | 0 | 2 | 0.0 |
-| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13336 | 189 | 3 | 1.4 |
+| 2026-11-19 15:00 | [GTA 6 India mein kitne ka? PS5 + game ka asli kharcha 🎮 #shorts](https://youtu.be/5yPFfXIUo28) | 13348 | 189 | 3 | 1.4 |
 | 2026-11-19 12:00 | [Train tak chhodne gaye, Rs 36,000 fine! Vande Bharat ka niyam 🚆 #shorts](https://youtu.be/54XFyTdPbrI) | 1262 | 17 | 1 | 1.3 |
 | 2026-11-18 19:00 | [Dhoni retire hue ya CSK ne release kiya? Asli sach 💛 #shorts](https://youtu.be/2a2L7hBvLVU) | 118 | 2 | 0 | 1.7 |
-| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12830 | 133 | 4 | 1.0 |
+| 2026-11-18 12:00 | [Mexico mein udta dinosaur? Viral pterodactyl video ka sach 🦖 #shorts](https://youtu.be/QQ5mUOKvQY0) | 12836 | 133 | 4 | 1.0 |
 | 2026-11-18 08:00 | [India vs Pakistan football final: kaun jeeta, score kya? ⚽ #shorts](https://youtu.be/4-ig0iKmD_M) | 1207 | 28 | 0 | 2.3 |
-| 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 104 | 0 | 0 | 0.0 |
+| 2026-11-17 19:00 | [Twilight ka vampire ab James Bond? Pattinson 007 officially confirmed 🍸 #shorts](https://youtu.be/l0VR46JunoA) | 105 | 0 | 0 | 0.0 |
 | 2026-11-17 12:00 | [Census to 2027 mein tha, UP-Punjab mein abhi form kyun? Self enumeration samjho 📝 #shorts](https://youtu.be/8K1Mh8ipl30) | 141 | 0 | 0 | 0.0 |
 | 2026-11-17 08:00 | [12 crore Diwali Bumper: aapka number lagne ka asli chance kitna tha? 🎟️ #shorts](https://youtu.be/gLQFF1Y72o8) | 230 | 0 | 0 | 0.0 |
 | 2026-11-16 19:00 | [Tower ne space se lauta rocket hawa mein pakda? Sach ya AI 🚀 #shorts](https://youtu.be/DC3poMXoCbI) | 53 | 2 | 0 | 3.8 |
@@ -103,6 +106,16 @@ Updated 02 Jan 2027 00:04 IST from the YouTube Data API. 97 public uploads, 197,
 | 2026-11-10 18:00 | [Delhi AQI 1700 ya 500? Sach kya hai #shorts](https://youtu.be/CfKz6Qj1-tI) | 1333 | 9 | 4 | 0.7 |
 
 ## Comment threads
+
+### Salman ki New Year photo: shaadi pakki? Sach kya hai #shorts (2027-01-02 17:30, https://youtu.be/MFeXNR5hmHA)
+- [2027-01-02 17:32] **CHANNEL** (0 likes, 0 replies, id UgzoOHUpFKvtTXOdRTx4AaABAg): Aapko kya lagta hai, bhai shaadi karenge? 👇
+- [2027-01-02 20:56] **@PinkyRajeshDubey-t2t** (0 likes, 0 replies, id UgxIlTu7IcLOmHunt694AaABAg): Nahi😊
+
+### Purana ₹100 ka note band? RBI ne asal mein kya badla #shorts (2027-01-02 12:30, https://youtu.be/Y-f8_hC1yhc)
+- [2027-01-02 17:11] **CHANNEL** (0 likes, 0 replies, id UgyIDxHmxKJpDLeThwV4AaABAg): Kabhi kisi ne aapka note lene se mana kiya? Kaunsa? 👇
+
+### 1 January ko hi naya saal kyun? Tareekh chuni kisne 🤔 #shorts (2027-01-02 10:15, https://youtu.be/vC7NGmra2A0)
+- [2027-01-02 10:19] **CHANNEL** (0 likes, 0 replies, id UgyPhe8u_Qaa578PiSV4AaABAg): Aapke ghar ka asli naya saal kaunsa? Gudi Padwa, Diwali ya 1 January? 👇
 
 ### Shafali 61*! South Africa ke ghar mein India kaise jeeti? 🏏 #shorts (2026-12-27 15:30, https://youtu.be/pNLauW_IiOk)
 - [2026-12-27 20:47] **CHANNEL** (0 likes, 0 replies, id UgyYxro_ZfaL40TQ7sp4AaABAg): 29 Dec ko India T20 series bhi pakki kar legi? 🏏 HAAN ya NAHI? 👇
