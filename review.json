@@ -1,0 +1,33 @@
+{
+ "reviewers": {
+  "gemini": {
+   "skipped": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  },
+  "groq": {
+   "number_mismatches": [],
+   "compliance_flags": [
+    "Iran dropped a “mother of all bombs” – unverified claim",
+    "Petrol price stated as 102 rupees without source",
+    "Iran blocked Gulf oil tankers – unverified claim",
+    "War started and price unchanged for two months – unverified claim",
+    "Price rose four times in May – unverified claim",
+    "Loss‑making companies mentioned without source",
+    "Price not increased yet but risk remains – unverified claim"
+   ],
+   "hook_scores": [],
+   "best_hook": -1,
+   "hinglish_issues": [
+    "mother of all bombs gira (awkward mix)",
+    "pump ab aapka sawaal (unnatural phrasing)",
+    "yaad baar yaad hai? (odd expression)",
+    "may May mein (duplicate word)",
+    "loss companies (mix of English/Hindi)",
+    "khatra tala nahi hai (unnatural phrasing)"
+   ],
+   "one_line_verdict": "Script contains multiple unverified factual claims and several unnatural Hinglish phrases, with no hook options and no number mismatches."
+  }
+ },
+ "blocked_on": [],
+ "chosen_hook": -1,
+ "chosen_hook_text": null
+}
