@@ -1,7 +1,7 @@
 # Doubt Clear, 3 Jan 2027 (Ayush's topic)
 
 ## 20270103-scout-kaashvi (33.6 s)
-Slot: Sat 3 Jan 09:30 IST (weekly long goes live 12:00). State: made, waiting for Ayush's OK. Re-check news before upload: Kaashvi may speak on her 3 Jan stream; if she does, the "Kaashvi abhi chup hain" line must change.
+Slot: Sat 3 Jan 09:30 IST (weekly long goes live 12:00). State: SCHEDULED in Studio. Re-check news before upload: Kaashvi may speak on her 3 Jan stream; if she does, the "Kaashvi abhi chup hain" line must change.
 
 Title: Scout Kaashvi breakup: galti kiski? Scout ke apne shabd #shorts
 
@@ -20,7 +20,7 @@ Pinned comment: Scout ne toh khud zimmedari le li. Aapke group mein kaun abhi bh
 # Doubt Clear, 3 Jan 2027 (MH CSV of 2 Jan)
 
 ## 20270103-jaiswal-bahar
-Slot: Sun 3 Jan 15:30 IST (during IND vs ZIM). Says "kal" for 2 Jan: post on 3 Jan only. State: made, waiting for Ayush's OK.
+Slot: Sun 3 Jan 15:30 IST (during IND vs ZIM). Says "kal" for 2 Jan: post on 3 Jan only. State: SCHEDULED in Studio.
 
 Title: Jaiswal 117 maarke bhi India team se bahar kyun? #shorts
 
@@ -37,7 +37,7 @@ Pinned comment: Jaiswal ko aaj Zimbabwe ODI khilana chahiye tha, ya Test camp zy
 Related video: Kohli 88 shatak (rfpXX3W61VE)
 
 ## 20270103-petrol-iran
-Slot: Sun 3 Jan 19:00 IST (oil markets reopen Monday morning). Re-check before upload: if the Delhi price moves from 102.12 or the government speaks, lines 2 and 7 must change. State: made, waiting for Ayush's OK.
+Slot: Sun 3 Jan 19:00 IST (oil markets reopen Monday morning). Re-check before upload: if the Delhi price moves from 102.12 or the government speaks, lines 2 and 7 must change. State: SCHEDULED in Studio.
 
 Title: Iran pe hamla: kya ab petrol mehnga hoga? #shorts
 
