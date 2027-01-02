@@ -8,19 +8,19 @@
    "big": "JAISWAL 117 (71)",
    "color": "gold",
    "tag": "MUMBAI vs UP · 2 JANUARY",
-   "credit": "",
+   "credit": "PHOTO: SPORTSTIGER",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-jaiswal-bahar/real/jai-2.jpg",
+   "focus": "40% 50%"
   },
   {
    "at": "aaj",
    "big": "TEAM MEIN NAAM NAHI",
    "color": "red",
    "tag": "IND vs ZIM · PEHLA ODI · 3 JANUARY",
-   "credit": "",
+   "credit": "PHOTO: TELANGANA TODAY",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "img": "20270103-jaiswal-bahar/real/jai-1.jpg",
    "focus": "50% 50%"
   },
   {
@@ -28,70 +28,80 @@
    "big": "5VA SHATAK",
    "color": "gold",
    "tag": "VIJAY HAZARE RECORD BARABAR",
-   "credit": "",
+   "credit": "PHOTO: THE TRIBUNE",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-jaiswal-bahar/real/jai-0.jpg",
+   "focus": "40% 50%"
   },
   {
    "at": "lekin",
    "big": "ZIMBABWE ODI: BAHAR",
    "color": "red",
    "tag": "781 RUN KE BAAD BHI",
-   "credit": "",
+   "credit": "PHOTO: CREX",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-jaiswal-bahar/real/gill-0.jpg",
+   "focus": "92% 50%"
   },
   {
    "at": "socho",
    "big": "PHIR BHI TV PE",
    "color": "red",
    "tag": "MATCH 2 BAJE SE",
-   "credit": "",
+   "credit": "PHOTO: OUTLOOK INDIA",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-jaiswal-bahar/real/team-1.jpg",
+   "focus": "62% 50%"
   },
   {
-   "at": "q",
+   "at": 15.6,
    "big": "SELECTORS BHOOL GAYE?",
    "color": "red",
    "tag": "ASLI DOUBT",
-   "credit": "",
+   "credit": "PHOTO: NEWS24",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-jaiswal-bahar/real/jai-3.jpg",
+   "focus": "62% 50%"
   },
   {
    "at": "gill",
    "big": "GILL NE BATAYA THA",
    "color": "gold",
    "tag": "DECEMBER 2026",
-   "credit": "",
+   "credit": "PHOTO: CREX",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-jaiswal-bahar/real/gill-0.jpg",
+   "focus": "8% 50%"
   },
   {
    "at": "camp",
+   "big": "AUR JAISWAL?",
+   "color": "gold",
+   "tag": "UNKA NAAM KAHAN HAI",
+   "credit": "PHOTO: TELANGANA TODAY",
+   "fit": "cover",
+   "img": "20270103-jaiswal-bahar/real/jai-1.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "at": 22.1,
    "big": "TEST CAMP MEIN",
    "color": "green",
    "tag": "5 JANUARY SE · BENGALURU",
-   "credit": "",
+   "credit": "PHOTO: CRICTRACKER",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%",
+   "img": "20270103-jaiswal-bahar/real/team-2.jpg",
+   "focus": "57% 50%",
    "drop": true
   },
   {
    "at": "verdict",
-   "big": "AB AUSTRALIA KI BAARI",
+   "big": "AUSTRALIA KI TAIYARI",
    "color": "green",
    "tag": "PEHLA TEST 21 JANUARY · NAGPUR",
-   "credit": "",
+   "credit": "PHOTO: REVSPORTZ",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "img": "20270103-jaiswal-bahar/real/end.jpg",
    "focus": "50% 50%",
    "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
   }

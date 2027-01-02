@@ -1,77 +1,77 @@
 {
  "banner": "DOUBT CLEAR",
- "note": "SOURCE: NEWSDRUM / PTI · MARKETCALLS / PPAC · BUSINESS TODAY",
+ "note": "SOURCE: NEWSDRUM · MARKETCALLS / PPAC · BUSINESS TODAY",
  "loopTail": 1.5,
  "scenes": [
   {
    "at": 0,
-   "big": "IRAN PE BADA BOMB",
+   "big": "PETROL MEHNGA HOGA?",
    "color": "red",
-   "tag": "2 JANUARY 2027",
-   "credit": "",
+   "tag": "IRAN PE 'MOTHER OF ALL BOMBS'",
+   "credit": "PHOTO: CENTCOM / TMZ",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
+   "img": "20270103-petrol-iran/real/hook.jpg",
    "focus": "50% 50%"
   },
   {
    "at": "pump",
-   "big": "PETROL MEHNGA HOGA?",
+   "big": "AAPKI JEB PE ASAR?",
    "color": "gold",
-   "tag": "AAPKA SAWAAL",
-   "credit": "",
+   "tag": "SABKA EK HI SAWAAL",
+   "credit": "PHOTO: DAILYTIPS",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-petrol-iran/real/may-0.jpg",
+   "focus": "33% 50%"
   },
   {
    "at": "rate",
    "big": "DELHI: ₹102.12",
    "color": "gold",
    "tag": "2 JANUARY · KOI BADLAAV NAHI",
-   "credit": "",
+   "credit": "PHOTO: ASK27 / COMMONS",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-petrol-iran/real/co-1.jpg",
+   "focus": "85% 50%"
   },
   {
    "at": "lekin",
    "big": "TANKERS PE ROK",
    "color": "red",
    "tag": "IRAN KA NAYA HUKM",
-   "credit": "",
+   "credit": "PHOTO: FREE PRESS KASHMIR",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-petrol-iran/real/que-2.jpg",
+   "focus": "70% 50%"
   },
   {
    "at": "yaad",
    "big": "2 MAHINE DAAM WAHI",
    "color": "gold",
    "tag": "28 FEB SE 15 MAY 2026",
-   "credit": "",
+   "credit": "PHOTO: CHINCHU C. / COMMONS",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-petrol-iran/real/co-2.jpg",
+   "focus": "35% 50%"
   },
   {
    "at": "phir",
    "big": "SAB BACH GAYE?",
    "color": "gold",
    "tag": "JUNG CHAALU, PUMP SHAANT",
-   "credit": "",
+   "credit": "PHOTO: KEENHOPPER / COMMONS",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-petrol-iran/real/co-0.jpg",
+   "focus": "60% 50%"
   },
   {
    "at": "may",
    "big": "4 BAAR BADHA",
    "color": "red",
    "tag": "MAY 2026 · ₹94.77 SE ₹102.12",
-   "credit": "",
+   "credit": "PHOTO: DAILYTIPS",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%",
+   "img": "20270103-petrol-iran/real/may-0.jpg",
+   "focus": "55% 50%",
    "drop": true
   },
   {
@@ -79,30 +79,30 @@
    "big": "IS BAAR?",
    "color": "gold",
    "tag": "ASLI DOUBT",
-   "credit": "",
+   "credit": "PHOTO: AL JAZEERA",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-petrol-iran/real/que-0.jpg",
+   "focus": "88% 50%"
   },
   {
    "at": "loss",
    "big": "₹88,153 CRORE NUKSAAN",
    "color": "red",
    "tag": "TEL COMPANIES · APRIL-NOV 2026",
-   "credit": "",
+   "credit": "PHOTO: BUSINESS TODAY",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%"
+   "img": "20270103-petrol-iran/real/pump-0.jpg",
+   "focus": "75% 50%"
   },
   {
    "at": "verdict",
    "big": "ABHI NAHI BADHA",
    "color": "green",
    "tag": "PAR KHATRA TALA NAHI",
-   "credit": "",
+   "credit": "PHOTO: DAILYTIPS",
    "fit": "cover",
-   "img": "20270103-scout-kaashvi/real/sc-1.jpg",
-   "focus": "50% 50%",
+   "img": "20270103-petrol-iran/real/may-0.jpg",
+   "focus": "33% 50%",
    "note": "ROZ EK DOUBT CLEAR · FOLLOW KARO"
   }
  ]

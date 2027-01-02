@@ -1,0 +1,551 @@
+{
+ "total": 28.377,
+ "voice": "20270103-petrol-iran/voice.wav",
+ "lines": [
+  {
+   "start": 0.0,
+   "text": "Iran pe mother of all bombs gira. Aur ab aapka sawaal, petrol mehnga hoga?",
+   "end": 5.409
+  },
+  {
+   "start": 5.409,
+   "text": "Delhi mein daam abhi ek sau do rupaye hi hai. Lekin Iran ne Gulf ke oil tankers pe rok laga di.",
+   "end": 10.418
+  },
+  {
+   "start": 10.937,
+   "text": "Pichhli baar yaad hai? Jung shuru hui, aur do mahine pump pe daam nahi hile.",
+   "end": 14.752
+  },
+  {
+   "start": 15.04,
+   "text": "Sabko laga, bach gaye. Phir May mein, daam chaar baar badhe!",
+   "end": 19.75
+  },
+  {
+   "start": 20.267,
+   "text": "Toh is baar?",
+   "end": 21.732
+  },
+  {
+   "start": 21.732,
+   "text": "Tel companies pehle se nuksaan mein hain.",
+   "end": 23.953
+  },
+  {
+   "start": 23.953,
+   "text": "Jawab yeh hai: daam abhi nahi badhe, par khatra tala nahi hai.",
+   "end": 27.377
+  }
+ ],
+ "words": [
+  {
+   "w": "Iran",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "pe",
+   "start": 0.32,
+   "end": 0.5
+  },
+  {
+   "w": "mother",
+   "start": 0.52,
+   "end": 0.71
+  },
+  {
+   "w": "of",
+   "start": 0.73,
+   "end": 0.92
+  },
+  {
+   "w": "all",
+   "start": 0.94,
+   "end": 1.2
+  },
+  {
+   "w": "bombs",
+   "start": 1.22,
+   "end": 1.5
+  },
+  {
+   "w": "gira.",
+   "start": 1.52,
+   "end": 2.32
+  },
+  {
+   "w": "Aur",
+   "start": 2.469,
+   "end": 2.682
+  },
+  {
+   "w": "ab",
+   "start": 2.702,
+   "end": 2.86
+  },
+  {
+   "w": "aapka",
+   "start": 2.88,
+   "end": 3.12
+  },
+  {
+   "w": "sawaal,",
+   "start": 3.14,
+   "end": 3.709
+  },
+  {
+   "w": "petrol",
+   "start": 3.729,
+   "end": 4.08
+  },
+  {
+   "w": "mehnga",
+   "start": 4.1,
+   "end": 4.42
+  },
+  {
+   "w": "hoga?",
+   "start": 4.44,
+   "end": 5.24
+  },
+  {
+   "w": "Delhi",
+   "start": 5.409,
+   "end": 5.8
+  },
+  {
+   "w": "mein",
+   "start": 5.82,
+   "end": 5.96
+  },
+  {
+   "w": "daam",
+   "start": 5.98,
+   "end": 6.2
+  },
+  {
+   "w": "abhi",
+   "start": 6.22,
+   "end": 6.38
+  },
+  {
+   "w": "ek",
+   "start": 6.4,
+   "end": 6.62
+  },
+  {
+   "w": "sau",
+   "start": 6.64,
+   "end": 6.74
+  },
+  {
+   "w": "do",
+   "start": 6.76,
+   "end": 6.92
+  },
+  {
+   "w": "rupaye",
+   "start": 6.94,
+   "end": 7.03
+  },
+  {
+   "w": "hi",
+   "start": 7.05,
+   "end": 7.14
+  },
+  {
+   "w": "hai.",
+   "start": 7.16,
+   "end": 7.7
+  },
+  {
+   "w": "Lekin",
+   "start": 7.72,
+   "end": 8.18
+  },
+  {
+   "w": "Iran",
+   "start": 8.2,
+   "end": 8.52
+  },
+  {
+   "w": "ne",
+   "start": 8.54,
+   "end": 8.68
+  },
+  {
+   "w": "Gulf",
+   "start": 8.7,
+   "end": 8.96
+  },
+  {
+   "w": "ke",
+   "start": 8.98,
+   "end": 9.1
+  },
+  {
+   "w": "oil",
+   "start": 9.12,
+   "end": 9.28
+  },
+  {
+   "w": "tankers",
+   "start": 9.3,
+   "end": 9.74
+  },
+  {
+   "w": "pe",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "w": "rok",
+   "start": 9.86,
+   "end": 10.02
+  },
+  {
+   "w": "laga",
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "w": "di.",
+   "start": 10.22,
+   "end": 10.917
+  },
+  {
+   "w": "Pichhli",
+   "start": 10.937,
+   "end": 11.14
+  },
+  {
+   "w": "baar",
+   "start": 11.16,
+   "end": 11.32
+  },
+  {
+   "w": "yaad",
+   "start": 11.34,
+   "end": 11.5
+  },
+  {
+   "w": "hai?",
+   "start": 11.52,
+   "end": 11.955
+  },
+  {
+   "w": "Jung",
+   "start": 11.975,
+   "end": 12.32
+  },
+  {
+   "w": "shuru",
+   "start": 12.34,
+   "end": 12.56
+  },
+  {
+   "w": "hui,",
+   "start": 12.58,
+   "end": 12.82
+  },
+  {
+   "w": "aur",
+   "start": 12.84,
+   "end": 13.16
+  },
+  {
+   "w": "do",
+   "start": 13.18,
+   "end": 13.4
+  },
+  {
+   "w": "mahine",
+   "start": 13.42,
+   "end": 13.56
+  },
+  {
+   "w": "pump",
+   "start": 13.58,
+   "end": 13.72
+  },
+  {
+   "w": "pe",
+   "start": 13.74,
+   "end": 14.06
+  },
+  {
+   "w": "daam",
+   "start": 14.08,
+   "end": 14.26
+  },
+  {
+   "w": "nahi",
+   "start": 14.28,
+   "end": 14.5
+  },
+  {
+   "w": "hile.",
+   "start": 14.52,
+   "end": 15.02
+  },
+  {
+   "w": "Sabko",
+   "start": 15.04,
+   "end": 15.32
+  },
+  {
+   "w": "laga,",
+   "start": 15.34,
+   "end": 15.54
+  },
+  {
+   "w": "bach",
+   "start": 15.56,
+   "end": 16.132
+  },
+  {
+   "w": "gaye.",
+   "start": 16.152,
+   "end": 16.724
+  },
+  {
+   "w": "Phir",
+   "start": 16.744,
+   "end": 17.544
+  },
+  {
+   "w": "May",
+   "start": 17.68,
+   "end": 18.0
+  },
+  {
+   "w": "mein,",
+   "start": 18.02,
+   "end": 18.28
+  },
+  {
+   "w": "daam",
+   "start": 18.3,
+   "end": 18.824
+  },
+  {
+   "w": "chaar",
+   "start": 18.844,
+   "end": 19.14
+  },
+  {
+   "w": "baar",
+   "start": 19.16,
+   "end": 19.46
+  },
+  {
+   "w": "badhe!",
+   "start": 19.48,
+   "end": 20.247
+  },
+  {
+   "w": "Toh",
+   "start": 20.267,
+   "end": 20.4
+  },
+  {
+   "w": "is",
+   "start": 20.42,
+   "end": 20.56
+  },
+  {
+   "w": "baar?",
+   "start": 20.58,
+   "end": 21.38
+  },
+  {
+   "w": "Tel",
+   "start": 21.732,
+   "end": 21.88
+  },
+  {
+   "w": "companies",
+   "start": 21.9,
+   "end": 22.24
+  },
+  {
+   "w": "pehle",
+   "start": 22.26,
+   "end": 22.5
+  },
+  {
+   "w": "se",
+   "start": 22.52,
+   "end": 22.62
+  },
+  {
+   "w": "nuksaan",
+   "start": 22.64,
+   "end": 22.96
+  },
+  {
+   "w": "mein",
+   "start": 22.98,
+   "end": 23.446
+  },
+  {
+   "w": "hain.",
+   "start": 23.466,
+   "end": 23.933
+  },
+  {
+   "w": "Jawab",
+   "start": 23.953,
+   "end": 24.22
+  },
+  {
+   "w": "yeh",
+   "start": 24.24,
+   "end": 24.42
+  },
+  {
+   "w": "hai:",
+   "start": 24.44,
+   "end": 24.771
+  },
+  {
+   "w": "daam",
+   "start": 24.791,
+   "end": 25.486
+  },
+  {
+   "w": "abhi",
+   "start": 25.506,
+   "end": 25.7
+  },
+  {
+   "w": "nahi",
+   "start": 25.72,
+   "end": 25.9
+  },
+  {
+   "w": "badhe,",
+   "start": 25.92,
+   "end": 26.426
+  },
+  {
+   "w": "par",
+   "start": 26.446,
+   "end": 26.54
+  },
+  {
+   "w": "khatra",
+   "start": 26.56,
+   "end": 26.88
+  },
+  {
+   "w": "tala",
+   "start": 26.9,
+   "end": 27.06
+  },
+  {
+   "w": "nahi",
+   "start": 27.08,
+   "end": 27.24
+  },
+  {
+   "w": "hai.",
+   "start": 27.26,
+   "end": 27.377
+  }
+ ],
+ "cues": {
+  "hook": 0.0,
+  "pump": 2.469,
+  "rate": 5.409,
+  "lekin": 7.72,
+  "yaad": 10.937,
+  "phir": 15.04,
+  "may": 16.744,
+  "q": 20.267,
+  "loss": 21.732,
+  "verdict": 23.953
+ },
+ "numbers": [],
+ "heard": [
+  "इरान",
+  "पे",
+  "मदर",
+  "अफाल",
+  "बाम्स",
+  "किरा",
+  "और",
+  "अब",
+  "आपका",
+  "सवाल,",
+  "पेट्रोल",
+  "महंगा",
+  "होगा",
+  "दिल्ली",
+  "में",
+  "दाम",
+  "अभी",
+  "एक",
+  "सो",
+  "दो",
+  "रुपे",
+  "है",
+  "लेकिन",
+  "इरान",
+  "ने",
+  "गल्फ",
+  "के",
+  "oil",
+  "tankers",
+  "पे",
+  "रोक",
+  "लगा",
+  "दी",
+  "पिष्ली",
+  "बार",
+  "याद",
+  "है,",
+  "जंग",
+  "शुरू",
+  "हुई",
+  "और",
+  "दो",
+  "मैंने",
+  "पंपे",
+  "दाम",
+  "नहीं",
+  "हिले",
+  "सबको",
+  "लगा",
+  "बचक",
+  "है।",
+  "फिर",
+  "मैं",
+  "में",
+  "दाम",
+  "चार",
+  "बार",
+  "बड़े,",
+  "तो",
+  "इस",
+  "बार,",
+  "तेल",
+  "कमपनिया",
+  "पहले",
+  "से",
+  "नुक्सान",
+  "में",
+  "जवाब",
+  "ये",
+  "है",
+  "दाम",
+  "अभी",
+  "नहीं",
+  "बड़े",
+  "पर",
+  "कहत्रा",
+  "तालानी",
+  "है"
+ ]
+}

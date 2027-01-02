@@ -28,7 +28,7 @@ Description:
 Jaiswal ne Vijay Hazare mein is season ka paanchva shatak maara, record ki barabari. Phir bhi Zimbabwe ODI squad mein naam nahi. Wajah Test camp hai, Australia series se pehle.
 
 Sources: The Tribune, Telangana Today (2 Jan 2027), CREX (Gill, 20 Dec 2026), CricTracker
-Photos: PHOTOS_B
+Photos: SportsTiger, Telangana Today, The Tribune, CREX, Outlook India, CricTracker, News24, RevSportz (news photos)
 Voice: AI-generated (Charon).
 
 #YashasviJaiswal #INDvsZIM #VijayHazareTrophy #DoubtClear
@@ -45,7 +45,7 @@ Description:
 Iran pe naye hamle ke baad sabka ek hi sawaal: petrol mehnga hoga? Delhi mein daam abhi ₹102.12 hai. Pichhli baar jung ke 76 din baad daam badhe the. Poora hisaab video mein.
 
 Sources: NewsDrum, Marketcalls (PPAC data), Business Today, Ynet (2 Jan 2027)
-Photos: PHOTOS_A
+Photos: CENTCOM via TMZ, Dailytips, Free Press Kashmir, Al Jazeera, Business Today (news photos); Wikimedia Commons: Ask27 (CC BY-SA 4.0), Dr. Chinchu C. (CC BY 4.0), KeenHopper (CC BY-SA 4.0)
 Voice: AI-generated (Charon).
 
 #PetrolPrice #IranNews #CrudeOil #DoubtClear
